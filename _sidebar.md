@@ -35,3 +35,10 @@
   * [029 Faces in Tiles: What Video Calls Do to Social Signals](/part-05/lesson_029_faces_in_tiles.md)
   * [030 Text Without a Voice](/part-05/lesson_030_text_without_a_voice.md)
   * [031 Two Nervous Systems Through a Screen](/part-05/lesson_031_two_nervous_systems_through_a_screen.md)
+* **Част VI — Умът под натоварване**
+  * [032 Mental Effort and Fatigue](/part-06/lesson_032_mental_effort_and_fatigue.md)
+  * [033 Interruptions and Switching](/part-06/lesson_033_interruptions_and_switching.md)
+  * [034 Noise and Open Space: The Physical Environment](/part-06/lesson_034_noise_and_open_space.md)
+  * [035 Too Little: Underload and Boredom](/part-06/lesson_035_underload_and_boredom.md)
+  * [036 Supervising Automation](/part-06/lesson_036_supervising_automation.md)
+  * [037 Thinking Under Pressure](/part-06/lesson_037_thinking_under_pressure.md)

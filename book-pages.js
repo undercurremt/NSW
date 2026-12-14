@@ -123,5 +123,29 @@ window.BOOK_PAGES = [
   {
     "file": "part-05/lesson_031_two_nervous_systems_through_a_screen.md",
     "label": "031 Two Nervous Systems Through a Screen"
+  },
+  {
+    "file": "part-06/lesson_032_mental_effort_and_fatigue.md",
+    "label": "032 Mental Effort and Fatigue"
+  },
+  {
+    "file": "part-06/lesson_033_interruptions_and_switching.md",
+    "label": "033 Interruptions and Switching"
+  },
+  {
+    "file": "part-06/lesson_034_noise_and_open_space.md",
+    "label": "034 Noise and Open Space: The Physical Environment"
+  },
+  {
+    "file": "part-06/lesson_035_underload_and_boredom.md",
+    "label": "035 Too Little: Underload and Boredom"
+  },
+  {
+    "file": "part-06/lesson_036_supervising_automation.md",
+    "label": "036 Supervising Automation"
+  },
+  {
+    "file": "part-06/lesson_037_thinking_under_pressure.md",
+    "label": "037 Thinking Under Pressure"
   }
 ];
