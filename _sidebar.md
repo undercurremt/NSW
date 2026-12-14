@@ -23,3 +23,11 @@
   * [019 Unlearning: Why the Old Way Comes Back](/part-03/lesson_019_unlearning.md)
   * [020 When the Tool Thinks for You](/part-03/lesson_020_when_the_tool_thinks_for_you.md)
   * [021 Artificial Intelligence Through the Core](/part-03/lesson_021_ai_through_the_core.md)
+* **Част IV — Да си видян: оценка, статус, принадлежност**
+  * [022 Being Evaluated](/part-04/lesson_022_being_evaluated.md)
+  * [023 Status and Hierarchy](/part-04/lesson_023_status_and_hierarchy.md)
+  * [024 Speaking Up: The Perceived Risk of Being Heard](/part-04/lesson_024_speaking_up.md)
+  * [025 Fairness: Effort, Reward and the Sense of Justice](/part-04/lesson_025_fairness.md)
+  * [026 Authority and Attachment: Why the Boss Is Not Just a Colleague](/part-04/lesson_026_authority_and_attachment.md)
+  * [027 Keeping a Straight Face: The Cost of Suppression](/part-04/lesson_027_cost_of_suppression.md)
+  * [028 Power Changes the One Who Holds It](/part-04/lesson_028_power_changes_the_holder.md)

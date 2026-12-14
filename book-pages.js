@@ -83,5 +83,33 @@ window.BOOK_PAGES = [
   {
     "file": "part-03/lesson_021_ai_through_the_core.md",
     "label": "021 Artificial Intelligence Through the Core"
+  },
+  {
+    "file": "part-04/lesson_022_being_evaluated.md",
+    "label": "022 Being Evaluated"
+  },
+  {
+    "file": "part-04/lesson_023_status_and_hierarchy.md",
+    "label": "023 Status and Hierarchy"
+  },
+  {
+    "file": "part-04/lesson_024_speaking_up.md",
+    "label": "024 Speaking Up: The Perceived Risk of Being Heard"
+  },
+  {
+    "file": "part-04/lesson_025_fairness.md",
+    "label": "025 Fairness: Effort, Reward and the Sense of Justice"
+  },
+  {
+    "file": "part-04/lesson_026_authority_and_attachment.md",
+    "label": "026 Authority and Attachment: Why the Boss Is Not Just a Colleague"
+  },
+  {
+    "file": "part-04/lesson_027_cost_of_suppression.md",
+    "label": "027 Keeping a Straight Face: The Cost of Suppression"
+  },
+  {
+    "file": "part-04/lesson_028_power_changes_the_holder.md",
+    "label": "028 Power Changes the One Who Holds It"
   }
 ];
