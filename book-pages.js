@@ -111,5 +111,17 @@ window.BOOK_PAGES = [
   {
     "file": "part-04/lesson_028_power_changes_the_holder.md",
     "label": "028 Power Changes the One Who Holds It"
+  },
+  {
+    "file": "part-05/lesson_029_faces_in_tiles.md",
+    "label": "029 Faces in Tiles: What Video Calls Do to Social Signals"
+  },
+  {
+    "file": "part-05/lesson_030_text_without_a_voice.md",
+    "label": "030 Text Without a Voice"
+  },
+  {
+    "file": "part-05/lesson_031_two_nervous_systems_through_a_screen.md",
+    "label": "031 Two Nervous Systems Through a Screen"
   }
 ];

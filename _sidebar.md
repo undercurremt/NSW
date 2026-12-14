@@ -31,3 +31,7 @@
   * [026 Authority and Attachment: Why the Boss Is Not Just a Colleague](/part-04/lesson_026_authority_and_attachment.md)
   * [027 Keeping a Straight Face: The Cost of Suppression](/part-04/lesson_027_cost_of_suppression.md)
   * [028 Power Changes the One Who Holds It](/part-04/lesson_028_power_changes_the_holder.md)
+* **Част V — Комуникация през екран**
+  * [029 Faces in Tiles: What Video Calls Do to Social Signals](/part-05/lesson_029_faces_in_tiles.md)
+  * [030 Text Without a Voice](/part-05/lesson_030_text_without_a_voice.md)
+  * [031 Two Nervous Systems Through a Screen](/part-05/lesson_031_two_nervous_systems_through_a_screen.md)
