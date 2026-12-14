@@ -51,5 +51,25 @@ window.BOOK_PAGES = [
   {
     "file": "part-03/lesson_013_habit_under_stress.md",
     "label": "013 Under Stress the Brain Falls Back on Habit"
+  },
+  {
+    "file": "part-03/lesson_014_explore_or_exploit.md",
+    "label": "014 Explore or Exploit"
+  },
+  {
+    "file": "part-03/lesson_015_learning_under_stress.md",
+    "label": "015 Learning Under Stress"
+  },
+  {
+    "file": "part-03/lesson_016_learning_costs_capacity.md",
+    "label": "016 Learning Costs Capacity"
+  },
+  {
+    "file": "part-03/lesson_017_secure_base.md",
+    "label": "017 A Secure Base for Exploration"
+  },
+  {
+    "file": "part-03/lesson_018_mistakes.md",
+    "label": "018 Mistakes: How Error Is Registered"
   }
 ];

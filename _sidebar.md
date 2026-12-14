@@ -15,3 +15,8 @@
   * [012 Change Upon Change: When There Is No Time to Settle](/part-02/lesson_012_change_upon_change.md)
 * **Част III — Гъвкавост и учене**
   * [013 Under Stress the Brain Falls Back on Habit](/part-03/lesson_013_habit_under_stress.md)
+  * [014 Explore or Exploit](/part-03/lesson_014_explore_or_exploit.md)
+  * [015 Learning Under Stress](/part-03/lesson_015_learning_under_stress.md)
+  * [016 Learning Costs Capacity](/part-03/lesson_016_learning_costs_capacity.md)
+  * [017 A Secure Base for Exploration](/part-03/lesson_017_secure_base.md)
+  * [018 Mistakes: How Error Is Registered](/part-03/lesson_018_mistakes.md)
