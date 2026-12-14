@@ -9,3 +9,9 @@
   * [006 Uncertainty: Not Knowing as a Load](/part-02/lesson_006_uncertainty.md)
   * [007 Not All Uncertainty Is the Same: Risk, Ambiguity and the Unknown](/part-02/lesson_007_kinds_of_uncertainty.md)
   * [008 The Safety Signal: Why Knowing When Matters](/part-02/lesson_008_the_safety_signal.md)
+  * [009 Uncertainty That Does Not End: Job Insecurity](/part-02/lesson_009_job_insecurity.md)
+  * [010 Change: When the Predictions Stop Working](/part-02/lesson_010_change.md)
+  * [011 When Competence Loses Its Value](/part-02/lesson_011_competence_loses_value.md)
+  * [012 Change Upon Change: When There Is No Time to Settle](/part-02/lesson_012_change_upon_change.md)
+* **Част III — Гъвкавост и учене**
+  * [013 Under Stress the Brain Falls Back on Habit](/part-03/lesson_013_habit_under_stress.md)

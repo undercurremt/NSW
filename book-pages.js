@@ -31,5 +31,25 @@ window.BOOK_PAGES = [
   {
     "file": "part-02/lesson_008_the_safety_signal.md",
     "label": "008 The Safety Signal: Why Knowing When Matters"
+  },
+  {
+    "file": "part-02/lesson_009_job_insecurity.md",
+    "label": "009 Uncertainty That Does Not End: Job Insecurity"
+  },
+  {
+    "file": "part-02/lesson_010_change.md",
+    "label": "010 Change: When the Predictions Stop Working"
+  },
+  {
+    "file": "part-02/lesson_011_competence_loses_value.md",
+    "label": "011 When Competence Loses Its Value"
+  },
+  {
+    "file": "part-02/lesson_012_change_upon_change.md",
+    "label": "012 Change Upon Change: When There Is No Time to Settle"
+  },
+  {
+    "file": "part-03/lesson_013_habit_under_stress.md",
+    "label": "013 Under Stress the Brain Falls Back on Habit"
   }
 ];
