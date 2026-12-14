@@ -11,5 +11,25 @@ window.BOOK_PAGES = [
   {
     "file": "part-01/lesson_003_challenge_or_threat.md",
     "label": "003 Challenge or Threat"
+  },
+  {
+    "file": "part-01/lesson_004_why_people_react_differently.md",
+    "label": "004 Why People React Differently to the Same Workplace"
+  },
+  {
+    "file": "part-02/lesson_005_control.md",
+    "label": "005 Control: The Same Load With and Without Influence"
+  },
+  {
+    "file": "part-02/lesson_006_uncertainty.md",
+    "label": "006 Uncertainty: Not Knowing as a Load"
+  },
+  {
+    "file": "part-02/lesson_007_kinds_of_uncertainty.md",
+    "label": "007 Not All Uncertainty Is the Same: Risk, Ambiguity and the Unknown"
+  },
+  {
+    "file": "part-02/lesson_008_the_safety_signal.md",
+    "label": "008 The Safety Signal: Why Knowing When Matters"
   }
 ];
