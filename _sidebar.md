@@ -20,3 +20,6 @@
   * [016 Learning Costs Capacity](/part-03/lesson_016_learning_costs_capacity.md)
   * [017 A Secure Base for Exploration](/part-03/lesson_017_secure_base.md)
   * [018 Mistakes: How Error Is Registered](/part-03/lesson_018_mistakes.md)
+  * [019 Unlearning: Why the Old Way Comes Back](/part-03/lesson_019_unlearning.md)
+  * [020 When the Tool Thinks for You](/part-03/lesson_020_when_the_tool_thinks_for_you.md)
+  * [021 Artificial Intelligence Through the Core](/part-03/lesson_021_ai_through_the_core.md)

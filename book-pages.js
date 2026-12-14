@@ -71,5 +71,17 @@ window.BOOK_PAGES = [
   {
     "file": "part-03/lesson_018_mistakes.md",
     "label": "018 Mistakes: How Error Is Registered"
+  },
+  {
+    "file": "part-03/lesson_019_unlearning.md",
+    "label": "019 Unlearning: Why the Old Way Comes Back"
+  },
+  {
+    "file": "part-03/lesson_020_when_the_tool_thinks_for_you.md",
+    "label": "020 When the Tool Thinks for You"
+  },
+  {
+    "file": "part-03/lesson_021_ai_through_the_core.md",
+    "label": "021 Artificial Intelligence Through the Core"
   }
 ];
