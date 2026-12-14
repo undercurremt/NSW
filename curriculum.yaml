@@ -1,0 +1,977 @@
+# Course curriculum — The Nervous System at Work, v0.4 (draft for review).
+# Single source of truth for part/lesson titles, core concepts, guiding questions, prerequisites and related lessons.
+# Builds on the NSS course (undercurremt/NSS, v3.0): `nss` lists the NSS lessons that give the bodily foundation
+# for each lesson. Those lessons are linked, not re-taught.
+# `prerequisites` / `related` refer to lessons of this course.
+# `dimensions` = which of the six dimensions of the safety evaluation the lesson is about (see `dimensions` below).
+# `lenses` = researchers/models whose work the lesson examines.
+# `core: true` = part of the core: enough foundation to start speaking publicly on the topic.
+# The course has no fixed size: parts marked `status: planned` are open and grow later.
+
+course: The Nervous System at Work — One Mechanism at a Time
+version: '0.4'
+goal: 'Ядро за разбиране на това, което се случва с хората в организационна среда. В основата е оценката за безопасност, която
+  нервната система прави непрекъснато (NSS 014). На работа тя има шест измерения: справяне, влияние, предвидимост, безопасност
+  сред хората, смисъл и спиране. Всеки урок показва кое измерение засяга даден механизъм, какво състояние предизвиква той
+  и как се вижда в поведението, в отношенията и в екипите.'
+dimensions:
+- key: справяне
+  label: Ще се справя ли?
+  what: Оценката на изискванията спрямо ресурсите.
+- key: влияние
+  label: Мога ли да влияя?
+  what: Оценката дали действията на човека променят хода на нещата.
+- key: предвидимост
+  label: Знам ли какво предстои?
+  what: Оценката доколко може да се предвиди какво ще се случи и кога.
+- key: безопасност сред хората
+  label: В безопасност ли съм сред тези хора?
+  what: Оценката на оценяването, статуса, принадлежността и доверието.
+- key: смисъл
+  label: Има ли смисъл?
+  what: Оценката дали усилието води до нещо и дали е възнаградено справедливо.
+- key: спиране
+  label: Ще мога ли да спра?
+  what: Оценката дали мобилизацията може да приключи и тялото да се възстанови.
+parts:
+- number: 1
+  roman: I
+  title: 'Bridge: From the Body to Work'
+  core: true
+  lessons:
+  - id: '001'
+    title: Work as an Environment the Nervous System Reads
+    concept: Работната среда като сигнал
+    question: Какво от работната среда регистрира нервната система и защо реагира на това като на физически условия?
+    dimensions:
+    - справяне
+    - влияние
+    - предвидимост
+    - безопасност сред хората
+    - смисъл
+    - спиране
+    prerequisites: []
+    related:
+    - '002'
+    - '005'
+    - '022'
+    nss:
+    - '003'
+    - '014'
+    - '054'
+    - 081
+    lenses: []
+  - id: '002'
+    title: 'Load Is Not the Amount of Work: Demands and Resources'
+    concept: Изисквания и ресурси
+    question: Защо количеството работа само по себе си не казва колко натоварва тя, и защо натоварването извън работата се
+      събира в същия капацитет?
+    dimensions:
+    - справяне
+    - спиране
+    prerequisites:
+    - '001'
+    related:
+    - '005'
+    - '040'
+    nss:
+    - '003'
+    - 058
+    - 059
+    lenses:
+    - Karasek (demand–control)
+    - Bakker & Demerouti (job demands–resources)
+  - id: '003'
+    title: Challenge or Threat
+    concept: Предизвикателство или заплаха
+    question: Защо едно и също натоварване може да се регистрира като предизвикателство или като заплаха и как се различава
+      физиологията при двете?
+    dimensions:
+    - справяне
+    prerequisites:
+    - '002'
+    related:
+    - '004'
+    - '005'
+    - '022'
+    nss:
+    - '005'
+    - 009
+    - '016'
+    - '056'
+    lenses:
+    - Blascovich & Mendes (biopsychosocial model of challenge and threat)
+    - Seery (challenge and threat)
+  - id: '004'
+    title: Why People React Differently to the Same Workplace
+    concept: Индивидуални различия в работна среда
+    question: Защо едни и същи условия на работа изчерпват един човек, а друг ги понася, и какво от това е устройство, а не
+      избор?
+    dimensions:
+    - справяне
+    prerequisites:
+    - '002'
+    related:
+    - '007'
+    - '042'
+    nss:
+    - 059
+    - '075'
+    - 078
+    lenses:
+    - Boyce & Ellis (differential susceptibility)
+- number: 2
+  roman: II
+  title: Uncertainty and Change
+  core: true
+  lessons:
+  - id: '005'
+    title: 'Control: The Same Load With and Without Influence'
+    concept: Контрол и контролируемост
+    question: Защо едно и също натоварване действа различно, когато човек има и когато няма влияние върху него?
+    dimensions:
+    - влияние
+    prerequisites:
+    - '002'
+    related:
+    - '006'
+    - '011'
+    - '044'
+    nss:
+    - '050'
+    - '056'
+    - 069
+    lenses:
+    - Maier & Seligman (controllability)
+    - Karasek (decision latitude)
+  - id: '006'
+    title: 'Uncertainty: Not Knowing as a Load'
+    concept: Несигурност
+    question: Защо неизвестното натоварва тялото повече от лоша новина, която вече е известна?
+    dimensions:
+    - предвидимост
+    prerequisites:
+    - '001'
+    related:
+    - '007'
+    - 008
+    - 009
+    - 039
+    nss:
+    - '003'
+    - '054'
+    - '057'
+    lenses:
+    - de Berker et al. (uncertainty and stress)
+    - Peters, McEwen & Friston (uncertainty and the stressed brain)
+  - id: '007'
+    title: 'Not All Uncertainty Is the Same: Risk, Ambiguity and the Unknown'
+    concept: Видове несигурност
+    question: Защо мозъкът реагира различно, когато знае шансовете, когато не ги знае и когато не знае дори какво може да
+      се случи?
+    dimensions:
+    - предвидимост
+    prerequisites:
+    - '006'
+    related:
+    - '004'
+    - 008
+    nss:
+    - 049
+    - '054'
+    lenses:
+    - Knight (risk vs uncertainty)
+    - Hsu et al. (ambiguity and the brain)
+    - Grupe & Nitschke (uncertainty and anticipation)
+  - id: 008
+    title: 'The Safety Signal: Why Knowing When Matters'
+    concept: Предвидимост и сигнал за безопасност
+    question: Защо предвидимата лоша новина натоварва по-малко от непредвидимата и какво прави един сигнал успокояващ?
+    dimensions:
+    - предвидимост
+    - спиране
+    prerequisites:
+    - '006'
+    related:
+    - '010'
+    - '047'
+    nss:
+    - '054'
+    - 068
+    lenses:
+    - Seligman (safety-signal hypothesis)
+    - Weiss (predictability and control)
+    - Bordia et al. (communication during change)
+  - id: 009
+    title: 'Uncertainty That Does Not End: Job Insecurity'
+    concept: Продължителна несигурност
+    question: Какво се случва с тялото, когато несигурността не се разрешава седмици и месеци наред?
+    dimensions:
+    - предвидимост
+    - спиране
+    prerequisites:
+    - '006'
+    related:
+    - '012'
+    - 038
+    nss:
+    - '057'
+    - 058
+    lenses:
+    - 'Ferrie et al. (Whitehall: job insecurity)'
+    - De Witte (job insecurity)
+  - id: '010'
+    title: 'Change: When the Predictions Stop Working'
+    concept: Разпадане на предвиждането
+    question: Какво се случва, когато правилата, на които тялото и мозъкът разчитат, се сменят наведнъж?
+    dimensions:
+    - предвидимост
+    - влияние
+    prerequisites:
+    - '005'
+    - '006'
+    related:
+    - '011'
+    - '012'
+    - '013'
+    - '046'
+    nss:
+    - '054'
+    - '065'
+    - 069
+    lenses: []
+  - id: '011'
+    title: When Competence Loses Its Value
+    concept: Заплаха за компетентността и идентичността
+    question: Какво регистрира нервната система, когато уменията, върху които човек е стъпил, изведнъж губят стойност?
+    dimensions:
+    - справяне
+    - безопасност сред хората
+    prerequisites:
+    - '010'
+    related:
+    - '023'
+    - '016'
+    nss:
+    - '063'
+    - 090
+    lenses:
+    - Petriglieri (identity threat at work)
+  - id: '012'
+    title: 'Change Upon Change: When There Is No Time to Settle'
+    concept: Натрупана промяна
+    question: Защо поредицата от промени натоварва повече от сбора им?
+    dimensions:
+    - предвидимост
+    - спиране
+    prerequisites:
+    - '010'
+    related:
+    - 009
+    - '040'
+    nss:
+    - '003'
+    - 058
+    lenses:
+    - Rafferty & Griffin (frequency of change and stress)
+- number: 3
+  roman: III
+  title: Flexibility and Learning
+  core: true
+  lessons:
+  - id: '013'
+    title: Under Stress the Brain Falls Back on Habit
+    concept: Гъвкавост и навик под стрес
+    question: Защо под стрес мозъкът се връща към навика, дори когато новият начин е по-добър?
+    dimensions:
+    - справяне
+    prerequisites:
+    - '010'
+    related:
+    - '014'
+    - 019
+    nss:
+    - '050'
+    - '056'
+    - '063'
+    lenses:
+    - Schwabe & Wolf (stress and habit)
+  - id: '014'
+    title: Explore or Exploit
+    concept: Търсене на ново срещу използване на познатото
+    question: Какво решава дали мозъкът ще търси ново или ще се придържа към познатото?
+    dimensions:
+    - справяне
+    - смисъл
+    prerequisites:
+    - '013'
+    related:
+    - '017'
+    - '043'
+    nss:
+    - '020'
+    - '063'
+    lenses:
+    - Cohen, McClure & Yu (explore–exploit)
+    - Panksepp (SEEKING)
+  - id: '015'
+    title: Learning Under Stress
+    concept: Учене и стрес
+    question: Кога стресът помага на ученето и кога го блокира?
+    dimensions:
+    - справяне
+    prerequisites:
+    - '013'
+    related:
+    - '016'
+    - 018
+    nss:
+    - '050'
+    - '056'
+    - '057'
+    lenses:
+    - Joëls et al. (learning under stress)
+    - Lupien et al. (stress hormones and memory)
+  - id: '016'
+    title: Learning Costs Capacity
+    concept: Ресурсът за учене
+    question: Защо човек, който е над капацитета си, не може да научи ново, колкото и да иска?
+    dimensions:
+    - справяне
+    - спиране
+    prerequisites:
+    - '015'
+    related:
+    - '002'
+    - '032'
+    nss:
+    - '050'
+    - 059
+    lenses:
+    - Sweller (cognitive load)
+  - id: '017'
+    title: A Secure Base for Exploration
+    concept: Сигурна база
+    question: Защо изследването на ново изисква някой или нещо, към което човек може да се върне?
+    dimensions:
+    - безопасност сред хората
+    prerequisites:
+    - '014'
+    related:
+    - '024'
+    - '026'
+    nss:
+    - 084
+    - 087
+    lenses:
+    - Bowlby
+    - Feeney (secure base in adults)
+    - Edmondson (team learning)
+  - id: 018
+    title: 'Mistakes: How Error Is Registered'
+    concept: Грешката
+    question: Как нервната система регистрира грешката и какво решава дали тя ще стане урок или заплаха?
+    dimensions:
+    - безопасност сред хората
+    - справяне
+    prerequisites:
+    - '015'
+    related:
+    - '022'
+    - '024'
+    nss:
+    - '063'
+    - '065'
+    lenses:
+    - Falkenstein; Gehring (error-related negativity)
+    - van Dyck & Frese (error management)
+  - id: 019
+    title: 'Unlearning: Why the Old Way Comes Back'
+    concept: Отучване
+    question: Защо старият начин се връща, особено при натоварване?
+    dimensions:
+    - справяне
+    prerequisites:
+    - '013'
+    related:
+    - '015'
+    nss:
+    - '065'
+    - 068
+    lenses:
+    - Bouton (extinction and context)
+  - id: '020'
+    title: When the Tool Thinks for You
+    concept: Прехвърляне на мисленето към инструмент
+    question: Какво се случва с паметта и уменията, когато мисленето се прехвърля към инструмент?
+    dimensions:
+    - справяне
+    prerequisites:
+    - '016'
+    related:
+    - '036'
+    - '011'
+    - '021'
+    nss:
+    - '050'
+    lenses:
+    - Risko & Gilbert (cognitive offloading)
+  - id: '021'
+    title: Artificial Intelligence Through the Core
+    concept: Изкуственият интелект като условие
+    question: Какво регистрира нервната система, когато в работата навлиза изкуствен интелект, и кои механизми от курса задейства
+      това?
+    dimensions:
+    - справяне
+    - влияние
+    - предвидимост
+    - безопасност сред хората
+    prerequisites:
+    - '005'
+    - '006'
+    - '010'
+    - '011'
+    - '012'
+    - '016'
+    related:
+    - '022'
+    - '036'
+    - '020'
+    nss:
+    - '054'
+    - 058
+    - 069
+    lenses: []
+- number: 4
+  roman: IV
+  title: 'Being Seen: Evaluation, Status and Belonging'
+  core: false
+  lessons:
+  - id: '022'
+    title: Being Evaluated
+    concept: Социално-оценъчна заплаха
+    question: Защо самото наблюдение и оценяване от другите е един от най-силните отключващи фактори на стресовата ос?
+    dimensions:
+    - безопасност сред хората
+    prerequisites:
+    - '001'
+    related:
+    - '023'
+    - '024'
+    nss:
+    - '057'
+    - 081
+    - 090
+    lenses:
+    - Dickerson & Kemeny (social-evaluative threat)
+    - Kirschbaum (Trier Social Stress Test)
+  - id: '023'
+    title: Status and Hierarchy
+    concept: Позиция в групата
+    question: Как мястото в йерархията се отразява на тялото и защо ефектът зависи от това каква е йерархията?
+    dimensions:
+    - безопасност сред хората
+    - влияние
+    prerequisites:
+    - '022'
+    related:
+    - '026'
+    nss:
+    - 058
+    - 090
+    lenses:
+    - Sapolsky (social status and health)
+    - Marmot (Whitehall studies)
+  - id: '024'
+    title: 'Speaking Up: The Perceived Risk of Being Heard'
+    concept: Психологическа безопасност
+    question: Какво регистрира нервната система, преди човек да реши да каже нещо или да замълчи?
+    dimensions:
+    - безопасност сред хората
+    prerequisites:
+    - '022'
+    related:
+    - '047'
+    - 048
+    nss:
+    - '014'
+    - 018
+    - 088
+    lenses:
+    - Edmondson (psychological safety)
+  - id: '025'
+    title: 'Fairness: Effort, Reward and the Sense of Justice'
+    concept: Справедливост и баланс между усилие и възнаграждение
+    question: Защо несправедливостта се регистрира в тялото дори когато загубата е малка?
+    dimensions:
+    - смисъл
+    - безопасност сред хората
+    prerequisites:
+    - '002'
+    related:
+    - '043'
+    - '044'
+    nss:
+    - 058
+    - '063'
+    lenses:
+    - Siegrist (effort–reward imbalance)
+    - Brosnan & de Waal (inequity aversion)
+    - Tabibnia & Lieberman (fairness and the brain)
+  - id: '026'
+    title: 'Authority and Attachment: Why the Boss Is Not Just a Colleague'
+    concept: Фигурите на власт и привързаността
+    question: Защо отношението към човека с власт активира по-стари модели от отношението към колега?
+    dimensions:
+    - безопасност сред хората
+    prerequisites:
+    - '023'
+    related:
+    - '047'
+    nss:
+    - 084
+    - 085
+    - 086
+    lenses:
+    - Bowlby
+    - Popper & Mayseless (leadership as a caregiving relationship)
+  - id: '027'
+    title: 'Keeping a Straight Face: The Cost of Suppression'
+    concept: Потискане на изражението
+    question: Какво се случва в тялото, когато човек скрива реакцията си, и защо това не я намалява?
+    dimensions:
+    - безопасност сред хората
+    prerequisites:
+    - '022'
+    related:
+    - '045'
+    nss:
+    - '016'
+    - '062'
+    - '064'
+    lenses:
+    - Gross & Levenson (expressive suppression)
+    - Hochschild (emotional labour)
+    - Grandey (emotional labour at work)
+  - id: 028
+    title: Power Changes the One Who Holds It
+    concept: Властта и този, който я държи
+    question: Как позицията на власт променя вниманието към другите и поведението на самия човек?
+    dimensions:
+    - безопасност сред хората
+    - влияние
+    prerequisites:
+    - '023'
+    related:
+    - '026'
+    - '024'
+    nss:
+    - '063'
+    - 081
+    lenses:
+    - Keltner, Gruenfeld & Anderson (approach–inhibition theory of power)
+    - Galinsky et al. (power and perspective-taking)
+- number: 5
+  roman: V
+  title: Communication Through Screens
+  core: false
+  lessons:
+  - id: 029
+    title: 'Faces in Tiles: What Video Calls Do to Social Signals'
+    concept: Социални сигнали през видео
+    question: Какво се променя в разчитането на лице, глас и поглед при видеосреща и защо тя изморява повече от среща на живо?
+    dimensions:
+    - безопасност сред хората
+    prerequisites:
+    - '001'
+    related:
+    - '030'
+    - '045'
+    nss:
+    - 081
+    - 082
+    - 089
+    lenses:
+    - Bailenson (nonverbal overload)
+    - Fauville et al. (videoconference fatigue)
+  - id: '030'
+    title: Text Without a Voice
+    concept: Писмо без тон
+    question: Защо текстовото съобщение се разчита по-негативно, отколкото е написано, и какво попълва мозъкът на мястото
+      на липсващия тон?
+    dimensions:
+    - безопасност сред хората
+    - предвидимост
+    prerequisites:
+    - '006'
+    related:
+    - 029
+    - '047'
+    nss:
+    - '054'
+    - 082
+    lenses:
+    - Byron (emotion in email)
+    - Kruger et al. (egocentrism over email)
+  - id: '031'
+    title: Co-Regulation at a Distance
+    concept: Взаимно влияние от разстояние
+    question: Може ли нервните системи на хората да си влияят през екран и какво се губи по пътя?
+    dimensions:
+    - безопасност сред хората
+    prerequisites:
+    - 029
+    related:
+    - '045'
+    nss:
+    - 086
+    - 087
+    - 089
+    lenses: []
+- number: 6
+  roman: VI
+  title: 'The Mind Under Load: Effort, Attention and Decisions'
+  core: false
+  lessons:
+  - id: '032'
+    title: Mental Effort and Fatigue
+    concept: Умствено усилие и умора
+    question: Какво струва на тялото и мозъка да държи фокус и защо той се изчерпва?
+    dimensions:
+    - справяне
+    - спиране
+    prerequisites:
+    - '002'
+    related:
+    - '033'
+    - '040'
+    nss:
+    - '045'
+    - '050'
+    - '063'
+    lenses:
+    - Hockey (compensatory control)
+    - Kurzban et al. (opportunity cost of effort)
+    - Boksem & Tops (mental fatigue)
+  - id: '033'
+    title: Interruptions and Switching
+    concept: Цената на превключването
+    question: Какво се случва при всяко прекъсване и какво остава от предишната задача?
+    dimensions:
+    - влияние
+    - справяне
+    prerequisites:
+    - '032'
+    related:
+    - 039
+    nss:
+    - '050'
+    lenses:
+    - Monsell (task switching)
+    - Leroy (attention residue)
+    - Mark et al. (interrupted work)
+  - id: '034'
+    title: 'Noise and Open Space: The Physical Environment'
+    concept: Физическата среда
+    question: Какво регистрира нервната система в шумна и открита работна среда, дори когато човек вече не забелязва шума?
+    dimensions:
+    - влияние
+    - спиране
+    prerequisites:
+    - '032'
+    related:
+    - '033'
+    nss:
+    - '056'
+    - '065'
+    lenses:
+    - Evans & Johnson (open-office noise and stress)
+    - Banbury & Berry (office noise and performance)
+  - id: '035'
+    title: 'Too Little: Underload and Boredom'
+    concept: Недонатоварване и скука
+    question: Защо твърде малкото натоварване и липсата на предизвикателство също натоварват?
+    dimensions:
+    - смисъл
+    prerequisites:
+    - '032'
+    related:
+    - '043'
+    - '044'
+    nss:
+    - '020'
+    - '063'
+    lenses:
+    - Eastwood et al. (boredom)
+    - Danckert (boredom)
+  - id: '036'
+    title: Supervising Automation
+    concept: Надзор над автоматизация
+    question: Защо проверката на работа, извършена от машина, е по-трудна за вниманието, отколкото изглежда, и защо хората
+      започват да ѝ се доверяват без проверка?
+    dimensions:
+    - влияние
+    - справяне
+    prerequisites:
+    - '032'
+    related:
+    - '020'
+    - '021'
+    - 039
+    nss:
+    - '050'
+    lenses:
+    - Mackworth (vigilance decrement)
+    - Parasuraman & Manzey (automation complacency and bias)
+  - id: '037'
+    title: Thinking Under Pressure
+    concept: Решения под натиск
+    question: Какво се променя в преценката, паметта и решенията, когато тялото е мобилизирано?
+    dimensions:
+    - справяне
+    prerequisites:
+    - '032'
+    related:
+    - '045'
+    - 048
+    nss:
+    - '016'
+    - '050'
+    - '056'
+    lenses:
+    - Arnsten (stress and the prefrontal cortex)
+    - Starcke & Brand (decision making under stress)
+- number: 7
+  roman: VII
+  title: Stress That Does Not Stop, and Recovery
+  core: false
+  lessons:
+  - id: 038
+    title: Stress That Lives in Thought
+    concept: Продължителна мисловна активация
+    question: Защо тялото остава мобилизирано и след като натоварването е свършило?
+    dimensions:
+    - спиране
+    prerequisites:
+    - '006'
+    related:
+    - 039
+    - '040'
+    nss:
+    - '012'
+    - 058
+    lenses:
+    - Brosschot, Gerin & Thayer (perseverative cognition)
+  - id: 039
+    title: Vigilance and Being On Call
+    concept: Очакване и бдителност
+    question: Какво прави тялото, когато трябва да е готово нещо да се случи, без да знае кога?
+    dimensions:
+    - спиране
+    - предвидимост
+    prerequisites:
+    - '006'
+    - 038
+    related:
+    - '041'
+    nss:
+    - '003'
+    - '016'
+    - 058
+    lenses: []
+  - id: '040'
+    title: 'Recovery from Work: What Actually Restores'
+    concept: Възстановяване
+    question: Какво реално възстановява след работа и защо почивката понякога не стига?
+    dimensions:
+    - спиране
+    prerequisites:
+    - '032'
+    - 038
+    related:
+    - '041'
+    nss:
+    - '022'
+    - 058
+    lenses:
+    - Meijman & Mulder (effort–recovery model)
+    - Sonnentag & Fritz (recovery experiences)
+  - id: '041'
+    title: 'Sleep: Where Recovery Happens'
+    concept: Сън и работно натоварване
+    question: Как натоварването през деня се отразява на съня и как сънят решава с какъв капацитет започва следващият ден?
+    dimensions:
+    - спиране
+    prerequisites:
+    - '040'
+    related:
+    - 039
+    nss:
+    - '047'
+    - '057'
+    lenses:
+    - Åkerstedt (work stress and sleep)
+  - id: '042'
+    title: 'Burnout: What Is Known'
+    concept: Прегаряне
+    question: Какво е прегарянето, какво е установено за него и с какво се бърка?
+    dimensions:
+    - спиране
+    - смисъл
+    prerequisites:
+    - '040'
+    related:
+    - '004'
+    - '044'
+    nss:
+    - '045'
+    - 058
+    - 069
+    lenses:
+    - Maslach
+    - Bianchi (burnout and depression)
+- number: 8
+  roman: VIII
+  title: Motivation and Meaning
+  core: false
+  lessons:
+  - id: '043'
+    title: 'What Drives Engagement: Seeking and Play at Work'
+    concept: Търсене и игра
+    question: Какво в мозъка задвижва любопитството и ангажираността и при какви условия изчезва?
+    dimensions:
+    - смисъл
+    prerequisites:
+    - '005'
+    related:
+    - '044'
+    nss:
+    - '020'
+    - '063'
+    lenses:
+    - Panksepp (SEEKING)
+  - id: '044'
+    title: 'When Effort Seems Pointless: Futility at Work'
+    concept: Безсмислие на усилието
+    question: Какво се случва, когато тялото регистрира, че усилието не променя нищо?
+    dimensions:
+    - смисъл
+    - влияние
+    prerequisites:
+    - '005'
+    - '043'
+    related:
+    - '042'
+    nss:
+    - 069
+    lenses:
+    - Neufeld (futility and adaptation)
+    - Maier & Seligman
+- number: 9
+  roman: IX
+  title: The Group as a System
+  core: false
+  lessons:
+  - id: '045'
+    title: Contagion of States in a Team
+    concept: Предаване на състояния
+    question: Как състоянието на един човек се пренася върху другите в стаята?
+    dimensions:
+    - безопасност сред хората
+    prerequisites:
+    - '001'
+    related:
+    - '046'
+    - 048
+    nss:
+    - 082
+    - 086
+    - 089
+    lenses:
+    - Hatfield, Cacioppo & Rapson (emotional contagion)
+    - Barsade (contagion in groups)
+  - id: '046'
+    title: When the Whole Team Is Under Threat
+    concept: Групова заплаха
+    question: Какво се случва с една група, когато цялата регистрира заплаха?
+    dimensions:
+    - безопасност сред хората
+    - предвидимост
+    prerequisites:
+    - '045'
+    related:
+    - '010'
+    - '037'
+    nss:
+    - '016'
+    - 087
+    lenses:
+    - Staw, Sandelands & Dutton (threat-rigidity)
+  - id: '047'
+    title: 'Trust: The Prediction That Others Are Safe'
+    concept: Доверие
+    question: Как се изгражда и как се губи предвиждането, че другите са безопасни?
+    dimensions:
+    - безопасност сред хората
+    - предвидимост
+    prerequisites:
+    - '024'
+    related:
+    - 048
+    nss:
+    - '054'
+    - 083
+    - 088
+    lenses: []
+  - id: 048
+    title: Conflict Between Two Mobilized Nervous Systems
+    concept: Конфликт
+    question: Какво се случва физически между двама души, когато и двамата са мобилизирани?
+    dimensions:
+    - безопасност сред хората
+    prerequisites:
+    - '045'
+    related:
+    - '024'
+    - '037'
+    nss:
+    - 018
+    - 088
+    - 089
+    lenses:
+    - Levenson & Gottman (physiological linkage)
+- number: 10
+  roman: X
+  title: Myths and Precision
+  core: false
+  lessons:
+  - id: 049
+    title: Brain Myths in Corporate Training
+    concept: Митове за мозъка
+    question: Кои популярни твърдения за мозъка в корпоративните обучения не са верни, откъде идват и какво е установено всъщност?
+    dimensions: []
+    prerequisites: []
+    related:
+    - '037'
+    - '043'
+    nss:
+    - 049
+    - '050'
+    - '063'
+    lenses:
+    - Dekker et al. (neuromyths)
+- number: 11
+  roman: XI
+  title: 'What Helps: Interventions and the Evidence'
+  core: false
+  status: planned
+  note: 'Какво показват изследванията за интервенциите: какво работи, какво не, защо организационните промени имат по-голям
+    ефект от индивидуалните. Пише се след ядрото.'
+  lessons: []
+- number: 12
+  roman: XII
+  title: Field Notes
+  core: false
+  status: planned
+  note: Анонимизирани наблюдения от собствената практика, всяко свързано с механизмите от курса. Расте свободно.
+  lessons: []
