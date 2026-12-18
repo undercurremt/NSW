@@ -18,22 +18,8 @@ os.chdir(ROOT)
 with open("curriculum.yaml", encoding="utf-8") as f:
     cur = yaml.safe_load(f)
 
-BG_PART_TITLES = {
-    "I": "Мост: от тялото към работата",
-    "II": "Несигурност и промяна",
-    "III": "Гъвкавост и учене",
-    "IV": "Да си видян: оценка, статус, принадлежност",
-    "V": "Комуникация през екран",
-    "VI": "Умът под натоварване",
-    "VII": "Стресът, който не спира, и възстановяването",
-    "VIII": "Мотивация и смисъл",
-    "IX": "Групата като система",
-    "X": "Митове и точност",
-    "XI": "Какво помага: интервенции и доказателства",
-    "XII": "Бележки от практиката",
-}
 
-sidebar = ["* [Начало](/)"]
+sidebar = ["* [Home](/)"]
 pages = []
 for part in cur["parts"]:
     entries = []
@@ -46,8 +32,7 @@ for part in cur["parts"]:
         entries.append(f"  * [{label}](/{path})")
         pages.append({"file": path, "label": label})
     if entries:
-        title = BG_PART_TITLES.get(part["roman"], part["title"])
-        sidebar.append(f"* **Част {part['roman']} — {title}**")
+        sidebar.append(f"* **Part {part['roman']} — {part['title']}**")
         sidebar.extend(entries)
 
 with open("_sidebar.md", "w", encoding="utf-8") as f:

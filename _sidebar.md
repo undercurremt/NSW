@@ -1,10 +1,10 @@
-* [Начало](/)
-* **Част I — Мост: от тялото към работата**
+* [Home](/)
+* **Part I — Bridge: From the Body to Work**
   * [001 Work as an Environment the Nervous System Reads](/part-01/lesson_001_work_as_an_environment.md)
   * [002 Load Is Not the Amount of Work: Demands and Resources](/part-01/lesson_002_load_is_not_the_amount_of_work.md)
   * [003 Challenge or Threat](/part-01/lesson_003_challenge_or_threat.md)
   * [004 Why People React Differently to the Same Workplace](/part-01/lesson_004_why_people_react_differently.md)
-* **Част II — Несигурност и промяна**
+* **Part II — Uncertainty and Change**
   * [005 Control: The Same Load With and Without Influence](/part-02/lesson_005_control.md)
   * [006 Uncertainty: Not Knowing as a Load](/part-02/lesson_006_uncertainty.md)
   * [007 Not All Uncertainty Is the Same: Risk, Ambiguity and the Unknown](/part-02/lesson_007_kinds_of_uncertainty.md)
@@ -13,7 +13,7 @@
   * [010 Change: When the Predictions Stop Working](/part-02/lesson_010_change.md)
   * [011 When Competence Loses Its Value](/part-02/lesson_011_competence_loses_value.md)
   * [012 Change Upon Change: When There Is No Time to Settle](/part-02/lesson_012_change_upon_change.md)
-* **Част III — Гъвкавост и учене**
+* **Part III — Flexibility and Learning**
   * [013 Under Stress the Brain Falls Back on Habit](/part-03/lesson_013_habit_under_stress.md)
   * [014 Explore or Exploit](/part-03/lesson_014_explore_or_exploit.md)
   * [015 Learning Under Stress](/part-03/lesson_015_learning_under_stress.md)
@@ -23,7 +23,7 @@
   * [019 Unlearning: Why the Old Way Comes Back](/part-03/lesson_019_unlearning.md)
   * [020 When the Tool Thinks for You](/part-03/lesson_020_when_the_tool_thinks_for_you.md)
   * [021 Artificial Intelligence Through the Core](/part-03/lesson_021_ai_through_the_core.md)
-* **Част IV — Да си видян: оценка, статус, принадлежност**
+* **Part IV — Being Seen: Evaluation, Status and Belonging**
   * [022 Being Evaluated](/part-04/lesson_022_being_evaluated.md)
   * [023 Status and Hierarchy](/part-04/lesson_023_status_and_hierarchy.md)
   * [024 Speaking Up: The Perceived Risk of Being Heard](/part-04/lesson_024_speaking_up.md)
@@ -31,34 +31,34 @@
   * [026 Authority and Attachment: Why the Boss Is Not Just a Colleague](/part-04/lesson_026_authority_and_attachment.md)
   * [027 Keeping a Straight Face: The Cost of Suppression](/part-04/lesson_027_cost_of_suppression.md)
   * [028 Power Changes the One Who Holds It](/part-04/lesson_028_power_changes_the_holder.md)
-* **Част V — Комуникация през екран**
+* **Part V — Communication Through Screens**
   * [029 Faces in Tiles: What Video Calls Do to Social Signals](/part-05/lesson_029_faces_in_tiles.md)
   * [030 Text Without a Voice](/part-05/lesson_030_text_without_a_voice.md)
   * [031 Two Nervous Systems Through a Screen](/part-05/lesson_031_two_nervous_systems_through_a_screen.md)
-* **Част VI — Умът под натоварване**
+* **Part VI — The Mind Under Load: Effort, Attention and Decisions**
   * [032 Mental Effort and Fatigue](/part-06/lesson_032_mental_effort_and_fatigue.md)
   * [033 Interruptions and Switching](/part-06/lesson_033_interruptions_and_switching.md)
   * [034 Noise and Open Space: The Physical Environment](/part-06/lesson_034_noise_and_open_space.md)
   * [035 Too Little: Underload and Boredom](/part-06/lesson_035_underload_and_boredom.md)
   * [036 Supervising Automation](/part-06/lesson_036_supervising_automation.md)
   * [037 Thinking Under Pressure](/part-06/lesson_037_thinking_under_pressure.md)
-* **Част VII — Стресът, който не спира, и възстановяването**
+* **Part VII — Stress That Does Not Stop, and Recovery**
   * [038 Stress That Lives in Thought](/part-07/lesson_038_stress_that_lives_in_thought.md)
   * [039 Vigilance and Being On Call](/part-07/lesson_039_vigilance_and_on_call.md)
   * [040 Recovery from Work: What Actually Restores](/part-07/lesson_040_recovery_from_work.md)
   * [041 Sleep: Where Recovery Happens](/part-07/lesson_041_sleep.md)
   * [042 Burnout: What Is Known](/part-07/lesson_042_burnout.md)
-* **Част VIII — Мотивация и смисъл**
+* **Part VIII — Motivation and Meaning**
   * [043 What Drives Engagement: Seeking and Play at Work](/part-08/lesson_043_seeking_and_play_at_work.md)
   * [044 When Effort Seems Pointless: Futility at Work](/part-08/lesson_044_futility_at_work.md)
-* **Част IX — Групата като система**
+* **Part IX — The Group as a System**
   * [045 Contagion of States in a Team](/part-09/lesson_045_contagion_of_states.md)
   * [046 When the Whole Team Is Under Threat](/part-09/lesson_046_group_threat.md)
   * [047 Trust: The Prediction That Others Are Safe](/part-09/lesson_047_trust.md)
   * [048 Conflict Between Two Mobilized Nervous Systems](/part-09/lesson_048_conflict.md)
-* **Част X — Митове и точност**
+* **Part X — Myths and Precision**
   * [049 Brain Myths in Corporate Training](/part-10/lesson_049_brain_myths.md)
-* **Част XI — Какво помага: интервенции и доказателства**
+* **Part XI — What Helps: Interventions and the Evidence**
   * [050 How to Read the Evidence on Interventions](/part-11/lesson_050_reading_intervention_evidence.md)
   * [051 Giving Back Influence: Job Redesign and Participation](/part-11/lesson_051_giving_back_influence.md)
   * [052 Rebalancing Demands and Resources](/part-11/lesson_052_rebalancing_demands_and_resources.md)

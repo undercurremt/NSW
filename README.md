@@ -1,56 +1,56 @@
-# Нервната система в работата — по един механизъм наведнъж
+# The Nervous System at Work — One Mechanism at a Time
 
-Курс за това какво се случва с хората в организационна среда: кои условия на работата нервната система оценява, до какви състояния водят те и как тези състояния се виждат във вниманието, в поведението, в отношенията и в екипите. Полето му е организационната психология, видяна през нервната система.
+A course on what happens to people in organizations: which working conditions the nervous system evaluates, which states they lead to, and how those states show up in attention, behavior, relationships and teams. Its field is organizational psychology, seen through the nervous system.
 
-Курсът надгражда [NSS — Нервната система, по едно понятие наведнъж](https://undercurremt.github.io/NSS/). NSS обяснява биологията на тялото, а този курс показва какво се случва в организационната среда. Телесната основа не се преподава отново: уроците препращат към съответните уроци в NSS.
+The course builds on [NSS — The Nervous System, One Concept at a Time](https://undercurremt.github.io/NSS/). NSS explains the biology of the body; this course shows what happens in the organizational environment. The bodily foundation is not taught again: lessons link to the relevant NSS lessons.
 
-## Ядрото: оценката за безопасност и шестте ѝ измерения
+## The core: the safety evaluation and its six dimensions
 
-Нервната система непрекъснато оценява дали е в безопасност и от тази оценка зависи състоянието ѝ: безопасност, мобилизация, защитна мобилизация или оттегляне (NSS 014–018). На работа тази оценка има шест измерения:
+The nervous system constantly evaluates whether it is safe, and its state depends on that evaluation: safety, mobilization, defensive mobilization or withdrawal (NSS 014–018). At work this evaluation has six dimensions:
 
-| Измерение | Кратко име | Какво се оценява |
+| Dimension | Short name | What is evaluated |
 |---|---|---|
-| Справяне | „Ще се справя ли?“ | Изискванията спрямо ресурсите |
-| Влияние | „Мога ли да влияя?“ | Дали действията на човека променят хода на нещата |
-| Предвидимост | „Знам ли какво предстои?“ | Какво ще се случи и кога |
-| Безопасност сред хората | „В безопасност ли съм сред тези хора?“ | Оценяването, статусът, принадлежността, доверието |
-| Смисъл | „Има ли смисъл?“ | Дали усилието води до нещо и е възнаградено справедливо |
-| Спиране | „Ще мога ли да спра?“ | Дали мобилизацията може да приключи и тялото да се възстанови |
+| Coping | "Will I cope?" | Demands relative to resources |
+| Influence | "Can I influence this?" | Whether a person's actions change the course of things |
+| Predictability | "Do I know what's coming?" | What will happen and when |
+| Safety among people | "Am I safe with these people?" | Evaluation, status, belonging, trust |
+| Meaning | "Is there a point?" | Whether effort leads somewhere and is fairly rewarded |
+| Stopping | "Will I be able to stop?" | Whether mobilization can end and the body can recover |
 
-Въпросите са кратки имена, а не описание на това, което прави нервната система: тя не задава въпроси, а оценява условия. Измеренията са страни на една оценка, засилват се едно друго и водят до едно състояние. Всеки урок показва кое измерение засяга даден механизъм.
+The questions are short names, not a description of what the nervous system does: it doesn't ask questions, it evaluates conditions. The dimensions are sides of one evaluation, amplify each other and lead to one state. Every lesson shows which dimension a given mechanism touches.
 
-## Как е построен всеки урок
+## How each lesson is built
 
-- **Къде сме.** Как урокът се свързва с предишните и с шестте измерения.
-- **Ситуация.** Конкретен случай от работата, който обичайното обяснение не обяснява.
-- **Механизмът и логиката му.** Какво се оценява, до какво състояние води и защо.
-- **Какво ни показва това за хората.** Тълкувание: как се чете поведението през механизма.
-- **Упражнение.** Една ситуация, разчетена стъпка по стъпка, и две за самостоятелен прочит.
-- **Провери се.** Въпроси, които изискват прилагане, а не преразказ.
+- **Where we are.** How the lesson connects to the previous ones and to the six dimensions.
+- **Situation.** A concrete case from work that the usual explanation doesn't explain.
+- **The mechanism and its logic.** What is evaluated, what state it leads to, and why.
+- **What this shows us about people.** Interpretation: how behavior reads through the mechanism.
+- **Exercise.** One situation read step by step, and two to read on your own.
+- **Check yourself.** Questions that require application, not recall.
 
-Текстът води, изследванията го подкрепят. Колко сигурно е всяко твърдение, е казано направо. Където текстът минава отвъд установеното, това е отбелязано като тълкувание.
+The text leads; the research supports it. How certain each claim is, is stated plainly. Where the text goes beyond what is established, it is marked as interpretation.
 
-## Съдържание
+## Contents
 
-| Част | Тема | Уроци |
+| Part | Topic | Lessons |
 |---|---|---|
-| I | Мост: от тялото към работата | 001–004 |
-| II | Несигурност и промяна | 005–012 |
-| III | Гъвкавост и учене | 013–021 |
-| IV | Да си видян: оценка, статус, принадлежност | 022–028 |
-| V | Комуникация през екран | 029–031 |
-| VI | Умът под натоварване | 032–037 |
-| VII | Стресът, който не спира, и възстановяването | 038–042 |
-| VIII | Мотивация и смисъл | 043–044 |
-| IX | Групата като система | 045–048 |
-| X | Митове и точност | 049 |
-| XI | Какво помага: интервенции и доказателства | 050–058 |
-| XII | Бележки от практиката | предстои |
+| I | Bridge: From the Body to Work | 001–004 |
+| II | Uncertainty and Change | 005–012 |
+| III | Flexibility and Learning | 013–021 |
+| IV | Being Seen: Evaluation, Status and Belonging | 022–028 |
+| V | Communication Through Screens | 029–031 |
+| VI | The Mind Under Load: Effort, Attention and Decisions | 032–037 |
+| VII | Stress That Does Not Stop, and Recovery | 038–042 |
+| VIII | Motivation and Meaning | 043–044 |
+| IX | The Group as a System | 045–048 |
+| X | Myths and Precision | 049 |
+| XI | What Helps: Interventions and the Evidence | 050–058 |
+| XII | Field Notes | to come |
 
-Курсът се пише последователно. Ядрото (части I–III, уроци 001–021) и части IV–XI (уроци 022–058) са готови. В страничното меню са уроците, които вече са написани. Пълната програма е в [curriculum.yaml](curriculum.yaml), а правилата за писане са в [STYLE.md](STYLE.md).
+The course is written in sequence. The core (Parts I–III, lessons 001–021) and Parts IV–XI (lessons 022–058) are complete. The sidebar lists the lessons written so far. The full curriculum is in [curriculum.yaml](curriculum.yaml), and the writing rules are in [STYLE.md](STYLE.md).
 
-Започни от [Lesson 001 — Work as an Environment the Nervous System Reads](part-01/lesson_001_work_as_an_environment.md).
+Start with [Lesson 001 — Work as an Environment the Nervous System Reads](part-01/lesson_001_work_as_an_environment.md).
 
-## Важно
+## Important
 
-Курсът обяснява механизми и не дава съвети. Той не е психотерапия, диагностика или лечение. При продължително изтощение, проблеми със съня или други тревожни признаци човек трябва да се обърне към лекар или специалист.
+The course explains mechanisms and the evidence on interventions. It does not give personal advice, and it is not psychotherapy, diagnosis or treatment. With prolonged exhaustion, sleep problems or other worrying signs, a person should see a doctor or a specialist.

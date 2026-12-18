@@ -10,29 +10,29 @@
 
 course: The Nervous System at Work — One Mechanism at a Time
 version: '0.4'
-goal: 'Ядро за разбиране на това, което се случва с хората в организационна среда. В основата е оценката за безопасност, която
-  нервната система прави непрекъснато (NSS 014). На работа тя има шест измерения: справяне, влияние, предвидимост, безопасност
-  сред хората, смисъл и спиране. Всеки урок показва кое измерение засяга даден механизъм, какво състояние предизвиква той
-  и как се вижда в поведението, в отношенията и в екипите.'
+goal: 'A core for understanding what happens to people in organizations. At its base is the safety evaluation the nervous
+  system makes continuously (NSS 014). At work it has six dimensions: coping, influence, predictability, safety among people,
+  meaning and stopping. Every lesson shows which dimension a given mechanism touches, what state it produces and how it shows
+  up in behavior, in relationships and in teams.'
 dimensions:
-- key: справяне
-  label: Ще се справя ли?
-  what: Оценката на изискванията спрямо ресурсите.
-- key: влияние
-  label: Мога ли да влияя?
-  what: Оценката дали действията на човека променят хода на нещата.
-- key: предвидимост
-  label: Знам ли какво предстои?
-  what: Оценката доколко може да се предвиди какво ще се случи и кога.
-- key: безопасност сред хората
-  label: В безопасност ли съм сред тези хора?
-  what: Оценката на оценяването, статуса, принадлежността и доверието.
-- key: смисъл
-  label: Има ли смисъл?
-  what: Оценката дали усилието води до нещо и дали е възнаградено справедливо.
-- key: спиране
-  label: Ще мога ли да спра?
-  what: Оценката дали мобилизацията може да приключи и тялото да се възстанови.
+- key: coping
+  label: Will I cope?
+  what: The evaluation of demands relative to resources.
+- key: influence
+  label: Can I influence this?
+  what: The evaluation of whether a person's actions change the course of things.
+- key: predictability
+  label: Do I know what's coming?
+  what: The evaluation of how far it can be predicted what will happen and when.
+- key: safety among people
+  label: Am I safe with these people?
+  what: The evaluation of evaluation, status, belonging and trust.
+- key: meaning
+  label: Is there a point?
+  what: The evaluation of whether effort leads somewhere and is fairly rewarded.
+- key: stopping
+  label: Will I be able to stop?
+  what: The evaluation of whether mobilization can end and the body can recover.
 parts:
 - number: 1
   roman: I
@@ -41,15 +41,16 @@ parts:
   lessons:
   - id: '001'
     title: Work as an Environment the Nervous System Reads
-    concept: Работната среда като сигнал
-    question: Какво от работната среда регистрира нервната система и защо реагира на това като на физически условия?
+    concept: The safety evaluation in an organizational environment
+    question: What in the work environment does the nervous system evaluate, and why does it react to it as if it were a physical
+      condition?
     dimensions:
-    - справяне
-    - влияние
-    - предвидимост
-    - безопасност сред хората
-    - смисъл
-    - спиране
+    - coping
+    - influence
+    - predictability
+    - safety among people
+    - meaning
+    - stopping
     prerequisites: []
     related:
     - '002'
@@ -63,12 +64,12 @@ parts:
     lenses: []
   - id: '002'
     title: 'Load Is Not the Amount of Work: Demands and Resources'
-    concept: Изисквания и ресурси
-    question: Защо количеството работа само по себе си не казва колко натоварва тя, и защо натоварването извън работата се
-      събира в същия капацитет?
+    concept: Demands and resources
+    question: Why does the amount of work alone not tell you how heavy it is, and why does load outside work draw on the same
+      capacity?
     dimensions:
-    - справяне
-    - спиране
+    - coping
+    - stopping
     prerequisites:
     - '001'
     related:
@@ -83,11 +84,11 @@ parts:
     - Bakker & Demerouti (job demands–resources)
   - id: '003'
     title: Challenge or Threat
-    concept: Предизвикателство или заплаха
-    question: Защо едно и също натоварване може да се регистрира като предизвикателство или като заплаха и как се различава
-      физиологията при двете?
+    concept: Challenge or threat
+    question: Why can the same load register as a challenge or as a threat, and what does a person do differently in each
+      of the two states?
     dimensions:
-    - справяне
+    - coping
     prerequisites:
     - '002'
     related:
@@ -104,11 +105,11 @@ parts:
     - Seery (challenge and threat)
   - id: '004'
     title: Why People React Differently to the Same Workplace
-    concept: Индивидуални различия в работна среда
-    question: Защо едни и същи условия на работа изчерпват един човек, а друг ги понася, и какво от това е устройство, а не
-      избор?
+    concept: Individual differences in the evaluation
+    question: Why do the same working conditions drain one person while another handles them, and how much of that is wiring
+      rather than choice?
     dimensions:
-    - справяне
+    - coping
     prerequisites:
     - '002'
     related:
@@ -127,10 +128,10 @@ parts:
   lessons:
   - id: '005'
     title: 'Control: The Same Load With and Without Influence'
-    concept: Контрол и контролируемост
-    question: Защо едно и също натоварване действа различно, когато човек има и когато няма влияние върху него?
+    concept: Control and controllability
+    question: Why does the same load act differently when a person does and does not have influence over it?
     dimensions:
-    - влияние
+    - influence
     prerequisites:
     - '002'
     related:
@@ -146,10 +147,10 @@ parts:
     - Karasek (decision latitude)
   - id: '006'
     title: 'Uncertainty: Not Knowing as a Load'
-    concept: Несигурност
-    question: Защо неизвестното натоварва тялото повече от лоша новина, която вече е известна?
+    concept: Uncertainty
+    question: Why does the unknown weigh on the nervous system more than bad news that is already known?
     dimensions:
-    - предвидимост
+    - predictability
     prerequisites:
     - '001'
     related:
@@ -166,11 +167,11 @@ parts:
     - Peters, McEwen & Friston (uncertainty and the stressed brain)
   - id: '007'
     title: 'Not All Uncertainty Is the Same: Risk, Ambiguity and the Unknown'
-    concept: Видове несигурност
-    question: Защо мозъкът реагира различно, когато знае шансовете, когато не ги знае и когато не знае дори какво може да
-      се случи?
+    concept: Kinds of uncertainty
+    question: Why does the brain react differently when it knows the odds, when it does not know them, and when it does not
+      even know what might happen?
     dimensions:
-    - предвидимост
+    - predictability
     prerequisites:
     - '006'
     related:
@@ -185,11 +186,11 @@ parts:
     - Grupe & Nitschke (uncertainty and anticipation)
   - id: 008
     title: 'The Safety Signal: Why Knowing When Matters'
-    concept: Предвидимост и сигнал за безопасност
-    question: Защо предвидимата лоша новина натоварва по-малко от непредвидимата и какво прави един сигнал успокояващ?
+    concept: Predictability and the safety signal
+    question: Why does predictable bad news weigh less than unpredictable bad news, and what makes a signal reassuring?
     dimensions:
-    - предвидимост
-    - спиране
+    - predictability
+    - stopping
     prerequisites:
     - '006'
     related:
@@ -204,11 +205,11 @@ parts:
     - Bordia et al. (communication during change)
   - id: 009
     title: 'Uncertainty That Does Not End: Job Insecurity'
-    concept: Продължителна несигурност
-    question: Какво се случва с тялото, когато несигурността не се разрешава седмици и месеци наред?
+    concept: Prolonged uncertainty
+    question: What happens to a person when uncertainty about their job goes unresolved for weeks and months?
     dimensions:
-    - предвидимост
-    - спиране
+    - predictability
+    - stopping
     prerequisites:
     - '006'
     related:
@@ -222,11 +223,11 @@ parts:
     - De Witte (job insecurity)
   - id: '010'
     title: 'Change: When the Predictions Stop Working'
-    concept: Разпадане на предвиждането
-    question: Какво се случва, когато правилата, на които тялото и мозъкът разчитат, се сменят наведнъж?
+    concept: The breakdown of prediction
+    question: What happens when the rules the nervous system and the brain rely on change all at once?
     dimensions:
-    - предвидимост
-    - влияние
+    - predictability
+    - influence
     prerequisites:
     - '005'
     - '006'
@@ -242,11 +243,11 @@ parts:
     lenses: []
   - id: '011'
     title: When Competence Loses Its Value
-    concept: Заплаха за компетентността и идентичността
-    question: Какво регистрира нервната система, когато уменията, върху които човек е стъпил, изведнъж губят стойност?
+    concept: Threat to competence and identity
+    question: What does the nervous system evaluate when the skills a person has built on suddenly lose their value?
     dimensions:
-    - справяне
-    - безопасност сред хората
+    - coping
+    - safety among people
     prerequisites:
     - '010'
     related:
@@ -259,11 +260,11 @@ parts:
     - Petriglieri (identity threat at work)
   - id: '012'
     title: 'Change Upon Change: When There Is No Time to Settle'
-    concept: Натрупана промяна
-    question: Защо поредицата от промени натоварва повече от сбора им?
+    concept: Accumulated change
+    question: Why does a series of changes weigh more than their sum?
     dimensions:
-    - предвидимост
-    - спиране
+    - predictability
+    - stopping
     prerequisites:
     - '010'
     related:
@@ -281,10 +282,10 @@ parts:
   lessons:
   - id: '013'
     title: Under Stress the Brain Falls Back on Habit
-    concept: Гъвкавост и навик под стрес
-    question: Защо под стрес мозъкът се връща към навика, дори когато новият начин е по-добър?
+    concept: Flexibility and habit under stress
+    question: Why do people under load fall back on old ways, even when the new ones are better?
     dimensions:
-    - справяне
+    - coping
     prerequisites:
     - '010'
     related:
@@ -298,11 +299,11 @@ parts:
     - Schwabe & Wolf (stress and habit)
   - id: '014'
     title: Explore or Exploit
-    concept: Търсене на ново срещу използване на познатото
-    question: Какво решава дали мозъкът ще търси ново или ще се придържа към познатото?
+    concept: Exploring the new versus exploiting the familiar
+    question: What decides whether the brain looks for something new or sticks with the familiar?
     dimensions:
-    - справяне
-    - смисъл
+    - coping
+    - meaning
     prerequisites:
     - '013'
     related:
@@ -316,10 +317,10 @@ parts:
     - Panksepp (SEEKING)
   - id: '015'
     title: Learning Under Stress
-    concept: Учене и стрес
-    question: Кога стресът помага на ученето и кога го блокира?
+    concept: Learning and stress
+    question: When does stress help learning, and when does it block it?
     dimensions:
-    - справяне
+    - coping
     prerequisites:
     - '013'
     related:
@@ -334,11 +335,11 @@ parts:
     - Lupien et al. (stress hormones and memory)
   - id: '016'
     title: Learning Costs Capacity
-    concept: Ресурсът за учене
-    question: Защо човек, който е над капацитета си, не може да научи ново, колкото и да иска?
+    concept: The resource for learning
+    question: Why can a person who is over capacity not learn something new, however much they want to?
     dimensions:
-    - справяне
-    - спиране
+    - coping
+    - stopping
     prerequisites:
     - '015'
     related:
@@ -351,10 +352,10 @@ parts:
     - Sweller (cognitive load)
   - id: '017'
     title: A Secure Base for Exploration
-    concept: Сигурна база
-    question: Защо изследването на ново изисква някой или нещо, към което човек може да се върне?
+    concept: The secure base
+    question: Why does exploring the new require someone or something a person can return to?
     dimensions:
-    - безопасност сред хората
+    - safety among people
     prerequisites:
     - '014'
     related:
@@ -369,11 +370,11 @@ parts:
     - Edmondson (team learning)
   - id: 018
     title: 'Mistakes: How Error Is Registered'
-    concept: Грешката
-    question: Как нервната система регистрира грешката и какво решава дали тя ще стане урок или заплаха?
+    concept: The error
+    question: How does the nervous system register an error, and what decides whether it becomes a lesson or a threat?
     dimensions:
-    - безопасност сред хората
-    - справяне
+    - safety among people
+    - coping
     prerequisites:
     - '015'
     related:
@@ -387,10 +388,10 @@ parts:
     - van Dyck & Frese (error management)
   - id: 019
     title: 'Unlearning: Why the Old Way Comes Back'
-    concept: Отучване
-    question: Защо старият начин се връща, особено при натоварване?
+    concept: Unlearning
+    question: Why does the old way come back, especially under load?
     dimensions:
-    - справяне
+    - coping
     prerequisites:
     - '013'
     related:
@@ -402,10 +403,10 @@ parts:
     - Bouton (extinction and context)
   - id: '020'
     title: When the Tool Thinks for You
-    concept: Прехвърляне на мисленето към инструмент
-    question: Какво се случва с паметта и уменията, когато мисленето се прехвърля към инструмент?
+    concept: Offloading thinking to a tool
+    question: What happens to memory and skills when thinking is handed over to a tool?
     dimensions:
-    - справяне
+    - coping
     prerequisites:
     - '016'
     related:
@@ -418,14 +419,14 @@ parts:
     - Risko & Gilbert (cognitive offloading)
   - id: '021'
     title: Artificial Intelligence Through the Core
-    concept: Изкуственият интелект като условие
-    question: Какво регистрира нервната система, когато в работата навлиза изкуствен интелект, и кои механизми от курса задейства
-      това?
+    concept: AI as a condition
+    question: What does the nervous system register when AI enters work, and which mechanisms from the course does this set
+      off?
     dimensions:
-    - справяне
-    - влияние
-    - предвидимост
-    - безопасност сред хората
+    - coping
+    - influence
+    - predictability
+    - safety among people
     prerequisites:
     - '005'
     - '006'
@@ -449,10 +450,10 @@ parts:
   lessons:
   - id: '022'
     title: Being Evaluated
-    concept: Социално-оценъчна заплаха
-    question: Защо самото наблюдение и оценяване от другите е един от най-силните отключващи фактори на стресовата ос?
+    concept: Social-evaluative threat
+    question: Why is simply being watched and evaluated by others one of the strongest triggers of the stress axis?
     dimensions:
-    - безопасност сред хората
+    - safety among people
     prerequisites:
     - '001'
     related:
@@ -467,11 +468,12 @@ parts:
     - Kirschbaum (Trier Social Stress Test)
   - id: '023'
     title: Status and Hierarchy
-    concept: Позиция в групата
-    question: Как мястото в йерархията се отразява на тялото и защо ефектът зависи от това каква е йерархията?
+    concept: Position in the group
+    question: How does a person's place in the hierarchy affect the body, and why does the effect depend on what kind of hierarchy
+      it is?
     dimensions:
-    - безопасност сред хората
-    - влияние
+    - safety among people
+    - influence
     prerequisites:
     - '022'
     related:
@@ -484,10 +486,10 @@ parts:
     - Marmot (Whitehall studies)
   - id: '024'
     title: 'Speaking Up: The Perceived Risk of Being Heard'
-    concept: Психологическа безопасност
-    question: Какво регистрира нервната система, преди човек да реши да каже нещо или да замълчи?
+    concept: Psychological safety
+    question: What does the nervous system register before a person decides to say something or stay silent?
     dimensions:
-    - безопасност сред хората
+    - safety among people
     prerequisites:
     - '022'
     related:
@@ -501,11 +503,11 @@ parts:
     - Edmondson (psychological safety)
   - id: '025'
     title: 'Fairness: Effort, Reward and the Sense of Justice'
-    concept: Справедливост и баланс между усилие и възнаграждение
-    question: Защо несправедливостта се регистрира в тялото дори когато загубата е малка?
+    concept: Fairness and the balance between effort and reward
+    question: Why is unfairness registered in the body even when the loss is small?
     dimensions:
-    - смисъл
-    - безопасност сред хората
+    - meaning
+    - safety among people
     prerequisites:
     - '002'
     related:
@@ -520,10 +522,11 @@ parts:
     - Tabibnia & Lieberman (fairness and the brain)
   - id: '026'
     title: 'Authority and Attachment: Why the Boss Is Not Just a Colleague'
-    concept: Фигурите на власт и привързаността
-    question: Защо отношението към човека с власт активира по-стари модели от отношението към колега?
+    concept: Authority figures and attachment
+    question: Why does the relationship with the person in authority activate older patterns than the relationship with a
+      colleague?
     dimensions:
-    - безопасност сред хората
+    - safety among people
     prerequisites:
     - '023'
     related:
@@ -537,10 +540,10 @@ parts:
     - Popper & Mayseless (leadership as a caregiving relationship)
   - id: '027'
     title: 'Keeping a Straight Face: The Cost of Suppression'
-    concept: Потискане на изражението
-    question: Какво се случва в тялото, когато човек скрива реакцията си, и защо това не я намалява?
+    concept: Expressive suppression
+    question: What happens in the body when a person hides their reaction, and why does that not reduce it?
     dimensions:
-    - безопасност сред хората
+    - safety among people
     prerequisites:
     - '022'
     related:
@@ -555,11 +558,11 @@ parts:
     - Grandey (emotional labour at work)
   - id: 028
     title: Power Changes the One Who Holds It
-    concept: Властта и този, който я държи
-    question: Как позицията на власт променя вниманието към другите и поведението на самия човек?
+    concept: Power and the person who holds it
+    question: How does a position of power change attention to others and the behavior of the person who holds it?
     dimensions:
-    - безопасност сред хората
-    - влияние
+    - safety among people
+    - influence
     prerequisites:
     - '023'
     related:
@@ -578,10 +581,10 @@ parts:
   lessons:
   - id: 029
     title: 'Faces in Tiles: What Video Calls Do to Social Signals'
-    concept: Социални сигнали през видео
-    question: Какво се променя в разчитането на лице, глас и поглед при видеосреща и защо тя изморява повече от среща на живо?
+    concept: Social signals over video
+    question: What changes in reading faces, voices and gaze in a video call, and why is it more tiring than meeting in person?
     dimensions:
-    - безопасност сред хората
+    - safety among people
     prerequisites:
     - '001'
     related:
@@ -596,12 +599,12 @@ parts:
     - Fauville et al. (videoconference fatigue)
   - id: '030'
     title: Text Without a Voice
-    concept: Писмо без тон
-    question: Защо текстовото съобщение се разчита по-негативно, отколкото е написано, и какво попълва мозъкът на мястото
-      на липсващия тон?
+    concept: Writing without tone
+    question: Why is a text message read more negatively than it was written, and what does the brain fill in where the tone
+      is missing?
     dimensions:
-    - безопасност сред хората
-    - предвидимост
+    - safety among people
+    - predictability
     prerequisites:
     - '006'
     related:
@@ -615,10 +618,10 @@ parts:
     - Kruger et al. (egocentrism over email)
   - id: '031'
     title: Two Nervous Systems Through a Screen
-    concept: Взаимно влияние от разстояние
-    question: Може ли нервните системи на хората да си влияят през екран и какво се губи по пътя?
+    concept: Mutual influence at a distance
+    question: Can people's nervous systems affect each other through a screen, and what is lost along the way?
     dimensions:
-    - безопасност сред хората
+    - safety among people
     prerequisites:
     - 029
     related:
@@ -635,11 +638,11 @@ parts:
   lessons:
   - id: '032'
     title: Mental Effort and Fatigue
-    concept: Умствено усилие и умора
-    question: Какво струва на тялото и мозъка да държи фокус и защо той се изчерпва?
+    concept: Mental effort and fatigue
+    question: What does it cost the body and the brain to hold focus, and why does it run out?
     dimensions:
-    - справяне
-    - спиране
+    - coping
+    - stopping
     prerequisites:
     - '002'
     related:
@@ -655,11 +658,11 @@ parts:
     - Boksem & Tops (mental fatigue)
   - id: '033'
     title: Interruptions and Switching
-    concept: Цената на превключването
-    question: Какво се случва при всяко прекъсване и какво остава от предишната задача?
+    concept: The cost of switching
+    question: What happens with every interruption, and what is left of the previous task?
     dimensions:
-    - влияние
-    - справяне
+    - influence
+    - coping
     prerequisites:
     - '032'
     related:
@@ -672,11 +675,11 @@ parts:
     - Mark et al. (interrupted work)
   - id: '034'
     title: 'Noise and Open Space: The Physical Environment'
-    concept: Физическата среда
-    question: Какво регистрира нервната система в шумна и открита работна среда, дори когато човек вече не забелязва шума?
+    concept: The physical environment
+    question: What does the nervous system register in a noisy, open workplace, even when a person no longer notices the noise?
     dimensions:
-    - влияние
-    - спиране
+    - influence
+    - stopping
     prerequisites:
     - '032'
     related:
@@ -689,10 +692,10 @@ parts:
     - Banbury & Berry (office noise and performance)
   - id: '035'
     title: 'Too Little: Underload and Boredom'
-    concept: Недонатоварване и скука
-    question: Защо твърде малкото натоварване и липсата на предизвикателство също натоварват?
+    concept: Underload and boredom
+    question: Why do too little load and a lack of challenge also weigh on people?
     dimensions:
-    - смисъл
+    - meaning
     prerequisites:
     - '032'
     related:
@@ -706,12 +709,12 @@ parts:
     - Danckert (boredom)
   - id: '036'
     title: Supervising Automation
-    concept: Надзор над автоматизация
-    question: Защо проверката на работа, извършена от машина, е по-трудна за вниманието, отколкото изглежда, и защо хората
-      започват да ѝ се доверяват без проверка?
+    concept: Supervising automation
+    question: Why is checking work done by a machine harder on attention than it looks, and why do people start trusting it
+      without checking?
     dimensions:
-    - влияние
-    - справяне
+    - influence
+    - coping
     prerequisites:
     - '032'
     related:
@@ -725,10 +728,10 @@ parts:
     - Parasuraman & Manzey (automation complacency and bias)
   - id: '037'
     title: Thinking Under Pressure
-    concept: Решения под натиск
-    question: Какво се променя в преценката, паметта и решенията, когато тялото е мобилизирано?
+    concept: Decisions under pressure
+    question: What changes in judgment, memory and decisions when the body is mobilized?
     dimensions:
-    - справяне
+    - coping
     prerequisites:
     - '032'
     related:
@@ -748,10 +751,10 @@ parts:
   lessons:
   - id: 038
     title: Stress That Lives in Thought
-    concept: Продължителна мисловна активация
-    question: Защо тялото остава мобилизирано и след като натоварването е свършило?
+    concept: Prolonged activation through thought
+    question: Why does the body stay mobilized after the load has ended?
     dimensions:
-    - спиране
+    - stopping
     prerequisites:
     - '006'
     related:
@@ -764,11 +767,11 @@ parts:
     - Brosschot, Gerin & Thayer (perseverative cognition)
   - id: 039
     title: Vigilance and Being On Call
-    concept: Очакване и бдителност
-    question: Какво прави тялото, когато трябва да е готово нещо да се случи, без да знае кога?
+    concept: Anticipation and vigilance
+    question: What does the body do when it has to be ready for something to happen without knowing when?
     dimensions:
-    - спиране
-    - предвидимост
+    - stopping
+    - predictability
     prerequisites:
     - '006'
     - 038
@@ -781,10 +784,10 @@ parts:
     lenses: []
   - id: '040'
     title: 'Recovery from Work: What Actually Restores'
-    concept: Възстановяване
-    question: Какво реално възстановява след работа и защо почивката понякога не стига?
+    concept: Recovery
+    question: What actually restores people after work, and why is rest sometimes not enough?
     dimensions:
-    - спиране
+    - stopping
     prerequisites:
     - '032'
     - 038
@@ -798,10 +801,10 @@ parts:
     - Sonnentag & Fritz (recovery experiences)
   - id: '041'
     title: 'Sleep: Where Recovery Happens'
-    concept: Сън и работно натоварване
-    question: Как натоварването през деня се отразява на съня и как сънят решава с какъв капацитет започва следващият ден?
+    concept: Sleep and workload
+    question: How does load during the day affect sleep, and how does sleep decide what capacity the next day starts with?
     dimensions:
-    - спиране
+    - stopping
     prerequisites:
     - '040'
     related:
@@ -813,11 +816,11 @@ parts:
     - Åkerstedt (work stress and sleep)
   - id: '042'
     title: 'Burnout: What Is Known'
-    concept: Прегаряне
-    question: Какво е прегарянето, какво е установено за него и с какво се бърка?
+    concept: Burnout
+    question: What is burnout, what has been established about it, and what is it confused with?
     dimensions:
-    - спиране
-    - смисъл
+    - stopping
+    - meaning
     prerequisites:
     - '040'
     related:
@@ -837,10 +840,10 @@ parts:
   lessons:
   - id: '043'
     title: 'What Drives Engagement: Seeking and Play at Work'
-    concept: Търсене и игра
-    question: Какво в мозъка задвижва любопитството и ангажираността и при какви условия изчезва?
+    concept: Seeking and play
+    question: What drives curiosity and engagement, and under what conditions do they disappear?
     dimensions:
-    - смисъл
+    - meaning
     prerequisites:
     - '005'
     related:
@@ -852,11 +855,11 @@ parts:
     - Panksepp (SEEKING)
   - id: '044'
     title: 'When Effort Seems Pointless: Futility at Work'
-    concept: Безсмислие на усилието
-    question: Какво се случва, когато тялото регистрира, че усилието не променя нищо?
+    concept: The futility of effort
+    question: What happens when the nervous system registers that effort changes nothing?
     dimensions:
-    - смисъл
-    - влияние
+    - meaning
+    - influence
     prerequisites:
     - '005'
     - '043'
@@ -874,10 +877,10 @@ parts:
   lessons:
   - id: '045'
     title: Contagion of States in a Team
-    concept: Предаване на състояния
-    question: Как състоянието на един човек се пренася върху другите в стаята?
+    concept: Transmission of states
+    question: How does one person's state carry over to the others in the room?
     dimensions:
-    - безопасност сред хората
+    - safety among people
     prerequisites:
     - '001'
     related:
@@ -892,11 +895,11 @@ parts:
     - Barsade (contagion in groups)
   - id: '046'
     title: When the Whole Team Is Under Threat
-    concept: Групова заплаха
-    question: Какво се случва с една група, когато цялата регистрира заплаха?
+    concept: Group threat
+    question: What happens to a group when all of it registers a threat?
     dimensions:
-    - безопасност сред хората
-    - предвидимост
+    - safety among people
+    - predictability
     prerequisites:
     - '045'
     related:
@@ -909,11 +912,11 @@ parts:
     - Staw, Sandelands & Dutton (threat-rigidity)
   - id: '047'
     title: 'Trust: The Prediction That Others Are Safe'
-    concept: Доверие
-    question: Как се изгражда и как се губи предвиждането, че другите са безопасни?
+    concept: Trust
+    question: How is the prediction that others are safe built, and how is it lost?
     dimensions:
-    - безопасност сред хората
-    - предвидимост
+    - safety among people
+    - predictability
     prerequisites:
     - '024'
     related:
@@ -925,10 +928,10 @@ parts:
     lenses: []
   - id: 048
     title: Conflict Between Two Mobilized Nervous Systems
-    concept: Конфликт
-    question: Какво се случва физически между двама души, когато и двамата са мобилизирани?
+    concept: Conflict
+    question: What happens physically between two people when both are mobilized?
     dimensions:
-    - безопасност сред хората
+    - safety among people
     prerequisites:
     - '045'
     related:
@@ -947,8 +950,9 @@ parts:
   lessons:
   - id: 049
     title: Brain Myths in Corporate Training
-    concept: Митове за мозъка
-    question: Кои популярни твърдения за мозъка в корпоративните обучения не са верни, откъде идват и какво е установено всъщност?
+    concept: Brain myths
+    question: Which popular claims about the brain in corporate training are not true, where do they come from, and what has
+      actually been established?
     dimensions: []
     prerequisites: []
     related:
@@ -964,27 +968,28 @@ parts:
   roman: XI
   title: 'What Helps: Interventions and the Evidence'
   core: false
-  note: 'Подредено по шестте измерения: всяка интервенция се чете през оценката, която променя. Във всеки урок се разделя какво може организацията, екипът и отделният човек.'
+  note: 'Ordered by the six dimensions: every intervention is read through the evaluation it changes. Each lesson separates
+    what the organization, the team and the individual can do.'
   lessons:
   - id: '050'
-    title: 'How to Read the Evidence on Interventions'
-    concept: Доказателства за интервенции
-    question: Защо е трудно да се разбере дали една интервенция в работата помага и как да четем изследванията за това?
+    title: How to Read the Evidence on Interventions
+    concept: Evidence on interventions
+    question: Why is it hard to tell whether an intervention at work helps, and how should we read the research on it?
     dimensions: []
     prerequisites:
     - '001'
     related:
-    - '049'
+    - 049
     - '057'
     nss:
     - '054'
     lenses: []
   - id: '051'
     title: 'Giving Back Influence: Job Redesign and Participation'
-    concept: Връщане на влиянието
-    question: Какво показват изследванията за промени, които дават на хората повече влияние върху работата им?
+    concept: Giving back influence
+    question: What does research show about changes that give people more influence over their work?
     dimensions:
-    - влияние
+    - influence
     prerequisites:
     - '005'
     - '050'
@@ -994,11 +999,11 @@ parts:
     - '063'
     lenses: []
   - id: '052'
-    title: 'Rebalancing Demands and Resources'
-    concept: Баланс на изискванията и ресурсите
-    question: Какво помага на нервната система да оцени, че ще се справи?
+    title: Rebalancing Demands and Resources
+    concept: Balancing demands and resources
+    question: What helps the nervous system judge that it will cope?
     dimensions:
-    - справяне
+    - coping
     prerequisites:
     - '002'
     - '050'
@@ -1009,11 +1014,11 @@ parts:
     - '016'
     lenses: []
   - id: '053'
-    title: 'Predictability During Change'
-    concept: Предвидимост при промяна
-    question: Какво показват изследванията за комуникацията и участието при реорганизации и технологични промени?
+    title: Predictability During Change
+    concept: Predictability during change
+    question: What does research show about communication and participation during reorgs and technology change?
     dimensions:
-    - предвидимост
+    - predictability
     prerequisites:
     - '006'
     - '050'
@@ -1024,28 +1029,28 @@ parts:
     - '054'
     lenses: []
   - id: '054'
-    title: 'Building Safety Among People'
-    concept: Безопасност сред хората
-    question: Какво променя оценката, че е безопасно да бъдеш уязвим пред другите в екипа?
+    title: Building Safety Among People
+    concept: Safety among people
+    question: What changes the evaluation that it is safe to be vulnerable in front of others on the team?
     dimensions:
-    - безопасност сред хората
+    - safety among people
     prerequisites:
     - '024'
     - '050'
     related:
     - '045'
     - '047'
-    - '048'
+    - 048
     nss:
-    - '086'
-    - '087'
+    - 086
+    - 087
     lenses: []
   - id: '055'
     title: 'Making Effort Visible: Meaning and Impact'
-    concept: Видимост на усилието
-    question: Какво връща оценката, че усилието има смисъл?
+    concept: Visibility of effort
+    question: What restores the evaluation that effort has a point?
     dimensions:
-    - смисъл
+    - meaning
     prerequisites:
     - '044'
     - '050'
@@ -1056,41 +1061,41 @@ parts:
     lenses: []
   - id: '056'
     title: 'Being Able to Stop: Availability and Recovery'
-    concept: Възможност за спиране
-    question: Какви организационни мерки помагат на нервната система да спре?
+    concept: The ability to stop
+    question: What organizational measures help the nervous system stop?
     dimensions:
-    - спиране
+    - stopping
     prerequisites:
     - '040'
     - '050'
     related:
-    - '039'
+    - 039
     - '041'
     nss:
     - '022'
     lenses: []
   - id: '057'
-    title: 'What Does Not Work, or Works Weakly'
-    concept: Какво не работи
-    question: Кои популярни мерки имат слаби доказателства и защо въпреки това са широко разпространени?
+    title: What Does Not Work, or Works Weakly
+    concept: What doesn't work
+    question: Which popular measures have weak evidence, and why are they widespread anyway?
     dimensions: []
     prerequisites:
     - '050'
     related:
-    - '049'
+    - 049
     nss: []
     lenses: []
-  - id: '058'
+  - id: 058
     title: 'Reading an Organization: From Observation to Mechanism'
-    concept: Как се чете една организация
-    question: Как от наблюдавано поведение се стига до механизма и от механизма до действие?
+    concept: How to read an organization
+    question: How do you get from observed behavior to the mechanism, and from the mechanism to action?
     dimensions:
-    - справяне
-    - влияние
-    - предвидимост
-    - безопасност сред хората
-    - смисъл
-    - спиране
+    - coping
+    - influence
+    - predictability
+    - safety among people
+    - meaning
+    - stopping
     prerequisites:
     - '050'
     related: []
@@ -1102,5 +1107,5 @@ parts:
   title: Field Notes
   core: false
   status: planned
-  note: Анонимизирани наблюдения от собствената практика, всяко свързано с механизмите от курса. Расте свободно.
+  note: Anonymized observations from my own practice, each linked to the mechanisms of the course. Grows freely.
   lessons: []
