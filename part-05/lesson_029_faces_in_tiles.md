@@ -1,162 +1,162 @@
 # Lesson 029 — Faces in Tiles: What Video Calls Do to Social Signals
 
-**Основна концепция:** Социални сигнали през видео  
-**Основа от NSS:** [NSS 081 — Social Signals and the Body](https://undercurremt.github.io/NSS/#/part-10/lesson_081_social_signals_and_the_body), [NSS 082 — Voice, Face and Gaze](https://undercurremt.github.io/NSS/#/part-10/lesson_082_voice_face_and_gaze), [NSS 089 — Interpersonal Synchrony](https://undercurremt.github.io/NSS/#/part-10/lesson_089_interpersonal_synchrony)  
-**Предпоставки:** Lesson 001 — Work as an Environment the Nervous System Reads  
-**Свързани уроци:** Lessons 022, 030, 031, 045
+**Core concept:** Social signals over video  
+**Foundation in NSS:** [NSS 081 — Social Signals and the Body](https://undercurremt.github.io/NSS/#/part-10/lesson_081_social_signals_and_the_body), [NSS 082 — Voice, Face and Gaze](https://undercurremt.github.io/NSS/#/part-10/lesson_082_voice_face_and_gaze), [NSS 089 — Interpersonal Synchrony](https://undercurremt.github.io/NSS/#/part-10/lesson_089_interpersonal_synchrony)  
+**Prerequisites:** Lesson 001 — Work as an Environment the Nervous System Reads  
+**Related lessons:** Lessons 022, 030, 031, 045
 
 ---
 
-> **Водещ въпрос:** Какво се променя в разчитането на лице, глас и поглед при видеосреща и защо тя изморява повече от среща на живо?
+> **Guiding question:** What changes in reading faces, voices and gaze in a video call, and why is it more tiring than meeting in person?
 
-**Къде сме.** Част IV показа колко много от оценката за **безопасност сред хората** идва от сигналите на другите: лицето на човека, който оценява, тона на ръководителя, реакцията след изказване. Нервната система чете тези сигнали непрекъснато, без да ни пита (NSS 081). Част V разглежда какво става, когато сигналите минават през екран. Започваме с видеосрещата, защото тя изглежда най-близо до срещата на живо: има лица, има глас. Ще видим, че тази близост е подвеждаща.
+**Where we are.** Part IV showed how much of the evaluation of **safety among people** comes from other people's signals: the face of the person evaluating, the manager's tone, the reaction after someone speaks up. The nervous system reads these signals continuously, without asking us (NSS 081). Part V looks at what happens when the signals pass through a screen. We start with the video call, because it seems closest to meeting in person: there are faces, there is a voice. We will see that this closeness is misleading.
 
-## 1. Шест часа срещи
+## 1. Six hours of calls
 
-Продуктова мениджърка работи от вкъщи. Вторник има шест видеосрещи една след друга, без почивка. Не е говорила много, не е решавала нищо трудно, не е мърдала от стола. В шест вечерта е изтощена така, както не е била след цял ден в офиса с повече срещи и повече разговори. Мисли, че може би се разболява.
+A product manager works from home. On Tuesday she has six video calls back to back, with no breaks. She hasn't talked much, hasn't decided anything hard, hasn't left her chair. At six in the evening she is exhausted in a way she never was after a full day at the office with more meetings and more conversations. She wonders whether she is coming down with something.
 
-Обичайното обяснение е „много срещи“. Но в офиса е имала и повече. Различен е не броят, а начинът, по който хората присъстват в тях.
+The usual explanation is "too many meetings". But at the office she had even more. What differs is not the number but the way people are present in them.
 
-## 2. Механизмът: сигналите са и повече, и по-малко
+## 2. The mechanism: the signals are both more and less
 
-**Защо видеосрещата изморява.** През 2021 г. изследовател на комуникацията през технологии предлага обяснение, което нарича **невербално претоварване** [1]. Той описва четири особености на видеосрещата. Първата е постоянният близък поглед: всички лица гледат право към теб, от разстояние, което на живо е запазено за близки хора или за конфликт. Втората е постоянното виждане на себе си: никоя среща на живо не идва с огледало. Третата е ограниченото движение: човекът трябва да стои в рамката на камерата. Четвъртата е по-голямото усилие да се изпращат и разчитат сигнали: жестовете трябва да са преувеличени, за да се видят, а сигналите на другите са малки, забавени и непълни.
+**Why video calls are tiring.** In 2021 a researcher of technology-mediated communication proposed an explanation he called **nonverbal overload** [1]. He describes four features of the video call. The first is the constant close-up gaze: all the faces look straight at you, from a distance that in person is reserved for intimates or for conflict. The second is constantly seeing yourself: no in-person meeting comes with a mirror. The third is restricted movement: the person has to stay within the camera frame. The fourth is the greater effort of sending and reading signals: gestures have to be exaggerated to be seen, and others' signals are small, delayed and incomplete.
 
-Това е теоретичен аргумент. Последвалите изследвания проверяват дали той отговаря на данните. В проучване с близо десет хиляди участници хората, които имат повече, по-дълги и по-плътно наредени видеосрещи, съобщават за повече изтощение [2]. Изтощението е свързано и с петте механизма, които авторите мерят: тревожността от виждането на себе си, усещането за много погледи, усещането, че си „заклещен“ пред екрана, и усилието да изпращаш и да разчиташ сигнали. Жените съобщават за повече изтощение от мъжете, най-вече защото изпитват тези механизми по-силно. Това е проучване с въпросници, а не опит.
+This is a theoretical argument. Subsequent studies check whether it matches the data. In a survey with nearly ten thousand participants, people with more, longer and more tightly packed video calls report more exhaustion [2]. Exhaustion is also linked to the five mechanisms the authors measure: anxiety from seeing oneself, the sense of many eyes, feeling physically trapped in front of the screen, and the effort of both sending and interpreting signals. Women report more exhaustion than men, mainly because they experience these mechanisms more strongly. This is a questionnaire study, not an experiment.
 
-По-силно доказателство идва от полеви експеримент в здравна компания [3]. В продължение на четири седмици на 103 служители е определяно кога да са с включена и кога с изключена камера. В дните с включена камера хората съобщават за повече умора, а умората е свързана с по-малко изказване и по-малко ангажираност на срещите. Ефектът е по-силен при жените и при хората, които са нови в организацията.
+Stronger evidence comes from a field experiment at a healthcare company [3]. Over four weeks, 103 employees were assigned when to have their camera on and when off. On camera-on days people reported more fatigue, and fatigue was linked to speaking up less and being less engaged in meetings. The effect was stronger for women and for people new to the organization.
 
-**Ритъмът на разговора.** На живо паузата между репликите на двама души е много кратка, около една пета от секундата. За да е толкова кратка, слушащият разбира, планира отговора си и предвижда кога да влезе едновременно. Изследване сравнява разговорите на едни и същи двойки приятели на живо и през видео [4]. На живо паузата между репликите е средно около 135 милисекунди, през видео около 490. Авторите предполагат, че дори малките и непостоянни закъснения в предаването нарушават автоматичното синхронизиране на ритъма между двамата и разговорът трябва да се води с повече съзнателно усилие.
+**The rhythm of conversation.** In person, the gap between two people's turns is very short, about a fifth of a second. For it to be that short, the listener understands, plans their reply and predicts when to come in, all at the same time. One study compared conversations of the same pairs of friends in person and over video [4]. In person the gap between turns averaged about 135 milliseconds; over video, about 490. The authors suggest that even small and inconsistent transmission delays disrupt the automatic synchronization of rhythm between the two people, and the conversation has to be carried with more conscious effort.
 
-**Мозъкът и живото лице.** Изследване с два души, които се гледат или на живо, или през видео, при едни и същи лица и задачи, установява по-голяма активност в областите, свързани със социалната обработка на лицето, и по-голяма синхронизация между мозъците на двамата при срещата на живо [5]. Пробата е малка, а методът мери само повърхностните области на мозъка. Но посоката съвпада с останалите данни.
+**The brain and the live face.** A study of two people looking at each other either in person or over video, with the same faces and tasks, found greater activity in areas linked to social processing of faces, and greater synchronization between the two brains, in the in-person condition [5]. The sample is small, and the method measures only surface areas of the brain. But the direction matches the rest of the data.
 
-## 3. Логиката: нервната система чете, но не получава отговор
+## 3. The logic: the nervous system reads but gets no answer
 
-*Тук тълкуваме.* Нервната система има система за разчитане на другите, която работи постоянно и автоматично: лице, поглед, глас, движение, ритъм (NSS 082). На живо тази система получава богат и навременен поток от сигнали и почти не изисква усилие. Видеосрещата ѝ дава нещо особено: изглежда като пълна социална ситуация, но сигналите в нея са изкривени.
+*Here we interpret.* The nervous system has a system for reading others that works constantly and automatically: face, gaze, voice, movement, rhythm (NSS 082). In person this system receives a rich and timely stream of signals and requires almost no effort. The video call gives it something peculiar: it looks like a complete social situation, but the signals in it are distorted.
 
-Погледът е постоянен и близък, но не е истински поглед: никой не гледа никого в очите, защото камерата е над екрана. Нервната система регистрира много лица, насочени към нея, а това е ситуацията на оценка (Lesson 022). Едновременно с това тя не получава обичайните знаци, че е приета: кимането е закъсняло, усмивката е малка, мълчанието не може да се различи от пропаднала връзка.
+The gaze is constant and close, but it is not real gaze: nobody looks anyone in the eye, because the camera sits above the screen. The nervous system registers many faces directed at it, and that is the situation of evaluation (Lesson 022). At the same time it does not get the usual signs that it is accepted: the nod is delayed, the smile is small, silence cannot be told apart from a dropped connection.
 
-Собственото лице добавя втори източник на оценка: човекът вижда себе си така, както го виждат другите, през цялото време. Изследването с камерата показва, че точно тук са най-засегнати хората с по-несигурна позиция: новите и тези, от които се очаква повече грижа за външния вид [3].
+One's own face adds a second source of evaluation: the person sees themselves the way others see them, all the time. The camera study shows that this is exactly where people in less secure positions are hit hardest: those who are new, and those expected to put more effort into their appearance [3].
 
-Нарушеният ритъм добавя трета част. Автоматичното синхронизиране между двамата, което на живо поддържа разговора без усилие (NSS 089), трябва да бъде заменено със съзнателно следене кой кога говори.
+The disrupted rhythm adds a third part. The automatic synchronization between two people, which in person keeps a conversation going effortlessly (NSS 089), has to be replaced by consciously tracking who speaks when.
 
-Така нервната система е в мобилизация през цялото време: тя е изложена на постоянна оценка, получава непълни сигнали за приемане и трябва съзнателно да върши работа, която обикновено е автоматична. Мобилизацията е тиха, защото нищо видимо не се случва. Но тя не приключва, докато не приключи денят от срещи.
+So the nervous system is in mobilization the whole time: it is exposed to constant evaluation, gets incomplete signals of acceptance and has to do consciously work that is normally automatic. The mobilization is quiet, because nothing visible is happening. But it does not end until the day of calls ends.
 
-## 4. Какво решава колко изморява видеосрещата
+## 4. What decides how tiring a video call is
 
-**Колко срещи и колко плътно.** Броят, продължителността и липсата на почивки между срещите са свързани с изтощението [2].
+**How many calls and how tightly packed.** The number, length and lack of breaks between calls are linked to exhaustion [2].
 
-**Включена ли е камерата.** Самата камера, с постоянната видимост, която носи, добавя умора [3].
+**Whether the camera is on.** The camera itself, with the constant visibility it brings, adds fatigue [3].
 
-**Колко е несигурна позицията.** Хората, които са нови или които са изложени на повече оценка на външния си вид, плащат по-висока цена [2, 3].
+**How insecure the position is.** People who are new or more exposed to evaluation of their appearance pay a higher price [2, 3].
 
-**Колко хора има.** Мрежата от лица увеличава усещането за много погледи. Разговорът двама души е по-близо до естествения от събрание на двадесет.
+**How many people there are.** A grid of faces increases the sense of many eyes. A conversation between two people is closer to the natural one than a meeting of twenty.
 
-**Колко добра е връзката.** Колкото по-големи и непостоянни са закъсненията, толкова по-трудно е разговорът да намери ритъм [4].
+**How good the connection is.** The larger and more inconsistent the delays, the harder it is for the conversation to find a rhythm [4].
 
-**Какъв е разговорът.** Предаване на информация се понася по-добре от разговор, в който трябва да се разчитат реакции: преговори, трудна обратна връзка, конфликт.
+**What kind of conversation it is.** Passing on information is tolerated better than a conversation in which reactions have to be read: negotiation, hard feedback, conflict.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Изтощението от видеосрещи не е мързел.** Хората, които описват ден от видеосрещи като по-тежък от ден в офиса, не преувеличават. Те описват постоянна мобилизация, която не се вижда.
+**Video call exhaustion is not laziness.** People who describe a day of video calls as harder than a day at the office are not exaggerating. They are describing constant mobilization that cannot be seen.
 
-**„Включете си камерите“ е искане с цена.** Камерата дава на водещия повече сигнали, но струва на участниците повече умора. Полевият експеримент показва, че включената камера е свързана с по-малко, а не с повече изказване [3].
+**"Please turn your cameras on" is a request with a cost.** The camera gives the host more signals but costs participants more fatigue. The field experiment shows that camera-on was linked to less, not more, speaking up [3].
 
-**Мълчанието на видеосреща означава по-малко.** На живо мълчанието идва с изражение. През видео то може да е съгласие, разсейване, проблем с връзката или несъгласие, което човекът не казва. Водещият, който чете мълчанието като съгласие, чете в празнота.
+**Silence in a video call means less.** In person, silence comes with an expression. Over video it can be agreement, distraction, a connection problem or disagreement the person isn't voicing. A host who reads silence as agreement is reading a void.
 
-**Хората се прекъсват повече, отколкото искат.** Нарушеният ритъм води до застъпване и неловки паузи. Това кара по-предпазливите да говорят по-малко, а по-уверените да вземат думата повече.
+**People interrupt each other more than they mean to.** The disrupted rhythm leads to overlap and awkward pauses. This makes the more cautious speak less and the more confident take the floor more.
 
-**Новите хора плащат двойно.** Те научават културата на екипа през сигнали, а видеосрещата дава най-изкривените. Едновременно с това те са най-изложени на оценка.
+**New people pay double.** They learn the team's culture through signals, and the video call provides the most distorted ones. At the same time they are the most exposed to evaluation.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре изтощението от видеосрещи се усеща като умора в очите и главата, като нежелание да говориш с когото и да е след работа, като раздразнение без повод, като усещане, че си „бил на сцена“ целия ден. По време на срещата: следене на собственото лице, колебание кога да заговориш, неловкост от паузите.
+From the inside, video call exhaustion feels like tired eyes and head, not wanting to talk to anyone after work, irritation for no reason, a feeling of having "been on stage" all day. During the call: watching your own face, hesitating about when to speak, awkwardness at pauses.
 
-Отвън се вижда като изключени камери, кратки изказвания, разговори, в които хората говорят едновременно и после всички млъкват, и като предпочитане на текстови съобщения пред още една среща.
+From outside it shows as cameras turned off, short contributions, conversations in which people talk at once and then everyone goes quiet, and a preference for text messages over yet another call.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Видеосрещата е като среща на живо, само че от разстояние.“** Тя дава лица и глас, но изкривява погледа, ритъма и сигналите за приемане, и добавя постоянна видимост на собственото лице.
+**"A video call is like an in-person meeting, just remote."** It gives faces and a voice, but it distorts gaze, rhythm and signals of acceptance, and adds constant visibility of one's own face.
 
-**„Изключената камера значи незаинтересованост.“** Полевите данни свързват включената камера с повече умора и по-малко изказване [3].
+**"Camera off means disengaged."** Field data link camera-on with more fatigue and less speaking up [3].
 
-**„Видеото винаги е по-добро от аудиото.“** Повече канали не значи по-добри сигнали. Lesson 031 ще покаже, че гласът сам може да предаде много.
+**"Video is always better than audio."** More channels do not mean better signals. Lesson 031 will show that voice alone can convey a lot.
 
-**„Всичко това е доказано.“** Голяма част от данните са от проучвания с въпросници. Полевият експеримент с камерата и изследванията на ритъма и мозъчната активност са по-силни, но са малко и с малки проби.
+**"All of this is proven."** Much of the data comes from questionnaire surveys. The camera field experiment and the studies of rhythm and brain activity are stronger, but there are few of them and their samples are small.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: какви сигнали липсват или са изкривени; на каква оценка е изложен човекът; трябва ли да прави съзнателно нещо, което на живо е автоматично; колко продължава това.
+For each situation, ask: which signals are missing or distorted; what evaluation is the person exposed to; do they have to do consciously something that is automatic in person; how long does this go on.
 
-**Ситуация 1 (решена).** Продуктовата мениджърка от началото на урока. Шест видеосрещи без почивка, изтощение, което не е изпитвала след по-натоварени дни в офиса.
+**Situation 1 (worked).** The product manager from the start of the lesson. Six video calls without a break, and an exhaustion she never felt after busier days at the office.
 
-*Прочит.* Във всяка среща нервната ѝ система е изложена на мрежа от лица, насочени към нея, и на собственото ѝ лице, т.е. на постоянна оценка. Сигналите за приемане са малки и закъснели, така че нервната система не получава обичайното потвърждение. Ритъмът на разговора е нарушен и трябва да бъде следен съзнателно. Мобилизацията е тиха, но постоянна, а липсата на почивки означава, че няма момент, в който да приключи. В офиса срещите са били повече, но между тях е имало движение, коридори и разговори без камера. Изтощението не е болест, а сбор от шест часа тиха мобилизация.
+*Reading.* In every call her nervous system is exposed to a grid of faces directed at her and to her own face, that is, to constant evaluation. Signals of acceptance are small and delayed, so the nervous system does not get the usual confirmation. The rhythm of conversation is disrupted and has to be tracked consciously. The mobilization is quiet but constant, and the lack of breaks means there is no moment for it to end. At the office there were more meetings, but in between there was movement, hallways and conversations without a camera. The exhaustion is not illness but the sum of six hours of quiet mobilization.
 
-**Ситуация 2.** Ръководител въвежда правило, че на всички срещи камерите трябва да са включени, „за да има ангажираност“. След месец хората говорят по-малко на срещите, а повече в чата.
+**Situation 2.** A manager introduces a rule that cameras must be on in all meetings, "for engagement". A month later people speak less in meetings and more in the chat.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Правилото добавя постоянна видимост и оценка към всяка среща. Това увеличава мобилизацията и умората, а умората е свързана с по-малко изказване. Чатът е канал, в който човек не е видим и може да подготви репликата си, т.е. по-ниска цена на изказването (Lesson 024). Правилото постига обратното на целта си: ръководителят вижда повече лица, но чува по-малко.
+The rule adds constant visibility and evaluation to every meeting. This increases mobilization and fatigue, and fatigue is linked to speaking up less. The chat is a channel in which a person is not visible and can prepare what they say, that is, a lower cost of speaking up (Lesson 024). The rule achieves the opposite of its goal: the manager sees more faces but hears less.
 
 </details>
 
-**Ситуация 3.** Нов служител, който работи само дистанционно, казва след три месеца, че все още не разбира „как се говори в екипа“ и кога може да не се съгласи. Колегите му, които са били в офиса преди преминаването към дистанционна работа, нямат този проблем.
+**Situation 3.** A new employee who works fully remotely says after three months that he still doesn't understand "how people talk in this team" or when it's OK to disagree. His colleagues, who were in the office before the switch to remote work, don't have this problem.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Неписаните правила на екипа се научават главно през сигнали: как реагира ръководителят на несъгласие, кой се смее на какво, как се гледат хората след изказване (Lesson 024). Колегите му са ги научили на живо, където сигналите са пълни. Той трябва да ги научи през видео, където са изкривени и непълни. Нервната му система няма достатъчно данни за цената на говоренето и остава предпазлива. Това не е бавно приспособяване, а недостиг на информация.
+A team's unwritten rules are learned mainly through signals: how the manager reacts to disagreement, who laughs at what, how people look at each other after someone speaks up (Lesson 024). His colleagues learned them in person, where the signals are complete. He has to learn them over video, where they are distorted and incomplete. His nervous system does not have enough data about the cost of speaking up and stays cautious. This is not slow adaptation but a shortage of information.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Кои са четирите особености на видеосрещата в теорията за невербалното претоварване?</summary>
+<summary>1. What are the four features of the video call in the nonverbal overload theory?</summary>
 
-Постоянният близък поглед на много лица; постоянното виждане на себе си; ограниченото движение; по-голямото усилие да се изпращат и разчитат сигнали.
-
-</details>
-
-<details>
-<summary>2. Какво показва полевият експеримент с камерата и защо той е по-силно доказателство от проучванията с въпросници?</summary>
-
-В дните с включена камера хората съобщават за повече умора, а умората е свързана с по-малко изказване и ангажираност, особено при жените и новите служители. По-силен е, защото камерата е определяна от изследователите, а не избирана от хората, т.е. е експеримент, а не наблюдение.
+The constant close-up gaze of many faces; constantly seeing oneself; restricted movement; the greater effort of sending and reading signals.
 
 </details>
 
 <details>
-<summary>3. Какво се случва с ритъма на разговора през видео и защо това изморява?</summary>
+<summary>2. What does the camera field experiment show, and why is it stronger evidence than questionnaire surveys?</summary>
 
-Паузите между репликите стават много по-дълги. Автоматичното синхронизиране на ритъма между двамата се нарушава и разговорът трябва да се води със съзнателно следене кой кога говори, което изисква усилие.
-
-</details>
-
-<details>
-<summary>4. Защо видеосрещата може да бъде оценена от нервната система като ситуация на оценка?</summary>
-
-Защото тя показва много лица, насочени към човека от близко разстояние, и собственото му лице през цялото време, а едновременно с това дава малко и закъснели сигнали за приемане. Това съчетава наблюдение с недостиг на информация дали е приет.
+On camera-on days people report more fatigue, and fatigue is linked to less speaking up and engagement, especially for women and new employees. It is stronger because the researchers assigned the camera condition rather than people choosing it, so it is an experiment, not an observation.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Повече видео значи повече връзка в екипа.“ Какво пропуска?</summary>
+<summary>3. What happens to the rhythm of conversation over video, and why is that tiring?</summary>
 
-Че повече канали не значи по-добри сигнали. Видеото изкривява погледа и ритъма, добавя постоянна видимост и оценка и изморява. Връзката зависи от качеството на сигналите, а не от броя на каналите.
+The gaps between turns become much longer. The automatic synchronization of rhythm between the two people is disrupted, and the conversation has to be carried by consciously tracking who speaks when, which takes effort.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why can the nervous system evaluate a video call as a situation of evaluation?</summary>
 
-Видеосрещата изглежда като пълна социална ситуация, но сигналите в нея са изкривени: погледът е постоянен, близък и не е истински, собственото лице е винаги пред очите, движението е ограничено, а ритъмът на разговора е нарушен от закъсненията. Изследванията свързват честотата и плътността на видеосрещите и включената камера с повече изтощение и по-малко изказване, по-силно при хората с по-несигурна позиция. Нервната система е изложена на постоянна оценка, получава непълни сигнали за приемане и трябва съзнателно да върши работа, която на живо е автоматична. Резултатът е тиха мобилизация, която не приключва, докато не приключат срещите.
+Because it shows many faces directed at the person from close up and their own face the whole time, while giving few and delayed signals of acceptance. It combines being watched with a shortage of information about whether one is accepted.
 
-**Следва:** Lesson 030 — Text Without a Voice. Какво става, когато от сигналите остават само думите.
+</details>
+
+<details>
+<summary>5. A manager says: "More video means more connection in the team." What is he missing?</summary>
+
+That more channels do not mean better signals. Video distorts gaze and rhythm, adds constant visibility and evaluation, and is tiring. Connection depends on the quality of signals, not the number of channels.
+
+</details>
+
+## In brief
+
+A video call looks like a complete social situation, but the signals in it are distorted: the gaze is constant, close and not real, one's own face is always in view, movement is restricted and the rhythm of conversation is disrupted by delays. Research links the frequency and density of video calls and having the camera on with more exhaustion and less speaking up, more strongly for people in less secure positions. The nervous system is exposed to constant evaluation, gets incomplete signals of acceptance and has to do consciously work that is automatic in person. The result is quiet mobilization that does not end until the calls do.
+
+**Next:** Lesson 030 — Text Without a Voice. What happens when all that is left of the signals are the words.
 
 ---
 
-## Източници
+## Sources
 
 1. Bailenson JN (2021). Nonverbal overload: a theoretical argument for the causes of Zoom fatigue. *Technology, Mind, and Behavior*, 2(1). DOI: [10.1037/tmb0000030](https://doi.org/10.1037/tmb0000030)
 2. Fauville G, Luo M, Queiroz ACM, Lee A, Bailenson JN, Hancock J (2023). Video-conferencing usage dynamics and nonverbal mechanisms exacerbate Zoom fatigue, particularly for women. *Computers in Human Behavior Reports*, 10, 100271. DOI: [10.1016/j.chbr.2023.100271](https://doi.org/10.1016/j.chbr.2023.100271)

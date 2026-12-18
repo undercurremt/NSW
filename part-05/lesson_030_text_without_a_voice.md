@@ -1,158 +1,158 @@
 # Lesson 030 — Text Without a Voice
 
-**Основна концепция:** Писмо без тон  
-**Основа от NSS:** [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 082 — Voice, Face and Gaze](https://undercurremt.github.io/NSS/#/part-10/lesson_082_voice_face_and_gaze)  
-**Предпоставки:** Lesson 006 — Uncertainty: Not Knowing as a Load  
-**Свързани уроци:** Lessons 024, 026, 029, 047
+**Core concept:** Writing without tone  
+**Foundation in NSS:** [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 082 — Voice, Face and Gaze](https://undercurremt.github.io/NSS/#/part-10/lesson_082_voice_face_and_gaze)  
+**Prerequisites:** Lesson 006 — Uncertainty: Not Knowing as a Load  
+**Related lessons:** Lessons 024, 026, 029, 047
 
 ---
 
-> **Водещ въпрос:** Защо текстовото съобщение се разчита по-негативно, отколкото е написано, и какво попълва мозъкът на мястото на липсващия тон?
+> **Guiding question:** Why is a text message read more negatively than it was written, and what does the brain fill in where the tone is missing?
 
-**Къде сме.** В Lesson 029 видяхме, че видеосрещата изкривява сигналите. Текстовото съобщение отива по-далеч: то ги премахва почти изцяло. Остават думите. Засегнати са две измерения. **Безопасността сред хората**, защото тонът е основният сигнал за намерението на другия. И **предвидимостта**, защото без тон съобщението става неясно, а неяснотата, както видяхме в Lesson 006, сама по себе си натоварва.
+**Where we are.** In Lesson 029 we saw that a video call distorts signals. A text message goes further: it removes them almost entirely. What remains are the words. Two dimensions are affected. **Safety among people**, because tone is the main signal of the other person's intention. And **predictability**, because without tone a message becomes ambiguous, and ambiguity, as we saw in Lesson 006, is a load in itself.
 
-## 1. „Можеш ли да ми звъннеш?“
+## 1. "Can you give me a call?"
 
-Петък, пет следобед. Инженер получава от ръководителя си съобщение в чата на компанията: „Можеш ли да ми звъннеш, когато имаш минута?“ Нищо повече. Следващите двадесет минути, докато ръководителят е на друга среща, инженерът преглежда последните си задачи, търси грешка, мисли дали не е казал нещо неуместно на последната среща. Когато се чуват, ръководителят иска да го пита дали иска да води нов проект.
+Friday, five in the afternoon. An engineer gets a message from his manager on Slack: "Can you give me a call when you have a minute?" Nothing more. For the next twenty minutes, while the manager is in another meeting, the engineer goes through his recent tasks, looks for a mistake, wonders whether he said something out of place at the last meeting. When they talk, the manager wants to ask whether he would like to lead a new project.
 
-Ръководителят не е написал нищо негативно. Инженерът не е параноичен. Двамата са прочели едни и същи думи по различен начин.
+The manager wrote nothing negative. The engineer is not paranoid. The two of them read the same words differently.
 
-## 2. Механизмът: думите без тон и самоувереността на пишещия
+## 2. The mechanism: words without tone and the writer's confidence
 
-**Пишещият мисли, че тонът е ясен.** В поредица изследвания хората пишат кратки изречения, които трябва да звучат или саркастично, или сериозно, и ги изпращат или по имейл, или като гласов запис [1]. Преди това пишещите предвиждат колко от получателите ще разберат правилно тона. Предвиждането им е високо и при двата начина. При гласа получателите наистина разбират тона в около три четвърти от случаите. При имейла разбират малко над половината, не много повече, отколкото ако гадаят. Пишещите не забелязват разликата. Авторите обясняват това с **егоцентризъм**: когато пише, човекът чува в главата си собствения си тон и не може да прочете текста така, както ще го прочете някой без този тон. Ефектът се появява и между хора, които се познават добре.
+**The writer thinks the tone is clear.** In a series of studies people wrote short sentences meant to sound either sarcastic or serious and sent them either by email or as a voice recording [1]. Beforehand, the writers predicted how many recipients would read the tone correctly. Their predictions were high for both. With voice, recipients did get the tone right in about three quarters of cases. With email, they got it right a little over half the time, not much better than guessing. The writers did not notice the difference. The authors explain this as **egocentrism**: when writing, a person hears their own tone in their head and cannot read the text the way someone without that tone will read it. The effect appears even between people who know each other well.
 
-**Получателят разчита по-негативно.** Теоретичен анализ на емоциите в работните имейли, който обобщава изследванията на комуникацията през технологии, твърди, че получателите често разчитат работните съобщения като по-негативни или по-неутрални, отколкото са замислени [2]. Позитивната емоция се губи: „благодаря“ става неутрално, неутралното става хладно, а краткото става рязко.
+**The recipient reads more negatively.** A theoretical analysis of emotion in work email, summarizing research on technology-mediated communication, argues that recipients often read work messages as more negative or more neutral than intended [2]. Positive emotion gets lost: "thanks" becomes neutral, neutral becomes cold, and short becomes curt.
 
-**Гласът носи повече от тона.** Изследване с кандидати за работа сравнява как работодатели и професионални подбирачи оценяват едно и също кратко представяне на кандидата: прочетено, изслушано или гледано на видео [3]. Думите са идентични. Когато чуят представянето, оценяващите преценяват кандидата като по-компетентен, по-интелигентен и по-обмислен, харесват го повече и са по-склонни да го наемат. Видеото не добавя нещо съществено към самия глас. Гласът, със своите промени в темпото и интонацията, показва човека като мислещ, а текстът не.
+**The voice carries more than tone.** A study with job candidates compared how employers and professional recruiters evaluated the same short pitch from a candidate: read, heard or watched on video [3]. The words were identical. When they heard the pitch, evaluators judged the candidate as more competent, more intelligent and more thoughtful, liked them more and were more inclined to hire them. Video added nothing substantial to the voice itself. The voice, with its changes in pace and intonation, shows the person as someone thinking; the text does not.
 
-## 3. Логиката: мозъкът не оставя празно място
+## 3. The logic: the brain leaves no blank space
 
-*Тук тълкуваме.* В NSS 054 срещнахме идеята, че мозъкът е система, която предвижда: той не чака информацията, а постоянно я предполага и после я сверява с това, което получава. Когато информацията липсва, предположението остава непроверено.
+*Here we interpret.* In NSS 054 we met the idea that the brain is a system that predicts: it does not wait for information but constantly assumes it and then checks it against what arrives. When information is missing, the assumption stays unchecked.
 
-При разговор на живо тонът, лицето и ритъмът непрекъснато поправят предположенията ни за намерението на другия (NSS 082). В текста тези поправки липсват. Думите пристигат, а намерението трябва да бъде попълнено от самия получател. С какво го попълва той?
+In a conversation in person, tone, face and rhythm constantly correct our assumptions about the other person's intention (NSS 082). In text these corrections are missing. The words arrive, and the intention has to be filled in by the recipient. What do they fill it in with?
 
-С това, което вече очаква. А какво очаква зависи от три неща. От отношението: съобщение от човек, с когото отношението е сигурно, се попълва с топлина, от човек, с когото не е, с хлад. От позицията: съобщение от човек, който определя бъдещето на получателя, се попълва с повече внимание към възможната заплаха (Lesson 026). И от състоянието: нервна система, която вече е в мобилизация, предвижда заплаха по-лесно.
+With what they already expect. And what they expect depends on three things. On the relationship: a message from someone with whom the relationship is secure is filled in with warmth; from someone with whom it is not, with coolness. On position: a message from someone who determines the recipient's future is filled in with more attention to possible threat (Lesson 026). And on state: a nervous system already in mobilization predicts threat more easily.
 
-Към това се добавя и несигурността. Краткото съобщение без причина, като „Можеш ли да ми звъннеш?“, отваря въпрос и не дава отговор. Както видяхме в Lesson 006, нервната система понася неизвестното по-трудно от известната лоша новина. Тя попълва празнотата с най-лошия вероятен вариант, защото така е подготвена за него.
+Uncertainty is added on top. A short message with no reason, like "Can you give me a call?", opens a question and gives no answer. As we saw in Lesson 006, the nervous system tolerates the unknown worse than known bad news. It fills the gap with the worst likely option, because that way it is prepared for it.
 
-Така се получава асиметрията. Пишещият чува собствения си тон и мисли, че е ясен. Получателят не чува тон и попълва липсващото според отношението, позицията и състоянието си. Колкото по-голяма е разликата в позицията и колкото по-несигурно е отношението, толкова по-голяма е разликата между написаното и прочетеното.
+That is how the asymmetry arises. The writer hears their own tone and thinks it is clear. The recipient hears no tone and fills in what is missing according to their relationship, position and state. The bigger the difference in position and the less secure the relationship, the bigger the gap between what was written and what was read.
 
-## 4. Какво решава как ще бъде прочетено съобщението
+## 4. What decides how a message will be read
 
-**Отношението.** Колкото по-сигурно и по-продължително е отношението, толкова по-топло се попълва липсващото.
+**The relationship.** The more secure and long-standing the relationship, the more warmly the gaps are filled.
 
-**Позицията на пишещия.** Съобщение отгоре надолу се чете по-внимателно и по-тревожно, защото носи повече последици (Lesson 023, Lesson 026).
+**The writer's position.** A message from above is read more carefully and anxiously, because it carries more consequences (Lesson 023, Lesson 026).
 
-**Дължината и причината.** Кратко съобщение без контекст оставя повече място за попълване. „Можеш ли да ми звъннеш? Искам да те питам за новия проект“ отнема несигурността.
+**Length and reason.** A short message without context leaves more room for filling in. "Can you give me a call? I want to ask you about the new project" removes the uncertainty.
 
-**Състоянието на получателя.** Съобщение, получено в натоварен ден, след критика или в период на несигурност в компанията, се чете по-негативно.
+**The recipient's state.** A message received on a heavy day, after criticism or during a period of uncertainty at the company, is read more negatively.
 
-**Самоувереността на пишещия.** Колкото по-сигурен е пишещият, че тонът му е ясен, толкова по-малко ще направи, за да го направи ясен [1].
+**The writer's confidence.** The more certain the writer is that their tone is clear, the less they will do to make it clear [1].
 
-**Времето на отговора.** В текста паузата също е сигнал. Отговор, който закъснява, се попълва със смисъл, който често не е бил вложен.
+**Response time.** In text, a pause is also a signal. A delayed reply gets filled with meaning that was often never put there.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Конфликтите в чата растат бързо.** Всяка реплика се чете малко по-негативно, отколкото е написана. Отговорът е малко по-рязък, той се чете още по-негативно. Без тон, който да поправи предположенията, разминаването се натрупва.
+**Conflicts in chat escalate quickly.** Each message is read a little more negatively than it was written. The reply is a little sharper, and it is read more negatively still. Without tone to correct the assumptions, the mismatch accumulates.
 
-**„Ок.“ и „Добре.“ не са еднакви.** Хората четат точката, дължината, липсата на поздрав. Това не е свръхчувствителност. Това е нервна система, която търси сигнали там, където са останали.
+**"Ok." and "Ok!" are not the same.** People read the period, the length, the missing greeting. This is not oversensitivity. It is a nervous system looking for signals where any are left.
 
-**Ръководителите не знаят как звучат.** Краткото съобщение на ръководителя е ефективно от негова гледна точка. От гледната точка на получателя то е сигнал от фигурата, която определя почти всичко, без тон, който да покаже намерението.
+**Managers don't know how they sound.** A manager's short message is efficient from their point of view. From the recipient's point of view, it is a signal from the figure who determines almost everything, with no tone to show the intention.
 
-**Хората пишат дълго, за да не бъдат разбрани погрешно.** Внимателното пренаписване, добавянето на смайлита и извинения е опит да се върне тонът в текста. То отнема време и внимание, но е разумно: пишещият, който го прави, е разбрал асиметрията.
+**People write long messages so as not to be misunderstood.** Carefully rewriting, adding emoji and apologies is an attempt to put tone back into the text. It takes time and attention, but it is reasonable: the writer who does it has understood the asymmetry.
 
-**Трудните разговори не стават в текст.** Обратна връзка, несъгласие, лоша новина в текст губят точно сигналите, които показват, че отношението е запазено (NSS 088). Затова често водят до повече напрежение, отколкото съдържанието им предполага.
+**Hard conversations don't happen in text.** Feedback, disagreement, bad news in text lose exactly the signals that show the relationship is intact (NSS 088). That is why they often lead to more tension than their content suggests.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре разчитането на текст под несигурност се усеща като препрочитане на съобщението, търсене на скрит смисъл, напрежение при кратко съобщение от човек с власт, неспокойство докато чакаш отговор, бързане да обясниш нещо, което не е питано.
+From the inside, reading text under uncertainty feels like rereading the message, looking for hidden meaning, tension at a short message from someone with power, restlessness while waiting for a reply, rushing to explain something nobody asked about.
 
-Отвън се вижда като дълги обяснителни отговори на кратки въпроси, като смайлита и извинения в работни съобщения, като ескалиране на спорове в чата, като преминаване към обаждане, когато нещата станат сложни, или обратно, като избягване на обаждания и бягство в текста.
+From outside it shows as long explanatory replies to short questions, emoji and apologies in work messages, arguments escalating in chat, switching to a call when things get complicated, or the opposite: avoiding calls and retreating into text.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Текстът е неутрален, хората четат каквото искат.“** Текстът не е неутрален. Той е непълен. Получателят не чете каквото иска, а попълва липсващото с това, което нервната му система очаква.
+**"Text is neutral; people read whatever they want into it."** Text is not neutral. It is incomplete. The recipient does not read whatever they want but fills in the gaps with what their nervous system expects.
 
-**„Ако си ясен, няма как да те разберат погрешно.“** Пишещите систематично надценяват колко ясен е тонът им [1].
+**"If you're clear, there's no way to be misunderstood."** Writers systematically overestimate how clear their tone is [1].
 
-**„Смайлитата решават проблема.“** Те добавят малко сигнал, но не заместват тона. И също могат да бъдат разчетени различно.
+**"Emoji solve the problem."** They add a little signal but do not replace tone. And they too can be read differently.
 
-**„Всички анализи на имейла са доказани.“** Твърдението, че работните имейли се четат по-негативно, идва от теоретичен анализ на изследванията [2]. Опитите с тона и с гласа са по-преки доказателства [1, 3].
+**"All the analyses of email are proven."** The claim that work emails are read more negatively comes from a theoretical analysis of the research [2]. The experiments on tone and voice are more direct evidence [1, 3].
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: какво липсва в съобщението; с какво го попълва получателят; какво определя това попълване (отношение, позиция, състояние); как го е чул пишещият.
+For each situation, ask: what is missing from the message; what does the recipient fill it in with; what determines that filling in (relationship, position, state); how did the writer hear it.
 
-**Ситуация 1 (решена).** Инженерът от началото на урока. „Можеш ли да ми звъннеш, когато имаш минута?“ от ръководителя, петък в пет. Двадесет минути тревога, а разговорът е за нов проект.
+**Situation 1 (worked).** The engineer from the start of the lesson. "Can you give me a call when you have a minute?" from his manager, Friday at five. Twenty minutes of worry, and the call is about a new project.
 
-*Прочит.* Съобщението е кратко, без причина и без тон. Пишещият е чул в главата си неутралния си тон и е знаел за какво става дума, затова не е добавил нищо. Получателят не знае причината, т.е. има несигурност. Съобщението идва от човека, който определя почти всичко, т.е. повишено внимание към възможната заплаха. Петък следобед няма време да се изясни. Нервната система попълва празнотата с най-лошия вероятен вариант, защото така е подготвена. Двадесетте минути тревога са цената на една липсваща фраза.
+*Reading.* The message is short, with no reason and no tone. The writer heard his own neutral tone in his head and knew what it was about, so he added nothing. The recipient does not know the reason, so there is uncertainty. The message comes from the person who determines almost everything, so attention to possible threat is heightened. On a Friday afternoon there is no time to clear it up. The nervous system fills the gap with the worst likely option, because that way it is prepared. The twenty minutes of worry are the cost of one missing phrase.
 
-**Ситуация 2.** Двама колеги от различни отдели спорят в общия канал за приоритет на задача. Всяка реплика е учтива, но след шест съобщения и двамата са ядосани и ескалират към ръководителите си. Когато се срещат на кафе седмица по-късно, спорът се решава за пет минути.
+**Situation 2.** Two colleagues from different departments argue in a shared channel about the priority of a ticket. Every message is polite, but after six messages both are angry and escalate to their managers. When they meet over coffee a week later, the dispute is settled in five minutes.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-В текста всяка реплика се чете малко по-негативно, отколкото е написана, а отговорът е малко по-рязък. Без тон, който да поправи предположенията, разминаването се натрупва. Каналът е и публичен, което добавя оценка пред другите (Lesson 022). На кафето гласът, лицето и ритъмът показват намерението на другия и предположенията се поправят веднага. Спорът не е бил по-малък, но сигналите са били повече.
+In text each message is read a little more negatively than it was written, and the reply is a little sharper. Without tone to correct the assumptions, the mismatch accumulates. The channel is also public, which adds evaluation in front of others (Lesson 022). Over coffee, voice, face and rhythm show the other person's intention, and the assumptions are corrected immediately. The dispute was no smaller, but there were more signals.
 
 </details>
 
-**Ситуация 3.** Нова служителка получава от колега в отговор на дълъг въпрос само „Виж документацията.“ Тя решава, че колегата е раздразнен от нея и спира да му задава въпроси. Колегата всъщност е бил на среща и е мислил, че ѝ помага бързо.
+**Situation 3.** A new employee gets only "See the docs." from a colleague in reply to a long question. She decides the colleague is annoyed with her and stops asking him questions. The colleague was actually in a meeting and thought he was helping her quickly.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Колегата е чул в главата си помощ. Получателката, нова и с несигурна позиция, без изградено отношение с колегата, попълва липсващия тон с най-вероятното за нея: раздразнение. Позицията ѝ на нов човек засилва вниманието към възможна негативна оценка. Резултатът е, че тя спира да пита, т.е. цената на въпроса е станала висока (Lesson 024), без никой да е искал това.
+The colleague heard help in his head. The recipient, new and in an insecure position, with no established relationship with the colleague, fills in the missing tone with what seems most likely to her: annoyance. Her position as a newcomer heightens attention to possible negative evaluation. The result is that she stops asking, so the cost of asking has become high (Lesson 024), without anyone wanting that.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво показват изследванията със саркастичните и сериозните изречения?</summary>
+<summary>1. What do the studies with sarcastic and serious sentences show?</summary>
 
-Че пишещите предвиждат високо разбиране на тона и при имейла, и при гласа. При гласа получателите наистина разбират тона в около три четвърти от случаите, а при имейла малко над половината. Пишещите не забелязват разликата.
-
-</details>
-
-<details>
-<summary>2. Какво е егоцентризмът в този контекст?</summary>
-
-Трудността човек да прочете собствения си текст така, както ще го прочете някой друг. Пишещият чува в главата си своя тон и не може да си представи текста без него.
+That writers predict high understanding of tone for both email and voice. With voice, recipients do get the tone right in about three quarters of cases; with email, a little over half. The writers do not notice the difference.
 
 </details>
 
 <details>
-<summary>3. Какво показва изследването с кандидатите за работа за разликата между глас и текст?</summary>
+<summary>2. What is egocentrism in this context?</summary>
 
-Че при еднакви думи кандидатът, когото чуват, е преценен като по-компетентен, по-интелигентен и по-обмислен и е по-вероятно да бъде нает, отколкото кандидатът, чийто текст четат. Гласът показва човека като мислещ.
-
-</details>
-
-<details>
-<summary>4. С какво попълва мозъкът липсващия тон и от какво зависи това?</summary>
-
-С това, което вече очаква. Очакването зависи от отношението с пишещия, от позицията му спрямо получателя и от състоянието на получателя. При несигурност попълването е по-негативно.
+The difficulty of reading one's own text the way someone else will read it. The writer hears their own tone in their head and cannot imagine the text without it.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Пиша кратко, за да не губя времето на хората.“ Каква е скритата цена?</summary>
+<summary>3. What does the job candidate study show about the difference between voice and text?</summary>
 
-Краткото съобщение без причина и без тон оставя на получателя да попълни намерението. Тъй като идва от човек, който определя почти всичко, попълването често е тревожно. Спестените секунди при пишещия могат да струват много минути тревога при получателя.
+That with the same words, a candidate who is heard is judged more competent, intelligent and thoughtful and is more likely to be hired than a candidate whose text is read. The voice shows the person as someone thinking.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. What does the brain fill in the missing tone with, and what does that depend on?</summary>
 
-Текстът премахва почти всички сигнали освен думите. Мозъкът, който постоянно предвижда, не оставя празно място: той попълва липсващия тон с това, което вече очаква, според отношението с пишещия, позицията му и собственото си състояние. Изследванията показват, че пишещите надценяват колко ясен е тонът им, че текстът предава тона много по-лошо от гласа и че гласът показва човека като по-мислещ и по-компетентен при едни и същи думи. Резултатът е асиметрия: пишещият чува собствения си тон, а получателят, особено при несигурност и по-ниска позиция, разчита съобщението по-негативно, отколкото е написано.
+With what it already expects. The expectation depends on the relationship with the writer, their position relative to the recipient and the recipient's state. Under uncertainty, the filling in is more negative.
 
-**Следва:** Lesson 031 — Two Nervous Systems Through a Screen. Може ли нервната система на единия човек да повлияе на нервната система на другия от разстояние и какво минава през всеки канал.
+</details>
+
+<details>
+<summary>5. A manager says: "I keep my messages short so I don't waste people's time." What is the hidden cost?</summary>
+
+A short message with no reason and no tone leaves the recipient to fill in the intention. Since it comes from someone who determines almost everything, the filling in is often anxious. Seconds saved by the writer can cost many minutes of worry for the recipient.
+
+</details>
+
+## In brief
+
+Text removes almost all signals except the words. The brain, which constantly predicts, leaves no blank space: it fills in the missing tone with what it already expects, according to the relationship with the writer, the writer's position and its own state. Research shows that writers overestimate how clear their tone is, that text conveys tone much worse than voice, and that the voice shows a person as more thoughtful and competent with the same words. The result is an asymmetry: the writer hears their own tone, while the recipient, especially under uncertainty and in a lower position, reads the message more negatively than it was written.
+
+**Next:** Lesson 031 — Two Nervous Systems Through a Screen. Can one person's nervous system affect another's at a distance, and what passes through each channel?
 
 ---
 
-## Източници
+## Sources
 
 1. Kruger J, Epley N, Parker J, Ng ZW (2005). Egocentrism over e-mail: can we communicate as well as we think? *Journal of Personality and Social Psychology*, 89(6), 925–936. DOI: [10.1037/0022-3514.89.6.925](https://doi.org/10.1037/0022-3514.89.6.925)
 2. Byron K (2008). Carrying too heavy a load? The communication and miscommunication of emotion by email. *Academy of Management Review*, 33(2), 309–327. DOI: [10.5465/AMR.2008.31193163](https://doi.org/10.5465/AMR.2008.31193163)
