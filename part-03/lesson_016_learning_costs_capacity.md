@@ -1,154 +1,154 @@
 # Lesson 016 — Learning Costs Capacity
 
-**Основна концепция:** Ресурсът за учене  
-**Основа от NSS:** [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 059 — Capacity Under Load](https://undercurremt.github.io/NSS/#/part-06/lesson_059_capacity_under_load)  
-**Предпоставки:** Lesson 015 — Learning Under Stress  
-**Свързани уроци:** Lessons 002, 032
+**Core concept:** The resource for learning  
+**Foundation in NSS:** [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 059 — Capacity Under Load](https://undercurremt.github.io/NSS/#/part-06/lesson_059_capacity_under_load)  
+**Prerequisites:** Lesson 015 — Learning Under Stress  
+**Related lessons:** Lessons 002, 032
 
 ---
 
-> **Водещ въпрос:** Защо човек, който е над капацитета си, не може да научи ново, колкото и да иска?
+> **Guiding question:** Why can a person who is over capacity not learn something new, however much they want to?
 
-**Къде сме.** В Lesson 015 видяхме, че стресът влияе на паметта различно според момента. Този урок разглежда нещо по-основно: ученето изисква ресурс, и този ресурс е ограничен. Той засяга първото измерение, **справянето**, защото ученето е изискване, и шестото, **спирането**, защото капацитетът за учене се възстановява само когато мобилизацията приключи.
+**Where we are.** In Lesson 015 we saw that stress affects memory differently depending on timing. This lesson looks at something more basic: learning requires a resource, and that resource is limited. It concerns the first dimension, **coping**, because learning is a demand, and the sixth, **stopping**, because the capacity to learn recovers only when mobilization ends.
 
-## 1. „Научи го в движение“
+## 1. "Learn it on the job"
 
-Екип получава задача да премине към нова технология. Няма отделено време за обучение. Очакването е хората да я научат „в движение“, докато поддържат текущите системи и изпълняват обичайните задачи. Хората са мотивирани и разбират защо промяната е нужна. След три месеца новата технология е научена повърхностно: хората копират примери, без да разбират защо работят, и при всеки нестандартен проблем търсят един колега, който е имал време да я научи истински, защото е бил в отпуск по болест и е учил вкъщи.
+A team is asked to move to a new technology. No time is set aside for training. The expectation is that people will learn it "on the job" while keeping the current systems running and doing their usual tasks. People are motivated and understand why the change is needed. Three months later the new technology has been learned superficially: people copy examples without understanding why they work, and with every non-standard problem they go to one colleague who had time to learn it properly, because his project was put on hold for a month and he had nothing urgent on his plate.
 
-Обичайното обяснение е, че хората не са положили достатъчно усилия. Механизмът показва, че усилията им не са имали къде да отидат.
+The usual explanation is that people did not put in enough effort. The mechanism shows that their effort had nowhere to go.
 
-## 2. Механизмът: ученето и работата делят една и съща ограничена система
+## 2. The mechanism: learning and work share one limited system
 
-Когато човек учи нещо ново, той трябва да държи в ума си новата информация, да я свързва с това, което знае, и да изгражда от нея устойчиви структури в паметта. Това става в работната памет: системата, която държи и обработва информация в момента (NSS 050). Работната памет е силно ограничена.
+When a person learns something new, they have to hold the new information in mind, connect it with what they already know and build lasting structures from it in memory. This happens in working memory: the system that holds and processes information in the moment (NSS 050). Working memory is severely limited.
 
-Теорията на когнитивното натоварване, развита от образователния психолог Джон Суелър, тръгва от това ограничение [1]. Едно от първите ѝ наблюдения е, че решаването на задачи може да пречи на ученето от тях: когато човек е зает да намери решение, работната му памет е заета с търсенето, и за изграждането на трайно знание остава малко. Решаването на задачата и ученето от нея се конкурират за една и съща система.
+Cognitive load theory, developed by the educational psychologist John Sweller, starts from this limitation [1]. One of its first observations is that solving problems can interfere with learning from them: when a person is busy finding a solution, their working memory is occupied with the search, and little is left for building lasting knowledge. Solving the problem and learning from it compete for the same system.
 
-Стресът намалява тази система допълнително. Обобщение на изследванията на острия стрес показва, че той влошава работната памет и гъвкавостта на мисленето [2]. Има и важна подробност. В едно изследване стресът намалява използването на по-сложните стратегии за учене, но хората с по-голям капацитет на работната памет са защитени от този ефект [3]. Значи стресът удря най-силно тези, които и без това имат най-малко свободен капацитет.
+Stress shrinks this system further. A synthesis of research on acute stress shows that it impairs working memory and cognitive flexibility [2]. There is an important detail. In one study, stress reduces the use of more sophisticated learning strategies, but people with greater working memory capacity are protected from this effect [3]. So stress hits hardest those who already have the least spare capacity.
 
-## 3. Логиката: ученето е изискване, което се добавя
+## 3. The logic: learning is an added demand
 
-*Тук тълкуваме.* Ученето не е нещо, което се случва покрай работата. То е изискване, което се добавя към останалите и използва същия ресурс. От Lesson 002 знаем, че нервната система оценява изискванията спрямо ресурсите. Когато работата вече използва целия капацитет, ученето няма откъде да вземе своя дял. Мотивацията не създава капацитет.
+*Here we interpret.* Learning is not something that happens alongside work. It is a demand that is added to the others and uses the same resource. From Lesson 002 we know that the nervous system evaluates demands against resources. When work already uses all the capacity, learning has nowhere to take its share from. Motivation does not create capacity.
 
-Затова „научи го в движение“ поставя хората в положение, в което двете изисквания се конкурират, и печели по-спешното. Текущата работа има срокове и последици днес. Ученето има последици по-късно. Под натоварване нервната система дава приоритет на днешното (Lesson 014).
+That is why "learn it on the job" puts people in a position where the two demands compete, and the more urgent one wins. Current work has deadlines and consequences today. Learning has consequences later. Under load, the nervous system prioritizes today (Lesson 014).
 
-Това обяснява и колегата, който е научил технологията вкъщи. Той не е бил по-мотивиран. Той е имал период, в който работата не е използвала капацитета му.
+This also explains the colleague who learned the technology properly. He was not more motivated. He had a period when work was not using his capacity.
 
-Има и още една връзка. Капацитетът не се изразходва само от задачите. Несигурността (Lesson 006), промяната (Lesson 010) и загубата на стойност на уменията (Lesson 011) също го използват, защото поддържат готовност и изискват обработка. В организация в период на промяна хората трябва да учат точно когато капацитетът им е най-зает.
+There is another link. Capacity is used not only by tasks. Uncertainty (Lesson 006), change (Lesson 010) and skills losing value (Lesson 011) use it too, because they sustain readiness and require processing. In an organization going through change, people have to learn exactly when their capacity is most occupied.
 
-## 4. Какво решава колко капацитет остава за учене
+## 4. What decides how much capacity is left for learning
 
-**Колко е заета работната памет от текущата работа.** Колкото по-сложна и по-спешна е текущата работа, толкова по-малко остава.
+**How much working memory current work occupies.** The more complex and urgent the current work, the less is left.
 
-**Колко силен е стресът.** Стресът намалява работната памет и гъвкавостта на мисленето [2].
+**How strong the stress is.** Stress reduces working memory and cognitive flexibility [2].
 
-**Колко капацитет има човекът.** Хората се различават по капацитета на работната си памет, и по-големият капацитет защитава ученето от стреса [3].
+**How much capacity the person has.** People differ in working memory capacity, and greater capacity protects learning from stress [3].
 
-**Как е поднесено новото.** Теорията на когнитивното натоварване показва, че начинът на поднасяне може да намали ненужното натоварване: например готови решени примери изискват по-малко капацитет от самостоятелното търсене на решение [1].
+**How the new material is presented.** Cognitive load theory shows that presentation can reduce unnecessary load: for example, worked examples require less capacity than searching for a solution on your own [1].
 
-**Има ли време за възстановяване.** Капацитетът се възстановява, когато мобилизацията приключи (Lesson 040). Без такива периоди той остава изчерпан.
+**Whether there is time to recover.** Capacity recovers when mobilization ends (Lesson 040). Without such periods it stays depleted.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Научи го в движение“ означава „научи го повърхностно“.** Без отделен капацитет ученето остава на нивото на копиране на примери, защото за изграждане на разбиране няма място.
+**"Learn it on the job" means "learn it superficially".** Without dedicated capacity, learning stays at the level of copying examples, because there is no room for building understanding.
 
-**Повърхностното учене изглежда като учене.** Хората могат да използват новото в типичните случаи, и отвън изглежда, че са го научили. Разликата се вижда при първия нестандартен проблем.
+**Superficial learning looks like learning.** People can use the new thing in typical cases, and from outside it looks as if they have learned it. The difference shows at the first non-standard problem.
 
-**Най-натоварените учат най-бавно.** Не защото са по-малко способни, а защото капацитетът им е най-зает, а стресът засяга най-силно точно тях.
+**The most loaded learn slowest.** Not because they are less capable, but because their capacity is most occupied and stress hits them hardest.
 
-**Очакването за постоянно учене е изискване.** Организация, която очаква служителите постоянно да учат нови инструменти, например с изкуствен интелект, добавя изискване към работата. Ако не намали другите изисквания или не добави ресурс, ученето ще се конкурира с работата и ще загуби.
+**Expecting constant learning is a demand.** An organization that expects employees to keep learning new tools, for example AI tools, adds a demand to the work. If it does not reduce other demands or add resources, learning will compete with work and lose.
 
-**Мотивацията не замества капацитета.** Хората могат да искат да научат нещо и все пак да не могат, защото системата, която ученето използва, е заета.
+**Motivation does not replace capacity.** People can want to learn something and still be unable to, because the system learning uses is occupied.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре липсата на капацитет за учене се усеща като четене, което не се задържа, като трудност да следиш обяснение, като отлагане на ученето за „когато имам време“, което не идва, и като умора само при мисълта за нещо ново.
+From the inside, a lack of capacity for learning feels like reading that does not stick, difficulty following an explanation, postponing learning until "when I have time", which never comes, and tiredness at the mere thought of something new.
 
-Отвън се вижда като повърхностно използване на новото (копиране на примери, рецепти без разбиране), зависимост от един-двама души, които „знаят“, бавно усвояване въпреки мотивацията и връщане към старото при всеки нестандартен случай.
+From outside it shows as superficial use of the new (copying examples, recipes without understanding), dependence on one or two people who "know", slow uptake despite motivation, and falling back on the old way with every non-standard case.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Като искат, ще го научат.“** Желанието не създава капацитет.
+**"If they want to, they'll learn it."** Wanting does not create capacity.
 
-**„Научиха го, защото го използват.“** Използването в типичните случаи не е разбиране. Разликата се вижда при нестандартното.
+**"They've learned it, because they use it."** Using it in typical cases is not understanding. The difference shows in the non-standard.
 
-**„Някои хора просто учат по-бързо.“** Някои имат по-голям капацитет, но и някои имат повече свободен капацитет в момента.
+**"Some people just learn faster."** Some have more capacity, but some simply have more free capacity at the moment.
 
-**„Ученето е инвестиция, не разход.“** В дълъг срок е инвестиция. В момента е разход на капацитет, който се конкурира с работата.
+**"Learning is an investment, not a cost."** In the long run it is an investment. In the moment it is a cost in capacity that competes with work.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: колко капацитет използва текущата работа, какво още го използва, колко остава за учене и какво учене следва.
+For each situation, ask: how much capacity does current work use, what else uses it, how much is left for learning, and what kind of learning follows.
 
-**Ситуация 1 (решена).** Екипът от началото на урока. Ръководителят предлага всеки да отделя по един час в петък за учене. Месец по-късно часът се използва рядко, а когато се използва, хората казват, че „не могат да се съсредоточат“.
+**Situation 1 (worked).** The team from the start of the lesson. The manager proposes that everyone set aside an hour on Friday for learning. A month later the hour is rarely used, and when it is, people say they "can't concentrate".
 
-*Прочит.* Текущата работа използва почти целия капацитет: поддръжка, задачи и вероятно несигурност около самата промяна. Ученето е изискване, което се добавя, без нищо друго да се махне. Часът в петък дава време, но не и капацитет: в края на седмицата работната памет е изтощена, а стресът я намалява допълнително. „Не можем да се съсредоточим“ е точно описание. Ученето изисква не само време, а време, в което капацитетът е свободен.
+*Reading.* Current work uses almost all the capacity: maintenance, tasks and probably uncertainty around the change itself. Learning is a demand added without anything else being removed. The Friday hour gives time but not capacity: at the end of the week working memory is depleted, and stress reduces it further. "We can't concentrate" is an accurate description. Learning requires not just time but time when capacity is free.
 
-**Ситуация 2.** Двама нови членове на екипа започват едновременно. Единият идва от спокойна среда и бързо навлиза. Другият идва от компания с тежко преструктуриране, работи също толкова усърдно, но навлиза много по-бавно.
+**Situation 2.** Two new team members start at the same time. One comes from a calm environment and ramps up quickly. The other comes from a company that went through a hard restructuring; he works just as hard but ramps up much more slowly.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Вторият вероятно идва с по-малко свободен капацитет: продължителният стрес от предишното място може все още да го натоварва, а новата среда добавя несигурност. Стресът намалява работната памет и гъвкавостта на мисленето, и ученето е по-бавно. Разликата не е непременно в способностите, а в това колко капацитет е свободен.
+The second probably arrives with less free capacity: prolonged stress from his previous job may still be weighing on him, and the new environment adds uncertainty. Stress reduces working memory and cognitive flexibility, and learning is slower. The difference is not necessarily in ability but in how much capacity is free.
 
 </details>
 
-**Ситуация 3.** Компания очаква всички служители да преминат онлайн курс по работа с изкуствен интелект, „по два часа седмично, когато им е удобно“. Хората с най-малко натоварване го завършват, а тези с най-голямо почти не го започват.
+**Situation 3.** A company expects all employees to complete an online course on working with AI, "two hours a week, whenever it suits you". People with the lightest load complete it; those with the heaviest barely start.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Курсът е изискване, което се добавя към работата. При хората с малко натоварване има свободен капацитет, и ученето намира място. При най-натоварените работата използва целия капацитет, и ученето губи от по-спешното. „Когато им е удобно“ при натоварените хора не идва, защото няма момент, в който капацитетът да е свободен.
+The course is a demand added to the work. People with a light load have free capacity, and learning finds a place. For the most loaded, work uses all their capacity, and learning loses to the more urgent. "Whenever it suits you" never comes for loaded people, because there is no moment when capacity is free.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Защо решаването на задача може да пречи на ученето от нея?</summary>
+<summary>1. Why can solving a problem interfere with learning from it?</summary>
 
-Защото и двете използват работната памет, която е силно ограничена. Когато тя е заета с търсенето на решение, за изграждането на трайно знание остава малко.
-
-</details>
-
-<details>
-<summary>2. Как стресът влияе на капацитета за учене?</summary>
-
-Острият стрес влошава работната памет и гъвкавостта на мисленето. Той намалява и използването на по-сложни стратегии за учене, особено при хората с по-малък капацитет на работната памет.
+Because both use working memory, which is severely limited. When it is busy searching for a solution, little is left for building lasting knowledge.
 
 </details>
 
 <details>
-<summary>3. Защо „научи го в движение“ често води до повърхностно учене?</summary>
+<summary>2. How does stress affect the capacity to learn?</summary>
 
-Защото ученето е изискване, което се добавя към работата и използва същия капацитет. Когато работата заема почти целия капацитет, за изграждане на разбиране не остава място, и ученето остава на нивото на копиране на примери.
-
-</details>
-
-<details>
-<summary>4. Освен задачите, какво още използва капацитета за учене в период на промяна?</summary>
-
-Несигурността, промяната на модела на средата и загубата на стойност на уменията. Те поддържат готовност и изискват обработка, затова хората трябва да учат точно когато капацитетът им е най-зает.
+Acute stress impairs working memory and cognitive flexibility. It also reduces the use of more sophisticated learning strategies, especially in people with lower working memory capacity.
 
 </details>
 
 <details>
-<summary>5. Защо часът за учене в края на тежка седмица често не работи?</summary>
+<summary>3. Why does "learn it on the job" often lead to superficial learning?</summary>
 
-Защото дава време, но не и свободен капацитет. В края на седмицата работната памет е изтощена, а стресът я намалява допълнително.
+Because learning is a demand added to work and uses the same capacity. When work takes up almost all of it, there is no room left for building understanding, and learning stays at the level of copying examples.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Besides tasks, what else uses the capacity for learning during a period of change?</summary>
 
-Ученето използва работната памет, а тя е силно ограничена и се използва и от текущата работа. Затова ученето е изискване, което се добавя към останалите и се конкурира с тях за един и същ ресурс. Стресът намалява този ресурс допълнително и засяга най-силно хората, които имат най-малко свободен капацитет. Мотивацията не създава капацитет: ученето изисква време, в което капацитетът е свободен, а без него то остава повърхностно.
+Uncertainty, the change in the model of the environment and skills losing value. They sustain readiness and require processing, so people have to learn exactly when their capacity is most occupied.
 
-**Следва:** Lesson 017 — A Secure Base for Exploration. Защо изследването на ново изисква някой или нещо, към което човек може да се върне.
+</details>
+
+<details>
+<summary>5. Why does a learning hour at the end of a hard week often not work?</summary>
+
+Because it gives time but not free capacity. At the end of the week working memory is depleted, and stress reduces it further.
+
+</details>
+
+## In brief
+
+Learning uses working memory, which is severely limited and also used by current work. So learning is a demand added to the others, competing with them for the same resource. Stress reduces this resource further and hits hardest the people with the least free capacity. Motivation does not create capacity: learning requires time when capacity is free, and without it learning stays superficial.
+
+**Next:** Lesson 017 — A Secure Base for Exploration. Why exploring the new requires someone or something a person can return to.
 
 ---
 
-## Източници
+## Sources
 
 1. Sweller J (1988). Cognitive load during problem solving: effects on learning. *Cognitive Science*, 12(2), 257–285. DOI: [10.1207/s15516709cog1202_4](https://doi.org/10.1207/s15516709cog1202_4)
 2. Shields GS, Sazma MA, Yonelinas AP (2016). The effects of acute stress on core executive functions: a meta-analysis and comparison with cortisol. *Neuroscience & Biobehavioral Reviews*, 68, 651–668. DOI: [10.1016/j.neubiorev.2016.06.038](https://doi.org/10.1016/j.neubiorev.2016.06.038)

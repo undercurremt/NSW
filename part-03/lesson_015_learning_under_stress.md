@@ -1,152 +1,152 @@
 # Lesson 015 — Learning Under Stress
 
-**Основна концепция:** Учене и стрес  
-**Основа от NSS:** [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 056 — The Stress Response](https://undercurremt.github.io/NSS/#/part-06/lesson_056_the_stress_response), [NSS 057 — The Slow Axis: Cortisol](https://undercurremt.github.io/NSS/#/part-06/lesson_057_the_slow_axis_cortisol)  
-**Предпоставки:** Lesson 013 — Under Stress the Brain Falls Back on Habit  
-**Свързани уроци:** Lessons 016, 018
+**Core concept:** Learning and stress  
+**Foundation in NSS:** [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 056 — The Stress Response](https://undercurremt.github.io/NSS/#/part-06/lesson_056_the_stress_response), [NSS 057 — The Slow Axis: Cortisol](https://undercurremt.github.io/NSS/#/part-06/lesson_057_the_slow_axis_cortisol)  
+**Prerequisites:** Lesson 013 — Under Stress the Brain Falls Back on Habit  
+**Related lessons:** Lessons 016, 018
 
 ---
 
-> **Водещ въпрос:** Кога стресът помага на ученето и кога го блокира?
+> **Guiding question:** When does stress help learning, and when does it block it?
 
-**Къде сме.** В Lessons 013 и 014 видяхме, че под натоварване поведението се измества към навика и към познатото. Този урок разглежда самото учене: какво става със запомнянето на нова информация, когато човек е под стрес. Отговорът е по-сложен от „стресът пречи на ученето“, и точно тази сложност обяснява много неща в организационната среда. Урокът засяга първото измерение, **справянето**.
+**Where we are.** In Lessons 013 and 014 we saw that under load behavior shifts toward habit and toward the familiar. This lesson looks at learning itself: what happens to memorizing new information when a person is under stress. The answer is more complex than "stress hinders learning", and that complexity explains a lot in organizations. The lesson concerns the first dimension, **coping**.
 
-## 1. Два спомена от една година
+## 1. Two memories from one year
 
-Инженер разказва за годината, в която компанията му мина през голяма миграция. Помни до най-малката подробност нощта, в която системата падна по време на прехвърлянето: кой какво каза, в колко часа, коя команда спаси положението. Не помни почти нищо от тридневното обучение по новата платформа, което беше две седмици преди това, въпреки че беше внимателен и си водеше бележки. А на демонстрацията на новата система пред ръководството забрави неща, които знаеше отлично.
+An engineer talks about the year his company went through a big migration. He remembers in the smallest detail the night the system went down during the cutover: who said what, at what time, which command saved the day. He remembers almost nothing from the three-day training on the new platform two weeks earlier, even though he paid attention and took notes. And in the demo of the new system to senior management he forgot things he knew perfectly well.
 
-Обичайното обяснение е, че човек помни важното и забравя скучното. Механизмът обяснява и трите случая, включително забравянето на демонстрацията.
+The usual explanation is that people remember what matters and forget what is boring. The mechanism explains all three cases, including the forgetting at the demo.
 
-## 2. Механизмът: стресът засяга различните етапи на паметта различно
+## 2. The mechanism: stress affects different stages of memory differently
 
-Паметта минава през няколко етапа: **запомняне** (когато информацията влиза), **затвърждаване** (когато следата се укрепва в часовете след това) и **припомняне** (когато информацията се извлича). Стресът влияе на всеки етап по различен начин.
+Memory goes through several stages: **encoding** (when information comes in), **consolidation** (when the trace is strengthened in the hours afterwards) and **retrieval** (when the information is called up). Stress affects each stage differently.
 
-Обобщение на 113 изследвания с над 6000 участници показва, че стресът нарушава някои процеси на паметта и подобрява други, а ефектът зависи от няколко фактора [1]. Най-важният от тях е **времето**: кога е стресът спрямо ученето.
+A synthesis of 113 studies with over 6,000 participants shows that stress impairs some memory processes and enhances others, and that the effect depends on several factors [1]. The most important of these is **timing**: when the stress occurs relative to learning.
 
-Преглед на изследванията описва картината така [2]. Стрес около момента на ученето, особено когато е свързан със съдържанието, обикновено засилва запомнянето и води до трайни спомени. Стрес, който е започнал 20–30 минути преди ученето, обикновено пречи на запомнянето. А стресът по време на припомнянето силно го затруднява, затова хората се представят под възможностите си на изпити. Освен това стресът затруднява обновяването на вече научено в светлината на нова информация и измества ученето към по-твърди форми, подобни на навика.
+A review of the research describes the picture this way [2]. Stress around the moment of learning, especially when it is related to the content, usually strengthens encoding and leads to lasting memories. Stress that began 20–30 minutes before learning usually impairs encoding. And stress during retrieval makes it much harder, which is why people perform below their ability in exams. Stress also makes it harder to update what has already been learned in light of new information, and shifts learning toward more rigid, habit-like forms.
 
-Тази картина е добре установена в общите си линии, но подробностите зависят от вида на стреса, вида на информацията и времето, и не всички изследвания съвпадат.
+This picture is well established in broad outline, but the details depend on the type of stress, the type of information and the timing, and not all studies agree.
 
-## 3. Логиката: паметта на тялото за опасното
+## 3. The logic: the body's memory for danger
 
-*Тук тълкуваме.* От гледна точка на оцеляването има смисъл това, което се случва по време на опасност, да се запомня силно. Тялото има нужда да разпознае подобна ситуация следващия път. Затова нощта на срива се запомня в подробности: стресът е бил свързан точно с това, което се е случвало.
+*Here we interpret.* From a survival standpoint it makes sense for what happens during danger to be remembered strongly. The body needs to recognize a similar situation next time. That is why the night of the outage is remembered in detail: the stress was tied to exactly what was happening.
 
-Обучението две седмици по-рано попада в различна ситуация. Ако човек е бил под продължително натоварване (миграцията, сроковете), стресът не е бил свързан със съдържанието на обучението, а е бил фон. Вниманието и капацитетът са били заети другаде (Lesson 016). Нервната система не е маркирала тази информация като важна за оцеляването.
+The training two weeks earlier falls into a different situation. If the person was under prolonged load (the migration, the deadlines), the stress was not tied to the training content but was background. Attention and capacity were taken up elsewhere (Lesson 016). The nervous system did not tag this information as important for survival.
 
-Демонстрацията е третият случай: припомняне под стрес. Човек знае материята, но в момента на оценка извличането ѝ е затруднено. Това не е пропуск в знанието, а ефект на състоянието върху припомнянето. Тук се свързваме с Lesson 003: оценката пред ръководството е ситуация, която лесно води до заплаха.
+The demo is the third case: retrieval under stress. The person knows the material, but at the moment of evaluation, retrieving it is harder. This is not a gap in knowledge but an effect of the state on retrieval. Here we connect with Lesson 003: being evaluated in front of senior management is a situation that easily leads to threat.
 
-## 4. Какво решава дали стресът помага или пречи
+## 4. What decides whether stress helps or hinders
 
-**Кога е стресът спрямо ученето.** Стрес в момента на ученето, свързан със съдържанието, обикновено помага. Стрес, започнал по-рано, и стрес по време на припомнянето обикновено пречат [2].
+**When the stress occurs relative to learning.** Stress at the moment of learning, related to the content, usually helps. Stress that began earlier, and stress during retrieval, usually hinder [2].
 
-**Свързан ли е стресът със съдържанието.** Стрес, който е част от ученето (реален инцидент), засилва запомнянето на ученото. Стрес, който е фон (реорганизация по време на обучение), не помага на ученото и отнема капацитет.
+**Whether the stress is related to the content.** Stress that is part of the learning (a real incident) strengthens memory for what is learned. Stress that is background (a reorganization during training) does not help what is learned and takes capacity.
 
-**Какъв вид е знанието.** Ново знание, което трябва да замени старо, страда повече, защото стресът затруднява обновяването на наученото [2]. Това е особено важно при промяна (Lesson 010).
+**What kind of knowledge it is.** New knowledge that has to replace old knowledge suffers more, because stress makes updating what was learned harder [2]. This matters especially during change (Lesson 010).
 
-**Колко силен и продължителен е стресът.** Краткият стрес може да засили запомнянето. Продължителният стрес е фон, който отнема капацитет.
+**How strong and prolonged the stress is.** Brief stress can strengthen encoding. Prolonged stress is background that takes capacity.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Хората помнят инцидентите, а не обученията.** Ученето в реални, напрегнати ситуации често е по-трайно от ученето в класна стая, защото стресът е свързан със съдържанието. Това е една от причините разборите след инциденти да са толкова ценни: те затвърждават това, което вече е запомнено силно.
+**People remember incidents, not trainings.** Learning in real, tense situations is often more lasting than classroom learning, because the stress is tied to the content. This is one reason post-mortems are so valuable: they consolidate what has already been strongly encoded.
 
-**Обучението по време на реорганизация е обучение с фонов стрес.** Хората присъстват, внимават, водят си бележки, и все пак запомнят по-малко, отколкото в спокоен период.
+**Training during a reorganization is training under background stress.** People attend, pay attention, take notes, and still remember less than in a calm period.
 
-**Слабото представяне при оценка не е непременно слабо знание.** На демонстрация, изпит или интервю човек може да не успее да извлече това, което знае. Ако се оценява само представянето в момента, се оценява и състоянието.
+**Poor performance under evaluation is not necessarily poor knowledge.** In a demo, exam or interview a person may fail to retrieve what they know. If you judge only performance in the moment, you are also judging the state.
 
-**Новият процес е по-труден за научаване, ако заменя стар.** Под стрес обновяването на наученото е затруднено. Затова хората продължават да правят нещата по стария начин (Lesson 013) не само защото навикът е по-силен, но и защото новото не се е закрепило.
+**A new process is harder to learn if it replaces an old one.** Under stress, updating what was learned is harder. So people keep doing things the old way (Lesson 013) not only because the habit is stronger but because the new has not taken hold.
 
-**Силните спомени от тежки периоди формират отношението.** Нощта на срива се помни години наред и оцветява отношението към системата, екипа и ръководството, далеч повече от многото спокойни дни.
+**Strong memories from hard periods shape attitudes.** The night of the outage is remembered for years and colors the attitude toward the system, the team and leadership far more than the many calm days.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре ученето при фонов стрес се усеща като внимание, което „не хваща“: четеш, разбираш, но след седмица не помниш. Припомнянето под стрес се усеща като празнота в момента, след която информацията се връща, когато напрежението спадне.
+From the inside, learning under background stress feels like attention that "doesn't stick": you read, you understand, but a week later you don't remember. Retrieval under stress feels like a blank in the moment, after which the information comes back when the tension drops.
 
-Отвън се вижда като разлика между представянето в спокойни условия и при оценка, като въпроси за неща, които вече са били обяснени, и като връщане към старите процедури въпреки проведеното обучение.
+From outside it shows as a gap between performance in calm conditions and under evaluation, as questions about things that have already been explained, and as a return to old procedures despite the training.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Стресът пречи на ученето.“** Понякога пречи, понякога помага. Ефектът зависи от времето и от връзката между стреса и съдържанието.
+**"Stress hinders learning."** Sometimes it hinders, sometimes it helps. The effect depends on timing and on the link between the stress and the content.
 
-**„Щом е присъствал на обучението, знае.“** Присъствието при фонов стрес не гарантира запомняне.
+**"He attended the training, so he knows it."** Attendance under background stress does not guarantee memory.
 
-**„Щом не можа да го покаже, не го знае.“** Стресът по време на припомнянето затруднява извличането на знание, което човек има.
+**"She couldn't show it, so she doesn't know it."** Stress during retrieval makes it harder to call up knowledge a person has.
 
-**„Повече стрес значи повече мотивация да учиш.“** Продължителният стрес отнема капацитет, който ученето изисква.
+**"More stress means more motivation to learn."** Prolonged stress takes the capacity that learning requires.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: на кой етап на паметта действа стресът, свързан ли е със съдържанието и какво следва за ученето.
+For each situation, ask: at which stage of memory does the stress act, is it related to the content, and what follows for learning.
 
-**Ситуация 1 (решена).** Инженерът от началото на урока. Ръководителят му е изненадан, че след тридневното обучение той продължава да задава основни въпроси за новата платформа, но след срива знае наизуст процедурата за възстановяване.
+**Situation 1 (worked).** The engineer from the start of the lesson. His manager is surprised that after the three-day training he keeps asking basic questions about the new platform, but after the outage he knows the recovery procedure by heart.
 
-*Прочит.* Обучението е било по време на продължителен фонов стрес от миграцията. Стресът не е бил свързан със съдържанието, а капацитетът е бил зает другаде, затова запомнянето е слабо. Освен това новата платформа е трябвало да замени стари знания, а стресът затруднява обновяването на наученото. Сривът е обратният случай: стресът е бил свързан точно с процедурата за възстановяване, и тя е запомнена силно. Разликата не е в мотивацията на инженера, а в това кога и как стресът е действал върху паметта му.
+*Reading.* The training took place during prolonged background stress from the migration. The stress was not related to the content, and capacity was taken up elsewhere, so encoding was weak. In addition, the new platform had to replace old knowledge, and stress makes updating what was learned harder. The outage is the opposite case: the stress was tied exactly to the recovery procedure, and it was strongly encoded. The difference is not in the engineer's motivation but in when and how stress acted on his memory.
 
-**Ситуация 2.** Опитен разработчик се представя слабо на техническо интервю за вътрешно повишение. Колегите му са изненадани, защото в ежедневната работа решава подобни задачи без проблем.
+**Situation 2.** An experienced developer performs poorly in a technical interview for an internal promotion. His colleagues are surprised, because in his daily work he solves similar problems without difficulty.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Стресът действа на етапа на припомнянето. Интервюто е ситуация на оценка с голям залог, и извличането на знанието е затруднено. Разработчикът знае материята, но в момента на оценка не може да я извлече толкова лесно, колкото в спокойни условия. Слабото представяне отразява състоянието, а не непременно знанието.
+The stress acts at the retrieval stage. The interview is an evaluation with high stakes, and retrieving knowledge is harder. The developer knows the material, but at the moment of evaluation he cannot call it up as easily as in calm conditions. The poor performance reflects the state, not necessarily the knowledge.
 
 </details>
 
-**Ситуация 3.** Компания провежда обучение по нови инструменти с изкуствен интелект в седмицата, в която обявява и съкращения. Месец по-късно малко хора използват инструментите, а повечето казват, че „не са разбрали как работят“.
+**Situation 3.** A company runs training on new AI tools in the same week it announces layoffs. A month later few people use the tools, and most say they "didn't understand how they work".
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Обучението е било при силен фонов стрес, който не е свързан със съдържанието. Вниманието и капацитетът са били заети с несигурността, затова запомнянето е слабо. Освен това стресът затруднява ученето на нови начини, които заменят старите. „Не разбрахме“ може да е точно описание: информацията не е била запомнена, макар хората да са присъствали.
+The training took place under strong background stress unrelated to the content. Attention and capacity were taken up by the uncertainty, so encoding was weak. In addition, stress makes it harder to learn new ways that replace old ones. "We didn't understand" may be an accurate description: the information was not encoded, even though people were present.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какви са трите етапа на паметта и как стресът влияе на всеки от тях?</summary>
+<summary>1. What are the three stages of memory, and how does stress affect each?</summary>
 
-Запомняне, затвърждаване и припомняне. Стрес около момента на ученето, свързан със съдържанието, обикновено засилва запомнянето. Стрес, започнал 20–30 минути преди ученето, обикновено му пречи. Стресът по време на припомнянето силно го затруднява.
-
-</details>
-
-<details>
-<summary>2. Защо хората помнят инцидентите по-добре от обученията?</summary>
-
-Защото при инцидента стресът е свързан точно със съдържанието, и това засилва запомнянето. При обучението стресът, ако го има, често е фон, който не е свързан с ученото и отнема капацитет.
+Encoding, consolidation and retrieval. Stress around the moment of learning, related to the content, usually strengthens encoding. Stress that began 20–30 minutes before learning usually impairs it. Stress during retrieval makes it much harder.
 
 </details>
 
 <details>
-<summary>3. Защо слабото представяне на демонстрация или изпит не значи непременно слабо знание?</summary>
+<summary>2. Why do people remember incidents better than trainings?</summary>
 
-Защото стресът по време на припомнянето затруднява извличането на знание, което човек има. Представянето в момента отразява и състоянието.
-
-</details>
-
-<details>
-<summary>4. Защо новият процес е по-труден за научаване, когато заменя стар, и стресът е висок?</summary>
-
-Защото стресът затруднява обновяването на вече наученото в светлината на нова информация и измества ученето към по-твърди, подобни на навика форми.
+Because during an incident the stress is tied exactly to the content, which strengthens encoding. During training, stress, if present, is often background unrelated to what is being learned, and it takes capacity.
 
 </details>
 
 <details>
-<summary>5. Колко сигурни са тези изводи?</summary>
+<summary>3. Why does poor performance in a demo or exam not necessarily mean poor knowledge?</summary>
 
-Общата картина е добре установена, но подробностите зависят от вида на стреса, вида на информацията и времето. Обобщението на над 100 изследвания показва, че стресът нарушава едни процеси на паметта и подобрява други, и че ефектите зависят от няколко фактора.
+Because stress during retrieval makes it harder to call up knowledge a person has. Performance in the moment also reflects the state.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why is a new process harder to learn when it replaces an old one and stress is high?</summary>
 
-Стресът не просто пречи на ученето. Той засилва запомнянето на това, с което е свързан, пречи на ученето, когато е започнал по-рано или е фон, и силно затруднява припомнянето. Освен това затруднява обновяването на старото знание с ново. Затова хората помнят инцидентите в подробности, но забравят обученията, проведени по време на тежки периоди, и затова се представят под възможностите си при оценка. Слабото представяне в момента на стрес често отразява състоянието, а не знанието.
+Because stress makes it harder to update what has already been learned in light of new information and shifts learning toward more rigid, habit-like forms.
 
-**Следва:** Lesson 016 — Learning Costs Capacity. Защо човек, който е над капацитета си, не може да научи ново, колкото и да иска.
+</details>
+
+<details>
+<summary>5. How certain are these conclusions?</summary>
+
+The overall picture is well established, but the details depend on the type of stress, the type of information and the timing. The synthesis of over 100 studies shows that stress impairs some memory processes and enhances others, and that the effects depend on several factors.
+
+</details>
+
+## In brief
+
+Stress does not simply hinder learning. It strengthens memory for what it is tied to, hinders learning when it started earlier or is background, and makes retrieval much harder. It also makes it harder to update old knowledge with new. That is why people remember incidents in detail but forget trainings held during hard periods, and why they perform below their ability under evaluation. Poor performance in a moment of stress often reflects the state, not the knowledge.
+
+**Next:** Lesson 016 — Learning Costs Capacity. Why a person who is over capacity cannot learn something new, however much they want to.
 
 ---
 
-## Източници
+## Sources
 
 1. Shields GS, Sazma MA, McCullough AM, Yonelinas AP (2017). The effects of acute stress on episodic memory: a meta-analysis and integrative review. *Psychological Bulletin*, 143(6), 636–675. DOI: [10.1037/bul0000100](https://doi.org/10.1037/bul0000100)
 2. Vogel S, Schwabe L (2016). Learning and memory under stress: implications for the classroom. *npj Science of Learning*, 1, 16011. DOI: [10.1038/npjscilearn.2016.11](https://doi.org/10.1038/npjscilearn.2016.11)

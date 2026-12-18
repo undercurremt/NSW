@@ -1,150 +1,150 @@
 # Lesson 018 — Mistakes: How Error Is Registered
 
-**Основна концепция:** Грешката  
-**Основа от NSS:** [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit), [NSS 090 — Social Threat and Exclusion](https://undercurremt.github.io/NSS/#/part-10/lesson_090_social_threat_and_exclusion)  
-**Предпоставки:** Lesson 015 — Learning Under Stress  
-**Свързани уроци:** Lessons 017, 022, 024
+**Core concept:** The error  
+**Foundation in NSS:** [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit), [NSS 090 — Social Threat and Exclusion](https://undercurremt.github.io/NSS/#/part-10/lesson_090_social_threat_and_exclusion)  
+**Prerequisites:** Lesson 015 — Learning Under Stress  
+**Related lessons:** Lessons 017, 022, 024
 
 ---
 
-> **Водещ въпрос:** Как нервната система регистрира грешката и какво решава дали тя ще стане урок или заплаха?
+> **Guiding question:** How does the nervous system register an error, and what decides whether it becomes a lesson or a threat?
 
-**Къде сме.** Част III е за ученето. Грешката е мястото, където ученето и заплахата се срещат. За мозъка тя е най-ценната информация за учене. За човека в организация тя може да е и сигнал, че мястото му в групата е под въпрос. Кое от двете ще надделее, решава четвъртото измерение, **безопасността сред хората**, а оттам зависи и първото, **справянето**.
+**Where we are.** Part III is about learning. Error is where learning and threat meet. For the brain it is the most valuable information for learning. For a person in an organization it can also be a signal that their place in the group is in question. Which of the two prevails is decided by the fourth dimension, **safety among people**, and the first, **coping**, depends on it in turn.
 
-## 1. Отделенията с повече грешки
+## 1. The wards with more errors
 
-В началото на 90-те години изследователка на организациите проучва грешките при даване на лекарства в осем болнични отделения. Очаква отделенията с по-добро ръководство и по-добри отношения да имат по-малко грешки. Данните показват обратното: точно в тези отделения са регистрирани повече грешки [1].
+In the early 1990s an organizational researcher studied medication errors in eight hospital units. She expected the units with better leadership and better relationships to have fewer errors. The data showed the opposite: exactly these units had more recorded errors [1].
 
-Обяснението се оказва в това, че в регистрираните грешки се смесват две неща: колко грешки се правят и колко от тях се казват. В отделенията с добри отношения хората са по-склонни да говорят за грешките си. В отделенията, където грешката води до наказание, хората ги крият. Самата изследователка отбелязва, че в реална организационна среда двете почти не могат да бъдат разделени. Изводът обаче е ясен: дали една грешка ще стане видима, зависи от това какво се случва с човека, който я признае.
+The explanation turned out to be that recorded errors mix two things: how many errors are made and how many are reported. In units with good relationships people were more willing to talk about their errors. In units where an error led to punishment, people hid them. The researcher herself notes that in a real organizational setting the two can hardly be separated. But the conclusion is clear: whether an error becomes visible depends on what happens to the person who admits it.
 
-## 2. Механизмът: грешката е информация и сигнал едновременно
+## 2. The mechanism: an error is information and a signal at the same time
 
-От NSS 054 знаем, че мозъкът непрекъснато предвижда и сравнява предвиждането с това, което се случва. Грешката е точно такова несъвпадение: очаквахме едно, получихме друго. За ученето това е най-ценната информация, защото показва къде моделът е грешен (Lesson 010). Ученето по същество е поправянето на модела въз основа на такива несъвпадения.
+From NSS 054 we know that the brain constantly predicts and compares the prediction with what happens. An error is exactly such a mismatch: we expected one thing and got another. For learning, this is the most valuable information, because it shows where the model is wrong (Lesson 010). Learning is essentially correcting the model based on such mismatches.
 
-В организацията обаче грешката носи и второ значение. Тя може да означава, че човекът ще бъде оценен по-ниско, че мястото му в групата е под въпрос, че ще последва наказание. Това е социално-оценъчната заплаха, която от Lesson 001 знаем, че е сред най-силните отключващи фактори на стресовата ос. Грешката, която носи такъв сигнал, не се обработва като информация, а като опасност.
+In an organization, however, an error carries a second meaning too. It can mean that the person will be rated lower, that their place in the group is in question, that punishment will follow. This is the social-evaluative threat that, as we know from Lesson 001, is among the strongest triggers of the stress axis. An error that carries this signal is processed not as information but as danger.
 
-Двете значения водят до различно поведение. Грешката като информация води до разглеждане, обсъждане и поправяне на модела. Грешката като заплаха води до защита: скриване, оправдаване, прехвърляне на вината. Тази разлика се вижда и в изследванията на обучението. Обобщение на 24 изследвания с над 2000 участници сравнява обучение, при което хората са насърчавани да правят грешки и да учат от тях, с обучение, при което грешките се избягват [2]. Обучението с грешки дава по-добри резултати, и разликата е най-голяма при прилагането на наученото в нови, различни задачи.
+The two meanings lead to different behavior. An error as information leads to examining, discussing and correcting the model. An error as threat leads to protection: hiding, justifying, shifting blame. This difference also shows in training research. A synthesis of 24 studies with over 2,000 participants compares training in which people are encouraged to make errors and learn from them with training in which errors are avoided [2]. Error management training gives better results, and the difference is greatest when applying what was learned to new, different tasks.
 
-## 3. Логиката: защо грешката става заплаха
+## 3. The logic: why an error becomes a threat
 
-*Тук тълкуваме.* Нервната система не разделя грешката от последствията ѝ. Ако в миналото грешките са водили до публична критика, загуба на доверие или наказание, нервната система е научила, че грешката предшества вреда (NSS 065). Следващата грешка вече се оценява не като информация за модела, а като сигнал за предстояща вреда в измерението „безопасност сред хората“.
+*Here we interpret.* The nervous system does not separate the error from its consequences. If in the past errors have led to public criticism, loss of trust or punishment, the nervous system has learned that error precedes harm (NSS 065). The next error is then evaluated not as information about the model but as a signal of impending harm in the dimension "safety among people".
 
-Тогава ученето се блокира по два начина. Първо, грешката се скрива, и никой, включително самият човек, не учи от нея. Второ, дори когато не може да бъде скрита, тя се обработва под заплаха, а от Lesson 015 знаем, че стресът затруднява обновяването на наученото. Човекът помни грешката като неприятно събитие, но не непременно като урок.
+Learning is then blocked in two ways. First, the error is hidden, and nobody, including the person themselves, learns from it. Second, even when it cannot be hidden, it is processed under threat, and from Lesson 015 we know that stress makes updating what was learned harder. The person remembers the error as an unpleasant event, but not necessarily as a lesson.
 
-Това има последици и на ниво организация. Изследване в 65 нидерландски организации свързва културата на управление на грешките (общуване за грешките, бързото им откриване, анализиране и поправяне) с постигането на целите и с икономическите резултати на организацията [3]. Резултатът е потвърден в 47 германски организации с данни за промяната в печалбата. Първото изследване е анкетно и показва връзка, а не причина, но двете заедно показват, че начинът, по който една организация се отнася към грешките, не е въпрос само на атмосфера.
+This has consequences at the organizational level too. A study of 65 Dutch organizations links an error management culture (communicating about errors, detecting, analyzing and correcting them quickly) with goal achievement and economic performance [3]. The result was confirmed in 47 German organizations with data on change in profitability. The first study is a survey and shows association, not cause, but together they show that how an organization treats errors is not just a matter of atmosphere.
 
-## 4. Какво решава дали грешката ще стане урок или заплаха
+## 4. What decides whether an error becomes a lesson or a threat
 
-**Какво следва след признаването ѝ.** Ако признаването води до обсъждане и поправяне, грешката става информация. Ако води до търсене на виновник, тя става заплаха.
+**What follows once it is admitted.** If admitting it leads to discussion and correction, the error becomes information. If it leads to a search for someone to blame, it becomes a threat.
 
-**Каква е историята.** Нервната система учи от предишните случаи. Една публична критика за грешка може да промени отношението към всички следващи.
+**What the history is.** The nervous system learns from previous cases. One instance of public criticism for an error can change the attitude toward all the following ones.
 
-**Има ли сигурна база.** Психологическата безопасност от Lesson 017 е точно убеждението, че поемането на междуличностен риск, включително признаването на грешка, няма да бъде наказано.
+**Whether there is a secure base.** The psychological safety of Lesson 017 is exactly the belief that taking interpersonal risks, including admitting an error, will not be punished.
 
-**Как е поставена задачата.** Ако задачата е представена като учене, грешките са очаквани. Ако е представена като оценка, всяка грешка е провал (Lesson 003).
+**How the task is framed.** If the task is framed as learning, errors are expected. If it is framed as evaluation, every error is a failure (Lesson 003).
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Малко регистрирани грешки не значи малко грешки.** Екип, който никога не съобщава за грешки, може да е перфектен. По-вероятно е да е научил, че съобщаването е опасно.
+**Few recorded errors does not mean few errors.** A team that never reports errors may be perfect. More likely it has learned that reporting is dangerous.
 
-**Търсенето на виновник спира ученето за всички.** Разбор след инцидент, който завършва с име, учи целия екип, че грешките трябва да се крият. Следващата грешка ще стане видима по-късно, когато е по-скъпа.
+**Looking for a culprit stops learning for everyone.** A post-mortem that ends with a name teaches the whole team that errors should be hidden. The next error will become visible later, when it is more expensive.
 
-**Оправдаването не е непременно липса на отговорност.** Човек, който веднага обяснява защо грешката не е негова, често е в защита. Нервната му система оценява грешката като заплаха, а не като информация.
+**Justifying is not necessarily a lack of responsibility.** A person who immediately explains why the error was not theirs is often in protection. Their nervous system evaluates the error as a threat, not as information.
 
-**Перфекционизмът може да е защита.** Човек, който проверява всичко по три пъти и не показва нищо незавършено, може да е научил, че грешката е опасна. Цената е бавност и избягване на всичко ново.
+**Perfectionism can be protection.** A person who checks everything three times and never shows anything unfinished may have learned that error is dangerous. The cost is slowness and avoiding anything new.
 
-**Ръководителят дава тона с реакцията си на собствените си грешки.** *Тук тълкуваме.* Когато ръководителят казва открито, че е сгрешил, и показва какво е научил, той дава сигнал, че грешката е информация. Когато крие собствените си грешки, сигналът е обратен.
+**Managers set the tone with how they react to their own errors.** *Here we interpret.* When a manager says openly that they got something wrong and shows what they learned, they signal that error is information. When they hide their own errors, the signal is the opposite.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре грешката като информация се усеща като досада и любопитство: „защо стана така?“. Грешката като заплаха се усеща като свиване, срам, желание никой да не разбере, мисли за това как изглеждаш, а не за това какво се е случило.
+From the inside, an error as information feels like annoyance and curiosity: "why did that happen?" An error as threat feels like shrinking, shame, wanting nobody to find out, thinking about how you look rather than about what happened.
 
-Отвън грешките като заплаха се виждат като късно съобщаване на проблеми, оправдания, прехвърляне на вината, подробно документиране за защита, избягване на нови задачи, перфекционизъм и разбори, в които всички мълчат.
+From outside, errors as threat show up as late reporting of problems, excuses, shifting blame, detailed documentation for self-protection, avoiding new tasks, perfectionism and post-mortems where everyone is silent.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Където се съобщават много грешки, се правят много грешки.“** Изследването на болничните отделения показва, че може да е обратното: там, където е безопасно, грешките се виждат.
+**"Where many errors are reported, many errors are made."** The study of hospital units shows it can be the opposite: where it is safe, errors become visible.
 
-**„Наказанието намалява грешките.“** Наказанието намалява съобщаването на грешките. Дали намалява самите грешки, е друг въпрос, и тяхното скриване прави ученето по-трудно.
+**"Punishment reduces errors."** Punishment reduces the reporting of errors. Whether it reduces the errors themselves is another question, and hiding them makes learning harder.
 
-**„Да насърчаваш грешките значи да толерираш небрежност.“** Насърчаването на грешките при учене и анализирането им не е същото като безразличие към последствията им.
+**"Encouraging errors means tolerating carelessness."** Encouraging errors during learning and analyzing them is not the same as indifference to their consequences.
 
-**„Ако хората са професионалисти, няма да се страхуват да признаят грешка.“** Страхът не е въпрос на професионализъм, а на това какво нервната система е научила за последствията.
+**"If people are professionals, they won't be afraid to admit a mistake."** Fear is not a matter of professionalism but of what the nervous system has learned about the consequences.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: как се оценява грешката (като информация или като заплаха), защо, и какво поведение следва.
+For each situation, ask: how is the error evaluated (as information or as threat), why, and what behavior follows.
 
-**Ситуация 1 (решена).** След сериозен срив разборът завършва с извода, че „инженерът на дежурство е пропуснал предупреждение“. Не следват наказания, но името му е записано в доклада, който е изпратен до ръководството. В следващите три месеца екипът съобщава за много по-малко проблеми от обикновено.
+**Situation 1 (worked).** After a serious outage, the post-mortem concludes that "the on-call engineer missed an alert". No punishment follows, but his name is in the report sent to senior management. Over the next three months the team reports far fewer problems than usual.
 
-*Прочит.* Разборът е превърнал грешката от информация в заплаха. Дори без наказание, записаното име и докладът до ръководството са сигнал в измерението „безопасност сред хората“: грешката води до видимост пред тези, които оценяват. Нервните системи в екипа са научили това от един случай. По-малкото съобщени проблеми не значи по-малко проблеми. Значи, че хората сега оценяват съобщаването като рисково. Ученето от следващите грешки ще е по-бавно, защото те ще станат видими по-късно.
+*Reading.* The post-mortem has turned the error from information into threat. Even without punishment, the recorded name and the report to senior management are a signal in the dimension "safety among people": an error leads to visibility in front of those who evaluate. The nervous systems in the team learned this from one case. Fewer reported problems does not mean fewer problems. It means people now evaluate reporting as risky. Learning from the next errors will be slower, because they will become visible later.
 
-**Ситуация 2.** Ръководител на екип започва седмичната среща с кратък разказ за грешка, която е направил предната седмица, и какво е научил от нея. След няколко месеца членовете на екипа започват да правят същото по свой почин.
+**Situation 2.** A team lead starts the weekly meeting with a short account of a mistake she made the previous week and what she learned from it. After a few months team members start doing the same on their own initiative.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Ръководителят показва чрез собствения си пример, че грешката в този екип е информация, а не заплаха. Това е сигнал за безопасност в четвъртото измерение. С повторението нервните системи в екипа научават, че признаването на грешка не води до вреда. Затова хората започват да споделят своите. Това е изграждане на сигурна база (Lesson 017) чрез поведение, а не чрез декларации.
+The team lead shows by her own example that in this team an error is information, not a threat. This is a safety signal in the fourth dimension. With repetition, the nervous systems in the team learn that admitting an error does not lead to harm. That is why people start sharing their own. This is building a secure base (Lesson 017) through behavior, not through declarations.
 
 </details>
 
-**Ситуация 3.** Опитна служителка проверява всяка своя работа по няколко пъти, никога не споделя незавършени неща и отказва задачи, които не е правила преди. Колегите я смятат за „много прецизна, но бавна“. Преди години е работила при ръководител, който публично коментира грешките на хората.
+**Situation 3.** An experienced employee checks all her work several times, never shares anything unfinished and turns down tasks she has not done before. Colleagues consider her "very precise, but slow". Years ago she worked for a manager who commented publicly on people's mistakes.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Историята е научила нервната ѝ система, че грешката предшества публична критика. Затова всяка възможна грешка се оценява като заплаха. Прецизността и отказът от нови задачи са защита: намаляване на шанса за грешка, като се избягва всичко несигурно. Цената е бавност и по-малко учене. Това е научено, и може да се промени с нов опит, в който грешката не води до вреда.
+Her history has taught her nervous system that error precedes public criticism. So every possible error is evaluated as a threat. The precision and turning down new tasks are protection: reducing the chance of error by avoiding anything uncertain. The cost is slowness and less learning. This is learned, and it can change with new experience in which error does not lead to harm.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Защо в отделенията с по-добри отношения са регистрирани повече грешки?</summary>
+<summary>1. Why were more errors recorded in the units with better relationships?</summary>
 
-Защото регистрираните грешки смесват колко грешки се правят и колко се казват. В отделенията с добри отношения хората са по-склонни да говорят за грешките си.
-
-</details>
-
-<details>
-<summary>2. Какви са двете значения на грешката в организацията?</summary>
-
-Тя е информация за ученето, защото показва къде моделът е грешен, и може да е сигнал за социално-оценъчна заплаха: че мястото на човека в групата е под въпрос.
+Because recorded errors mix how many errors are made and how many are reported. In units with good relationships people were more willing to talk about their errors.
 
 </details>
 
 <details>
-<summary>3. Какво показва обобщението на изследванията на обучението с грешки?</summary>
+<summary>2. What are the two meanings of an error in an organization?</summary>
 
-Че обучението, при което хората са насърчавани да правят грешки и да учат от тях, дава по-добри резултати от обучението, при което грешките се избягват, особено при прилагането на наученото в нови задачи.
-
-</details>
-
-<details>
-<summary>4. Защо търсенето на виновник след инцидент може да забави ученето от следващите инциденти?</summary>
-
-Защото учи екипа, че признаването на грешка води до вреда. Нервните системи започват да оценяват съобщаването като заплаха, грешките се крият и стават видими по-късно, когато са по-скъпи.
+It is information for learning, because it shows where the model is wrong, and it can be a signal of social-evaluative threat: that the person's place in the group is in question.
 
 </details>
 
 <details>
-<summary>5. Какво показват изследванията на организационната култура на управление на грешките и колко сигурни са те?</summary>
+<summary>3. What does the synthesis of research on error training show?</summary>
 
-Че културата, в която се общува за грешките и те се откриват, анализират и поправят бързо, е свързана с по-добро постигане на целите и с икономическите резултати. Първото изследване е анкетно и показва връзка, а не причина, но резултатът е потвърден и с данни за промяната в печалбата.
+That training in which people are encouraged to make errors and learn from them gives better results than training in which errors are avoided, especially when applying what was learned to new tasks.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why can looking for a culprit after an incident slow down learning from the next incidents?</summary>
 
-Грешката е несъвпадение между предвиденото и случилото се, и за мозъка тя е най-ценната информация за учене. В организацията тя може да носи и второ значение: сигнал, че мястото на човека в групата е под въпрос. Кое значение ще надделее, зависи от това какво следва след признаването ѝ и какво нервната система е научила от предишните случаи. Когато грешката е информация, тя се обсъжда и води до учене. Когато е заплаха, тя се крие, а ученето спира, и затова малко регистрирани грешки често означават не малко грешки, а среда, в която признаването е опасно.
+Because it teaches the team that admitting an error leads to harm. Nervous systems start evaluating reporting as a threat; errors are hidden and become visible later, when they are more expensive.
 
-**Следва:** Lesson 019 — Unlearning: Why the Old Way Comes Back. Защо старият начин се връща, особено при натоварване.
+</details>
+
+<details>
+<summary>5. What does research on organizational error management culture show, and how certain is it?</summary>
+
+That a culture in which people communicate about errors and detect, analyze and correct them quickly is associated with better goal achievement and economic performance. The first study is a survey and shows association, not cause, but the result was confirmed with data on change in profitability.
+
+</details>
+
+## In brief
+
+An error is a mismatch between what was predicted and what happened, and for the brain it is the most valuable information for learning. In an organization it can carry a second meaning: a signal that the person's place in the group is in question. Which meaning prevails depends on what follows once it is admitted and on what the nervous system has learned from previous cases. When an error is information, it is discussed and leads to learning. When it is a threat, it is hidden and learning stops, which is why few recorded errors often mean not few errors but an environment in which admitting them is dangerous.
+
+**Next:** Lesson 019 — Unlearning: Why the Old Way Comes Back. Why the old way comes back, especially under load.
 
 ---
 
-## Източници
+## Sources
 
 1. Edmondson AC (1996). Learning from mistakes is easier said than done: group and organizational influences on the detection and correction of human error. *Journal of Applied Behavioral Science*, 32(1), 5–32. DOI: [10.1177/0021886396321001](https://doi.org/10.1177/0021886396321001)
 2. Keith N, Frese M (2008). Effectiveness of error management training: a meta-analysis. *Journal of Applied Psychology*, 93(1), 59–69. DOI: [10.1037/0021-9010.93.1.59](https://doi.org/10.1037/0021-9010.93.1.59)

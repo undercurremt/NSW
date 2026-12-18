@@ -1,154 +1,154 @@
 # Lesson 020 — When the Tool Thinks for You
 
-**Основна концепция:** Прехвърляне на мисленето към инструмент  
-**Основа от NSS:** [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex)  
-**Предпоставки:** Lesson 016 — Learning Costs Capacity  
-**Свързани уроци:** Lessons 011, 021, 036
+**Core concept:** Offloading thinking to a tool  
+**Foundation in NSS:** [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex)  
+**Prerequisites:** Lesson 016 — Learning Costs Capacity  
+**Related lessons:** Lessons 011, 021, 036
 
 ---
 
-> **Водещ въпрос:** Какво се случва с паметта и уменията, когато мисленето се прехвърля към инструмент?
+> **Guiding question:** What happens to memory and skills when thinking is handed over to a tool?
 
-**Къде сме.** Досега в част III говорихме за ученето: какво го улеснява и какво го спира. Този урок разглежда обратната страна: какво става с уменията, които спираме да използваме, защото инструмент ги изпълнява вместо нас. Това е въпрос, който изкуственият интелект прави особено актуален. Урокът засяга първото измерение, **справянето**, защото уменията са ресурс.
+**Where we are.** So far in Part III we have talked about learning: what makes it easier and what stops it. This lesson looks at the other side: what happens to skills we stop using because a tool performs them for us. AI makes this question especially pressing. The lesson concerns the first dimension, **coping**, because skills are a resource.
 
-## 1. Инцидентът в чуждия код
+## 1. The incident in someone else's code
 
-Екип използва инструмент с изкуствен интелект за писане на код от година. Продуктивността е по-висока, хората са доволни. Една нощ спира услуга в част от системата, която е написана почти изцяло с помощта на инструмента. Дежурните инженери преглеждат кода и откриват, че не могат да го разберат бързо. Кодът е коректен на вид, но никой не го е мислил отначало до края. Решаването на проблема отнема три пъти повече време от обичайното.
+A team has been using an AI coding tool for a year. Productivity is higher; people are happy. One night a service goes down in a part of the system written almost entirely with the tool's help. The on-call engineers look at the code and find they cannot understand it quickly. The code looks correct, but nobody thought it through from start to finish. Fixing the problem takes three times longer than usual.
 
-Обичайното обяснение е, че инструментът е генерирал лош код. Кодът обаче не е лош. Механизмът показва, че проблемът е в това какво се е случило с хората, докато инструментът е мислел вместо тях.
+The usual explanation is that the tool generated bad code. But the code is not bad. The mechanism shows that the problem lies in what happened to the people while the tool was doing the thinking.
 
-## 2. Механизмът: прехвърлянето на мисленето навън
+## 2. The mechanism: moving thinking outside
 
-**Прехвърлянето на мисленето** (cognitive offloading) е използването на нещо извън ума, за да се намали умственото натоварване на една задача [1]. Бележка в календара, вместо да помниш срещата. Калкулатор, вместо да смяташ наум. Навигация, вместо да помниш пътя. Това е стар и полезен начин, по който хората разширяват възможностите си: работната памет е ограничена (Lesson 016), а прехвърлянето я освобождава.
+**Cognitive offloading** is using something outside the mind to reduce the mental load of a task [1]. A calendar reminder instead of remembering the meeting. A calculator instead of mental arithmetic. Navigation instead of remembering the route. This is an old and useful way people extend their abilities: working memory is limited (Lesson 016), and offloading frees it.
 
-Прегледът на изследванията показва две важни неща [1]. Първо, хората прехвърлят мисленето, когато вярват, че така ще е по-ефективно, но тази вяра не винаги съвпада с реалността. Второ, прехвърлянето има последици: информацията, която е прехвърлена навън, често се помни по-слабо.
+The review of the research shows two important things [1]. First, people offload when they believe it will be more efficient, but that belief does not always match reality. Second, offloading has consequences: information that has been offloaded is often remembered less well.
 
-По-важен за работата е въпросът какво става с **уменията**. Най-доброто изследване по този въпрос не е за изкуствения интелект, а за авиацията. Изследователи от НАСА проверяват опитни пилоти в симулатор, като ги карат да летят ръчно в ситуации, които обикновено се управляват от автопилота [2]. Уменията за следене на уредите и управление на самолета се оказват добре запазени. Мисловните умения обаче, например да следиш къде се намира самолетът без помощта на дисплея или да разпознаеш, че нещо не е наред, са отслабнали. Колко са запазени, зависи от това доколко пилотите остават активно ангажирани с надзора на автоматиката, докато тя работи.
+More important for work is what happens to **skills**. The best study on this question is not about AI but about aviation. NASA researchers tested experienced pilots in a simulator, having them fly by hand in situations normally handled by the autopilot [2]. Instrument scanning and aircraft control skills turned out to be well preserved. Cognitive skills, however, such as keeping track of where the aircraft is without the help of the display or recognizing that something is wrong, had weakened. How well they were preserved depended on how actively the pilots stayed engaged in monitoring the automation while it was running.
 
-За изкуствения интелект изследванията са нови. Анкета сред 319 служители, които описват 936 случая на използване на генеративен изкуствен интелект в работата си, показва, че колкото повече хората вярват на инструмента, толкова по-малко мислят критично за резултата му [3]. Колкото повече вярват на собствените си способности, толкова повече мислят критично. Мисленето не изчезва, а се измества: от създаване към проверка, свързване и надзор. Това е самооценка в един момент, а не измерване на уменията във времето.
+For AI the research is new. A survey of 319 employees describing 936 cases of using generative AI in their work shows that the more people trust the tool, the less they think critically about its output [3]. The more they trust their own abilities, the more they think critically. Thinking does not disappear; it shifts: from creating toward verifying, integrating and overseeing. This is self-report at one point in time, not a measurement of skills over time.
 
-Трябва да се каже и нещо за предпазливост. Едно от най-цитираните изследвания по темата, за „ефекта на Google върху паметта“, не успява да бъде повторено в голям проект за проверка на известни изследвания [4]. Твърденията, че технологиите „разрушават паметта“, трябва да се приемат внимателно.
+A word of caution is also in order. One of the most cited studies on the topic, on the "Google effect on memory", failed to replicate in a large project re-testing well-known studies [4]. Claims that technology "destroys memory" should be treated carefully.
 
-## 3. Логиката: уменията се поддържат чрез използване
+## 3. The logic: skills are maintained through use
 
-*Тук тълкуваме.* Нервната система поддържа уменията, които използва. Умение, което не се упражнява, отслабва, защото ресурсите отиват там, където са нужни. Това не е дефект, а икономия. Когато инструмент поеме една задача надеждно, разумно е умението за нея да отслабне.
+*Here we interpret.* The nervous system maintains the skills it uses. A skill that is not practiced weakens, because resources go where they are needed. This is not a defect but economy. When a tool reliably takes over a task, it is reasonable for the skill for it to weaken.
 
-Проблемът е в момента, в който инструментът спре да е надежден. Автоматиката и изкуственият интелект се справят най-добре с типичните ситуации. Нетипичните, при които нещо е необичайно, са точно тези, в които човекът трябва да поеме, и точно тези, в които са нужни мисловните умения, които са отслабнали. Пилотите от изследването запазват ръчното управление, но губят способността да разберат какво се случва. Инженерите от началото на урока могат да четат код, но не и да разберат бързо код, който не са мислили.
+The problem comes at the moment the tool stops being reliable. Automation and AI handle typical situations best. Atypical ones, where something is unusual, are exactly the ones where the human has to take over, and exactly the ones that require the cognitive skills that have weakened. The pilots in the study kept manual control but lost the ability to understand what was happening. The engineers at the start of the lesson can read code, but cannot quickly understand code they did not think through.
 
-Това е и връзката с Lesson 011. Когато инструментът поеме една задача, стойността на умението за нея се променя. Част от човешката работа става надзор: проверка дали резултатът е верен (Lesson 036).
+This is also the link with Lesson 011. When a tool takes over a task, the value of the skill for it changes. Part of the human work becomes oversight: checking whether the output is right (Lesson 036).
 
-## 4. Какво решава колко се запазват уменията
+## 4. What decides how well skills are preserved
 
-**Ангажираност по време на работата на инструмента.** Пилотите, които остават активно ангажирани с надзора, запазват повече от мисловните си умения [2]. Пасивното приемане на резултата не ги поддържа.
+**Engagement while the tool is working.** Pilots who stay actively engaged in monitoring preserve more of their cognitive skills [2]. Passively accepting the output does not maintain them.
 
-**Доверие в инструмента и в себе си.** Високото доверие в инструмента е свързано с по-малко критично мислене, а високото доверие в себе си с повече [3].
+**Trust in the tool and in oneself.** High trust in the tool is associated with less critical thinking, and high self-confidence with more [3].
 
-**Колко често се налага човекът да поеме.** Ако нетипичните ситуации са редки, умението за тях отслабва между тях.
+**How often the person has to take over.** If atypical situations are rare, the skill for them weakens in between.
 
-**Кое умение се прехвърля.** Физическите и сетивните умения изглеждат по-устойчиви от мисловните [2].
+**Which skill is offloaded.** Physical and perceptual skills seem more durable than cognitive ones [2].
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Продуктивността и уменията могат да вървят в различни посоки.** Екипът може да е по-бърз всеки ден и по-бавен в редките тежки моменти. Ежедневните показатели не показват второто.
+**Productivity and skills can move in different directions.** A team can be faster every day and slower in the rare hard moments. Day-to-day metrics do not show the second.
 
-**Опасната ситуация е нетипичната.** Инструментът е най-добър в типичното. Хората са най-нужни в нетипичното. Ако уменията за нетипичното отслабнат, слабото място е точно там, където то е най-скъпо.
+**The dangerous situation is the atypical one.** The tool is best at the typical. People are most needed in the atypical. If skills for the atypical weaken, the weak spot is exactly where it is most expensive.
 
-**Работата се измества към проверка.** Това не е по-лесна работа, а различна. Тя изисква умения за разбиране на това, което инструментът е направил, а не само за създаване.
+**Work shifts toward verification.** This is not easier work but different work. It requires skills for understanding what the tool has done, not only for creating.
 
-**Самоувереността на опитните е защита.** Хората, които вярват в собствените си способности, продължават да мислят критично. Новите хора, които започват кариерата си с инструмента, може никога да не изградят уменията, които по-опитните губят бавно.
+**The self-confidence of the experienced is protective.** People who trust their own abilities keep thinking critically. New people who start their careers with the tool may never build the skills that the more experienced are slowly losing.
 
-**Прехвърлянето не е лошо само по себе си.** То освобождава капацитет, който може да отиде за по-сложна работа (Lesson 016). Въпросът е кое се прехвърля и как се поддържа това, което все още е нужно.
+**Offloading is not bad in itself.** It frees capacity that can go to more complex work (Lesson 016). The question is what is offloaded and how what is still needed is maintained.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре прехвърленото умение се усеща като несигурност, когато трябва да направиш нещо сам: „знаех как се прави, но сега не съм сигурен“. Прехвърлената информация се усеща като знание къде е, без да знаеш какво е.
+From the inside, an offloaded skill feels like uncertainty when you have to do something yourself: "I knew how to do this, but now I'm not sure." Offloaded information feels like knowing where it is without knowing what it is.
 
-Отвън се вижда като бързина в типичните задачи и бавност в нетипичните, като трудност да се обясни защо едно решение работи, като приемане на резултата без проверка и като зависимост от инструмента, която се вижда едва когато той не е на разположение.
+From outside it shows as speed on typical tasks and slowness on atypical ones, difficulty explaining why a solution works, accepting output without checking it, and a dependence on the tool that becomes visible only when it is unavailable.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Инструментите ни правят по-глупави.“** Прехвърлянето на мисленето е стар и полезен начин хората да разширяват възможностите си. Някои от най-известните твърдения за вредата на технологиите не са потвърдени при повторение.
+**"Tools are making us dumber."** Offloading thinking is an old and useful way for people to extend their abilities. Some of the best-known claims about technology's harm have not held up on replication.
 
-**„Щом инструментът го прави добре, умението не ни трябва.“** Трябва ни точно когато инструментът не го прави добре, а това са нетипичните, най-скъпите ситуации.
+**"If the tool does it well, we don't need the skill."** We need it exactly when the tool does not do it well, and those are the atypical, most expensive situations.
 
-**„Проверката е по-лесна от създаването.“** Проверката изисква разбиране на това, което е създадено. Ако умението за създаване е отслабнало, проверката също отслабва.
+**"Checking is easier than creating."** Checking requires understanding what has been created. If the skill for creating has weakened, checking weakens too.
 
-**„Изследванията доказват как изкуственият интелект влияе на уменията.“** Изследванията са нови, повечето са самооценки в един момент. Най-доброто доказателство за механизма идва от авиацията.
+**"Research proves how AI affects skills."** The research is new, and most of it is self-report at one point in time. The best evidence for the mechanism comes from aviation.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: кое умение е прехвърлено, ангажиран ли е човекът по време на работата на инструмента, какво става в нетипичната ситуация.
+For each situation, ask: which skill has been offloaded, is the person engaged while the tool is working, and what happens in the atypical situation.
 
-**Ситуация 1 (решена).** Екипът от началото на урока. След инцидента ръководителят предлага всеки, който използва инструмента за нова част от системата, да напише кратко обяснение защо кодът е такъв, какъвто е.
+**Situation 1 (worked).** The team from the start of the lesson. After the incident the manager proposes that anyone who uses the tool for a new part of the system write a short explanation of why the code is the way it is.
 
-*Прочит.* Прехвърлено е не писането на код, а мисленето за него: как частите се свързват и защо е избран този подход. Хората са приемали резултата, без да са активно ангажирани с него, и това е отслабило точно уменията, нужни в нетипичната ситуация. Предложението на ръководителя връща ангажираността: за да обясниш защо кодът е такъв, трябва да го разбереш. Това прилича на условието, при което пилотите запазват мисловните си умения: активен надзор, а не пасивно приемане.
+*Reading.* What was offloaded is not writing code but thinking about it: how the parts connect and why this approach was chosen. People accepted the output without being actively engaged with it, and this weakened exactly the skills needed in the atypical situation. The manager's proposal restores engagement: to explain why the code is the way it is, you have to understand it. This resembles the condition under which pilots preserve their cognitive skills: active oversight, not passive acceptance.
 
-**Ситуация 2.** Млад анализатор започва работа и от първия ден използва изкуствен интелект за писане на отчети. Отчетите му са добри. Когато ръководителят го пита на среща защо е стигнал до определен извод, той не може да обясни.
+**Situation 2.** A young analyst starts work and from day one uses AI to write reports. His reports are good. When the manager asks him in a meeting why he reached a particular conclusion, he cannot explain.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Прехвърлено е мисленето, което води до извода. При млад служител това не е отслабване на съществуващо умение, а умение, което може никога да не се изгради. Отчетът е добър в типичния случай, но въпросът „защо“ е нетипичен и изисква точно прехвърленото мислене. Тук рискът е по-голям, отколкото при опитните, които поне са имали уменията преди.
+What was offloaded is the thinking that leads to the conclusion. For a junior employee this is not the weakening of an existing skill but a skill that may never be built. The report is good in the typical case, but the question "why" is atypical and requires exactly the offloaded thinking. The risk here is greater than for experienced people, who at least had the skills before.
 
 </details>
 
-**Ситуация 3.** Опитна разработчичка използва същия инструмент като колегите си, но настоява винаги да разбере кода, преди да го приеме, и понякога го пренаписва. Тя е малко по-бавна в ежедневната работа, но при инциденти е от най-бързите.
+**Situation 3.** An experienced developer uses the same tool as her colleagues but insists on understanding the code before accepting it, and sometimes rewrites it. She is a little slower in day-to-day work but among the fastest during incidents.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Тя прехвърля писането, но не и мисленето: остава активно ангажирана с това, което инструментът прави. Това поддържа мисловните ѝ умения, както при пилотите, които остават ангажирани с надзора на автоматиката. Цената е малко бавност в типичните задачи, а ползата е бързина в нетипичните. Високото ѝ доверие в собствените способности вероятно е свързано и с повече критично мислене.
+She offloads the writing but not the thinking: she stays actively engaged with what the tool does. This maintains her cognitive skills, like the pilots who stay engaged in monitoring the automation. The cost is a little slowness on typical tasks; the benefit is speed on atypical ones. Her high confidence in her own abilities is probably also linked to more critical thinking.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво е прехвърлянето на мисленето и защо не е лошо само по себе си?</summary>
+<summary>1. What is cognitive offloading, and why is it not bad in itself?</summary>
 
-Използването на нещо извън ума, за да се намали умственото натоварване. Това е стар и полезен начин хората да разширяват възможностите си, защото освобождава ограничената работна памет.
-
-</details>
-
-<details>
-<summary>2. Какво показва изследването на пилотите за уменията при автоматизация?</summary>
-
-Че уменията за следене на уредите и ръчно управление се запазват добре, но мисловните умения, като следенето на позицията и разпознаването на проблеми, отслабват. Колко се запазват, зависи от това доколко пилотите остават активно ангажирани с надзора на автоматиката.
+Using something outside the mind to reduce mental load. It is an old and useful way for people to extend their abilities, because it frees limited working memory.
 
 </details>
 
 <details>
-<summary>3. Какво показва анкетата сред служителите, които използват генеративен изкуствен интелект, и какви са ограниченията ѝ?</summary>
+<summary>2. What does the pilot study show about skills under automation?</summary>
 
-Че повече доверие в инструмента е свързано с по-малко критично мислене, а повече доверие в себе си с повече. Мисленето се измества към проверка, свързване и надзор. Ограничението е, че това е самооценка в един момент, а не измерване на уменията във времето.
-
-</details>
-
-<details>
-<summary>4. Защо отслабването на прехвърлените умения е най-опасно в нетипичните ситуации?</summary>
-
-Защото инструментите се справят най-добре с типичното, а човекът трябва да поеме в нетипичното. Точно там са нужни мисловните умения, които са отслабнали.
+That instrument scanning and manual control skills are well preserved, but cognitive skills, such as tracking position and recognizing problems, weaken. How well they are preserved depends on how actively the pilots stay engaged in monitoring the automation.
 
 </details>
 
 <details>
-<summary>5. Защо трябва да се внимава с твърденията, че технологиите разрушават паметта?</summary>
+<summary>3. What does the survey of employees using generative AI show, and what are its limitations?</summary>
 
-Защото някои от най-цитираните изследвания по темата не са потвърдени при повторение, а изследванията за изкуствения интелект са нови и предимно самооценки.
+That more trust in the tool is associated with less critical thinking, and more self-confidence with more. Thinking shifts toward verifying, integrating and overseeing. The limitation is that this is self-report at one point in time, not a measurement of skills over time.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why is the weakening of offloaded skills most dangerous in atypical situations?</summary>
 
-Прехвърлянето на мисленето към инструменти е стар и полезен начин хората да разширяват възможностите си, но има цена: прехвърлената информация се помни по-слабо, а уменията, които не се използват, отслабват. Изследванията на автоматизацията в авиацията показват, че отслабват най-вече мисловните умения, и то по-малко, когато човекът остава активно ангажиран с надзора. Изследванията за изкуствения интелект са нови и предимно самооценки, но съвпадат с този механизъм. Рискът е в нетипичните ситуации, където инструментът е най-слаб, а отслабналите умения са най-нужни.
+Because tools handle the typical best, and the human has to take over in the atypical. That is exactly where the weakened cognitive skills are needed.
 
-**Следва:** Lesson 021 — Artificial Intelligence Through the Core. Какво регистрира нервната система, когато в работата навлиза изкуствен интелект, и кои механизми от курса задейства това.
+</details>
+
+<details>
+<summary>5. Why should claims that technology destroys memory be treated with caution?</summary>
+
+Because some of the most cited studies on the topic have not held up on replication, and research on AI is new and mostly self-report.
+
+</details>
+
+## In brief
+
+Offloading thinking to tools is an old and useful way for people to extend their abilities, but it has a cost: offloaded information is remembered less well, and skills that are not used weaken. Research on automation in aviation shows that cognitive skills weaken most, and less so when the person stays actively engaged in oversight. Research on AI is new and mostly self-report, but it fits this mechanism. The risk lies in atypical situations, where the tool is weakest and the weakened skills are most needed.
+
+**Next:** Lesson 021 — Artificial Intelligence Through the Core. What the nervous system registers when AI enters work, and which mechanisms from the course this sets off.
 
 ---
 
-## Източници
+## Sources
 
 1. Risko EF, Gilbert SJ (2016). Cognitive offloading. *Trends in Cognitive Sciences*, 20(9), 676–688. DOI: [10.1016/j.tics.2016.07.002](https://doi.org/10.1016/j.tics.2016.07.002)
 2. Casner SM, Geven RW, Recker MP, Schooler JW (2014). The retention of manual flying skills in the automated cockpit. *Human Factors*, 56(8), 1506–1516. DOI: [10.1177/0018720814535628](https://doi.org/10.1177/0018720814535628)

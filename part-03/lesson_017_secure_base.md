@@ -1,152 +1,152 @@
 # Lesson 017 — A Secure Base for Exploration
 
-**Основна концепция:** Сигурна база  
-**Основа от NSS:** [NSS 084 — Attachment](https://undercurremt.github.io/NSS/#/part-10/lesson_084_attachment), [NSS 087 — Social Buffering of Stress](https://undercurremt.github.io/NSS/#/part-10/lesson_087_social_buffering)  
-**Предпоставки:** Lesson 014 — Explore or Exploit  
-**Свързани уроци:** Lessons 024, 026
+**Core concept:** The secure base  
+**Foundation in NSS:** [NSS 084 — Attachment](https://undercurremt.github.io/NSS/#/part-10/lesson_084_attachment), [NSS 087 — Social Buffering of Stress](https://undercurremt.github.io/NSS/#/part-10/lesson_087_social_buffering)  
+**Prerequisites:** Lesson 014 — Explore or Exploit  
+**Related lessons:** Lessons 024, 026
 
 ---
 
-> **Водещ въпрос:** Защо изследването на ново изисква някой или нещо, към което човек може да се върне?
+> **Guiding question:** Why does exploring the new require someone or something a person can return to?
 
-**Къде сме.** В Lesson 014 видяхме, че търсенето на ново изисква безопасност. Този урок показва откъде идва тази безопасност. Тя често не идва от самата задача, а от отношенията около нея. Урокът засяга четвъртото измерение, **безопасността сред хората**, и показва как то отключва ученето и търсенето от част III.
+**Where we are.** In Lesson 014 we saw that exploration requires safety. This lesson shows where that safety comes from. It often comes not from the task itself but from the relationships around it. The lesson concerns the fourth dimension, **safety among people**, and shows how it unlocks the learning and exploration of Part III.
 
-## 1. Два екипа, една технология
+## 1. Two teams, one technology
 
-Два екипа в една компания трябва да въведат една и съща нова технология. Работата им е еднаква, ресурсите също. В първия екип хората експериментират, споделят какво не им е потръгнало и след два месеца са намерили няколко нестандартни приложения. Във втория хората правят само това, което е описано в документацията, и не споделят нищо, преди да е сигурно, че работи.
+Two teams at one company have to adopt the same new technology. Their work is the same, and so are their resources. In the first team people experiment, share what didn't work for them, and after two months have found several unconventional uses. In the second, people do only what is described in the documentation and share nothing until they are sure it works.
 
-Разликата е в ръководителите. Първият е на разположение, когато нещо се обърка, но не се намесва в начина, по който хората подхождат, и казва ясно, че иска да види опити, а не само резултати. Вторият следи всяка стъпка, поправя подхода още в началото и при всеки проблем пита „кой го направи така?“.
+The difference is in the managers. The first is available when something goes wrong, but does not interfere with how people approach the work, and says clearly that she wants to see attempts, not only results. The second follows every step, corrects the approach right at the start and, with every problem, asks "who did it this way?"
 
-## 2. Механизмът: изследването започва от сигурна база
+## 2. The mechanism: exploration starts from a secure base
 
-Понятието **сигурна база** идва от теорията на привързаността (NSS 084). Малкото дете изследва околния свят по-смело, когато знае, че родителят е наблизо и ще бъде на разположение, ако нещо се случи. Родителят е базата, от която детето тръгва и към която може да се върне. Когато базата липсва или е несигурна, детето изследва по-малко, защото системата за привързаност остава активна и задържа вниманието.
+The concept of a **secure base** comes from attachment theory (NSS 084). A small child explores the world more boldly when they know the parent is nearby and will be available if something happens. The parent is the base the child sets out from and can return to. When the base is missing or insecure, the child explores less, because the attachment system stays active and holds their attention.
 
-Изследванията показват, че същото важи и при възрастните. Преглед на тази литература формулира основното правило: свободното изследване на ново се случва, когато нуждата от сигурност е удовлетворена [1]. В едно изследване на семейни двойки е проучено какво точно прави един човек сигурна база за другия [2]. Наблюдателите кодират поведението на партньорите по време на задача, в която единият изследва нещо ново. Три характеристики силно предсказват колко ще изследва човекът: **достъпност** (партньорът е на разположение, ако е нужен), **ненамеса** (не се намесва в това как човекът подхожда) и **насърчаване** (подкрепя опита).
+Research shows that the same holds for adults. A review of this literature states the basic rule: free exploration of the new happens when the need for security is met [1]. One study of couples examined what exactly makes one person a secure base for another [2]. Observers coded partners' behavior during a task in which one of them explores something new. Three characteristics strongly predict how much the person will explore: **availability** (the partner is there if needed), **non-interference** (they do not interfere with how the person approaches the task) and **encouragement** (they support the attempt).
 
-В организационната психология сходното понятие е **психологическата безопасност**: споделеното убеждение в един екип, че е безопасно да се поема междуличностен риск. В изследване на 51 работни екипа в производствена компания психологическата безопасност е свързана с поведение, насочено към учене: търсене на обратна връзка, споделяне на информация, питане за помощ, обсъждане на грешки [3]. Увереността на екипа в собствените му способности не показва такава връзка, когато се отчетат другите фактори.
+In organizational psychology the similar concept is **psychological safety**: a shared belief in a team that it is safe to take interpersonal risks. In a study of 51 work teams in a manufacturing company, psychological safety is associated with learning behavior: seeking feedback, sharing information, asking for help, discussing errors [3]. The team's confidence in its own abilities shows no such link once the other factors are taken into account.
 
-## 3. Логиката: защо базата освобождава капацитет
+## 3. The logic: why the base frees capacity
 
-*Тук тълкуваме.* Търсенето на ново има риск. Когато човек не знае дали ще има подкрепа, ако нещо се обърка, част от вниманието му остава заета с оценката на този риск. Това е капацитет, който не отива за самото търсене. Когато базата е сигурна, тази оценка не е нужна, и капацитетът се освобождава.
+*Here we interpret.* Exploring the new carries risk. When a person does not know whether there will be support if something goes wrong, part of their attention stays occupied with evaluating that risk. That is capacity that does not go to the exploration itself. When the base is secure, this evaluation is not needed, and the capacity is freed.
 
-От NSS 087 знаем, че присъствието на подкрепящ човек намалява стресовата реакция. Сигурната база действа по същия начин, но превантивно: знанието, че подкрепата е на разположение, намалява готовността, преди нещо да се е случило.
+From NSS 087 we know that the presence of a supportive person reduces the stress response. A secure base works the same way, but preventively: knowing that support is available reduces readiness before anything has happened.
 
-Трите характеристики имат логика в тази рамка. **Достъпността** дава сигнал за безопасност: ако нещо се обърка, има към кого да се върнеш. **Ненамесата** запазва влиянието (Lesson 005): изследването е на човека, не на базата. **Насърчаването** намалява цената на неуспеха (Lesson 014): опитът е ценен сам по себе си. Ръководител, който е достъпен, но се намесва във всичко, не е сигурна база, а контрол. Ръководител, който не се намесва, но не е достъпен, не е база, а отсъствие.
+The three characteristics make sense in this framework. **Availability** gives a safety signal: if something goes wrong, there is someone to return to. **Non-interference** preserves influence (Lesson 005): the exploration belongs to the person, not to the base. **Encouragement** lowers the cost of failure (Lesson 014): the attempt is valuable in itself. A manager who is available but interferes with everything is not a secure base but control. A manager who does not interfere but is not available is not a base but an absence.
 
-## 4. Какво решава дали има сигурна база
+## 4. What decides whether there is a secure base
 
-**Дали подкрепата е реално достъпна.** Не обявена, а налична, когато е нужна.
+**Whether support is really available.** Not announced, but there when needed.
 
-**Дали има намеса в подхода.** Намесата, дори с добри намерения, отнема изследването от човека.
+**Whether there is interference in the approach.** Interference, even well-meant, takes the exploration away from the person.
 
-**Как се реагира на неуспеха.** Насърчаването на опита, включително неуспешния, е част от базата. Въпросът „кой го направи?“ я разрушава.
+**How failure is met.** Encouraging the attempt, including a failed one, is part of the base. The question "who did this?" destroys it.
 
-**Дали това е споделено в екипа.** Психологическата безопасност е характеристика на екипа, а не само на отношението с ръководителя [3].
+**Whether it is shared in the team.** Psychological safety is a property of the team, not only of the relationship with the manager [3].
 
-**Какво носи човекът.** Хората се различават по това колко лесно изпитват сигурност в отношенията, и това влияе и на това колко търсят, и на това доколко сами са сигурна база за другите [2].
+**What the person brings.** People differ in how easily they feel secure in relationships, and this affects both how much they explore and how far they themselves are a secure base for others [2].
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Иновацията зависи от отношенията.** Един и същ екип с една и съща задача изследва много повече или много по-малко в зависимост от това дали има сигурна база. Ресурсите и умението не стигат.
+**Innovation depends on relationships.** The same team with the same task explores much more or much less depending on whether there is a secure base. Resources and skill are not enough.
 
-**Микромениджмънтът разрушава базата, дори когато е подкрепящ.** Ръководител, който е винаги наблизо и винаги помага, но и винаги поправя подхода, е намеса. Хората се научават да чакат указания вместо да изследват.
+**Micromanagement destroys the base, even when it is supportive.** A manager who is always nearby and always helps, but also always corrects the approach, is interfering. People learn to wait for instructions instead of exploring.
 
-**„Вратата ми е винаги отворена“ не е достатъчно.** Достъпността трябва да е реална и да не идва с цена. Ако отиването при ръководителя с проблем води до въпроса „кой е виновен?“, вратата е отворена само формално.
+**"My door is always open" is not enough.** Availability has to be real and come without a price. If going to the manager with a problem leads to "who's to blame?", the door is open only on paper.
 
-**Новите хора имат нужда от база, преди да изследват.** В новата среда (Lesson 014) човек изследва малко, докато не разбере дали има към кого да се върне.
+**New people need a base before they explore.** In a new environment (Lesson 014) a person explores little until they know whether there is someone to return to.
 
-**Добрият колега също е база.** Сигурната база не е само ръководителят. Опитен колега, който е достъпен, не поправя подхода на другите и насърчава опитите, може да изпълнява същата роля.
+**A good colleague is also a base.** A secure base is not only the manager. An experienced colleague who is available, does not correct others' approach and encourages attempts can play the same role.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре наличието на сигурна база се усеща като свобода да опиташ, без да пресмяташ последствията при всяка стъпка, и като спокойствие при неуспех: „ако не стане, ще кажа и ще измислим нещо“. Липсата ѝ се усеща като предпазливост и като нужда първо да си сигурен, а после да покажеш.
+From the inside, having a secure base feels like freedom to try without calculating consequences at every step, and calm about failure: "if it doesn't work, I'll say so and we'll figure something out". Its absence feels like caution and a need to be sure first and show later.
 
-Отвън базата се вижда като въпроси в началото, а не в края; като споделяне на незавършени неща; като обсъждане на неуспешни опити; като нестандартни подходи. Липсата ѝ се вижда като чакане на указания, споделяне само на готови резултати и следване на документацията без отклонения.
+From outside, the base shows as questions at the start rather than at the end; sharing unfinished things; discussing failed attempts; unconventional approaches. Its absence shows as waiting for instructions, sharing only finished results and following the documentation without deviation.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Сигурната база значи никакви изисквания.“** Базата е подкрепа за изследването, не отсъствие на очаквания. Изискванията могат да са високи.
+**"A secure base means no demands."** The base is support for exploration, not the absence of expectations. Demands can be high.
 
-**„Психологическата безопасност е да си мил.“** Тя е убеждението, че поемането на междуличностен риск няма да бъде наказано. В такъв екип могат да се казват и неприятни неща.
+**"Psychological safety means being nice."** It is the belief that taking interpersonal risks will not be punished. In such a team unpleasant things can be said too.
 
-**„Достатъчно е да си на разположение.“** Достъпността без ненамеса е контрол, а без насърчаване е неутрална.
+**"Being available is enough."** Availability without non-interference is control; without encouragement it is neutral.
 
-**„Това е въпрос на характер на служителите.“** Колко хората изследват зависи силно от базата, която имат.
+**"It's a matter of the employees' character."** How much people explore depends strongly on the base they have.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: има ли достъпност, ненамеса и насърчаване, каква е базата и какво изследване следва.
+For each situation, ask: is there availability, non-interference and encouragement, what is the base, and what exploration follows.
 
-**Ситуация 1 (решена).** Двата екипа от началото на урока. След два месеца вторият ръководител пита защо неговият екип „няма идеи“, след като той е винаги на разположение и помага на всеки.
+**Situation 1 (worked).** The two teams from the start of the lesson. After two months the second manager asks why his team "has no ideas", given that he is always available and helps everyone.
 
-*Прочит.* Вторият ръководител наистина е достъпен. Но той се намесва в подхода още в началото и при проблем търси виновник. Намесата отнема изследването от хората: те се научават да чакат указания. Търсенето на виновник прави цената на неуспеха висока: те се научават да показват само сигурни неща. Затова неговата достъпност не създава база, а контрол. Първият ръководител съчетава трите характеристики: достъпен е, не се намесва в подхода и насърчава опитите. Затова неговият екип изследва. Липсата на идеи във втория екип не е липса на способност, а липса на база.
+*Reading.* The second manager really is available. But he interferes with the approach at the start and looks for a culprit when there is a problem. Interference takes exploration away from people: they learn to wait for instructions. Looking for a culprit raises the cost of failure: they learn to show only safe things. So his availability creates not a base but control. The first manager combines all three characteristics: she is available, does not interfere with the approach and encourages attempts. That is why her team explores. The lack of ideas in the second team is not a lack of ability but a lack of a base.
 
-**Ситуация 2.** Нов служител в първите си седмици никога не пита нищо на общите срещи, но пише дълги лични съобщения на един конкретен колега. Скоро започва да предлага идеи, но само в разговори с този колега, преди да ги каже пред екипа.
+**Situation 2.** A new employee in his first weeks never asks anything in team meetings but writes long direct messages to one particular colleague. Soon he starts proposing ideas, but only in conversations with that colleague, before saying them in front of the team.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Колегата е станал сигурна база: достъпен е, вероятно не съди и не се намесва, а насърчава. От тази база новият служител започва да изследва. Екипът като цяло още не е база за него, затова изпробва идеите си първо там, където е безопасно, и чак после ги показва пред всички. Това е нормалният ред: изследването започва от базата и се разширява.
+The colleague has become a secure base: available, probably non-judgmental and non-interfering, and encouraging. From this base the new employee starts exploring. The team as a whole is not yet a base for him, so he tries out his ideas first where it is safe and only then shows them to everyone. This is the normal order: exploration starts from the base and widens.
 
 </details>
 
-**Ситуация 3.** След сериозен инцидент ръководството провежда разбор, в който всяка стъпка се анализира, за да се установи „кой е отговорен“. В следващите месеци екипите започват да документират всичко подробно и да искат писмено одобрение за решения, които преди са вземали сами.
+**Situation 3.** After a serious incident, leadership runs a review in which every step is analyzed to establish "who is responsible". In the following months teams start documenting everything in detail and asking for written approval for decisions they used to make themselves.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Търсенето на отговорен е разрушило базата: неуспехът сега има висока цена в измерението „безопасност сред хората“. Подробното документиране и писмените одобрения са защита: хората намаляват риска, като прехвърлят решенията и оставят следа. Изследването и самостоятелните решения намаляват, защото вече няма база, към която да се върнеш, ако нещо се обърка.
+The search for a responsible person has destroyed the base: failure now carries a high cost in the dimension "safety among people". The detailed documentation and written approvals are protection: people reduce risk by passing decisions upward and leaving a trail. Exploration and independent decisions decrease, because there is no longer a base to return to if something goes wrong.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Кои са трите характеристики на сигурната база според изследването на двойките?</summary>
+<summary>1. What are the three characteristics of a secure base according to the couples study?</summary>
 
-Достъпност (подкрепата е на разположение, ако е нужна), ненамеса (не се намесва в подхода) и насърчаване (подкрепя опита). Трите силно предсказват колко ще изследва човекът.
-
-</details>
-
-<details>
-<summary>2. Какво е психологическата безопасност и с какво е свързана в изследването на 51 екипа?</summary>
-
-Споделеното убеждение в екипа, че е безопасно да се поема междуличностен риск. Тя е свързана с поведение, насочено към учене: търсене на обратна връзка, споделяне на информация, питане за помощ и обсъждане на грешки.
+Availability (support is there if needed), non-interference (no interfering with the approach) and encouragement (supporting the attempt). All three strongly predict how much the person will explore.
 
 </details>
 
 <details>
-<summary>3. Защо сигурната база освобождава капацитет?</summary>
+<summary>2. What is psychological safety, and what is it associated with in the study of 51 teams?</summary>
 
-Защото когато човек не знае дали ще има подкрепа, ако нещо се обърка, част от вниманието му е заета с оценката на този риск. Когато базата е сигурна, тази оценка не е нужна, и капацитетът отива за самото изследване.
-
-</details>
-
-<details>
-<summary>4. Защо ръководител, който е винаги на разположение и винаги помага, може да не е сигурна база?</summary>
-
-Защото ако се намесва в подхода на хората, отнема изследването от тях. Достъпността без ненамеса е контрол.
+A shared belief in the team that it is safe to take interpersonal risks. It is associated with learning behavior: seeking feedback, sharing information, asking for help and discussing errors.
 
 </details>
 
 <details>
-<summary>5. Може ли сигурната база да е някой друг, а не ръководителят?</summary>
+<summary>3. Why does a secure base free capacity?</summary>
 
-Да. Опитен колега, който е достъпен, не се намесва и насърчава опитите, може да изпълнява същата роля. Психологическата безопасност е характеристика на целия екип.
+Because when a person does not know whether there will be support if something goes wrong, part of their attention is taken up with evaluating that risk. When the base is secure, this evaluation is not needed, and capacity goes to the exploration itself.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why might a manager who is always available and always helps not be a secure base?</summary>
 
-Изследването на ново започва от сигурна база: някой или нещо, към което човек може да се върне, ако нещо се обърка. При възрастните три характеристики правят един човек сигурна база за друг: достъпност, ненамеса и насърчаване. В екипите сходната роля има психологическата безопасност, която е свързана с поведение, насочено към учене. Сигурната база освобождава капацитета, който иначе би бил зает с оценката на риска, затова иновацията в един екип зависи не само от ресурсите и уменията, а от отношенията.
+Because if they interfere with people's approach, they take the exploration away from them. Availability without non-interference is control.
 
-**Следва:** Lesson 018 — Mistakes: How Error Is Registered. Как се регистрира грешката и какво решава дали тя ще стане урок или заплаха.
+</details>
+
+<details>
+<summary>5. Can the secure base be someone other than the manager?</summary>
+
+Yes. An experienced colleague who is available, does not interfere and encourages attempts can play the same role. Psychological safety is a property of the whole team.
+
+</details>
+
+## In brief
+
+Exploring the new starts from a secure base: someone or something a person can return to if something goes wrong. In adults, three characteristics make one person a secure base for another: availability, non-interference and encouragement. In teams, psychological safety plays a similar role, and it is associated with learning behavior. A secure base frees the capacity that would otherwise be taken up with evaluating risk, which is why innovation in a team depends not only on resources and skills but on relationships.
+
+**Next:** Lesson 018 — Mistakes: How Error Is Registered. How an error is registered, and what decides whether it becomes a lesson or a threat.
 
 ---
 
-## Източници
+## Sources
 
 1. Feeney BC, Collins NL (2019). The importance of relational support for attachment and exploration needs. *Current Opinion in Psychology*, 25, 182–186. DOI: [10.1016/j.copsyc.2018.11.011](https://doi.org/10.1016/j.copsyc.2018.11.011)
 2. Feeney BC, Thrush RL (2010). Relationship influences on exploration in adulthood: the characteristics and function of a secure base. *Journal of Personality and Social Psychology*, 98(1), 57–76. DOI: [10.1037/a0016961](https://doi.org/10.1037/a0016961)

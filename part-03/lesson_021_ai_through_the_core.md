@@ -1,168 +1,168 @@
 # Lesson 021 — Artificial Intelligence Through the Core
 
-**Основна концепция:** Изкуственият интелект като условие  
-**Основа от NSS:** [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load), [NSS 069 — When Effort Fails](https://undercurremt.github.io/NSS/#/part-08/lesson_069_when_effort_fails)  
-**Предпоставки:** Lessons 005, 006, 010, 011, 012, 016  
-**Свързани уроци:** Lessons 020, 022, 036
+**Core concept:** AI as a condition  
+**Foundation in NSS:** [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load), [NSS 069 — When Effort Fails](https://undercurremt.github.io/NSS/#/part-08/lesson_069_when_effort_fails)  
+**Prerequisites:** Lessons 005, 006, 010, 011, 012, 016  
+**Related lessons:** Lessons 020, 022, 036
 
 ---
 
-> **Водещ въпрос:** Какво регистрира нервната система, когато в работата навлиза изкуствен интелект, и кои механизми от курса задейства това?
+> **Guiding question:** What does the nervous system register when AI enters work, and which mechanisms from the course does this set off?
 
-**Къде сме.** Това е последният урок от ядрото на курса. Той не въвежда нов механизъм, а прилага всичко досега към едно конкретно условие на съвременната работа: навлизането на изкуствения интелект. Изкуственият интелект не е механизъм на нервната система. Той е условие, което тя оценява по шестте измерения, които познаваме от Lesson 001. Затова урокът е построен като упражнение в прочит през цялото ядро.
+**Where we are.** This is the last lesson of the core of the course. It introduces no new mechanism; it applies everything so far to one concrete condition of modern work: the arrival of AI. AI is not a mechanism of the nervous system. It is a condition the nervous system evaluates along the six dimensions we know from Lesson 001. That is why the lesson is built as an exercise in reading through the whole core.
 
-Едно предупреждение в началото. Изследванията за това как изкуственият интелект влияе на хората в работата са нови, малко на брой и често са самооценки. Механизмите, през които го разглеждаме, са изследвани от десетилетия. Затова урокът стъпва на тях, а не на твърдения за самия изкуствен интелект.
+A warning at the start. Research on how AI affects people at work is new, scarce and often based on self-report. The mechanisms through which we look at it have been studied for decades. So the lesson rests on them, not on claims about AI itself.
 
-## 1. Едно съобщение, много реакции
+## 1. One message, many reactions
 
-Компания изпраща съобщение до всички служители: „Ставаме компания, която поставя изкуствения интелект на първо място. Очакваме значително повишаване на продуктивността през следващата година. Ролите ще се развиват. Подробностите ще бъдат обявени през следващото тримесечие.“
+A company sends a message to all employees: "We are becoming an AI-first company. We expect a significant increase in productivity over the next year. Roles will evolve. Details will be announced next quarter."
 
-В един и същ екип реакциите са много различни. Млада разработчичка е въодушевена и започва да изпробва нови инструменти още същия ден. Опитен архитект е раздразнен и в разговорите казва, че „това сме го виждали и с други модни вълни“. Тестер от десет години в компанията не казва нищо, но вечерта започва да преглежда обяви за работа. Ръководителят на екипа не знае какво да отговори на въпросите, защото и той не знае повече.
+Within one team the reactions are very different. A junior developer is excited and starts trying new tools the same day. An experienced architect is irritated and says in conversations that "we've seen this with other hype cycles". A tester who has been with the company for ten years says nothing, but that evening starts browsing job listings. The team lead does not know how to answer the questions, because he does not know any more than they do.
 
-Обичайното обяснение е, че хората имат различно отношение към технологиите. Механизмът показва, че едно съобщение засяга шест измерения по различен начин при различните хора.
+The usual explanation is that people have different attitudes toward technology. The mechanism shows that one message touches six dimensions differently in different people.
 
-## 2. Шестте измерения през изкуствения интелект
+## 2. The six dimensions through AI
 
-**Справяне.** Изкуственият интелект добавя изисквания: да се научат нови инструменти, да се постигне по-висока продуктивност. Той добавя и ресурс: инструментите могат да поемат част от работата. Кое надделява, зависи от съотношението (Lesson 002) и от това дали има капацитет за учене (Lesson 016). Когато ученето се очаква „в движение“, то се конкурира с работата.
+**Coping.** AI adds demands: learning new tools, reaching higher productivity. It also adds resources: the tools can take over part of the work. Which prevails depends on the ratio (Lesson 002) and on whether there is capacity for learning (Lesson 016). When learning is expected "on the fly", it competes with the work.
 
-**Влияние.** Решенията за това кои инструменти, как и с каква цел се въвеждат, често се вземат централно. Ако хората нямат думата за това как ще се промени работата им, влиянието намалява (Lesson 005). За някои инструментите увеличават влиянието: могат да правят неща, които преди не са могли.
+**Influence.** Decisions about which tools are introduced, how and for what purpose are often made centrally. If people have no say in how their work will change, influence drops (Lesson 005). For some, the tools increase influence: they can do things they could not do before.
 
-**Предвидимост.** „Ролите ще се развиват, подробностите следват“ е неяснота: изходите са известни, но шансовете не (Lesson 007). Без срок тя е продължителна несигурност (Lesson 009). А инструментите се сменят на всеки няколко месеца, което е промяна след промяна (Lesson 012).
+**Predictability.** "Roles will evolve, details to follow" is ambiguity: the outcomes are known but the odds are not (Lesson 007). With no end date it is prolonged uncertainty (Lesson 009). And the tools change every few months, which is change on top of change (Lesson 012).
 
-**Безопасност сред хората.** Когато инструмент прави евтино умение, което е било ценено, засегнати са едновременно ресурсът и мястото на човека в групата (Lesson 011). Когато продуктивността започне да се измерва автоматично, добавя се и оценка (Lesson 022).
+**Safety among people.** When a tool makes a once-valued skill cheap, both the resource and the person's place in the group are affected at once (Lesson 011). When productivity starts to be measured automatically, evaluation is added too (Lesson 022).
 
-**Смисъл.** Ако изкуственият интелект поеме частта от работата, която хората са намирали за смислена (създаването, решаването), а за тях остане проверката, усилието може да започне да изглежда безсмислено (Lesson 044).
+**Meaning.** If AI takes over the part of the work people found meaningful (creating, solving) and what is left to them is checking, effort can start to seem pointless (Lesson 044).
 
-**Спиране.** Очакването за по-висока продуктивност и за постоянно учене може да премахне периодите, в които мобилизацията приключва (Lesson 008).
+**Stopping.** The expectation of higher productivity and constant learning can remove the periods in which mobilization ends (Lesson 008).
 
-## 3. Защо изкуственият интелект засяга толкова много наведнъж
+## 3. Why AI touches so much at once
 
-*Тук тълкуваме.* Повечето промени в работата засягат едно или две измерения. Нов процес засяга предвидимостта и влиянието. Нов ръководител засяга безопасността сред хората. Изкуственият интелект е необичаен, защото засяга всичките шест едновременно, и то при много хора наведнъж.
+*Here we interpret.* Most changes at work touch one or two dimensions. A new process touches predictability and influence. A new manager touches safety among people. AI is unusual because it touches all six at once, and for many people at once.
 
-Освен това той съчетава няколко механизма, които поотделно вече са тежки: несигурност без край (Lesson 009), загуба на стойност на компетентността (Lesson 011), промяна след промяна (Lesson 012), учене при ограничен капацитет (Lesson 016) и прехвърляне на мисленето, което променя уменията (Lesson 020). От Lesson 001 знаем, че измеренията се засилват едно друго. Затова реакциите към изкуствения интелект често са по-силни, отколкото изглежда оправдано, ако се гледа само конкретната промяна в работата.
+It also combines several mechanisms that are already heavy on their own: uncertainty without end (Lesson 009), the loss of value of competence (Lesson 011), change on top of change (Lesson 012), learning with limited capacity (Lesson 016) and offloading thinking, which changes skills (Lesson 020). From Lesson 001 we know that the dimensions amplify one another. That is why reactions to AI are often stronger than seems justified if one looks only at the concrete change in the work.
 
-Има и още нещо. Изкуственият интелект засяга въпроса за собственото място в бъдещето, а не само в настоящата работа. Това е несигурност в най-широкия смисъл: неизвестното, а не просто неяснота (Lesson 007).
+There is something more. AI touches the question of one's own place in the future, not only in the current job. This is uncertainty in the broadest sense: the unknown, not just ambiguity (Lesson 007).
 
-## 4. Какво решава как ще бъде оценен
+## 4. What decides how it is evaluated
 
-Изкуственият интелект сам по себе си не е нито предизвикателство, нито заплаха. Посоката зависи от условията, и те са същите като при всяка промяна.
+AI by itself is neither a challenge nor a threat. The direction depends on the conditions, and they are the same as with any change.
 
-**Колко ясна е информацията.** Превръщането на неизвестното в неяснота и на неяснотата в риск намалява натоварването, дори когато новината не е добра (Lesson 007). „Ролите ще се развиват“ натоварва повече от конкретно описание какво ще се промени и кога.
+**How clear the information is.** Turning the unknown into ambiguity and ambiguity into risk reduces the load, even when the news is not good (Lesson 007). "Roles will evolve" weighs more than a concrete description of what will change and when.
 
-**Имат ли хората влияние.** Изследванията на организационната промяна показват, че участието в решенията намалява несигурността за структурата и за собствената работа и увеличава контрола [1]. Няма причина това да е различно при изкуствения интелект.
+**Whether people have influence.** Research on organizational change shows that participation in decisions reduces uncertainty about the structure and about one's own job, and increases control [1]. There is no reason this should be different with AI.
 
-**Има ли капацитет за учене.** Ученето изисква капацитет, който не е зает (Lesson 016).
+**Whether there is capacity for learning.** Learning requires capacity that is not already taken (Lesson 016).
 
-**Как се третира опитът.** Ако опитът на хората се използва в новата ситуация, например за проверка и за разбиране на нетипичните случаи, стойността му се запазва (Lesson 011).
+**How experience is treated.** If people's experience is used in the new situation, for example for checking and for understanding atypical cases, its value is preserved (Lesson 011).
 
-**Има ли сигурна база.** Изпробването на нови инструменти е търсене, а търсенето изисква безопасност (Lessons 014, 017).
+**Whether there is a secure base.** Trying out new tools is exploration, and exploration requires safety (Lessons 014, 017).
 
-**Как хората оценяват себе си и инструмента.** Анкета сред служители, които използват генеративен изкуствен интелект, показва, че по-голямото доверие в инструмента е свързано с по-малко критично мислене, а по-голямото доверие в себе си с повече [2]. Отношението към инструмента влияе на това как хората работят с него.
+**How people rate themselves and the tool.** A survey of employees using generative AI shows that greater trust in the tool is associated with less critical thinking, and greater self-confidence with more [2]. The attitude toward the tool affects how people work with it.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Въодушевлението и съпротивата са две оценки на едно и също.** Хората, които са въодушевени, често имат повече ресурс и по-малко за губене. Тези, които се съпротивляват, често имат повече вложено в уменията, които губят стойност. Нито едното, нито другото не е отношение към технологията като такава.
+**Enthusiasm and resistance are two evaluations of the same thing.** People who are enthusiastic often have more resources and less to lose. Those who resist often have more invested in skills that are losing value. Neither is an attitude toward the technology as such.
 
-**„Страхът от изкуствения интелект“ не е ирационален.** Той е оценка на реални условия: несигурност без срок, загуба на стойност на уменията, изисквания без капацитет. Отношението към него като към ирационален страх засилва заплахата, защото добавя оценка.
+**"Fear of AI" is not irrational.** It is an evaluation of real conditions: uncertainty with no end date, loss of value of skills, demands without capacity. Treating it as irrational fear strengthens the threat, because it adds evaluation.
 
-**Мълчанието е най-тревожната реакция.** Хората, които не казват нищо, може да са спокойни. Може обаче и да са в най-тежкото състояние: оттегляне или тихо търсене на изход.
+**Silence is the most worrying reaction.** People who say nothing may be calm. But they may also be in the hardest state: withdrawal, or quietly looking for a way out.
 
-**Ръководителят без информация е също в несигурност.** Той не може да даде сигнал за безопасност, който сам няма. Неговата нервна система оценява същите условия.
+**A manager without information is also in uncertainty.** They cannot give a safety signal they do not have themselves. Their nervous system is evaluating the same conditions.
 
-**Въвеждането на инструментите не е краят на промяната.** За нервната система промяната е завършена, когато новият модел на работа предвижда толкова точно, колкото стария (Lesson 010). С изкуствения интелект това може да не се случи скоро, защото самите инструменти продължават да се сменят.
+**Rolling out the tools is not the end of the change.** For the nervous system the change is complete when the new model of work predicts as accurately as the old one (Lesson 010). With AI this may not happen soon, because the tools themselves keep changing.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-За всяко измерение има отличителни признаци. **Справяне:** повърхностно използване на инструментите, „нямам време да го науча“. **Влияние:** цинизъм, „и без това ще решат горе“. **Предвидимост:** слухове, постоянни въпроси, кратки хоризонти на планиране. **Безопасност сред хората:** остра критика към инструментите от опитните, подчертаване на собствения принос, документиране за защита. **Смисъл:** спад в ангажираността при запазена продуктивност. **Спиране:** работа вечер, за да се „навакса“ с ученето.
+Each dimension has its distinctive signs. **Coping:** superficial use of the tools, "I don't have time to learn it". **Influence:** cynicism, "they'll decide upstairs anyway". **Predictability:** rumors, constant questions, short planning horizons. **Safety among people:** sharp criticism of the tools from experienced people, emphasizing one's own contribution, documenting for self-protection. **Meaning:** falling engagement while productivity holds. **Stopping:** working evenings to "catch up" on learning.
 
-Повечето хора показват признаци в няколко измерения наведнъж.
+Most people show signs in several dimensions at once.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Реакциите към изкуствения интелект са въпрос на отношение към технологията.“** Те са оценка на условия по шестте измерения.
+**"Reactions to AI are a matter of attitude toward technology."** They are evaluations of conditions along the six dimensions.
 
-**„Младите приемат по-лесно, защото са по-гъвкави.“** Често имат по-малко вложено и по-малко за губене (Lesson 011).
+**"Young people adapt more easily because they are more flexible."** Often they have less invested and less to lose (Lesson 011).
 
-**„Знаем как изкуственият интелект влияе на хората.“** Изследванията са нови и малко. Знаем как работят механизмите, които той задейства.
+**"We know how AI affects people."** The research is new and scarce. We know how the mechanisms it sets off work.
 
-**„Щом инструментите са въведени, промяната е направена.“** Промяната на модела на работа отнема много повече време от въвеждането на инструментите.
+**"Once the tools are rolled out, the change is done."** Changing the model of work takes much longer than rolling out the tools.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-Тук упражнението е по-широко от обикновено: прочети всяка ситуация през всичките шест измерения.
+Here the exercise is broader than usual: read each situation through all six dimensions.
 
-**Ситуация 1 (решена).** Съобщението от началото на урока и тримата души в екипа.
+**Situation 1 (worked).** The message from the start of the lesson and the three people in the team.
 
-*Прочит.* Съобщението засяга и шестте измерения. Справяне: нови изисквания (продуктивност, учене) без ясно добавен ресурс. Влияние: решението е взето централно. Предвидимост: „ролите ще се развиват“ е неяснота без срок. Безопасност сред хората: не е ясно чии умения ще запазят стойност. Смисъл: не е ясно коя част от работата ще остане. Спиране: очакването за по-висока продуктивност намалява времето без мобилизация.
+*Reading.* The message touches all six dimensions. Coping: new demands (productivity, learning) with no clearly added resources. Influence: the decision was made centrally. Predictability: "roles will evolve" is ambiguity with no end date. Safety among people: it is not clear whose skills will keep their value. Meaning: it is not clear which part of the work will remain. Stopping: the expectation of higher productivity reduces time without mobilization.
 
-Младата разработчичка има по-малко вложено в старите умения, повече време пред себе си и вероятно повече свободен капацитет. За нея сравнението дава предизвикателство. Архитектът има много вложено в уменията си и в мястото си в групата. Раздразнението и омаловажаването са защита на идентичността (Lesson 011), което не значи, че критиката му е без основание. Тестерът е в най-тежкото положение: работата му е от типа, който най-лесно се автоматизира, а неяснотата е голяма. Мълчанието и търсенето на изход са опит да си върне влиянието, като сам вземе решение. Ръководителят е в несигурност като всички, и затова не може да даде сигнал за безопасност. Едно съобщение, четири различни оценки.
+The junior developer has less invested in the old skills, more time ahead of her and probably more free capacity. For her the comparison comes out as a challenge. The architect has a lot invested in his skills and his place in the group. The irritation and dismissiveness are protection of identity (Lesson 011), which does not mean his criticism is unfounded. The tester is in the hardest position: his work is the kind most easily automated, and the ambiguity is great. The silence and the job search are an attempt to regain influence by making a decision himself. The team lead is in uncertainty like everyone else, and that is why he cannot give a safety signal. One message, four different evaluations.
 
-**Ситуация 2.** Друга компания въвежда същите инструменти по различен начин. Всеки екип избира двама души, които три месеца изпробват инструментите и предлагат правила за използването им в екипа. Компанията обявява, че никоя роля няма да бъде съкратена заради изкуствения интелект през следващите две години.
+**Situation 2.** Another company introduces the same tools differently. Each team picks two people who spend three months trying the tools and propose rules for using them in the team. The company announces that no role will be cut because of AI for the next two years.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Предвидимост: ангажиментът за две години превръща неизвестното в нещо с ясна граница. Влияние: екипите сами определят правилата за използване. Справяне: изпробването е отделено време, а не „в движение“. Безопасност сред хората: опитът на хората се използва, за да се определи как да се работи. Търсене: хората, които изпробват, имат сигурна база. Сравнението вероятно дава предизвикателство при повече хора. Ангажиментът за ролите има смисъл само ако е надежден: ако бъде нарушен, сигналът за безопасност се губи (Lesson 008).
+Predictability: the two-year commitment turns the unknown into something with a clear boundary. Influence: the teams set the usage rules themselves. Coping: trying the tools has dedicated time rather than happening "on the fly". Safety among people: people's experience is used to decide how to work. Exploration: the people trying the tools have a secure base. The comparison probably comes out as a challenge for more people. The commitment on roles makes sense only if it is reliable: if it is broken, the safety signal is lost (Lesson 008).
 
 </details>
 
-**Ситуация 3.** Шест месеца след въвеждането на инструментите продуктивността на един екип е по-висока, но анкетата за ангажираност показва спад. Хората казват, че „работата е станала проверка на чужда работа“.
+**Situation 3.** Six months after the tools were introduced, one team's productivity is higher, but the engagement survey shows a drop. People say that "the job has become checking someone else's work".
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Справянето е подобрено: повече работа се свършва. Но смисълът е засегнат: частта от работата, която хората са намирали за смислена (създаването), е поета от инструмента, а за тях е останала проверката. Безопасността сред хората също може да е засегната, ако уменията, с които са били ценени, вече не се виждат. Продуктивността и ангажираността могат да вървят в различни посоки, защото измерват различни измерения.
+Coping has improved: more work gets done. But meaning is affected: the part of the work people found meaningful (creating) has been taken over by the tool, and what is left to them is checking. Safety among people may also be affected if the skills they were valued for are no longer visible. Productivity and engagement can move in different directions because they measure different dimensions.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Защо изкуственият интелект не е механизъм на нервната система, а условие?</summary>
+<summary>1. Why is AI not a mechanism of the nervous system but a condition?</summary>
 
-Защото нервната система не реагира на изкуствения интелект като такъв. Тя оценява условията, които той създава в работата: изисквания, влияние, предвидимост, място в групата, смисъл и възможност за спиране.
-
-</details>
-
-<details>
-<summary>2. Защо реакциите към изкуствения интелект често са по-силни, отколкото изглежда оправдано от конкретната промяна в работата?</summary>
-
-Защото той засяга и шестте измерения едновременно и съчетава няколко тежки механизма: несигурност без край, загуба на стойност на компетентността, промяна след промяна, учене при ограничен капацитет и промяна на уменията. Измеренията се засилват едно друго.
+Because the nervous system does not react to AI as such. It evaluates the conditions AI creates at work: demands, influence, predictability, place in the group, meaning and the possibility of stopping.
 
 </details>
 
 <details>
-<summary>3. Защо въодушевлението на едни и съпротивата на други не са въпрос на отношение към технологията?</summary>
+<summary>2. Why are reactions to AI often stronger than the concrete change in the work seems to justify?</summary>
 
-Защото са различни оценки на едни и същи условия от хора с различни ресурси, различно вложено в старите умения и различно място в групата.
-
-</details>
-
-<details>
-<summary>4. Кои условия правят по-вероятно изкуственият интелект да бъде оценен като предизвикателство, а не като заплаха?</summary>
-
-Ясна информация (риск вместо неяснота), влияние на хората върху начина на въвеждане, капацитет за учене, използване на опита на хората, сигурна база за изпробване и надеждни сигнали за безопасност.
+Because it touches all six dimensions at once and combines several heavy mechanisms: uncertainty without end, loss of value of competence, change on top of change, learning with limited capacity and changes to skills. The dimensions amplify one another.
 
 </details>
 
 <details>
-<summary>5. Защо урокът стъпва на общите механизми, а не на изследвания за самия изкуствен интелект?</summary>
+<summary>3. Why are some people's enthusiasm and others' resistance not a matter of attitude toward technology?</summary>
 
-Защото изследванията за изкуствения интелект в работата са нови, малко на брой и често са самооценки. Механизмите, които той задейства, са изследвани от десетилетия.
+Because they are different evaluations of the same conditions by people with different resources, different investment in the old skills and different places in the group.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Which conditions make it more likely that AI is evaluated as a challenge rather than a threat?</summary>
 
-Изкуственият интелект не е нов механизъм, а условие, което нервната система оценява по шестте измерения: справяне, влияние, предвидимост, безопасност сред хората, смисъл и спиране. Необичайното в него е, че засяга и шестте едновременно и съчетава няколко тежки механизма от курса. Затова едно и също съобщение води до въодушевление, съпротива и мълчание в един екип, и нито една от тези реакции не е отношение към технологията като такава. Посоката зависи от същите условия като при всяка промяна: яснота, влияние, капацитет, стойността на опита и сигурната база.
+Clear information (risk instead of ambiguity), people's influence over how it is introduced, capacity for learning, use of people's experience, a secure base for trying things and reliable safety signals.
 
-**Следва:** Lesson 022 — Being Evaluated. Защо самото наблюдение и оценяване от другите е един от най-силните отключващи фактори на стресовата ос.
+</details>
+
+<details>
+<summary>5. Why does the lesson rest on general mechanisms rather than on research about AI itself?</summary>
+
+Because research on AI at work is new, scarce and often self-report. The mechanisms it sets off have been studied for decades.
+
+</details>
+
+## In brief
+
+AI is not a new mechanism but a condition the nervous system evaluates along the six dimensions: coping, influence, predictability, safety among people, meaning and stopping. What is unusual about it is that it touches all six at once and combines several heavy mechanisms from the course. That is why the same message produces enthusiasm, resistance and silence in one team, and none of these reactions is an attitude toward the technology as such. The direction depends on the same conditions as with any change: clarity, influence, capacity, the value of experience and a secure base.
+
+**Next:** Lesson 022 — Being Evaluated. Why simply being watched and evaluated by others is one of the strongest triggers of the stress axis.
 
 ---
 
-## Източници
+## Sources
 
 1. Bordia P, Hobman E, Jones E, Gallois C, Callan VJ (2004). Uncertainty during organizational change: types, consequences, and management strategies. *Journal of Business and Psychology*, 18(4), 507–532. DOI: [10.1023/B:JOBU.0000028449.99127.f7](https://doi.org/10.1023/B:JOBU.0000028449.99127.f7)
 2. Lee H-P, Sarkar A, Tankelevitch L, Drosos I, Rintel S, Banks R, Wilson N (2025). The impact of generative AI on critical thinking: self-reported reductions in cognitive effort and confidence effects from a survey of knowledge workers. *Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems*, 1121. DOI: [10.1145/3706598.3713778](https://doi.org/10.1145/3706598.3713778)
