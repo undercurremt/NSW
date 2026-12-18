@@ -1,163 +1,163 @@
 # Lesson 053 — Predictability During Change
 
-**Основна концепция:** Предвидимост при промяна  
-**Основа от NSS:** [NSS 054 — The Predicting Brain: Sensation and Meaning](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain)  
-**Предпоставки:** Lesson 006 — Uncertainty: Not Knowing as a Load; Lesson 050 — How to Read the Evidence on Interventions  
-**Свързани уроци:** Lessons 010, 046, 047, 051
+**Core concept:** Predictability during change  
+**Foundation in NSS:** [NSS 054 — The Predicting Brain: Sensation and Meaning](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain)  
+**Prerequisites:** Lesson 006 — Uncertainty: Not Knowing as a Load; Lesson 050 — How to Read the Evidence on Interventions  
+**Related lessons:** Lessons 010, 046, 047, 051
 
 ---
 
-> **Водещ въпрос:** Какво показват изследванията за комуникацията и участието при реорганизации и технологични промени?
+> **Guiding question:** What does research show about communication and participation during reorgs and technology change?
 
-**Къде сме.** В Lesson 006 видяхме, че неизвестността сама по себе си е натоварване. В Lesson 010 видяхме, че промяната е моментът, в който предвижданията на нервната система спират да работят. В Lesson 046 видяхме как продължителната неизвестност държи цели групи в мобилизация. Това е измерението **предвидимост**: оценката „Знам ли какво предстои?“. Тук питаме какво може да направи една организация, когато промяната е неизбежна, а резултатът ѝ още не е известен.
+**Where we are.** In Lesson 006 we saw that the unknown is a load in itself. In Lesson 010 we saw that change is the moment when the nervous system's predictions stop working. In Lesson 046 we saw how prolonged uncertainty keeps whole groups in mobilization. This is the dimension of **predictability**: the evaluation "Do I know what's coming?" Here we ask what an organization can do when change is unavoidable and its outcome is not yet known.
 
-## 1. Две сливания
+## 1. Two mergers
 
-Банка обединява два ИТ отдела. Ръководството на първия изпраща имейл: „За вас нищо няма да се промени. Ще ви информираме, когато има подробности.“ След това четири месеца няма нищо. В коридорите се говори, че половината екипи ще бъдат закрити. Двама от най-опитните инженери напускат. Накрая се оказва, че два от осемте екипа наистина ще бъдат обединени.
+A bank combines two IT departments. Leadership of the first sends an email: "Nothing will change for you. We'll let you know when there are details." Then there is nothing for four months. In the hallways people say half the teams will be shut down. Two of the most experienced engineers leave. In the end it turns out that two of the eight teams will indeed be merged.
 
-Във втория отдел ръководителката изпраща кратко съобщение всяка седмица, със същата структура: какво знаем, какво още не знаем и кога ще го знаем. Отделът има отворена линия за въпроси, а отговорите се публикуват за всички. Когато става ясно, че екипите ще бъдат преструктурирани, хората от засегнатите екипи участват в проектирането на новата структура. Резултатът е подобен на този в първия отдел. Но никой не напуска преди решението.
+In the second department the head sends a short message every week, always with the same structure: what we know, what we don't know yet, and when we'll know it. The department has an open channel for questions, and the answers are posted for everyone. When it becomes clear that teams will be restructured, people from the affected teams take part in designing the new structure. The outcome is similar to the first department's. But nobody leaves before the decision.
 
-## 2. Механизмът: какво показват изследванията
+## 2. The mechanism: what the research shows
 
-**Полеви експеримент при сливане.** Швайгър и ДеНиси изследват две предприятия на една компания, която току-що е обявила сливане [1]. В едното служителите получават **реалистичен преглед на сливането**: програма от честни съобщения за това какво се случва и какво предстои. В другото получават ограничена информация. Данните се събират четири пъти. Реалистичният преглед намалява неблагоприятните последици от сливането за служителите.
+**A field experiment during a merger.** Schweiger and DeNisi studied two plants of one company that had just announced a merger [1]. In one, employees received a **realistic merger preview**: a program of honest communications about what was happening and what was coming. In the other, they received limited information. Data were collected four times. The realistic preview reduced the merger's harmful consequences for employees.
 
-**Видове неизвестност.** Бордия и колеги разграничават три вида неизвестност при промяна [2]. **Стратегическата** е за посоката на организацията: защо се прави промяната и накъде отива. **Структурната** е за това как ще бъде организирана работата. **Неизвестността за собствената работа** е за това какво ще стане с конкретния човек: дали ще запази работата си, какво ще прави, с кого. Авторите намират, че ефектът на неизвестността за собствената работа върху психологическото напрежение минава през усещането за контрол. Комуникацията от ръководството намалява основно стратегическата неизвестност. Участието в решенията намалява структурната и неизвестността за собствената работа. Авторите заключават, че участието може да прекъсне вредните ефекти на неизвестността, като дава на хората усещане за контрол.
+**Types of uncertainty.** Bordia and colleagues distinguish three types of uncertainty during change [2]. **Strategic** uncertainty concerns the organization's direction: why the change is happening and where it is going. **Structural** uncertainty concerns how work will be organized. **Job-related** uncertainty concerns what will happen to the individual: whether they will keep their job, what they will do, with whom. The authors find that the effect of job-related uncertainty on psychological strain runs through the sense of control. Communication from leadership mainly reduces strategic uncertainty. Participation in decisions reduces structural and job-related uncertainty. The authors conclude that participation can interrupt the harmful effects of uncertainty by giving people a sense of control.
 
-**Неизвестността не свършва с решението.** Паулсен и колеги изследват служители по време на съкращения, като сравняват останалите и съкратените [3]. Неизвестността за работата и личният контрол са пряко свързани с емоционалното изтощение и с удовлетворението от работата. По време на изпълнението на съкращенията останалите имат повече личен контрол от съкратените, но двете групи съобщават за подобна неизвестност за работата.
+**Uncertainty doesn't end with the decision.** Paulsen and colleagues studied employees during downsizing, comparing survivors and those laid off [3]. Job uncertainty and personal control were directly linked to emotional exhaustion and job satisfaction. During the implementation of the layoffs, survivors had more personal control than those laid off, but the two groups reported similar job uncertainty.
 
-**Слуховете.** ДиФонцо и Бордия интервюират 15 мениджъри и специалисти по комуникация в големи компании [4]. Неуспешните стратегии за комуникация на промяната се отличават с широко разпространени слухове, които растат в атмосфера на неизвестност. Успешните разкриват, вместо да крият, намаляват неизвестността чрез общо планиране и поддържат доверието.
+**Rumors.** DiFonzo and Bordia interviewed 15 managers and communication specialists at large companies [4]. Unsuccessful strategies for communicating change were marked by widespread rumors that grew in an atmosphere of uncertainty. Successful ones revealed rather than concealed, reduced uncertainty through joint planning and maintained trust.
 
-**Изкуственият интелект.** Изследванията на интервенции, насочени специално към въвеждането на изкуствен интелект в работата, са все още малко. Нямаме полеви експерименти, сравними с този на Швайгър и ДеНиси. По-долу прилагаме механизма, но това е тълкувание, а не доказан резултат.
+**Artificial intelligence.** Research on interventions aimed specifically at introducing AI at work is still scarce. We have no field experiments comparable to Schweiger and DeNisi's. Below we apply the mechanism, but that is interpretation, not an established result.
 
-**Какъв вид доказателства са това.** Изследването на Швайгър и ДеНиси е рядък полеви експеримент, но с две предприятия. Изследванията на Бордия и Паулсен са анкетни, с ясни теоретични модели. Изследването на ДиФонцо и Бордия е качествено. Картината е последователна, но размерът на ефектите в друга организация не може да се предскаже.
+**What kind of evidence this is.** Schweiger and DeNisi's study is a rare field experiment, but with two plants. The studies by Bordia and Paulsen are surveys with clear theoretical models. DiFonzo and Bordia's study is qualitative. The picture is consistent, but the size of the effects in another organization cannot be predicted.
 
-## 3. Логиката: предвидимост на процеса, когато резултатът не е известен
+## 3. The logic: predictability of the process when the outcome isn't known
 
-*Тук тълкуваме.* В NSS 054 видяхме, че мозъкът постоянно предвижда какво ще се случи. Когато предвиждането е невъзможно, нервната система остава в готовност. Затова при промяна хората търсят информация, дори непълна, дори неприятна.
+*Here we interpret.* In NSS 054 we saw that the brain constantly predicts what will happen. When prediction is impossible, the nervous system stays on alert. That is why during change people look for information, even incomplete, even unpleasant.
 
-При промяна резултатът често не е известен дори на ръководството. Но има неща, които могат да се предвидят и без него: кога ще има информация, как ще се взема решението, кой ще участва. Предвидимостта на процеса е заместител на предвидимостта на резултата. Седмичното съобщение във втория отдел с „какво знаем, какво не знаем, кога ще знаем“ не премахва неизвестността. То я прави подредена. Нервната система може да предвиди кога ще научи повече.
+In change, the outcome is often not known even to leadership. But some things can be predicted without it: when there will be information, how the decision will be made, who will take part. Predictability of the process substitutes for predictability of the outcome. The weekly message in the second department with "what we know, what we don't know, when we'll know" doesn't remove the uncertainty. It makes it orderly. The nervous system can predict when it will learn more.
 
-Изследването на Бордия показва, че различните видове неизвестност изискват различни отговори [2]. Информацията от ръководството обяснява посоката, но не отговаря на въпроса „какво ще стане с мен“. На този въпрос по-добре отговаря участието, защото то връща влияние (Lesson 051). Неизвестността за собствената работа е най-близо до човека и най-силно засяга нервната му система. Затова точно там участието има най-голяма тежест.
+Bordia's study shows that different types of uncertainty require different responses [2]. Information from leadership explains the direction but doesn't answer the question "what will happen to me". Participation answers that question better, because it gives back influence (Lesson 051). Job-related uncertainty is closest to the person and affects their nervous system most strongly. That is exactly where participation carries the most weight.
 
-Изречението „за вас нищо няма да се промени“ изглежда успокояващо, но е рисковано. Ако се окаже невярно, то е нарушение на почтеността (Lesson 047), а такива нарушения се поправят най-трудно. Освен това то оставя празнота, която се запълва от слухове [4]. Слуховете също са опит за предвиждане. Нервната система предпочита лошо предвиждане пред никакво.
+The sentence "nothing will change for you" sounds reassuring but is risky. If it turns out to be untrue, it is an integrity violation (Lesson 047), and such violations are the hardest to repair. It also leaves a gap that gets filled with rumors [4]. Rumors are also an attempt at prediction. The nervous system prefers a bad prediction to none.
 
-Изследването на Паулсен показва, че неизвестността не свършва за тези, които остават [3]. Останалите имат повече контрол, но не по-малко неизвестност. Затова промяната не приключва с обявяването на решението.
+Paulsen's study shows that uncertainty doesn't end for those who stay [3]. Survivors have more control but no less uncertainty. That is why change doesn't end with the announcement of the decision.
 
-**Изкуственият интелект през същия механизъм.** При въвеждането на изкуствен интелект най-голямата неизвестност е за собствената работа: какво ще правя аз, ще бъда ли нужен. Ако механизмът на Бордия важи и тук, информацията за стратегията на компанията няма да отговори на този въпрос. По-вероятно е да помогне участието на хората в решенията как изкуственият интелект ще се използва в собствената им работа.
+**AI through the same mechanism.** When AI is introduced, the greatest uncertainty is job-related: what will I do, will I be needed. If Bordia's mechanism applies here too, information about company strategy won't answer that question. What is more likely to help is people's participation in decisions about how AI will be used in their own work.
 
-## 4. Какво показват изследванията
+## 4. What the research shows
 
-**Честната информация намалява последиците.** Реалистичният преглед при сливане намалява неблагоприятните последици в сравнение с ограничената информация [1].
+**Honest information reduces the consequences.** A realistic merger preview reduces harmful consequences compared with limited information [1].
 
-**Различните видове неизвестност изискват различни отговори.** Комуникацията намалява неизвестността за посоката, а участието намалява неизвестността за структурата и за собствената работа [2].
+**Different types of uncertainty require different responses.** Communication reduces uncertainty about direction, while participation reduces uncertainty about structure and about one's own job [2].
 
-**Контролът е механизмът и тук.** Ефектът на неизвестността за собствената работа върху напрежението минава през усещането за контрол [2][3].
+**Control is the mechanism here too.** The effect of job-related uncertainty on strain runs through the sense of control [2][3].
 
-**Неизвестността продължава след решението.** Останалите след съкращения имат подобна неизвестност като съкратените [3].
+**Uncertainty continues after the decision.** Survivors of layoffs have similar uncertainty to those laid off [3].
 
-**Слуховете запълват празнотата.** Неуспешната комуникация на промяната се разпознава по слуховете [4].
+**Rumors fill the gap.** Unsuccessful communication of change is recognizable by its rumors [4].
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Ръководителите често мълчат, докато не са сигурни.** Намерението е добро: да не тревожат хората с непълна информация. Но мълчанието не е отсъствие на информация. За нервната система то е информация, че нещо се крие.
+**Managers often stay silent until they are sure.** The intention is good: not to worry people with incomplete information. But silence is not an absence of information. For the nervous system it is information that something is being hidden.
 
-**„Ще ви кажем, когато знаем“ не дава предвидимост.** „Ще знаем до 15 март и ще ви кажем на 16-ти“ дава. Разликата е малка в думите и голяма за нервната система.
+**"We'll tell you when we know" doesn't give predictability.** "We'll know by March 15 and tell you on the 16th" does. The difference is small in words and large for the nervous system.
 
-**Най-добрите служители напускат първи.** Те имат най-много възможности навън. За тях цената на неизвестността е по-висока от цената на напускането.
+**The best people leave first.** They have the most options elsewhere. For them the cost of uncertainty is higher than the cost of leaving.
 
-**Хората искат да знаят и лошите новини.** Лошата новина, казана рано, позволява подготовка. Лошата новина, научена от слух, нарушава и предвидимостта, и доверието.
+**People want to hear bad news too.** Bad news told early allows preparation. Bad news learned from a rumor breaches both predictability and trust.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-- Хората задават едни и същи въпроси на различни места, без да получат отговор.
-- Слуховете се разпространяват по-бързо от официалните съобщения.
-- Информацията стига до висшите ръководители, но не и до останалите.
-- Промяната е обявена, но без график за следващите стъпки.
-- Решенията за структурата на екипите се вземат без хората в тях.
-- Хора напускат преди да е ясно дали са засегнати.
+- People ask the same questions in different places without getting an answer.
+- Rumors spread faster than official messages.
+- Information reaches senior managers but not everyone else.
+- The change has been announced, but with no timeline for next steps.
+- Decisions about team structure are made without the people on those teams.
+- People leave before it is clear whether they are affected.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**Предвидимостта не е сигурност за резултата.** Може да не знаеш какво ще стане, но да знаеш кога и как ще научиш.
+**Predictability is not certainty about the outcome.** You may not know what will happen but know when and how you will find out.
 
-**Комуникацията не е успокояване.** „Нищо няма да се промени“ е успокояване. „Ето какво знаем и какво не знаем“ е комуникация.
+**Communication is not reassurance.** "Nothing will change" is reassurance. "Here's what we know and what we don't" is communication.
 
-**Участието не е анкета за мнение.** Участието при промяна означава, че хората влияят на решенията, които ги засягат, а не само че са попитани.
+**Participation is not an opinion survey.** Participation during change means people influence the decisions that affect them, not just that they are asked.
 
-**Прозрачността не е изсипване на цялата информация.** Хората имат нужда от информацията, която отговаря на въпросите им, подредена и редовна, а не от всички документи наведнъж.
+**Transparency is not dumping all the information.** People need the information that answers their questions, organized and regular, not all the documents at once.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-**Ситуация 1.** Компания обявява, че ще въведе изкуствен интелект в отдела за обслужване на клиенти. Генералният директор изпраща видео за стратегията и за това колко ще спечели компанията. Служителите в отдела започват да търсят друга работа.
+**Situation 1.** A company announces it will introduce AI in the customer service department. The CEO sends a video about the strategy and how much the company will gain. Employees in the department start looking for other jobs.
 
-*Прочит.* Видеото отговаря на стратегическата неизвестност: защо и накъде. Но служителите имат друг въпрос: какво ще стане с моята работа. Това е неизвестност за собствената работа и тя не се намалява с информация за стратегията. Нервната система на служителите оценява заплаха без предвидимост. Ако механизмът на Бордия важи, по-полезно би било хората да участват в решенията как изкуственият интелект ще се използва в тяхната работа.
+*Reading.* The video addresses strategic uncertainty: why and where to. But the employees have a different question: what will happen to my job. This is job-related uncertainty, and information about strategy doesn't reduce it. The employees' nervous systems evaluate a threat with no predictability. If Bordia's mechanism applies, it would be more useful for people to take part in decisions about how AI will be used in their work.
 
-**Ситуация 2.** След съкращения в отдел остават 30 от 45 души. Ръководството обявява: „Преструктурирането приключи.“ Три месеца по-късно останалите съобщават за повече изтощение, отколкото по време на съкращенията.
+**Situation 2.** After layoffs, 30 of 45 people remain in a department. Leadership announces: "The restructuring is complete." Three months later the survivors report more exhaustion than during the layoffs.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Изследването на Паулсен показва, че останалите след съкращения имат подобна неизвестност като съкратените. Обявяването, че „приключи“, не отговаря на въпросите им: ще има ли още съкращения, как ще се разпредели работата на петнадесетте души, които ги няма. Освен това работата вероятно се е увеличила. Нервната им система продължава да е в готовност, само че вече без ясен край.
+Paulsen's study shows that survivors of layoffs have similar uncertainty to those laid off. Announcing that it is "complete" doesn't answer their questions: will there be more layoffs, how will the work of the fifteen people who are gone be divided. Moreover, the work has probably increased. Their nervous systems stay on alert, only now without a clear end.
 
 </details>
 
-**Ситуация 3.** Ръководител на проект за преместване на системи в облака изпраща всеки петък кратък имейл: „Тази седмица: … Следващата седмица: … Още не знаем: …, ще знаем до …“. Екипът казва, че проектът е труден, но „поне знаем къде сме“.
+**Situation 3.** The lead of a cloud migration project sends a short email every Friday: "This week: … Next week: … Still unknown: …, we'll know by …". The team says the project is hard but "at least we know where we are".
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Ръководителят дава предвидимост на процеса, макар резултатът да не е известен. Повтарящата се структура прави самата информация предвидима. Нервната система на хората може да предвиди кога ще научи повече. Признаването на това, което не е известно, с дата, също е важно. То показва, че нищо не се крие, и пази доверието.
+The lead provides predictability of the process even though the outcome is not known. The repeated structure makes the information itself predictable. People's nervous systems can predict when they will learn more. Acknowledging what isn't known, with a date, also matters. It shows that nothing is being hidden and protects trust.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво показва полевият експеримент на Швайгър и ДеНиси?</summary>
+<summary>1. What does Schweiger and DeNisi's field experiment show?</summary>
 
-Че реалистичният преглед на сливането, т.е. програма от честни съобщения за промяната, намалява неблагоприятните последици от сливането за служителите в сравнение с ограничената информация.
-
-</details>
-
-<details>
-<summary>2. Кои са трите вида неизвестност според Бордия и колеги и какво намалява всеки от тях?</summary>
-
-Стратегическата (посоката на организацията), структурната (организацията на работата) и неизвестността за собствената работа. Комуникацията от ръководството намалява основно стратегическата, а участието в решенията намалява структурната и неизвестността за собствената работа.
+That a realistic merger preview, a program of honest communications about the change, reduces the merger's harmful consequences for employees compared with limited information.
 
 </details>
 
 <details>
-<summary>3. Какво е предвидимост на процеса и защо е важна?</summary>
+<summary>2. What are the three types of uncertainty according to Bordia and colleagues, and what reduces each?</summary>
 
-Знанието кога ще има информация, как ще се взема решението и кой ще участва. Когато резултатът не е известен, предвидимостта на процеса позволява на нервната система да предвиди поне кога ще научи повече.
-
-</details>
-
-<details>
-<summary>4. Защо „за вас нищо няма да се промени“ е рисковано изречение?</summary>
-
-Защото, ако се окаже невярно, то е нарушение на почтеността, което се поправя най-трудно. Освен това то оставя празнота, която се запълва от слухове.
+Strategic (the organization's direction), structural (how work is organized) and job-related uncertainty. Communication from leadership mainly reduces strategic uncertainty, while participation in decisions reduces structural and job-related uncertainty.
 
 </details>
 
 <details>
-<summary>5. Мениджър казва: „Съкращенията свършиха, тези, които останаха, трябва да са доволни.“ Какво пропуска?</summary>
+<summary>3. What is predictability of the process, and why does it matter?</summary>
 
-Че останалите имат подобна неизвестност за работата си като съкратените. Обявяването на края не отговаря на въпросите им за бъдещето и за разпределението на работата. Нервната им система може да остане в готовност.
+Knowing when there will be information, how the decision will be made and who will take part. When the outcome isn't known, predictability of the process lets the nervous system predict at least when it will learn more.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why is "nothing will change for you" a risky sentence?</summary>
 
-Честната и редовна информация при промяна намалява неблагоприятните последици в сравнение с ограничената информация. Различните видове неизвестност изискват различни отговори: комуникацията обяснява посоката, а участието отговаря на въпроса какво ще стане с мен, защото връща контрол. Когато резултатът не е известен, предвидимостта на процеса може да замести предвидимостта на резултата. Неизвестността не свършва с решението, а празнотата в информацията се запълва от слухове. За изкуствения интелект специфичните доказателства са малко, но механизмът подсказва, че участието в решенията за собствената работа е най-важно.
+Because if it turns out to be untrue, it is an integrity violation, which is the hardest to repair. It also leaves a gap that gets filled with rumors.
 
-**Следва:** Lesson 054 — Building Safety Among People. Какво променя оценката, че е безопасно да бъдеш уязвим пред другите в екипа.
+</details>
+
+<details>
+<summary>5. A manager says: "The layoffs are over; those who stayed should be happy." What is he missing?</summary>
+
+That survivors have similar job uncertainty to those laid off. Announcing the end doesn't answer their questions about the future and about how work will be divided. Their nervous systems may stay on alert.
+
+</details>
+
+## In brief
+
+Honest, regular information during change reduces harmful consequences compared with limited information. Different types of uncertainty require different responses: communication explains the direction, while participation answers the question of what will happen to me, because it gives back control. When the outcome isn't known, predictability of the process can substitute for predictability of the outcome. Uncertainty doesn't end with the decision, and gaps in information get filled with rumors. For AI, specific evidence is scarce, but the mechanism suggests that participation in decisions about one's own work matters most.
+
+**Next:** Lesson 054 — Building Safety Among People. What changes the evaluation that it is safe to be vulnerable in front of others on the team.
 
 ---
 
-## Източници
+## Sources
 
 1. Schweiger DM, DeNisi AS (1991). Communication with employees following a merger: a longitudinal field experiment. *Academy of Management Journal*.
 2. Bordia P et al. (2004). Uncertainty during organizational change: types, consequences, and management strategies. *Journal of Business and Psychology*. DOI: [10.1023/B:JOBU.0000028449.99127.F7](https://doi.org/10.1023/B:JOBU.0000028449.99127.F7)

@@ -1,161 +1,161 @@
 # Lesson 054 — Building Safety Among People
 
-**Основна концепция:** Безопасност сред хората  
-**Основа от NSS:** [NSS 086 — Co-Regulation](https://undercurremt.github.io/NSS/#/part-10/lesson_086_co_regulation), [NSS 087 — Social Buffering of Stress](https://undercurremt.github.io/NSS/#/part-10/lesson_087_social_buffering)  
-**Предпоставки:** Lesson 024 — Speaking Up: The Perceived Risk of Being Heard; Lesson 050 — How to Read the Evidence on Interventions  
-**Свързани уроци:** Lessons 023, 026, 045, 047, 048
+**Core concept:** Safety among people  
+**Foundation in NSS:** [NSS 086 — Co-Regulation](https://undercurremt.github.io/NSS/#/part-10/lesson_086_co_regulation), [NSS 087 — Social Buffering of Stress](https://undercurremt.github.io/NSS/#/part-10/lesson_087_social_buffering)  
+**Prerequisites:** Lesson 024 — Speaking Up: The Perceived Risk of Being Heard; Lesson 050 — How to Read the Evidence on Interventions  
+**Related lessons:** Lessons 023, 026, 045, 047, 048
 
 ---
 
-> **Водещ въпрос:** Какво променя оценката, че е безопасно да бъдеш уязвим пред другите в екипа?
+> **Guiding question:** What changes the evaluation that it is safe to be vulnerable in front of others on the team?
 
-**Къде сме.** В Lesson 024 видяхме, че хората преценяват риска да бъдат чути, преди да кажат нещо. В част IX видяхме как състоянията минават между хората, как се изгражда доверието и как възниква конфликтът. Това е измерението **безопасност сред хората**: оценката „В безопасност ли съм сред тези хора?“. Тук питаме какво може да я промени. Изследванията на интервенциите тук са по-малко, отколкото изглежда от популярността на темата.
+**Where we are.** In Lesson 024 we saw that people judge the risk of being heard before they say anything. In Part IX we saw how states pass between people, how trust is built and how conflict arises. This is the dimension of **safety among people**: the evaluation "Am I safe with these people?" Here we ask what can change it. Intervention research here is scarcer than the topic's popularity would suggest.
 
-## 1. Една и съща работилница, два екипа
+## 1. The same workshop, two teams
 
-Технологична компания провежда еднодневна работилница по психологическа безопасност за всички ръководители. Те научават какво е психологическа безопасност, защо е важна и как да я изграждат. В офисите се закачат плакати: „Тук е безопасно да грешиш.“
+A tech company runs a one-day workshop on psychological safety for all managers. They learn what psychological safety is, why it matters and how to build it. Posters go up in the offices: "It's safe to make mistakes here."
 
-Ръководителят на първия екип се връща от работилницата убеден, че екипът му вече е безопасен. Когато на следващата седмица разработчик съобщава, че е пропуснал грешка в кода, той въздиша и казва: „Пак ли?“ Нищо друго не се променя. След три месеца лошите новини продължават да стигат до него от други хора.
+The lead of the first team comes back from the workshop convinced his team is now safe. When a developer reports the following week that he missed a bug in the code, he sighs and says: "Again?" Nothing else changes. Three months later bad news still reaches him from other people.
 
-Ръководителката на втория екип прави няколко малки неща. В края на всяка среща пита: „Какво пропуснах?“ Когато някой донесе проблем, първо благодари, после пита за подробностите. Веднъж разказва за собствена грешка от миналия месец и какво е научила. Първите седмици никой не казва нищо ново. След два месеца младши колега споменава проблем с доставчика, който никой друг не е видял.
+The lead of the second team does a few small things. At the end of every meeting she asks: "What did I miss?" When someone brings a problem, she thanks them first, then asks for details. Once she talks about her own mistake from the previous month and what she learned. For the first weeks nobody says anything new. After two months a junior colleague mentions a problem with a vendor that nobody else had noticed.
 
-## 2. Механизмът: какво показват изследванията
+## 2. The mechanism: what the research shows
 
-**Интервенциите за психологическа безопасност.** О'Донован и Макълиф преглеждат интервенциите, насочени към психологическата безопасност и към това хората да говорят открито, в здравеопазването [1]. Намират 14 интервенции в пет категории. Повечето са образователни. Някои показват подобрение на психологическата безопасност, но това не се повтаря последователно. Авторите посочват две ограничения: липсата на обективни мерки и неспособността само на образователните интервенции да променят дълбоко вкоренени модели на мълчание. Според тях са нужни дългосрочни интервенции с много компоненти.
+**Interventions for psychological safety.** O'Donovan and McAuliffe reviewed interventions aimed at psychological safety and speaking up in healthcare [1]. They found 14 interventions in five categories. Most were educational. Some showed improvements in psychological safety, but this was not consistently replicated. The authors point to two limitations: the lack of objective measures and the inability of educational interventions alone to change deep-rooted patterns of silence. In their view, long-term, multi-component interventions are needed.
 
-**Включващото ръководство.** Нембхард и Едмъндсън изследват 23 отделения за интензивни грижи за новородени [2]. Те въвеждат понятието **включващо ръководство**: думите и действията на ръководителите, с които канят и оценяват приноса на другите. Професионалният статус е свързан с психологическата безопасност: лекарите се чувстват по-безопасни от сестрите и респираторните терапевти. Включващото ръководство предсказва психологическата безопасност и отслабва връзката между статуса и безопасността. Психологическата безопасност от своя страна предсказва участието в подобряването на работата и е механизмът, чрез който включващото ръководство действа.
+**Inclusive leadership.** Nembhard and Edmondson studied 23 neonatal intensive care units [2]. They introduced the concept of **leader inclusiveness**: leaders' words and deeds that invite and appreciate others' contributions. Professional status was associated with psychological safety: physicians felt safer than nurses and respiratory therapists. Leader inclusiveness predicted psychological safety and weakened the link between status and safety. Psychological safety in turn predicted engagement in improvement work and was the mechanism through which leader inclusiveness worked.
 
-**От какво зависи безопасността.** Метаанализът на Фрейзър и колеги обобщава изследванията на психологическата безопасност [3]. Сред факторите, свързани с нея, са отношенията с ръководителя, подкрепата от колегите и характеристиките на самата работа. Това са анкетни данни, които показват връзки, а не какво се случва след интервенция.
+**What safety depends on.** Frazier and colleagues' meta-analysis summarizes research on psychological safety [3]. Among the factors associated with it are the relationship with the leader, support from peers and the characteristics of the work itself. These are survey data showing associations, not what happens after an intervention.
 
-**Обучение на ръководители, което работи при определени хора.** Хамър и колеги обучават ръководители в шест магазина да подкрепят служителите в съчетаването на работата и семейството, а шест други магазина служат за сравнение [4]. Ръководителите не само минават обучение, но и следят собственото си поведение след него. Девет месеца по-късно ефектът зависи от това колко конфликт между семейството и работата имат служителите. Тези с високо ниво на такъв конфликт печелят: удовлетворението им расте, намеренията им да напуснат намаляват, а физическото им здраве се подобрява. При тези с ниско ниво ефектът е в друга посока. Ефектът минава през това как служителите възприемат подкрепата на ръководителя.
+**Manager training that works for some people.** Hammer and colleagues trained managers in six stores to support employees in combining work and family, with six other stores serving as comparison [4]. Managers not only completed the training but also tracked their own behavior afterward. Nine months later the effect depended on how much family-to-work conflict employees had. Those with high levels of such conflict benefited: their satisfaction rose, their intentions to leave fell and their physical health improved. For those with low levels, the effect went the other way. The effect ran through how employees perceived their manager's support.
 
-**Какъв вид доказателства са това.** Повечето изследвания на психологическата безопасност са анкетни. Интервенционните са малко, повечето са в здравеопазването и рядко използват обективни мерки. Изследването на Хамър е квазиексперимент с група за сравнение, но в една компания.
+**What kind of evidence this is.** Most research on psychological safety is survey-based. Intervention studies are few, most are in healthcare and they rarely use objective measures. Hammer's study is a quasi-experiment with a comparison group, but in one company.
 
-## 3. Логиката: безопасността се учи от реакциите
+## 3. The logic: safety is learned from reactions
 
-*Тук тълкуваме.* Оценката за безопасност сред хората е предвиждане, научено от опит (Lesson 047). Нервната система не я формира от това, което ѝ се казва. Тя я формира от това какво се случва, когато човек поеме риск: когато каже за грешка, зададе глупав въпрос или не се съгласи с ръководителя.
+*Here we interpret.* The evaluation of safety among people is a prediction learned from experience (Lesson 047). The nervous system does not form it from what it is told. It forms it from what happens when a person takes a risk: when they report a mistake, ask a stupid question or disagree with the manager.
 
-Затова работилницата сама по себе си не променя много. Тя дава знание на ръководителите, но не дава нов опит на екипа. Плакатът „Тук е безопасно да грешиш“ е изречение. Въздишката „Пак ли?“ е опит. Когато двете се разминават, нервната система вярва на опита. Изводът на О'Донован и Макълиф е същият: образованието само не променя дълбоко вкоренено мълчание [1].
+That is why a workshop by itself changes little. It gives managers knowledge, but it does not give the team new experience. The "It's safe to make mistakes here" poster is a sentence. The sigh "Again?" is an experience. When the two diverge, the nervous system believes the experience. O'Donovan and McAuliffe's conclusion is the same: education alone does not change deep-rooted silence [1].
 
-Ръководителят има особена тежест, защото е най-наблюдаваният човек (Lesson 026, Lesson 045). Неговите реакции са най-силните данни за това какво е безопасно. Включващото ръководство на Нембхард и Едмъндсън е описано точно чрез думи и действия [2]. То не е отношение, а поредица от наблюдаеми реакции.
+The manager carries particular weight because they are the most watched person (Lesson 026, Lesson 045). Their reactions are the strongest data about what is safe. Nembhard and Edmondson's leader inclusiveness is described precisely through words and deeds [2]. It is not an attitude but a series of observable reactions.
 
-Ефектът на статуса показва нещо важно за интервенциите. Хората с по-нисък статус имат повече за губене, когато говорят (Lesson 023). Тяхната нервна система има нужда от повече доказателства, преди да промени оценката си. Затова включващото ръководство има най-голямо значение точно за тях. Във втората история младши колега е този, който накрая проговаря. Той е чакал най-дълго, защото рискът за него е бил най-голям.
+The effect of status shows something important for interventions. People with lower status have more to lose when they speak up (Lesson 023). Their nervous systems need more evidence before changing their evaluation. That is why leader inclusiveness matters most for them. In the second story it is a junior colleague who finally speaks up. He waited longest because the risk for him was greatest.
 
-Изследването на Хамър показва две неща. Първо, поведението на ръководителите може да се промени с обучение, ако то включва и проследяване на собственото поведение [4]. Второ, ефектът минава през това как служителите възприемат промяната. Отново втората стъпка от Lesson 050. И ефектът не е еднакъв за всички. Интервенцията помага на тези, които имат нужда от тази конкретна подкрепа.
+Hammer's study shows two things. First, managers' behavior can be changed with training, if it includes tracking one's own behavior [4]. Second, the effect runs through how employees perceive the change. Again, the second step from Lesson 050. And the effect is not the same for everyone. The intervention helps those who need that particular support.
 
-## 4. Какво показват изследванията
+## 4. What the research shows
 
-**Образованието само не е достатъчно.** Образователните интервенции дават непоследователни резултати и не променят дълбоко вкоренено мълчание [1].
+**Education alone is not enough.** Educational interventions give inconsistent results and don't change deep-rooted silence [1].
 
-**Поведението на ръководителя е ключово.** Включващото ръководство предсказва психологическата безопасност, особено за хората с по-нисък статус [2].
+**The manager's behavior is key.** Leader inclusiveness predicts psychological safety, especially for people with lower status [2].
 
-**Безопасността е механизмът.** Ефектът на включващото ръководство върху подобряването на работата минава през психологическата безопасност [2].
+**Safety is the mechanism.** The effect of leader inclusiveness on improvement work runs through psychological safety [2].
 
-**Обучение с проследяване на поведението може да работи.** Ефектът минава през възприетата подкрепа и зависи от нуждите на служителите [4].
+**Training with behavior tracking can work.** The effect runs through perceived support and depends on employees' needs [4].
 
-**Доказателствата са ограничени.** Повечето данни са анкетни, интервенциите са малко и рядко с обективни мерки [1][3].
+**The evidence is limited.** Most data are survey-based; interventions are few and rarely use objective measures [1][3].
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Вратата ми е винаги отворена“ не е безопасност.** Отворената врата е покана. Безопасността е това, което се случва, когато някой влезе през нея с лоша новина.
+**"My door is always open" is not safety.** An open door is an invitation. Safety is what happens when someone walks through it with bad news.
 
-**Ръководителите обикновено се смятат за по-достъпни, отколкото ги виждат другите.** Те помнят намеренията си. Екипът помни реакциите им.
+**Managers usually think they are more approachable than others see them.** They remember their intentions. The team remembers their reactions.
 
-**Първата лоша новина е изпитанието.** След всяка интервенция екипът чака да види какво ще стане с първия човек, който поеме риск. Тази реакция се помни по-дълго от работилницата.
+**The first piece of bad news is the test.** After any intervention, the team waits to see what happens to the first person who takes a risk. That reaction is remembered longer than the workshop.
 
-**Най-тихите хора са най-точният показател.** Ако младшите служители и хората с по-нисък статус започнат да говорят, безопасността се е променила. Ако говорят само старшите, може да не се е променила.
+**The quietest people are the most accurate indicator.** If junior employees and people with lower status start speaking up, safety has changed. If only senior people speak, it may not have.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-- Как стигат лошите новини до ръководителя: директно и рано, или от други хора и късно?
-- Какво се случва с човека, който съобщава за проблем?
-- Кой говори на срещите и кой мълчи?
-- Задават ли младшите служители въпроси пред всички?
-- Признава ли ръководителят собствените си грешки пред екипа?
-- Променя ли се нещо, след като някой каже, че не е съгласен?
+- How does bad news reach the manager: directly and early, or from other people and late?
+- What happens to the person who reports a problem?
+- Who speaks in meetings and who stays silent?
+- Do junior employees ask questions in front of everyone?
+- Does the manager admit their own mistakes to the team?
+- Does anything change after someone says they disagree?
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**Психологическата безопасност не е удобство.** Тя е безопасността да кажеш нещо неудобно. Екип, в който никой не е недоволен, защото никой не казва нищо, не е безопасен.
+**Psychological safety is not comfort.** It is the safety to say something uncomfortable. A team in which nobody is unhappy because nobody says anything is not safe.
 
-**Безопасността не значи липса на изисквания.** Високите изисквания и безопасността могат да съществуват заедно. Безопасността засяга риска да говориш, не стандартите на работата.
+**Safety does not mean no demands.** High demands and safety can coexist. Safety concerns the risk of speaking up, not work standards.
 
-**Обучението не е промяна.** Обучението може да промени знанието на ръководителите. Безопасността се променя, когато се промени поведението им и екипът го забележи.
+**Training is not change.** Training can change managers' knowledge. Safety changes when their behavior changes and the team notices.
 
-**Безопасност за едни не е безопасност за всички.** Нембхард и Едмъндсън показват, че хората с по-висок статус се чувстват по-безопасни. Средната стойност за екипа може да скрие, че някои в него мълчат.
+**Safety for some is not safety for all.** Nembhard and Edmondson show that people with higher status feel safer. The team average can hide the fact that some people on it stay silent.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-**Ситуация 1.** След анкета, която показва ниска психологическа безопасност, компания въвежда анонимна кутия за предложения. За шест месеца в нея постъпват три предложения.
+**Situation 1.** After a survey shows low psychological safety, a company introduces an anonymous suggestion box. Over six months it receives three suggestions.
 
-*Прочит.* Анонимността намалява риска, но не променя оценката за безопасност. Тя казва на хората, че да говорят открито все още е рисковано. Освен това анонимното предложение не дава опит за реакцията: човекът не вижда какво би се случило, ако го беше казал лично. Нервната система не получава нови данни. Затова кутията остава почти празна, а мълчанието на срещите продължава.
+*Reading.* Anonymity reduces risk but doesn't change the evaluation of safety. It tells people that speaking openly is still risky. Moreover, an anonymous suggestion gives no experience of the reaction: the person doesn't see what would have happened had they said it in person. The nervous system gets no new data. That is why the box stays almost empty and silence in meetings continues.
 
-**Ситуация 2.** Нов главен лекар в отделение започва всяка визитация с въпроса „Какво виждате вие, което аз може да не виждам?“, отправен първо към сестрите. Първите седмици отговорите са кратки. След три месеца сестрите съобщават за проблеми, преди да станат сериозни.
+**Situation 2.** A new head physician on a ward starts every round with the question "What do you see that I might not?", put first to the nurses. In the first weeks the answers are brief. Three months later the nurses report problems before they become serious.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Това е включващо ръководство в смисъла на Нембхард и Едмъндсън: думи и действия, които канят приноса на другите. Въпросът е отправен първо към хората с по-нисък статус, за които рискът е най-голям. Бавното начало е очаквано. Нервната система на сестрите има нужда от няколко потвърждения, че отговорът е безопасен. След като реакциите на лекаря се повтарят, оценката се променя.
+This is leader inclusiveness in Nembhard and Edmondson's sense: words and deeds that invite others' contributions. The question is put first to the people with lower status, for whom the risk is greatest. The slow start is expected. The nurses' nervous systems need several confirmations that answering is safe. Once the physician's reactions are repeated, the evaluation changes.
 
 </details>
 
-**Ситуация 3.** Ръководител минава обучение по подкрепящо поведение и се връща ентусиазиран. Половината от екипа му казва, че нещо се е подобрило. Другата половина не забелязва разлика.
+**Situation 3.** A manager goes through training on supportive behavior and comes back enthusiastic. Half of his team say something has improved. The other half notice no difference.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Изследването на Хамър показва, че ефектът на такова обучение зависи от нуждите на служителите. Тези, които имат нужда от тази конкретна подкрепа, я забелязват и печелят от нея. За останалите промяната може да е без значение. Това не значи, че обучението не е работило. Значи, че интервенцията е действала там, където е имало нужда от нея.
+Hammer's study shows that the effect of such training depends on employees' needs. Those who need that particular support notice it and benefit from it. For the others, the change may be irrelevant. This doesn't mean the training didn't work. It means the intervention acted where there was a need for it.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво установява прегледът на О'Донован и Макълиф за интервенциите за психологическа безопасност?</summary>
+<summary>1. What does O'Donovan and McAuliffe's review find about interventions for psychological safety?</summary>
 
-Че повечето са образователни, а подобрението на психологическата безопасност не се повтаря последователно. Образователните интервенции сами не могат да променят дълбоко вкоренено мълчание, а липсват обективни мерки.
-
-</details>
-
-<details>
-<summary>2. Какво е включващо ръководство според Нембхард и Едмъндсън?</summary>
-
-Думите и действията на ръководителите, с които канят и оценяват приноса на другите. То предсказва психологическата безопасност и отслабва връзката между статуса и безопасността.
+That most are educational, and improvement in psychological safety is not consistently replicated. Educational interventions alone cannot change deep-rooted silence, and objective measures are lacking.
 
 </details>
 
 <details>
-<summary>3. Защо работилницата сама по себе си променя малко?</summary>
+<summary>2. What is leader inclusiveness according to Nembhard and Edmondson?</summary>
 
-Защото оценката за безопасност се учи от опит, а не от знание. Работилницата дава знание на ръководителите, но не дава нов опит на екипа. Нервната система се променя, когато види различна реакция при поемане на риск.
-
-</details>
-
-<details>
-<summary>4. Защо хората с по-нисък статус имат нужда от повече доказателства за безопасност?</summary>
-
-Защото имат повече за губене, когато говорят. Тяхната нервна система има нужда от повече потвърждения, преди да промени оценката си. Затова включващото ръководство има най-голямо значение за тях.
+Leaders' words and deeds that invite and appreciate others' contributions. It predicts psychological safety and weakens the link between status and safety.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Всички минаха обучението по психологическа безопасност, значи екипът е безопасен.“ Какво пропуска?</summary>
+<summary>3. Why does a workshop by itself change little?</summary>
 
-Че обучението променя знанието, а не непременно поведението. Безопасността се променя, когато екипът види различни реакции на ръководителя при лоши новини и несъгласие. Без това оценката на нервната система остава същата.
+Because the evaluation of safety is learned from experience, not knowledge. The workshop gives managers knowledge but doesn't give the team new experience. The nervous system changes when it sees a different reaction to risk-taking.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why do people with lower status need more evidence of safety?</summary>
 
-Оценката за безопасност сред хората се учи от реакциите, а не от думите. Образователните интервенции сами дават непоследователни резултати, защото не дават нов опит. Включващото ръководство, т.е. думите и действията, които канят приноса на другите, предсказва психологическата безопасност и има най-голямо значение за хората с по-нисък статус. Обучението на ръководители може да работи, ако включва проследяване на собственото поведение, а ефектът минава през това как служителите възприемат промяната. Доказателствата са по-малко, отколкото предполага популярността на темата.
+Because they have more to lose when they speak up. Their nervous systems need more confirmations before changing their evaluation. That is why leader inclusiveness matters most for them.
 
-**Следва:** Lesson 055 — Making Effort Visible: Meaning and Impact. Какво връща оценката, че усилието има смисъл.
+</details>
+
+<details>
+<summary>5. A manager says: "Everyone has done the psychological safety training, so the team is safe." What is he missing?</summary>
+
+That training changes knowledge, not necessarily behavior. Safety changes when the team sees different reactions from the manager to bad news and disagreement. Without that, the nervous system's evaluation stays the same.
+
+</details>
+
+## In brief
+
+The evaluation of safety among people is learned from reactions, not from words. Educational interventions alone give inconsistent results because they don't provide new experience. Leader inclusiveness, the words and deeds that invite others' contributions, predicts psychological safety and matters most for people with lower status. Manager training can work if it includes tracking one's own behavior, and the effect runs through how employees perceive the change. The evidence is scarcer than the topic's popularity suggests.
+
+**Next:** Lesson 055 — Making Effort Visible: Meaning and Impact. What restores the evaluation that effort has a point.
 
 ---
 
-## Източници
+## Sources
 
 1. O'Donovan R, McAuliffe E (2020). A systematic review exploring the content and outcomes of interventions to improve psychological safety, speaking up and voice behaviour. *BMC Health Services Research*, 20, 101. DOI: [10.1186/s12913-020-4931-2](https://doi.org/10.1186/s12913-020-4931-2)
 2. Nembhard IM, Edmondson AC (2006). Making it safe: the effects of leader inclusiveness and professional status on psychological safety and improvement efforts in health care teams. *Journal of Organizational Behavior*, 27(7), 941–966.

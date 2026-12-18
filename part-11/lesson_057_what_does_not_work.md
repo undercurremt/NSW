@@ -1,161 +1,161 @@
 # Lesson 057 — What Does Not Work, or Works Weakly
 
-**Основна концепция:** Какво не работи  
-**Основа от NSS:** няма пряка  
-**Предпоставки:** Lesson 050 — How to Read the Evidence on Interventions  
-**Свързани уроци:** Lessons 049, 052, 054
+**Core concept:** What doesn't work  
+**Foundation in NSS:** none directly  
+**Prerequisites:** Lesson 050 — How to Read the Evidence on Interventions  
+**Related lessons:** Lessons 049, 052, 054
 
 ---
 
-> **Водещ въпрос:** Кои популярни мерки имат слаби доказателства и защо въпреки това са широко разпространени?
+> **Guiding question:** Which popular measures have weak evidence, and why are they widespread anyway?
 
-**Къде сме.** Уроците от 051 до 056 разгледаха интервенциите по шестте измерения. Този урок е обратната страна. Той разглежда мерките, които организациите използват най-често, и какво показват най-добрите изследвания за тях. Като Lesson 049, той не засяга едно измерение. Той проверява инструментите, този път не за мозъка, а за интервенциите.
+**Where we are.** Lessons 051 to 056 looked at interventions along the six dimensions. This lesson is the other side. It looks at the measures organizations use most often and what the best research shows about them. Like Lesson 049, it doesn't concern a single dimension. It checks the tools, this time not about the brain but about interventions.
 
-## 1. Годишният отчет
+## 1. The annual report
 
-В края на годината отделът по човешки ресурси на голяма компания представя отчет за благосъстоянието на служителите. 3 200 души са изтеглили приложение за медитация. 450 са преминали обучение по устойчивост. 800 са участвали в програма за здравословен начин на живот с крачкомери и предизвикателства. Програмите са получили високи оценки от участниците. Отчетът е озаглавен „Година на грижата“.
+At the end of the year, HR at a large company presents a report on employee well-being. 3,200 people downloaded a meditation app. 450 completed resilience training. 800 took part in a healthy-lifestyle program with step counters and challenges. The programs received high ratings from participants. The report is titled "A Year of Care".
 
-В същата година анкетата сред служителите показва, че натоварването, конфликтите между работата и личния живот и намерението за напускане са същите като миналата година.
+In the same year the employee survey shows that workload, work–life conflict and intention to leave are the same as last year.
 
-## 2. Механизмът: какво показват изследванията
+## 2. The mechanism: what the research shows
 
-**Индивидуалните мерки в стотици организации.** Флеминг анализира данни от 46 336 служители в 233 организации във Великобритания [1]. Той сравнява хората, които са участвали в често срещани индивидуални мерки, като обучения по устойчивост, обучения по осъзнатост и приложения за благосъстояние, с тези, които не са. По множество показатели за субективно благосъстояние участниците не изглеждат в по-добро състояние. Изследването е анкетно, с данни от едно измерване, затова авторът проверява дали резултатът може да се дължи на това кой избира да участва. Той тълкува резултатите като знак, че тези мерки не дават подходящи ресурси в отговор на изискванията на работата.
+**Individual measures across hundreds of organizations.** Fleming analyzed data from 46,336 employees in 233 organizations in the UK [1]. He compared people who had taken part in common individual measures, such as resilience training, mindfulness training and well-being apps, with those who hadn't. On multiple measures of subjective well-being, participants did not appear better off. The study is a cross-sectional survey, so the author checked whether the result could be due to who chooses to take part. He interprets the results as a sign that these measures do not provide resources appropriate to the demands of the work.
 
-**Рандомизиран експеримент с програма за здраве.** Сонг и Бейкър провеждат експеримент в голяма верига магазини с почти 33 000 служители [2]. Двадесет магазина получават многокомпонентна програма за здраве, а останалите служат за сравнение. След 18 месеца служителите в магазините с програмата по-често съобщават, че спортуват редовно и следят теглото си. Но няма значима разлика в клиничните показатели за здравето, в разходите за здравеопазване, в отсъствията, в оставането в компанията и в представянето.
+**A randomized experiment with a wellness program.** Song and Baicker ran an experiment at a large retail chain with almost 33,000 employees [2]. Twenty stores received a multi-component wellness program, and the others served as comparison. After 18 months, employees in the program stores more often reported exercising regularly and managing their weight. But there was no significant difference in clinical health measures, healthcare spending, absenteeism, retention or performance.
 
-**Кой участва.** Джоунс, Молитор и Райф провеждат рандомизиран експеримент с програма за здраве в голям работодател с над 12 000 служители [3]. Около 56% от поканените участват. Програмата не дава значим ефект върху медицинските разходи, здравното поведение, продуктивността или самооценката на здравето. Изследването показва и нещо друго: хората, които участват, още преди програмата са имали по-ниски медицински разходи и по-здравословно поведение от тези, които не участват. Сравненията между участници и неучастници надценяват ефекта, защото участват по-здравите. Доверителните интервали на изследването изключват повечето по-ранни оценки на ефекта върху разходите и отсъствията.
+**Who takes part.** Jones, Molitor and Reif ran a randomized experiment with a wellness program at a large employer with over 12,000 employees [3]. About 56% of those invited took part. The program had no significant effect on medical spending, health behaviors, productivity or self-rated health. The study also showed something else: people who took part already had lower medical spending and healthier behaviors than non-participants before the program. Comparisons between participants and non-participants overstate the effect, because the healthier people take part. The study's confidence intervals rule out most earlier estimates of the effect on spending and absenteeism.
 
-**Обучението по устойчивост.** Ванхоув и колеги обобщават 42 извадки от 37 изследвания на програми за устойчивост в организациите [4]. Общият ефект е малък. И намалява значително с времето: до месец след програмата е малък, а след това е близо до нула. Авторите препоръчват програмите да се насочват към хората с повишен риск.
+**Resilience training.** Vanhove and colleagues summarized 42 samples from 37 studies of resilience programs in organizations [4]. The overall effect was small. And it declined substantially over time: up to a month after the program it was small, and after that close to zero. The authors recommend targeting programs at people at elevated risk.
 
-**Какъв вид доказателства са това.** Две от изследванията са рандомизирани експерименти в реални организации, което е рядкост в тази област. Изследването на Флеминг е анкетно, но много голямо. Метаанализът на Ванхоув обобщава изследвания с различен дизайн. Заедно те показват последователна картина.
+**What kind of evidence this is.** Two of the studies are randomized experiments in real organizations, which is rare in this field. Fleming's study is a survey, but a very large one. Vanhove's meta-analysis summarizes studies with different designs. Together they show a consistent picture.
 
-## 3. Логиката: защо не работят и защо се използват
+## 3. The logic: why they don't work and why they're used
 
-*Тук тълкуваме.* Мерките в този урок имат нещо общо: всички са насочени към отделния човек, а не към средата. Те учат хората да реагират по-добре на изискванията, но не променят изискванията. В Lesson 052 видяхме, че оценката за справяне се променя, когато се промени конкретното изискване. Нервната система продължава да среща същите прекъсвания, същия недостиг на време и същата несигурност. Затова дори когато обучението има ефект веднага, той изчезва с времето [4]. Средата всеки ден дава на нервната система старите данни.
+*Here we interpret.* The measures in this lesson have something in common: all target the individual, not the environment. They teach people to react better to demands but don't change the demands. In Lesson 052 we saw that the evaluation of coping changes when the specific demand changes. The nervous system keeps meeting the same interruptions, the same time scarcity and the same uncertainty. That is why even when training has an immediate effect, it fades over time [4]. Every day the environment gives the nervous system the old data.
 
-Изследването на Джоунс и колеги обяснява защо тези мерки изглеждат успешни в отчетите [3]. Участват хората, които вече са по-добре. Когато се сравнят участниците с неучастниците, изглежда, че програмата помага. Но разликата е съществувала и преди програмата. Това е проблемът със сравнението от Lesson 050, видян в реална организация.
+The study by Jones and colleagues explains why these measures look successful in reports [3]. The people who take part are those who are already better off. When participants are compared with non-participants, it looks as if the program helps. But the difference existed before the program. This is the comparison problem from Lesson 050, seen in a real organization.
 
-Защо тогава тези мерки са толкова разпространени? *Продължаваме да тълкуваме.* Първо, лесно се купуват и въвеждат. Не изискват промяна в начина, по който се ръководи работата. Второ, участието лесно се измерва и изглежда добре в отчет. Трето, те не засягат решенията на ръководството. Да промениш натоварването или графиците изисква някой да се откаже от нещо. Приложението не изисква.
+Why, then, are these measures so widespread? *We continue to interpret.* First, they are easy to buy and introduce. They don't require any change in how work is managed. Second, participation is easy to measure and looks good in a report. Third, they don't touch leadership's decisions. Changing workload or schedules requires someone to give something up. An app doesn't.
 
-Има и скрита цена. Когато една организация отговаря на колективен проблем с индивидуална мярка, тя казва нещо на нервната система на хората: източникът няма да се промени. Това може да засегне доверието (Lesson 047) и смисъла (Lesson 044). Хората, които искат повече хора в екипа и получават приложение за дишане, правят извод за това какво е важно за организацията.
+There is also a hidden cost. When an organization responds to a collective problem with an individual measure, it tells people's nervous systems something: the source will not change. This can affect trust (Lesson 047) and meaning (Lesson 044). People who ask for more staff on the team and get a breathing app draw a conclusion about what matters to the organization.
 
-Това не значи, че индивидуалните техники са безполезни. Ванхоув и колеги препоръчват програмите да се насочват към хората с повишен риск [4]. Метаанализът на Ричардсън и Ротстийн от Lesson 050 показва, че когнитивно-поведенческите програми намаляват психологическото напрежение. Проблемът не е в техниката. Проблемът е, когато тя замести промяната в средата.
+This doesn't mean individual techniques are useless. Vanhove and colleagues recommend targeting programs at people at elevated risk [4]. Richardson and Rothstein's meta-analysis from Lesson 050 shows that cognitive-behavioral programs reduce psychological strain. The problem isn't the technique. The problem is when it replaces change in the environment.
 
-## 4. Какво показват изследванията
+## 4. What the research shows
 
-**Участниците в индивидуални мерки не са в по-добро състояние.** В стотици организации участниците не изглеждат по-добре от неучастниците [1].
+**Participants in individual measures are not better off.** Across hundreds of organizations, participants don't look better than non-participants [1].
 
-**Програмите за здраве променят съобщеното поведение, но не и здравето.** Рандомизираните експерименти не намират ефект върху клиничните показатели, разходите и работата [2][3].
+**Wellness programs change reported behavior, but not health.** Randomized experiments find no effect on clinical measures, spending or work [2][3].
 
-**Участват по-здравите.** Сравненията между участници и неучастници надценяват ефекта [3].
+**The healthier take part.** Comparisons between participants and non-participants overstate the effect [3].
 
-**Ефектът на обучението по устойчивост е малък и временен.** Той почти изчезва след първия месец [4].
+**The effect of resilience training is small and temporary.** It almost disappears after the first month [4].
 
-**Насочването към хората с риск има повече смисъл.** Индивидуалните техники могат да помогнат на хората, които имат нужда от тях [4].
+**Targeting people at risk makes more sense.** Individual techniques can help people who need them [4].
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Цинизмът на служителите често е точен.** Когато хората казват „дадоха ни йога вместо още един колега“, те описват разминаването между проблема и мярката.
+**Employees' cynicism is often accurate.** When people say "they gave us yoga instead of another colleague", they are describing the mismatch between the problem and the measure.
 
-**Високите оценки на участниците не са доказателство.** Хората оценяват дали им е било приятно, а не дали нещо се е променило. И оценяват онези, които са избрали да участват.
+**High participant ratings are not evidence.** People rate whether they enjoyed it, not whether anything changed. And the ratings come from those who chose to take part.
 
-**Ръководителите често искрено вярват, че тези мерки помагат.** Те виждат участието и благодарностите. Не виждат, че неучастниците са тези, които имат най-голяма нужда.
+**Managers often sincerely believe these measures help.** They see the participation and the thanks. They don't see that the non-participants are the ones who need it most.
 
-**Когато говориш пред хора, това е най-чувствителната тема.** Много от слушателите са въвели такива мерки или работят в компании, които ги продават. Данните тук са по-силни от тези за повечето други интервенции, но това не ги прави по-лесни за чуване.
+**When you speak to an audience, this is the most sensitive topic.** Many listeners have introduced such measures or work at companies that sell them. The data here are stronger than for most other interventions, but that doesn't make them easier to hear.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-- Успехът се измерва с участие, изтегляния или оценки, а не с промяна в състоянието.
-- Мярката е еднаква за всички, независимо от конкретните изисквания в отделните екипи.
-- Данните за ефекта идват от доставчика.
-- Мярката е еднократна, без нищо след нея.
-- Няма връзка между мярката и конкретните проблеми, които анкетите показват.
-- Сравняват се участници с неучастници.
+- Success is measured by participation, downloads or ratings, not by a change in state.
+- The measure is the same for everyone, regardless of the specific demands in different teams.
+- The effect data come from the provider.
+- The measure is one-off, with nothing after it.
+- There is no link between the measure and the specific problems the surveys show.
+- Participants are compared with non-participants.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Не работи като организационна мярка“ не значи „безполезно за всички“.** Индивидуалните техники могат да помогнат на конкретни хора, особено на тези с повишен риск.
+**"Doesn't work as an organizational measure" doesn't mean "useless for everyone".** Individual techniques can help particular people, especially those at elevated risk.
 
-**Средният ефект не е ефектът за всеки.** Нулев среден ефект може да скрие малка полза за някои и никаква за други.
+**The average effect is not everyone's effect.** A zero average effect can hide a small benefit for some and none for others.
 
-**Съобщеното поведение не е здраве.** Повече хора казват, че спортуват, но клиничните показатели не се променят [2].
+**Reported behavior is not health.** More people say they exercise, but clinical measures don't change [2].
 
-**Популярно не значи ефективно.** Разпространението на една мярка показва колко лесно се въвежда, не колко добре работи.
+**Popular doesn't mean effective.** How widespread a measure is shows how easy it is to introduce, not how well it works.
 
-**Критиката на мярката не е критика на хората, които я използват.** Хората, на които приложението помага, не грешат. Въпросът е дали организацията може да спре дотам.
+**Criticizing the measure isn't criticizing the people who use it.** People whom the app helps aren't wrong. The question is whether the organization can stop there.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-**Ситуация 1.** Доставчик на приложение за осъзнатост представя данни: потребителите, които използват приложението поне три пъти седмично, съобщават с 30% по-малко стрес от тези, които не го използват.
+**Situation 1.** A mindfulness app provider presents data: users who use the app at least three times a week report 30% less stress than those who don't use it.
 
-*Прочит.* Сравняват се хората, които избират да използват приложението често, с тези, които не го използват. Изследването на Джоунс и колеги показва, че участниците в такива програми често са били в по-добро състояние още преди това. Хората с най-много стрес може би нямат време или енергия да използват приложението три пъти седмично. Разликата може да е съществувала преди приложението. Без група за сравнение, разпределена случайно, данните не казват нищо за ефекта.
+*Reading.* It compares people who choose to use the app often with those who don't use it. The study by Jones and colleagues shows that participants in such programs were often better off beforehand. The people with the most stress may not have the time or energy to use the app three times a week. The difference may have existed before the app. Without a randomly assigned comparison group, the data say nothing about the effect.
 
-**Ситуация 2.** След анкета, която показва високо изгаряне в един отдел, компанията организира обучение по устойчивост за целия отдел. Шест седмици по-късно хората казват, че обучението е било полезно. Шест месеца по-късно изгарянето е същото.
+**Situation 2.** After a survey shows high burnout in one department, the company organizes resilience training for the whole department. Six weeks later people say the training was useful. Six months later burnout is the same.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Това е моделът, който описва метаанализът на Ванхоув: малък ефект веднага след обучението, който почти изчезва с времето. Обучението не е променило източниците на изгаряне. В Lesson 042 видяхме, че изгарянето е свързано с шест области на работния живот. Нервната система на хората продължава да ги среща всеки ден. Ако интервенцията не засегне поне някоя от тях, оценката се връща към старото.
+This is the pattern Vanhove's meta-analysis describes: a small effect right after training that almost disappears over time. The training didn't change the sources of burnout. In Lesson 042 we saw that burnout is linked to six areas of working life. People's nervous systems keep meeting them every day. If the intervention doesn't touch at least one of them, the evaluation returns to where it was.
 
 </details>
 
-**Ситуация 3.** Ръководителка на екип казва: „Знам, че приложението не решава проблема с натоварването. Но докато се боря за още един човек в екипа, поне мога да дам нещо на хората.“
+**Situation 3.** A team lead says: "I know the app doesn't solve the workload problem. But while I fight for another person on the team, at least I can give people something."
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Тук индивидуалната мярка не замества промяната в средата. Тя е временна, докато се работи по източника. Това е различно от ситуацията в годишния отчет. Ако ръководителката каже на екипа открито, че се бори за още един човек, екипът вижда, че източникът се взема на сериозно. Тогава приложението не носи посланието „източникът няма да се промени“.
+Here the individual measure isn't replacing change in the environment. It is temporary while the source is being worked on. This is different from the annual report situation. If the team lead tells the team openly that she is fighting for another person, the team sees that the source is being taken seriously. Then the app doesn't carry the message "the source won't change".
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво намира Флеминг, сравнявайки участниците и неучастниците в индивидуални мерки?</summary>
+<summary>1. What does Fleming find when comparing participants and non-participants in individual measures?</summary>
 
-Че в 233 организации и над 46 000 служители участниците в обучения по устойчивост, обучения по осъзнатост и приложения за благосъстояние не изглеждат в по-добро състояние по множество показатели за субективно благосъстояние.
-
-</details>
-
-<details>
-<summary>2. Какво показват рандомизираните експерименти с програми за здраве?</summary>
-
-Програмите увеличават съобщеното здравословно поведение, като редовния спорт, но не променят значимо клиничните показатели, разходите за здравеопазване, отсъствията и представянето.
+That across 233 organizations and over 46,000 employees, participants in resilience training, mindfulness training and well-being apps don't appear better off on multiple measures of subjective well-being.
 
 </details>
 
 <details>
-<summary>3. Защо сравненията между участници и неучастници надценяват ефекта?</summary>
+<summary>2. What do randomized experiments with wellness programs show?</summary>
 
-Защото участват хората, които вече са по-добре. В изследването на Джоунс и колеги участниците са имали по-ниски медицински разходи и по-здравословно поведение още преди програмата.
-
-</details>
-
-<details>
-<summary>4. Какво става с ефекта на обучението по устойчивост с времето?</summary>
-
-Той е малък веднага след обучението и почти изчезва след първия месец. Според логиката на урока средата продължава да дава на нервната система старите данни.
+The programs increase reported health behaviors, such as regular exercise, but don't significantly change clinical measures, healthcare spending, absenteeism or performance.
 
 </details>
 
 <details>
-<summary>5. Каква скрита цена може да има индивидуалната мярка срещу колективен проблем?</summary>
+<summary>3. Why do comparisons between participants and non-participants overstate the effect?</summary>
 
-Тя може да съобщи на хората, че източникът няма да се промени. Това може да засегне доверието и смисъла, особено когато хората са поискали промяна в средата, а са получили мярка за себе си.
+Because the people who take part are those who are already better off. In the study by Jones and colleagues, participants had lower medical spending and healthier behaviors before the program.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. What happens to the effect of resilience training over time?</summary>
 
-Най-популярните мерки за благосъстоянието са насочени към отделния човек: приложения, обучения по устойчивост и осъзнатост, програми за здраве. Голямо анкетно изследване не намира участниците в по-добро състояние. Рандомизираните експерименти с програми за здраве намират промяна в съобщеното поведение, но не и в здравето, разходите или работата. Обучението по устойчивост има малък ефект, който почти изчезва след месец. Отчетите изглеждат добре, защото участват по-здравите. Тези мерки са разпространени, защото са лесни за въвеждане и не изискват промяна в средата. Индивидуалните техники могат да помогнат на хората с риск, но не могат да заместят промяната в източника.
+It is small right after training and almost disappears after the first month. By the lesson's logic, the environment keeps giving the nervous system the old data.
 
-**Следва:** Lesson 058 — Reading an Organization: From Observation to Mechanism. Как от наблюдавано поведение се стига до механизма и от механизма до действие.
+</details>
+
+<details>
+<summary>5. What hidden cost can an individual measure have against a collective problem?</summary>
+
+It can tell people that the source won't change. This can affect trust and meaning, especially when people asked for change in the environment and got a measure aimed at themselves.
+
+</details>
+
+## In brief
+
+The most popular well-being measures target the individual: apps, resilience and mindfulness training, wellness programs. A large survey study finds participants no better off. Randomized experiments with wellness programs find a change in reported behavior, but not in health, spending or work. Resilience training has a small effect that almost disappears after a month. Reports look good because the healthier people take part. These measures are widespread because they are easy to introduce and require no change in the environment. Individual techniques can help people at risk, but they cannot replace change at the source.
+
+**Next:** Lesson 058 — Reading an Organization: From Observation to Mechanism. How to get from observed behavior to the mechanism, and from the mechanism to action.
 
 ---
 
-## Източници
+## Sources
 
 1. Fleming WJ (2024). Employee well-being outcomes from individual-level mental health interventions: cross-sectional evidence from the United Kingdom. *Industrial Relations Journal*, 55(2), 162–182.
 2. Song Z, Baicker K (2019). Effect of a workplace wellness program on employee health and economic outcomes: a randomized clinical trial. *JAMA*, 321(15), 1491–1501. DOI: [10.1001/jama.2019.3307](https://doi.org/10.1001/jama.2019.3307)

@@ -1,164 +1,164 @@
 # Lesson 052 — Rebalancing Demands and Resources
 
-**Основна концепция:** Баланс на изискванията и ресурсите  
-**Основа от NSS:** [NSS 016 — Sympathetic Mobilization: Fight and Flight](https://undercurremt.github.io/NSS/#/part-03/lesson_016_sympathetic_mobilization)  
-**Предпоставки:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources; Lesson 050 — How to Read the Evidence on Interventions  
-**Свързани уроци:** Lessons 016, 033, 035, 051
+**Core concept:** Balancing demands and resources  
+**Foundation in NSS:** [NSS 016 — Sympathetic Mobilization: Fight and Flight](https://undercurremt.github.io/NSS/#/part-03/lesson_016_sympathetic_mobilization)  
+**Prerequisites:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources; Lesson 050 — How to Read the Evidence on Interventions  
+**Related lessons:** Lessons 016, 033, 035, 051
 
 ---
 
-> **Водещ въпрос:** Какво помага на нервната система да оцени, че ще се справи?
+> **Guiding question:** What helps the nervous system judge that it will cope?
 
-**Къде сме.** В Lesson 002 видяхме, че натоварването не е количеството работа, а съотношението между изискванията и ресурсите. Това е измерението **справяне**: оценката „Ще се справя ли?“. В Lesson 051 видяхме интервенциите, които връщат влияние. Тук разглеждаме другите два лоста: да се намалят изискванията или да се увеличат ресурсите. Изследванията показват, че това става само когато интервенцията е насочена към конкретен източник.
+**Where we are.** In Lesson 002 we saw that load is not the amount of work but the ratio between demands and resources. This is the dimension of **coping**: the evaluation "Will I cope?" In Lesson 051 we saw interventions that give back influence. Here we look at the other two levers: reducing demands or increasing resources. Research shows that this works only when the intervention targets a specific source.
 
-## 1. Двата екипа за поддръжка
+## 1. The two support teams
 
-Два екипа поддържат вътрешни системи в голяма компания. И двата получават около 40 заявки на ден, плюс постоянни съобщения в чата и дежурства. Хората в двата екипа казват едно и също: „Не мога да свърша нищо, защото постоянно ме прекъсват.“
+Two teams support internal systems at a large company. Both get about 40 tickets a day, plus constant chat messages and on-call duty. People on both teams say the same thing: "I can't get anything done because I'm constantly interrupted."
 
-Ръководството на първия екип организира обучение по управление на времето и работилница за справяне със стреса. Хората научават техники за приоритизиране и дишане. Месец по-късно прекъсванията са същите.
+Management of the first team organizes time-management training and a stress-management workshop. People learn prioritization and breathing techniques. A month later the interruptions are the same.
 
-Ръководителката на втория екип прави нещо друго. Две седмици записва откъде идват прекъсванията. Оказва се, че половината са въпроси, на които може да отговори всеки в екипа. Тя въвежда ротация: всеки ден един човек поема всички прекъсвания, а останалите работят без чат до обяд. Премахва и един седмичен отчет, който дублира информация от системата.
+The lead of the second team does something else. For two weeks she records where the interruptions come from. It turns out half of them are questions anyone on the team could answer. She introduces a rotation: each day one person takes all interruptions, and the others work without chat until lunch. She also drops a weekly report that duplicates information already in the system.
 
-След три месеца хората във втория екип казват, че за първи път от година завършват задачите си. Броят на заявките не се е променил.
+Three months later people on the second team say that for the first time in a year they are finishing their tasks. The number of tickets hasn't changed.
 
-## 2. Механизмът: какво показват изследванията
+## 2. The mechanism: what the research shows
 
-**Промени в задачите.** Бамбра и колеги преглеждат 19 изследвания на интервенции, които преструктурират задачите в работата [1]. Първото им наблюдение е, че част от интервенциите не са успели значимо да променят психосоциалната среда. Затова от тях не може да се очаква ефект върху здравето. Когато промяната се е случила, посоката е ясна. Интервенциите, които увеличават изискванията и намаляват контрола, обикновено вредят на здравето. Тези, които намаляват изискванията и увеличават контрола, го подобряват, макар някои ефекти да са малки. Увеличаването на подкрепата не се оказва механизмът на тези ефекти.
+**Changes to tasks.** Bambra and colleagues reviewed 19 studies of interventions that restructure tasks at work [1]. Their first observation is that some interventions failed to change the psychosocial environment significantly. So no effect on health could be expected from them. Where change did happen, the direction is clear. Interventions that increased demands and reduced control usually harmed health. Those that reduced demands and increased control improved it, although some effects were small. Increasing support did not turn out to be the mechanism of these effects.
 
-**Обобщените мерки и конкретните източници.** Преглед на Кокрейн изследва интервенции за предотвратяване на стреса при здравни работници [2]. Организационните интервенции в него включват промени в условията на работа, организиране на подкрепа, промени в грижата за пациентите, обучения по комуникация и промени в графиците. Има доказателства с ниско качество, че промяната на графиците може да намали стреса. Останалите организационни интервенции не показват ефект. Авторите заключават, че организационните интервенции трябва да са по-точно насочени към конкретни източници на стрес.
+**General measures and specific sources.** A Cochrane review examined interventions to prevent stress in healthcare workers [2]. The organizational interventions in it included changes to working conditions, organizing support, changes in patient care, communication training and changes to schedules. There is low-quality evidence that changing schedules can reduce stress. The other organizational interventions showed no effect. The authors conclude that organizational interventions need to target specific sources of stress more precisely.
 
-**Прекъсванията като колективен проблем.** Пърлоу изследва в продължение на девет месеца екип софтуерни инженери [3]. Инженерите не успяват да свършат собствената си работа, защото постоянно се прекъсват един друг. Този начин на работа се поддържа от постоянното усещане за криза и от система за възнаграждение, която цени индивидуалния героизъм. Когато начинът, по който екипът използва времето си, се променя, колективната продуктивност се подобрява. Изводът на Пърлоу е, че недостигът на време не е проблем на отделния човек, а на начина, по който групата използва времето си заедно.
+**Interruptions as a collective problem.** Perlow studied a team of software engineers over nine months [3]. The engineers couldn't get their own work done because they constantly interrupted each other. This way of working was sustained by a constant sense of crisis and by a reward system that valued individual heroics. When the way the team used its time changed, collective productivity improved. Perlow's conclusion is that time scarcity is not an individual problem but a problem of how a group uses its time together.
 
-**Без имейл.** Марк, Войда и Кардело спират имейла на 13 служители в една организация за пет работни дни [4]. Без имейл хората превключват по-рядко между прозорците на компютъра и остават по-дълго в една задача. Сърдечният им ритъм, измерен с носими уреди, става по-вариабилен, а авторите тълкуват това като по-нисък стрес. Изследването е малко и кратко. Но е едно от малкото, в които промяната в една конкретна част от средата е измерена и физиологично.
+**No email.** Mark, Voida and Cardello cut off email for 13 employees in one organization for five workdays [4]. Without email, people switched between computer windows less often and stayed on one task longer. Their heart rate, measured with wearable devices, became more variable, which the authors interpret as lower stress. The study is small and short. But it is one of the few in which a change to one specific part of the environment was also measured physiologically.
 
-**Какъв вид доказателства са това.** Двата прегледа обобщават много изследвания с различно качество. Изследването на Пърлоу е задълбочено наблюдение на един екип. Изследването на Марк е малък експеримент. Заедно те показват една посока, но нито едно не дава размер на ефекта, който да се пренесе в друга организация.
+**What kind of evidence this is.** The two reviews summarize many studies of varying quality. Perlow's study is an in-depth observation of one team. Mark's study is a small experiment. Together they point in one direction, but none gives an effect size that would transfer to another organization.
 
-## 3. Логиката: интервенцията трябва да удари източника
+## 3. The logic: the intervention has to hit the source
 
-*Тук тълкуваме.* Нервната система не оценява „натоварването“ изобщо. Тя оценява конкретни изисквания в конкретни моменти: още едно прекъсване, още един отчет, още една смяна без почивка. Оценката за справяне се променя, когато се промени някое от тези конкретни изисквания или се появи ресурс точно за него.
+*Here we interpret.* The nervous system does not evaluate "load" in general. It evaluates specific demands at specific moments: another interruption, another report, another shift without a break. The evaluation of coping changes when one of these specific demands changes or a resource appears for exactly that demand.
 
-Затова обучението по управление на времето в първия екип не помага. То дава на хората техника, но не променя източника. Прекъсванията идват от другите, от организацията на работата и от очакването, че всеки отговаря веднага. Отделният човек не може да ги спре. Пърлоу показва точно това: времето е колективно [3]. Ако един инженер реши да не отговаря, той рискува да изглежда като човек, който не помага, в култура, която възнаграждава героизма.
+That is why time-management training doesn't help the first team. It gives people a technique but doesn't change the source. The interruptions come from others, from how the work is organized and from the expectation that everyone replies immediately. An individual can't stop them. Perlow shows exactly this: time is collective [3]. If one engineer decides not to respond, he risks looking unhelpful in a culture that rewards heroics.
 
-Ротацията във втория екип действа върху самия източник. Тя не намалява броя на заявките, но променя как те стигат до хората. За четирима от петимата души в екипа прекъсванията изчезват за половин ден. Нервната система може да предвиди кога ще има прекъсвания и кога няма да има. Това е намаляване на изискванията и същевременно увеличаване на предвидимостта.
+The rotation in the second team acts on the source itself. It doesn't reduce the number of tickets, but it changes how they reach people. For four of the five people on the team, interruptions disappear for half a day. The nervous system can predict when there will be interruptions and when there won't. This reduces demands and at the same time increases predictability.
 
-Изводът от прегледа на Кокрейн е същият. Обобщените мерки, като обученията по комуникация, не засягат конкретен източник [2]. Промяната на графиците засяга. Изводът от прегледа на Бамбра добавя още нещо: интервенция, която не е променила средата, не може да промени здравето [1]. Това е първата стъпка от Lesson 050.
+The Cochrane review's conclusion is the same. General measures, like communication training, don't touch a specific source [2]. Changing schedules does. Bambra's review adds something more: an intervention that hasn't changed the environment cannot change health [1]. That is the first step from Lesson 050.
 
-Ресурсите следват същата логика. Ресурс, който не е насочен към конкретно изискване, не променя оценката. Време за учене по време на технологична промяна е ресурс за конкретно изискване (Lesson 016). Общ курс по устойчивост не е.
+Resources follow the same logic. A resource not aimed at a specific demand does not change the evaluation. Time to learn during a technology change is a resource for a specific demand (Lesson 016). A general resilience course is not.
 
-## 4. Какво показват изследванията
+## 4. What the research shows
 
-**Промяна, която не е променила средата, не може да промени здравето.** Част от интервенциите не успяват да променят условията и затова нямат ефект [1].
+**A change that hasn't changed the environment cannot change health.** Some interventions fail to change conditions and so have no effect [1].
 
-**Посоката е ясна.** По-високи изисквания и по-малко контрол вредят. По-ниски изисквания и повече контрол помагат [1].
+**The direction is clear.** Higher demands and less control harm. Lower demands and more control help [1].
 
-**Обобщените мерки рядко действат.** Организационните интервенции имат ефект, когато са насочени към конкретен източник, като графиците [2].
+**General measures rarely work.** Organizational interventions have an effect when they target a specific source, such as schedules [2].
 
-**Някои изисквания са колективни.** Прекъсванията и недостигът на време зависят от това как групата използва времето си. Промяната трябва да е на ниво група [3].
+**Some demands are collective.** Interruptions and time scarcity depend on how the group uses its time. Change has to happen at the group level [3].
 
-**Малките конкретни промени могат да се измерят.** Спирането на един източник на прекъсвания променя и поведението, и физиологията [4].
+**Small, specific changes can be measured.** Stopping one source of interruptions changes both behavior and physiology [4].
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Обучението по управление на времето често е отговор на грешния въпрос.** Когато проблемът е в организацията на работата, обучението прехвърля задачата върху човека. Ако той пак не се справя, изглежда, че вината е негова.
+**Time-management training often answers the wrong question.** When the problem lies in how work is organized, training shifts the task onto the person. If they still can't cope, it looks like their fault.
 
-**„Всички сме заети“ може да е норма, а не факт.** В екипа на Пърлоу постоянната заетост е и знак за отдаденост. Да намалиш прекъсванията може да изглежда като да намалиш усилието.
+**"We're all busy" may be a norm, not a fact.** In Perlow's team, constant busyness is also a sign of dedication. Reducing interruptions can look like reducing effort.
 
-**Хората рядко знаят откъде идва натоварването им.** Двете седмици записване във втория екип показват нещо, което никой не е виждал: половината прекъсвания са излишни. Без такова наблюдение интервенцията се насочва към това, което изглежда като проблем.
+**People rarely know where their load comes from.** The two weeks of recording in the second team reveal something nobody had seen: half the interruptions are unnecessary. Without such observation, the intervention targets whatever looks like the problem.
 
-**Премахването на излишно изискване е най-евтината интервенция.** Отчетът, който дублира информация, не носи нищо, но изразходва ресурс. Такива изисквания се натрупват, защото никой не ги поставя под въпрос.
+**Removing an unnecessary demand is the cheapest intervention.** A report that duplicates information brings nothing but consumes resources. Such demands accumulate because nobody questions them.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Въпроси, които показват дали една интервенция за натоварването е насочена правилно:
+Questions that show whether a workload intervention is aimed correctly:
 
-- Кой е конкретният източник на изискването и кой го контролира?
-- Насочена ли е интервенцията към източника или към реакцията на хората?
-- Може ли отделният човек да промени този източник, или той е колективен?
-- Има ли изисквания, които не носят нищо и могат просто да бъдат премахнати?
-- Измерено ли е дали изискването наистина е намаляло?
+- What is the specific source of the demand, and who controls it?
+- Does the intervention target the source or people's reaction?
+- Can an individual change this source, or is it collective?
+- Are there demands that bring nothing and can simply be removed?
+- Has anyone measured whether the demand has actually decreased?
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**Намаляването на изискванията не е намаляване на работата до скука.** В Lesson 035 видяхме, че и твърде малкото натоварване е проблем. Целта е да се премахнат излишните изисквания и да се даде ресурс за необходимите.
+**Reducing demands is not reducing work to boredom.** In Lesson 035 we saw that too little load is also a problem. The goal is to remove unnecessary demands and provide resources for the necessary ones.
 
-**Ресурсът не е обучение по справяне.** Ресурсът е нещо, което прави конкретното изискване изпълнимо: време, хора, информация, инструменти, предвидимост.
+**A resource is not coping training.** A resource is something that makes a specific demand doable: time, people, information, tools, predictability.
 
-**Индивидуалното изискване не е колективно.** Отделен човек може да промени как подрежда собствените си задачи. Не може да промени как другите го прекъсват.
+**An individual demand is not a collective one.** An individual can change how they order their own tasks. They can't change how others interrupt them.
 
-**Благосъстоянието и продуктивността не са противоположни.** В изследването на Пърлоу промяната в използването на времето подобрява продуктивността [3]. Намаляването на излишните изисквания не е отстъпка за сметка на работата.
+**Well-being and productivity are not opposites.** In Perlow's study, changing how time was used improved productivity [3]. Reducing unnecessary demands is not a concession at the expense of the work.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-**Ситуация 1.** Отдел по продажби има ежедневна среща в 9:00, седмичен отчет в Excel и месечна презентация за ръководството. Служителите казват, че половината им време отива за отчитане. Ръководството въвежда приложение за медитация.
+**Situation 1.** A sales department has a daily 9:00 meeting, a weekly Excel report and a monthly presentation to leadership. Employees say half their time goes into reporting. Leadership introduces a meditation app.
 
-*Прочит.* Изискванията са конкретни и могат да бъдат изброени. Приложението не засяга нито едно от тях. То е ресурс за реакцията на хората, а не за източника. Оценката за справяне вероятно няма да се промени, защото нервната система ще продължи да среща същите изисквания всеки ден. Първият въпрос е кои от трите вида отчитане са необходими и кои могат да се обединят или премахнат.
+*Reading.* The demands are specific and can be listed. The app doesn't touch any of them. It is a resource for people's reaction, not for the source. The evaluation of coping probably won't change, because the nervous system will keep meeting the same demands every day. The first question is which of the three kinds of reporting are necessary and which can be merged or dropped.
 
-**Ситуация 2.** Болнично отделение преминава от непрекъснат график на смените към график с почивни дни през уикенда. Броят на смените на човек е същият. След шест месеца сестрите съобщават за по-малко стрес.
+**Situation 2.** A hospital ward moves from a continuous shift schedule to one with weekends off. The number of shifts per person is the same. Six months later the nurses report less stress.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Това е видът промяна, за който прегледът на Кокрейн намира доказателства, макар и с ниско качество. Общото натоварване е същото, но разпределението му е различно. Почивните дни дават предвидимо време за възстановяване и време с близките. Нервната система може да предвиди кога ще спре. Промяната е насочена към конкретен източник: непрекъснатостта на работата.
+This is the kind of change for which the Cochrane review finds evidence, albeit of low quality. The total load is the same, but its distribution is different. Weekends off give predictable time for recovery and time with family. The nervous system can predict when it will stop. The change targets a specific source: the continuity of the work.
 
 </details>
 
-**Ситуация 3.** Ръководител въвежда „часове без срещи“ всеки вторник и четвъртък следобед. След месец хората казват, че нищо не се е променило. Оказва се, че в тези часове ръководителят изпраща най-много съобщения в чата и очаква бързи отговори.
+**Situation 3.** A manager introduces "no-meeting hours" every Tuesday and Thursday afternoon. A month later people say nothing has changed. It turns out that in those hours the manager sends the most chat messages and expects quick replies.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Правилото е въведено, но промяната не се е случила. Това е провал на първата стъпка от Lesson 050. Едно изискване (срещите) е заменено с друго (бързите отговори в чата). Освен това поведението на ръководителя показва, че правилото не е истинско. Нервната система чете поведението, а не правилото. Прекъсванията продължават, а оценката за справяне не се променя.
+The rule was introduced, but the change didn't happen. This is a failure of the first step from Lesson 050. One demand (meetings) has been replaced by another (quick replies in chat). Moreover, the manager's behavior shows that the rule isn't real. The nervous system reads behavior, not the rule. The interruptions continue, and the evaluation of coping doesn't change.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво показва прегледът на Бамбра и колеги за интервенциите, които преструктурират задачите?</summary>
+<summary>1. What does the review by Bambra and colleagues show about interventions that restructure tasks?</summary>
 
-Че част от тях не успяват да променят средата и затова нямат ефект. Когато промяната се случи, по-високите изисквания и по-малкият контрол вредят, а по-ниските изисквания и повечето контрол помагат.
-
-</details>
-
-<details>
-<summary>2. Защо според прегледа на Кокрейн повечето организационни интервенции за здравни работници не показват ефект?</summary>
-
-Защото са обобщени и не са насочени към конкретни източници на стрес. Промяната на графиците, която е насочена към конкретен източник, показва ефект, макар и с доказателства с ниско качество.
+That some fail to change the environment and so have no effect. When change happens, higher demands and less control harm, and lower demands and more control help.
 
 </details>
 
 <details>
-<summary>3. Защо обучението по управление на времето не помага срещу прекъсванията?</summary>
+<summary>2. According to the Cochrane review, why do most organizational interventions for healthcare workers show no effect?</summary>
 
-Защото прекъсванията са колективен проблем. Те идват от другите и от организацията на работата. Отделният човек не може да ги спре с техника за приоритизиране.
-
-</details>
-
-<details>
-<summary>4. Какво показва изследването на Пърлоу за недостига на време?</summary>
-
-Че той не е проблем на отделния човек, а на начина, по който групата използва времето си заедно. Постоянните прекъсвания се поддържат от усещането за криза и от възнаграждаването на героизма. Промяната на колективното използване на времето подобрява продуктивността.
+Because they are general and don't target specific sources of stress. Changing schedules, which targets a specific source, does show an effect, although the evidence is of low quality.
 
 </details>
 
 <details>
-<summary>5. Мениджър казва: „Предложихме им обучение по устойчивост, но те пак се оплакват от натоварването.“ Какво пропуска?</summary>
+<summary>3. Why doesn't time-management training help against interruptions?</summary>
 
-Че обучението е ресурс за реакцията на хората, а не за източника. Оценката за справяне се променя, когато се промени конкретното изискване или се появи ресурс точно за него. Без това натоварването остава същото.
+Because interruptions are a collective problem. They come from others and from how the work is organized. An individual can't stop them with a prioritization technique.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. What does Perlow's study show about time scarcity?</summary>
 
-Оценката за справяне се променя, когато се промени конкретно изискване или се появи ресурс точно за него. Интервенциите, които не успяват да променят средата, не могат да променят здравето. Когато промяната се случи, по-ниските изисквания и повечето контрол помагат, а обратното вреди. Обобщените организационни мерки рядко показват ефект, а насочените към конкретен източник, като графиците, показват. Някои изисквания, като прекъсванията, са колективни и могат да се променят само на ниво група. Най-евтината интервенция често е премахването на изискване, което не носи нищо.
+That it is not an individual problem but one of how a group uses its time together. Constant interruptions are sustained by a sense of crisis and by rewarding heroics. Changing how the group uses its time improves productivity.
 
-**Следва:** Lesson 053 — Predictability During Change. Какво показват изследванията за комуникацията и участието при реорганизации и технологични промени.
+</details>
+
+<details>
+<summary>5. A manager says: "We offered them resilience training, but they still complain about workload." What is he missing?</summary>
+
+That training is a resource for people's reaction, not for the source. The evaluation of coping changes when the specific demand changes or a resource appears for exactly that demand. Without that, the load stays the same.
+
+</details>
+
+## In brief
+
+The evaluation of coping changes when a specific demand changes or a resource appears for exactly that demand. Interventions that fail to change the environment cannot change health. When change happens, lower demands and more control help, and the reverse harms. General organizational measures rarely show an effect, while those targeting a specific source, such as schedules, do. Some demands, like interruptions, are collective and can only be changed at the group level. The cheapest intervention is often removing a demand that brings nothing.
+
+**Next:** Lesson 053 — Predictability During Change. What research shows about communication and participation during reorgs and technology change.
 
 ---
 
-## Източници
+## Sources
 
 1. Bambra C, Egan M, Thomas S, Petticrew M, Whitehead M (2007). The psychosocial and health effects of workplace reorganisation. 2. A systematic review of task restructuring interventions. *Journal of Epidemiology and Community Health*, 61(12), 1028–1037. DOI: [10.1136/jech.2006.054999](https://doi.org/10.1136/jech.2006.054999)
 2. Ruotsalainen JH, Verbeek JH, Mariné A, Serra C (2015). Preventing occupational stress in healthcare workers. *Cochrane Database of Systematic Reviews*, 4, CD002892. DOI: [10.1002/14651858.CD002892.pub5](https://doi.org/10.1002/14651858.CD002892.pub5)

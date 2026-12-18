@@ -1,160 +1,160 @@
 # Lesson 056 — Being Able to Stop: Availability and Recovery
 
-**Основна концепция:** Възможност за спиране  
-**Основа от NSS:** [NSS 022 — Moving Between States](https://undercurremt.github.io/NSS/#/part-03/lesson_022_moving_between_states)  
-**Предпоставки:** Lesson 040 — Recovery from Work: What Actually Restores; Lesson 050 — How to Read the Evidence on Interventions  
-**Свързани уроци:** Lessons 039, 041, 051, 052
+**Core concept:** The ability to stop  
+**Foundation in NSS:** [NSS 022 — Moving Between States](https://undercurremt.github.io/NSS/#/part-03/lesson_022_moving_between_states)  
+**Prerequisites:** Lesson 040 — Recovery from Work: What Actually Restores; Lesson 050 — How to Read the Evidence on Interventions  
+**Related lessons:** Lessons 039, 041, 051, 052
 
 ---
 
-> **Водещ въпрос:** Какви организационни мерки помагат на нервната система да спре?
+> **Guiding question:** What organizational measures help the nervous system stop?
 
-**Къде сме.** В Lesson 039 видяхме, че самата готовност да бъдеш потърсен поддържа бдителността, дори когато никой не се обажда. В Lesson 040 видяхме, че възстановяването изисква психологическо откъсване от работата. Това е измерението **спиране**: оценката „Ще мога ли да спра?“. В NSS 022 видяхме, че преминаването между състояния изисква сигнал, че е безопасно. Тук питаме какво може да направи една организация, за да даде този сигнал.
+**Where we are.** In Lesson 039 we saw that the very readiness to be contacted keeps vigilance going, even when nobody calls. In Lesson 040 we saw that recovery requires psychological detachment from work. This is the dimension of **stopping**: the evaluation "Will I be able to stop?" In NSS 022 we saw that moving between states requires a signal that it is safe. Here we ask what an organization can do to give that signal.
 
-## 1. Двата екипа по поддръжка
+## 1. The two support teams
 
-Два екипа поддържат системи, които работят денонощно. И в двата има дежурства.
+Two teams support systems that run around the clock. Both have on-call rotations.
 
-В първия екип никой не е длъжен да отговаря извън работно време, освен дежурния. Но ръководителят пише в чата в десет вечерта. Колегите отговарят „за всеки случай“. Когато някой не отговори до сутринта, на следващия ден чува: „Нищо, ние се справихме.“ Ръководителят казва: „Никой не ги кара да отговарят. Сами го правят.“
+On the first team, nobody is obliged to respond outside working hours except whoever is on call. But the manager posts in the chat at ten in the evening. Colleagues reply "just in case". When someone doesn't reply until the morning, the next day they hear: "No worries, we handled it." The manager says: "Nobody makes them reply. They do it on their own."
 
-Във втория екип е ясно кой е дежурен всяка седмица. Останалите са изрично извън работа след седем вечерта и през уикенда. Ръководителката пише съобщенията си вечер, но ги насрочва за изпращане в осем сутринта. Веднъж на тримесечие екипът преглежда какво се е случило извън работно време и кое от него наистина е изисквало някой да се намеси.
+On the second team it is clear who is on call each week. Everyone else is explicitly off after seven in the evening and on weekends. The manager writes her messages in the evening but schedules them to send at eight in the morning. Once a quarter the team reviews what happened outside working hours and which of it really required someone to step in.
 
-Броят на инцидентите в двата екипа е подобен. Във втория екип хората казват, че спят по-добре.
+The number of incidents on the two teams is similar. On the second team people say they sleep better.
 
-## 2. Механизмът: какво показват изследванията
+## 2. The mechanism: what the research shows
 
-**Рандомизиран експеримент в ИТ компания.** Кели и колеги изследват интервенция, наречена STAR, в голяма ИТ компания [1]. Отделите са случайно разпределени в две групи: една получава интервенцията, а другата служи за сравнение. Интервенцията има две части. Ръководителите се обучават да показват подкрепа за личния живот на служителите. А служителите са насърчени да преосмислят кога и къде работят, като екипи. В сравнение с другата група интервенцията намалява конфликта между работата и семейството и увеличава усещането, че има достатъчно време за семейството. Увеличава и контрола върху графика, и подкрепата от ръководителя. Няма данни, че интервенцията е увеличила работните часове или възприетите изисквания. Ползите са по-големи за хората, които са по-уязвими към конфликт между работата и семейството.
+**A randomized experiment at an IT company.** Kelly and colleagues studied an intervention called STAR at a large IT company [1]. Departments were randomly assigned to two groups: one received the intervention, and the other served as a comparison. The intervention had two parts. Managers were trained to show support for employees' personal lives. And employees were encouraged to rethink, as teams, when and where they work. Compared with the other group, the intervention reduced work–family conflict and increased the sense of having enough time for family. It also increased schedule control and supervisor support. There was no evidence that the intervention increased working hours or perceived demands. The benefits were larger for people more vulnerable to work–family conflict.
 
-**Ефектът върху благосъстоянието.** Моен и колеги анализират ефекта на същата интервенция върху 867 ИТ служители [2]. При едната от двете групи участници, за 12 месеца интервенцията намалява изгарянето, възприетия стрес и психологическия дистрес и увеличава удовлетворението от работата. При другата група ефектите са малко. Ефектите отчасти минават през увеличения контрол върху графика.
+**The effect on well-being.** Moen and colleagues analyzed the effect of the same intervention on 867 IT employees [2]. In one of the two groups of participants, over 12 months the intervention reduced burnout, perceived stress and psychological distress and increased job satisfaction. In the other group the effects were small. The effects ran partly through increased schedule control.
 
-**Предвидимо и задължително свободно време.** Пърлоу и Портър описват четиригодишна работа с екипи на консултантска компания [3]. Всеки член на екипа има предвидим период свободно време всяка седмица, определен в началото на проекта. През този период е напълно извън работа, без имейл и без телефон. Авторите съобщават, че в началото са „почти принуждавали“ някои консултанти да вземат времето си, особено в напрегнати периоди. С времето консултантите започват да го очакват. Екипите започват да общуват повече и да планират по-добре. Удовлетворението от работата и желанието да останат в компанията са по-високи. Това е статия в бизнес списание, а не рецензирано изследване, затова я използваме като описание на подход, а не като доказателство за размера на ефекта.
+**Predictable, required time off.** Perlow and Porter describe four years of work with teams at a consulting firm [3]. Each team member had a predictable block of time off every week, set at the start of the project. During that block they were completely off work, with no email and no phone. The authors report that at first they "practically had to force" some consultants to take their time, especially in intense periods. Over time the consultants began to look forward to it. Teams began communicating more and planning better. Job satisfaction and intention to stay with the company were higher. This is an article in a business magazine, not a peer-reviewed study, so we use it as a description of an approach, not as evidence of effect size.
 
-**Какъв вид доказателства са това.** Изследванията на STAR са сред малкото рандомизирани експерименти с организационна интервенция в реална компания. Описанието на Пърлоу и Портър е задълбочено, но не е рецензирано. Изследвания на законите за правото на изключване извън работно време все още са малко, затова тук не ги разглеждаме като доказателство.
+**What kind of evidence this is.** The STAR studies are among the few randomized experiments with an organizational intervention in a real company. Perlow and Porter's account is thorough but not peer-reviewed. Studies of right-to-disconnect laws are still scarce, so we don't treat them as evidence here.
 
-## 3. Логиката: спирането е колективно
+## 3. The logic: stopping is collective
 
-*Тук тълкуваме.* В NSS 022 видяхме, че нервната система преминава от мобилизация към възстановяване, когато получи сигнал, че е безопасно. За работата този сигнал е оценката, че няма да бъда потърсен и че няма да има цена, ако не отговоря. Тази оценка не зависи само от човека. Тя зависи от това какво правят другите.
+*Here we interpret.* In NSS 022 we saw that the nervous system moves from mobilization to recovery when it receives a signal that it is safe. For work, that signal is the evaluation that I won't be contacted and that there will be no cost if I don't respond. This evaluation does not depend only on the person. It depends on what others do.
 
-Затова в първия екип „никой не ги кара“ не е вярно. Формално правило няма. Но нервната система чете поведението: ръководителят пише вечер, колегите отговарят, а този, който не отговаря, чува „ние се справихме“. Това изречение може да е казано добронамерено. Но то съобщава, че другите са били на разположение, а той не. Готовността остава, защото цената на спирането е социална (Lesson 039).
+That is why "nobody makes them" is not true on the first team. There is no formal rule. But the nervous system reads behavior: the manager posts in the evening, colleagues reply, and the person who doesn't reply hears "we handled it". That sentence may be meant kindly. But it communicates that others were available and he wasn't. Readiness persists because the cost of stopping is social (Lesson 039).
 
-Отделният човек не може да промени това сам. Ако той спре да отговаря, а другите продължават, той изглежда по-малко отдаден. Затова интервенциите, които работят, са колективни. STAR не учи отделни хора да се откъсват. Тя променя нормите на целия екип и поведението на ръководителя [1]. Предвидимото свободно време е задължително за всички, а екипът планира работата така, че да го покрие [3].
+An individual cannot change this alone. If they stop replying while others continue, they look less committed. That is why the interventions that work are collective. STAR doesn't teach individuals to detach. It changes the norms of the whole team and the manager's behavior [1]. Predictable time off is required for everyone, and the team plans its work to cover it [3].
 
-Има и още нещо общо: предвидимостта. Във втория екип всеки знае кой е дежурен и кога. Хората, които не са дежурни, могат да предвидят, че няма да бъдат потърсени. При Пърлоу свободното време е определено предварително. Предвидимостта на спирането позволява на нервната система да се подготви за него и да го използва.
+There is something else in common: predictability. On the second team everyone knows who is on call and when. People who aren't on call can predict that they won't be contacted. In Perlow's account, time off is set in advance. Predictability of stopping lets the nervous system prepare for it and use it.
 
-STAR действа и чрез влиянието. Ефектите ѝ отчасти минават през по-голям контрол върху графика [2]. Възможността да спреш и възможността да решаваш кога да работиш са свързани (Lesson 051).
+STAR also works through influence. Its effects run partly through greater schedule control [2]. The ability to stop and the ability to decide when to work are connected (Lesson 051).
 
-## 4. Какво показват изследванията
+## 4. What the research shows
 
-**Колективната промяна на нормите работи.** Рандомизираната интервенция STAR намалява конфликта между работата и семейството и, при част от участниците, изгарянето и стреса [1][2].
+**Collective change in norms works.** The randomized STAR intervention reduces work–family conflict and, for some participants, burnout and stress [1][2].
 
-**Гъвкавостта не увеличава работата, ако е избор на служителя.** STAR не увеличава работните часове или възприетите изисквания [1].
+**Flexibility doesn't increase work if it is the employee's choice.** STAR did not increase working hours or perceived demands [1].
 
-**Ръководителят е част от интервенцията.** Подкрепата от ръководителя е и цел, и механизъм [1].
+**The manager is part of the intervention.** Supervisor support is both a target and a mechanism [1].
 
-**Ефектът минава през контрола върху графика.** Възможността да решаваш кога работиш е свързана с възможността да спреш [2].
+**The effect runs through schedule control.** The ability to decide when you work is linked to the ability to stop [2].
 
-**Задължителното и предвидимо свободно време изглежда обещаващо.** Описанието е убедително, но не е рецензирано изследване [3].
+**Required, predictable time off looks promising.** The account is convincing but is not a peer-reviewed study [3].
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Доброволната“ готовност рядко е доброволна.** Когато нормата е да отговаряш, изборът да не отговориш има цена. Хората, които казват, че сами избират да са на разположение, често описват норма, която са възприели.
+**"Voluntary" availability is rarely voluntary.** When the norm is to reply, the choice not to reply has a cost. People who say they choose to be available often describe a norm they have absorbed.
 
-**Вечерните съобщения на ръководителя са сигнал, дори без очакване за отговор.** Нервната система на служителя регистрира, че работата продължава. Насрочването на съобщенията е малка промяна, която премахва този сигнал.
+**A manager's evening messages are a signal, even without an expectation of a reply.** The employee's nervous system registers that work is still going on. Scheduling messages is a small change that removes this signal.
 
-**Отпуската с лаптоп не е спиране.** Ако човек трябва да проверява имейла си на почивка, нервната му система остава в готовност през цялото време.
+**Vacation with a laptop isn't stopping.** If a person has to check email on vacation, their nervous system stays on alert the whole time.
 
-**Хората, на които им е най-трудно да спрат, печелят най-много.** STAR помага повече на хората, които са по-уязвими към конфликт между работата и семейството [1].
+**The people who find it hardest to stop benefit most.** STAR helps more those who are more vulnerable to work–family conflict [1].
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-- Кой пише извън работно време и кой отговаря?
-- Какво се случва с човека, който не отговори до сутринта?
-- Ясно ли е кой е дежурен и кой не е?
-- Взема ли ръководителят отпуската си напълно, без да проверява имейла?
-- Колко от нещата извън работно време наистина са изисквали намеса?
+- Who writes outside working hours, and who replies?
+- What happens to the person who doesn't reply until the morning?
+- Is it clear who is on call and who isn't?
+- Does the manager take vacation fully, without checking email?
+- How much of what happened outside working hours really required intervention?
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**Гъвкавостта не е постоянна готовност.** Гъвкавостта, която дава избор на служителя, не увеличава работата. Гъвкавостта, която означава „винаги на разположение“, е обратното на спиране.
+**Flexibility is not constant availability.** Flexibility that gives the employee choice doesn't increase work. Flexibility that means "always available" is the opposite of stopping.
 
-**Свободното време не е спиране, ако не е предвидимо.** Свободен ден, който може да бъде прекъснат по всяко време, не позволява на нервната система да излезе от готовност.
+**Time off isn't stopping if it isn't predictable.** A day off that can be interrupted at any time doesn't let the nervous system come off alert.
 
-**Правилото не е норма.** Правилото „не се изисква отговор след работно време“ не променя нищо, ако ръководителят пише вечер и колегите отговарят.
+**A rule is not a norm.** The rule "no reply is required after hours" changes nothing if the manager posts in the evening and colleagues reply.
 
-**Спирането не е мързел.** В изследването на Пърлоу задължителното свободно време подобрява и работата на екипа: повече общуване и по-добро планиране [3].
+**Stopping is not laziness.** In Perlow's account, required time off also improved the team's work: more communication and better planning [3].
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-**Ситуация 1.** Компания въвежда правило: имейлите не се изпращат между 20:00 и 7:00. Месец по-късно служителите казват, че спят по-добре, но се оплакват, че сутрин имат по 40 непрочетени имейла.
+**Situation 1.** A company introduces a rule: no emails are sent between 8 p.m. and 7 a.m. A month later employees say they sleep better but complain that they have 40 unread emails every morning.
 
-*Прочит.* Правилото е колективно и действа: нервната система получава сигнал, че вечерта няма да бъде потърсена. Но изискванията не са намалели, а са преместени към сутринта. Спирането е станало възможно, а справянето сутрин е станало по-трудно. Следващата стъпка е да се види колко от тези имейли са необходими. Това е въпросът от Lesson 052.
+*Reading.* The rule is collective and works: the nervous system gets a signal that it won't be contacted in the evening. But demands haven't decreased; they've moved to the morning. Stopping has become possible, while coping in the morning has become harder. The next step is to see how many of those emails are necessary. That is the question from Lesson 052.
 
-**Ситуация 2.** Ръководителка казва на екипа си: „Не е нужно да отговаряте извън работно време.“ Тя самата отговаря на всеки имейл до половин час, дори в събота.
+**Situation 2.** A manager tells her team: "You don't need to reply outside working hours." She herself replies to every email within half an hour, even on Saturdays.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Думите и поведението се разминават. Нервната система на екипа чете поведението на най-наблюдавания човек. Бързите отговори в събота показват каква е реалната норма. Изречението „не е нужно“ може да се възприеме като учтивост, а не като разрешение. Пример за колективна промяна би било ръководителката самата да не отговаря и да насрочва съобщенията си.
+Words and behavior diverge. The team's nervous systems read the behavior of the most watched person. The fast replies on Saturday show what the real norm is. "You don't need to" may be taken as politeness rather than permission. An example of collective change would be for the manager herself not to reply and to schedule her messages.
 
 </details>
 
-**Ситуация 3.** Екип въвежда ротация на дежурствата. Дежурният получава допълнително заплащане. Останалите са изрично свободни. След три месеца всички, включително дежурните, казват, че са по-малко изморени.
+**Situation 3.** A team introduces an on-call rotation. The person on call gets extra pay. Everyone else is explicitly free. Three months later everyone, including those on call, says they are less tired.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Ротацията прави спирането предвидимо. Хората, които не са дежурни, знаят, че няма да бъдат потърсени, и нервната им система може да излезе от готовност. Дежурните също знаят кога дежурството им свършва. Готовността е ограничена във времето, признава се като работа и се заплаща. Така и тя става предвидима.
+The rotation makes stopping predictable. People not on call know they won't be contacted, and their nervous systems can come off alert. Those on call also know when their shift ends. Readiness is limited in time, recognized as work and paid. So it too becomes predictable.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво представлява интервенцията STAR и какво показва рандомизираният ѝ експеримент?</summary>
+<summary>1. What is the STAR intervention, and what does its randomized experiment show?</summary>
 
-Тя обучава ръководителите да подкрепят личния живот на служителите и насърчава екипите да преосмислят кога и къде работят. В сравнение с другата група тя намалява конфликта между работата и семейството, увеличава контрола върху графика и подкрепата от ръководителя, без да увеличава работните часове.
-
-</details>
-
-<details>
-<summary>2. Защо спирането е колективно, а не само индивидуално?</summary>
-
-Защото оценката, че няма да бъдеш потърсен и че няма да има цена, ако не отговориш, зависи от поведението на другите. Ако нормата е да отговаряш, отделният човек не може да спре без социална цена.
+It trains managers to support employees' personal lives and encourages teams to rethink when and where they work. Compared with the other group, it reduces work–family conflict and increases schedule control and supervisor support, without increasing working hours.
 
 </details>
 
 <details>
-<summary>3. Как предвидимостта помага на спирането?</summary>
+<summary>2. Why is stopping collective, not only individual?</summary>
 
-Когато е ясно кой е дежурен и кога е свободното време, нервната система може да предвиди, че няма да бъде потърсена, и да излезе от готовност. Непредвидимото свободно време не позволява това.
-
-</details>
-
-<details>
-<summary>4. Каква е връзката между спирането и влиянието според изследванията на STAR?</summary>
-
-Ефектите на STAR върху благосъстоянието отчасти минават през увеличения контрол върху графика. Възможността да решаваш кога работиш е свързана с възможността да спреш.
+Because the evaluation that you won't be contacted and that there will be no cost if you don't respond depends on others' behavior. If the norm is to reply, an individual can't stop without a social cost.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Никой не ги кара да отговарят вечер.“ Какво пропуска?</summary>
+<summary>3. How does predictability help stopping?</summary>
 
-Че нервната система чете нормата, а не правилото. Ако ръководителят пише вечер и колегите отговарят, неотговарянето има социална цена. Готовността се поддържа от поведението на групата, а не от изричното изискване.
+When it is clear who is on call and when time off is, the nervous system can predict that it won't be contacted and come off alert. Unpredictable time off doesn't allow this.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. According to the STAR studies, what is the link between stopping and influence?</summary>
 
-Оценката „Ще мога ли да спра?“ зависи от поведението на другите, а не само от човека. Затова интервенциите, които работят, са колективни: променят нормите на екипа и поведението на ръководителя. Рандомизираната интервенция STAR намалява конфликта между работата и семейството, а при част от участниците и изгарянето и стреса, без да увеличава работните часове. Ефектите ѝ минават отчасти през контрола върху графика. Предвидимото и задължително свободно време изглежда обещаващо, но е описано в бизнес статия, а не в рецензирано изследване. Правило без промяна в поведението не променя оценката на нервната система.
+STAR's effects on well-being run partly through increased schedule control. The ability to decide when you work is linked to the ability to stop.
 
-**Следва:** Lesson 057 — What Does Not Work, or Works Weakly. Кои популярни мерки имат слаби доказателства и защо въпреки това са широко разпространени.
+</details>
+
+<details>
+<summary>5. A manager says: "Nobody makes them reply in the evening." What is he missing?</summary>
+
+That the nervous system reads the norm, not the rule. If the manager posts in the evening and colleagues reply, not replying has a social cost. Readiness is sustained by the group's behavior, not by an explicit requirement.
+
+</details>
+
+## In brief
+
+The evaluation "Will I be able to stop?" depends on others' behavior, not only on the person. That is why the interventions that work are collective: they change team norms and the manager's behavior. The randomized STAR intervention reduces work–family conflict, and for some participants burnout and stress, without increasing working hours. Its effects run partly through schedule control. Predictable, required time off looks promising but is described in a business article, not a peer-reviewed study. A rule without a change in behavior does not change the nervous system's evaluation.
+
+**Next:** Lesson 057 — What Does Not Work, or Works Weakly. Which popular measures have weak evidence, and why they are widespread anyway.
 
 ---
 
-## Източници
+## Sources
 
 1. Kelly EL, Moen P, Oakes JM, Fan W, Okechukwu C, Davis KD, Hammer LB, Kossek EE, King RB, Hanson GC, Mierzwa F, Casper LM (2014). Changing work and work-family conflict: evidence from the Work, Family, and Health Network. *American Sociological Review*, 79(3), 485–516. DOI: [10.1177/0003122414531435](https://doi.org/10.1177/0003122414531435)
 2. Moen P, Kelly EL, Fan W, Lee SR, Almeida D, Kossek EE, Buxton OM (2016). Does a flexibility/support organizational initiative improve high-tech employees' well-being? Evidence from the Work, Family, and Health Network. *American Sociological Review*, 81(1), 134–164. DOI: [10.1177/0003122415622391](https://doi.org/10.1177/0003122415622391)

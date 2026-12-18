@@ -1,163 +1,163 @@
 # Lesson 058 — Reading an Organization: From Observation to Mechanism
 
-**Основна концепция:** Как се чете една организация  
-**Основа от NSS:** [NSS 014 — Neuroception: Detecting Safety and Danger Without Awareness](https://undercurremt.github.io/NSS/#/part-03/lesson_014_neuroception)  
-**Предпоставки:** Lesson 050 — How to Read the Evidence on Interventions  
-**Свързани уроци:** Lessons 001, 042, 051–057
+**Core concept:** How to read an organization  
+**Foundation in NSS:** [NSS 014 — Neuroception: Detecting Safety and Danger Without Awareness](https://undercurremt.github.io/NSS/#/part-03/lesson_014_neuroception)  
+**Prerequisites:** Lesson 050 — How to Read the Evidence on Interventions  
+**Related lessons:** Lessons 001, 042, 051–057
 
 ---
 
-> **Водещ въпрос:** Как от наблюдавано поведение се стига до механизма и от механизма до действие?
+> **Guiding question:** How do you get from observed behavior to the mechanism, and from the mechanism to action?
 
-**Къде сме.** Това е последният урок от курса преди полевите бележки. Той не добавя ново знание. Той събира всичко, което видяхме, в начин на четене. В Lesson 001 започнахме с това, че нервната система чете работата като среда. Тук обръщаме посоката: как ти, като наблюдател, да прочетеш средата, която нервните системи на хората в нея четат. И шестте измерения участват едновременно: **справяне**, **влияние**, **предвидимост**, **безопасност сред хората**, **смисъл** и **спиране**.
+**Where we are.** This is the last lesson of the course before the field notes. It adds no new knowledge. It gathers everything we have seen into a way of reading. In Lesson 001 we started from the idea that the nervous system reads work as an environment. Here we reverse the direction: how you, as an observer, can read the environment that the nervous systems of the people in it are reading. All six dimensions are involved at once: **coping**, **influence**, **predictability**, **safety among people**, **meaning** and **stopping**.
 
-## 1. Молбата
+## 1. The request
 
-Каните те да говориш пред ръководството на технологична компания. Преди това отделът по човешки ресурси ти изпраща кратко описание. В един от отделите за разработка за година са напуснали 30% от хората. Анкетата показва ниска ангажираност. Въпросът към теб е: „Какво обучение да купим за тях?“
+You are invited to speak to the leadership of a tech company. Beforehand, HR sends you a short brief. In one of the engineering departments, 30% of people have left within a year. The survey shows low engagement. The question for you is: "What training should we buy for them?"
 
-Говориш с няколко души от отдела. Научаваш следното. Преди шест месеца е обявена реорганизация, „подробностите предстоят“. Хората отговарят на съобщения в чата до късно вечер. На срещите говорят двама души, останалите мълчат. Ръководителят на отдела одобрява лично всяка промяна в кода. Един разработчик казва: „Не знам дали това, което правя, стига до някого. Проектите се спират преди да излязат.“
+You talk to a few people from the department. You learn the following. Six months ago a reorg was announced, "details to follow". People reply to chat messages late into the evening. In meetings two people talk and everyone else is silent. The head of the department personally approves every code change. One developer says: "I don't know whether what I do reaches anyone. Projects get shelved before they ship."
 
-Въпросът „какво обучение“ вече е отговор: той предполага, че проблемът е в хората. Твоята задача е да прочетеш какво четат техните нервни системи.
+The question "what training" is already an answer: it assumes the problem lies in the people. Your task is to read what their nervous systems are reading.
 
-## 2. Механизмът: какво показват изследванията
+## 2. The mechanism: what the research shows
 
-**Различни рамки, сходни области.** Здравната и инспекционна служба на Великобритания (HSE) разработва стандарти за управление на стреса в работата въз основа на изследванията [1]. Те описват шест области, които, ако не се управляват добре, са свързани с влошено здраве: изисквания, контрол, подкрепа, отношения, роля и промяна. Независимо от тях, Маслач и Лайтер описват шест области на работния живот, свързани с изгарянето: натоварване, контрол, възнаграждение, общност, справедливост и ценности [2]. Двете рамки идват от различни традиции, но описват сходни неща.
+**Different frameworks, similar areas.** The UK's Health and Safety Executive (HSE) developed management standards for work-related stress based on research [1]. They describe six areas that, if not managed well, are associated with poorer health: demands, control, support, relationships, role and change. Independently, Maslach and Leiter describe six areas of working life linked to burnout: workload, control, reward, community, fairness and values [2]. The two frameworks come from different traditions but describe similar things.
 
-**Процесът има значение.** Нилсен и Абилдгаард предлагат рамка за оценяване на организационните интервенции, която включва и процеса, и ефектите [3]. Те подчертават, че за да се разбере защо една интервенция работи или не, трябва да се проследят елементите, които помагат или пречат, а не само крайният резултат.
+**Process matters.** Nielsen and Abildgaard propose a framework for evaluating organizational interventions that includes both process and effects [3]. They stress that to understand why an intervention works or doesn't, one must trace the elements that help or hinder it, not just the final outcome.
 
-**Какво работи за кого и при какви обстоятелства.** Рудбари, Нилсен и Акстел развиват модел, основан на реалистичното оценяване [4]. Той изследва как конкретни механизми на интервенцията действат в конкретен контекст, за да дадат конкретни резултати. Въпросът не е „работи ли“, а „какво работи, за кого и при какви обстоятелства“.
+**What works for whom and in which circumstances.** Roodbari, Nielsen and Axtell develop a model based on realist evaluation [4]. It examines how particular mechanisms of an intervention act in a particular context to produce particular outcomes. The question is not "does it work" but "what works, for whom and in which circumstances".
 
-**Какво прави изпълнението успешно.** Прегледът на Даниелс и колеги от Lesson 051 намира, че успешното изпълнение на интервенциите е свързано с три неща: участието и ангажираността на служителите, ангажимента на ръководството и връзката на интервенцията с останалите системи в организацията [5].
+**What makes implementation successful.** The review by Daniels and colleagues from Lesson 051 finds that successful implementation of interventions is linked to three things: employee participation and engagement, management commitment and the intervention's connection with the organization's other systems [5].
 
-## 3. Логиката: четене в четири стъпки
+## 3. The logic: reading in four steps
 
-*Тук тълкуваме.* Шестте измерения на курса не идват от тези рамки, но се припокриват с тях. **Справянето** отговаря на изискванията и натоварването. **Влиянието** отговаря на контрола. **Предвидимостта** отговаря на промяната и на яснотата на ролята. **Безопасността сред хората** отговаря на отношенията, подкрепата, общността и справедливостта. **Смисълът** отговаря на възнаграждението и ценностите. **Спирането** не е отделна област в нито една от двете рамки. Ние го добавихме, защото изследванията на бдителността, възстановяването и съня в част VII показват, че то е отделна оценка.
+*Here we interpret.* The course's six dimensions do not come from these frameworks, but they overlap with them. **Coping** corresponds to demands and workload. **Influence** corresponds to control. **Predictability** corresponds to change and role clarity. **Safety among people** corresponds to relationships, support, community and fairness. **Meaning** corresponds to reward and values. **Stopping** is not a separate area in either framework. We added it because the research on vigilance, recovery and sleep in Part VII shows that it is a separate evaluation.
 
-Разликата е в посоката. Рамките описват условия в организацията. Курсът описва оценките, които нервната система прави за тези условия. Затова четенето има четири стъпки.
+The difference is in the direction. The frameworks describe conditions in the organization. The course describes the evaluations the nervous system makes of those conditions. That is why reading has four steps.
 
-**Първа стъпка: наблюдение.** Какво правят хората? Не какво казват за себе си, а какво правят. В отдела от раздел 1: отговарят вечер, мълчат на срещите, напускат.
+**Step one: observation.** What do people do? Not what they say about themselves, but what they do. In the department from section 1: they reply in the evenings, stay silent in meetings, leave.
 
-**Втора стъпка: оценка.** Коя оценка на нервната система вероятно стои зад поведението? Отговарянето вечер подсказва, че оценката „ще мога ли да спра“ е отрицателна. Мълчанието подсказва безопасността сред хората. Изречението „не знам дали стига до някого“ подсказва смисъла. Обявената, но неясна реорганизация подсказва предвидимостта. Одобряването на всяка промяна от ръководителя подсказва влиянието.
+**Step two: evaluation.** Which evaluation by the nervous system probably lies behind the behavior? Replying in the evenings suggests the evaluation "will I be able to stop" is negative. Silence suggests safety among people. "I don't know whether it reaches anyone" suggests meaning. The announced but unclear reorg suggests predictability. The manager approving every change suggests influence.
 
-**Трета стъпка: условия.** Какво в средата храни тази оценка? Тук е важно да не спираш на първото обяснение. Мълчанието на срещите може да идва от безопасността сред хората (Lesson 024). Но може да идва и от безсмислието (Lesson 044): защо да говориш, ако решенията се вземат другаде. Или от умората (Lesson 032). Едно поведение може да има няколко източника. NSS 014 ни напомня, че нервната система оценява безопасността и опасността без да осъзнаваме това. Хората рядко могат да кажат директно коя оценка стои зад поведението им.
+**Step three: conditions.** What in the environment feeds this evaluation? Here it matters not to stop at the first explanation. Silence in meetings may come from safety among people (Lesson 024). But it may also come from futility (Lesson 044): why speak up if decisions are made elsewhere. Or from fatigue (Lesson 032). One behavior can have several sources. NSS 014 reminds us that the nervous system evaluates safety and danger without our awareness. People can rarely say directly which evaluation lies behind their behavior.
 
-**Четвърта стъпка: лост и проверка.** Кое условие може да се промени и как ще разберем дали промяната се е случила? Тук влизат трите стъпки от Lesson 050: промяната да се случи, да промени оценката и да промени състоянието. И урокът от Lesson 057: ако лостът е индивидуален, а източникът е колективен, ефектът ще е малък.
+**Step four: lever and check.** Which condition can be changed, and how will we know whether the change has happened? This is where the three steps from Lesson 050 come in: the change has to happen, change the evaluation and change the state. And the lesson from Lesson 057: if the lever is individual and the source is collective, the effect will be small.
 
-Четенето е хипотеза, а не диагноза. Затова най-добрата проверка е да питаш самите хора. Участието им не е само метод за събиране на информация. То е и интервенция, защото връща влияние (Lesson 051) и намалява неизвестността (Lesson 053).
+Reading is a hypothesis, not a diagnosis. That is why the best check is to ask the people themselves. Their participation is not only a method of gathering information. It is also an intervention, because it gives back influence (Lesson 051) and reduces uncertainty (Lesson 053).
 
-## 4. Какво показват изследванията
+## 4. What the research shows
 
-**Различните рамки се събират в сходни области.** Изискванията, контролът, отношенията, промяната и ценностите се появяват в различни традиции [1][2].
+**Different frameworks converge on similar areas.** Demands, control, relationships, change and values appear across different traditions [1][2].
 
-**Процесът обяснява резултата.** За да се разбере защо една интервенция работи или не, трябва да се проследи процесът [3].
+**Process explains the outcome.** To understand why an intervention works or doesn't, the process has to be traced [3].
 
-**Контекстът решава.** Един и същ механизъм може да даде различен резултат в различна среда [4].
+**Context decides.** The same mechanism can produce different outcomes in different settings [4].
 
-**Изпълнението зависи от хората, ръководството и системата.** Участието на служителите, ангажиментът на ръководството и връзката с останалите системи са свързани с успеха [5].
+**Implementation depends on people, management and the system.** Employee participation, management commitment and the connection with other systems are linked to success [5].
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Молбата за обучение често е най-ценната информация.** Тя показва как организацията вижда проблема: в хората. Добрият отговор започва с преобръщане на въпроса: какво в средата кара хората да реагират така?
+**The request for training is often the most valuable information.** It shows how the organization sees the problem: in the people. A good answer starts by turning the question around: what in the environment makes people react this way?
 
-**Ръководителите очакват рецепта.** Механизмът е по-полезен от рецептата, защото позволява да се види защо една мярка би проработила тук, а друга не. Но изисква повече работа от слушателя.
+**Leaders expect a recipe.** The mechanism is more useful than a recipe, because it lets you see why one measure would work here and another wouldn't. But it requires more work from the listener.
 
-**Хората обикновено знаят повече, отколкото ги питат.** Разработчикът, който казва „не знам дали стига до някого“, е описал проблема със смисъла по-точно от анкетата.
+**People usually know more than they are asked.** The developer who says "I don't know whether it reaches anyone" has described the meaning problem more precisely than the survey.
 
-**Говорещият трябва да внимава с увереността.** Четенето е хипотеза. Колкото по-убедително звучи, толкова по-лесно е да се забрави, че може да е грешно.
+**The speaker has to be careful with confidence.** Reading is a hypothesis. The more convincing it sounds, the easier it is to forget it may be wrong.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Кратък списък въпроси, по един за всяко измерение:
+A short list of questions, one for each dimension:
 
-- **Справяне:** Кои са конкретните изисквания, които хората не успяват да изпълнят? Кой ги контролира?
-- **Влияние:** Какво решават самите хора и какво решават другите вместо тях?
-- **Предвидимост:** Какво не знаят хората и кога ще го научат?
-- **Безопасност сред хората:** Какво се случва с човека, който съобщи лоша новина или не се съгласи?
-- **Смисъл:** Виждат ли хората какво е въздействието на работата им?
-- **Спиране:** Кой отговаря извън работно време и какво се случва с този, който не отговаря?
+- **Coping:** What are the specific demands people can't meet? Who controls them?
+- **Influence:** What do people decide for themselves, and what do others decide for them?
+- **Predictability:** What don't people know, and when will they find out?
+- **Safety among people:** What happens to the person who brings bad news or disagrees?
+- **Meaning:** Do people see the impact of their work?
+- **Stopping:** Who responds outside working hours, and what happens to the person who doesn't?
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**Шестте измерения не са структури в мозъка.** Те са начин да се подредят оценките, които нервната система прави. Това е модел, а не откритие.
+**The six dimensions are not structures in the brain.** They are a way to organize the evaluations the nervous system makes. This is a model, not a discovery.
 
-**Четенето на организацията не е диагноза на хората.** Целта не е да се определи кой човек какво има, а какво в средата храни определени оценки.
+**Reading an organization is not diagnosing people.** The goal is not to determine what any person has, but what in the environment feeds certain evaluations.
 
-**Едно поведение може да има много източници.** Мълчанието, напускането и ниската ангажираност могат да идват от различни оценки. Първото обяснение не е непременно вярното.
+**One behavior can have many sources.** Silence, leaving and low engagement can come from different evaluations. The first explanation is not necessarily the right one.
 
-**Рамката не е списък с интервенции.** Шестте измерения помагат да се види къде е проблемът. Те не казват автоматично какво да се направи.
+**The framework is not a list of interventions.** The six dimensions help you see where the problem is. They don't automatically say what to do.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-**Ситуация 1.** Прочети отдела от раздел 1.
+**Situation 1.** Read the department from section 1.
 
-*Прочит.* Наблюденията сочат към поне пет измерения едновременно. Неясната реорганизация от шест месеца засяга предвидимостта и вероятно поддържа групова мобилизация (Lesson 046). Одобряването на всяка промяна от ръководителя засяга влиянието и е типично за събирането на контрола нагоре при заплаха. Мълчанието на срещите може да идва от безопасността, но и от безсмислието, защото решенията се вземат от един човек. Спрените проекти засягат смисъла. Отговарянето вечер засяга спирането. Обучение за хората не би засегнало нито едно от тези условия. Първите лостове вероятно са предвидимостта за реорганизацията и връщането на част от решенията в екипите. Но преди това хипотезата трябва да се провери с хората.
+*Reading.* The observations point to at least five dimensions at once. The unclear reorg of six months affects predictability and probably sustains group mobilization (Lesson 046). The manager approving every change affects influence and is typical of control concentrating upward under threat. Silence in meetings may come from safety, but also from futility, because decisions are made by one person. Shelved projects affect meaning. Replying in the evenings affects stopping. Training for the people would not touch any of these conditions. The first levers are probably predictability about the reorg and returning some decisions to the teams. But first, the hypothesis has to be checked with the people.
 
-**Ситуация 2.** В счетоводен отдел няма напускания и анкетата показва висока удовлетвореност. Но за последните две години отделът не е предложил нито едно подобрение, а грешките се откриват от одиторите, а не от самия отдел.
+**Situation 2.** An accounting department has no turnover, and the survey shows high satisfaction. But over the last two years the department hasn't proposed a single improvement, and errors are found by the auditors, not by the department itself.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Липсата на оплаквания не е липса на проблем. Грешките, които се откриват отвън, и липсата на предложения подсказват, че хората не говорят за проблемите. Това може да е безопасността сред хората: да съобщиш за грешка е рисковано. Може да е и влиянието: предложенията не се приемат, затова хората спират да ги правят. Удовлетвореността може да е съвместима и с двете. Първата стъпка е да се разбере какво се е случвало досега с хората, които са съобщавали за грешки или са предлагали промени.
+The absence of complaints is not the absence of a problem. Errors found from outside and the lack of suggestions suggest that people don't talk about problems. This may be safety among people: reporting an error is risky. It may also be influence: suggestions aren't accepted, so people stop making them. Satisfaction may be compatible with both. The first step is to find out what has happened so far to people who reported errors or proposed changes.
 
 </details>
 
-**Ситуация 3.** Продуктов екип е много ангажиран, работи с ентусиазъм и има високи резултати. Ръководителят му е притеснен, защото трима души са взели болнични за изтощение за последния месец.
+**Situation 3.** A product team is highly engaged, works with enthusiasm and has strong results. Its manager is worried because three people have taken sick leave for exhaustion in the last month.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Високата ангажираност и смисълът не пазят от изтощение (Lesson 055). Тук оценките за смисъл и влияние вероятно са положителни, но спирането може да е отрицателно. Хората, които обичат работата си, често не спират, а нормата на екипа може да е винаги да си на разположение. Справянето също може да е под натиск, ако ентусиазмът добавя предизвикателства към вече тежка работа. Въпросите са кой работи извън работно време, какво се случва с този, който не го прави, и дали екипът има предвидими периоди без работа.
+High engagement and meaning don't protect against exhaustion (Lesson 055). Here the evaluations of meaning and influence are probably positive, but stopping may be negative. People who love their work often don't stop, and the team's norm may be to always be available. Coping may also be under pressure, if enthusiasm adds challenges to already heavy work. The questions are who works outside working hours, what happens to those who don't, and whether the team has predictable periods without work.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Кои са шестте области в стандартите на HSE и с какво се различават от шестте измерения на курса?</summary>
+<summary>1. What are the six areas in the HSE standards, and how do they differ from the course's six dimensions?</summary>
 
-Изисквания, контрол, подкрепа, отношения, роля и промяна. Те описват условия в организацията. Шестте измерения на курса описват оценките, които нервната система прави за тези условия.
-
-</details>
-
-<details>
-<summary>2. Кои са четирите стъпки на четенето на една организация?</summary>
-
-Наблюдение на това какво правят хората, хипотеза за това коя оценка на нервната система стои зад поведението, търсене на условията в средата, които хранят оценката, и избор на лост с проверка дали промяната се е случила.
+Demands, control, support, relationships, role and change. They describe conditions in the organization. The course's six dimensions describe the evaluations the nervous system makes of those conditions.
 
 </details>
 
 <details>
-<summary>3. Защо четенето е хипотеза, а не диагноза?</summary>
+<summary>2. What are the four steps of reading an organization?</summary>
 
-Защото едно поведение може да има няколко източника, а хората рядко могат да кажат директно коя оценка стои зад поведението им. Затова четенето трябва да се провери с хората.
-
-</details>
-
-<details>
-<summary>4. Защо участието на хората е едновременно метод и интервенция?</summary>
-
-Защото дава информация за проверка на хипотезата, но също връща влияние и намалява неизвестността. Самото питане променя две от оценките, които се опитваш да разбереш.
+Observing what people do, forming a hypothesis about which evaluation by the nervous system lies behind the behavior, looking for the conditions in the environment that feed the evaluation, and choosing a lever with a check on whether the change has happened.
 
 </details>
 
 <details>
-<summary>5. Отдел по човешки ресурси пита: „Какво обучение да купим?“ Какъв е първият въпрос, който би задал в отговор?</summary>
+<summary>3. Why is reading a hypothesis, not a diagnosis?</summary>
 
-Какво в средата кара хората да реагират така? Въпросът за обучението предполага, че проблемът е в хората. Първата стъпка е да се прочете какви оценки правят нервните им системи и какви условия ги хранят.
+Because one behavior can have several sources, and people can rarely say directly which evaluation lies behind their behavior. So the reading has to be checked with the people.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why is people's participation both a method and an intervention?</summary>
 
-Различни изследователски традиции описват сходни области на работата, свързани със здравето и изгарянето: изисквания, контрол, отношения, промяна, ценности. Шестте измерения на курса описват оценките, които нервната система прави за тези области, и добавят спирането. Четенето на една организация минава през четири стъпки: наблюдение, хипотеза за оценката, условия в средата и лост с проверка. Едно поведение може да има няколко източника, затова четенето е хипотеза, която трябва да се провери с хората. Процесът и контекстът решават дали една интервенция ще проработи. Самото участие на хората е и метод, и интервенция.
+Because it provides information to check the hypothesis, but it also gives back influence and reduces uncertainty. Simply asking changes two of the evaluations you are trying to understand.
 
-**Следва:** Част XII, „Field Notes“. Твоите собствени наблюдения, анонимизирани и прочетени през механизмите от курса.
+</details>
+
+<details>
+<summary>5. HR asks: "What training should we buy?" What is the first question you would ask in response?</summary>
+
+What in the environment makes people react this way? The training question assumes the problem lies in the people. The first step is to read what evaluations their nervous systems are making and what conditions feed them.
+
+</details>
+
+## In brief
+
+Different research traditions describe similar areas of work linked to health and burnout: demands, control, relationships, change, values. The course's six dimensions describe the evaluations the nervous system makes of these areas, and add stopping. Reading an organization goes through four steps: observation, a hypothesis about the evaluation, conditions in the environment, and a lever with a check. One behavior can have several sources, so reading is a hypothesis that has to be checked with the people. Process and context decide whether an intervention will work. People's participation itself is both a method and an intervention.
+
+**Next:** Part XII, "Field Notes". Your own observations, anonymized and read through the mechanisms of the course.
 
 ---
 
-## Източници
+## Sources
 
 1. Mackay CJ, Cousins R, Kelly PJ, Lee S, McCaig RH (2004). 'Management Standards' and work-related stress in the UK: policy background and science. *Work & Stress*, 18(2), 91–112.
 2. Maslach C, Leiter MP (2016). Understanding the burnout experience: recent research and its implications for psychiatry. *World Psychiatry*, 15(2), 103–111. DOI: [10.1002/wps.20311](https://doi.org/10.1002/wps.20311)

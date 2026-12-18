@@ -1,160 +1,160 @@
 # Lesson 055 — Making Effort Visible: Meaning and Impact
 
-**Основна концепция:** Видимост на усилието  
-**Основа от NSS:** [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
-**Предпоставки:** Lesson 044 — When Effort Seems Pointless: Futility at Work; Lesson 050 — How to Read the Evidence on Interventions  
-**Свързани уроци:** Lessons 043, 051, 052
+**Core concept:** Visibility of effort  
+**Foundation in NSS:** [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
+**Prerequisites:** Lesson 044 — When Effort Seems Pointless: Futility at Work; Lesson 050 — How to Read the Evidence on Interventions  
+**Related lessons:** Lessons 043, 051, 052
 
 ---
 
-> **Водещ въпрос:** Какво връща оценката, че усилието има смисъл?
+> **Guiding question:** What restores the evaluation that effort has a point?
 
-**Къде сме.** В Lesson 044 видяхме какво става, когато усилието изглежда безсмислено: нервната система спира да инвестира в него. В Lesson 043 видяхме системата на търсенето, която движи ангажираността. Това е измерението **смисъл**: оценката „Има ли смисъл?“. Тук питаме какво може да я върне. Отговорът на изследванията е по-конкретен, отколкото подсказват кампаниите за „мисията на компанията“.
+**Where we are.** In Lesson 044 we saw what happens when effort seems pointless: the nervous system stops investing in it. In Lesson 043 we saw the seeking system, which drives engagement. This is the dimension of **meaning**: the evaluation "Is there a point?" Here we ask what can restore it. The research answer is more specific than "company mission" campaigns suggest.
 
-## 1. Екипът, който никой не вижда
+## 1. The team nobody sees
 
-В голяма компания има екип, който поддържа платформа за данни. Всички останали екипи я използват, но екипът на платформата вижда само заявките за проблеми. Когато платформата работи, никой не се обажда. Когато спре, всички се обаждат. Хората в екипа казват, че работата им е „като на водопроводчик: забелязват те само когато нещо тече“.
+A large company has a team that maintains a data platform. Every other team uses it, but the platform team only sees bug tickets. When the platform works, nobody calls. When it goes down, everybody calls. People on the team say their job is "like a plumber's: they only notice you when something leaks".
 
-Компанията пуска видео за мисията си: „Ние помагаме на клиентите да вземат по-добри решения.“ Видеото е хубаво. Нищо в екипа не се променя.
+The company releases a mission video: "We help customers make better decisions." The video is nice. Nothing on the team changes.
 
-Ръководителката на екипа прави нещо друго. Веднъж месечно кани един от екипите, които използват платформата, да покаже какво са построили с нея. Един екип показва система, която открива измами с карти и е спряла злоупотреби за значителна сума през последното тримесечие. Друг показва как спирането на платформата за два часа миналия месец е забавило решение за кредит на малък бизнес. След няколко такива срещи хората в екипа започват сами да предлагат подобрения, за които никой не ги е питал.
+The team lead does something else. Once a month she invites one of the teams that uses the platform to show what they have built with it. One team shows a system that detects card fraud and has stopped abuse worth a significant sum over the last quarter. Another shows how the platform going down for two hours last month delayed a loan decision for a small business. After a few such sessions, people on the team start proposing improvements nobody asked them for.
 
-## 2. Механизмът: какво показват изследванията
+## 2. The mechanism: what the research shows
 
-**Контакт с хората, които имат полза.** Грант и колеги провеждат полеви експеримент в организация, която набира дарения за стипендии [1]. Служителите по телефона са разделени в три групи. Първата група се среща накратко с един студент, който е получил стипендия благодарение на тяхната работа. Втората чете писмо от такъв студент и го обсъжда. Третата няма никакъв контакт. Месец по-късно първата група прекарва 142% повече време на телефона и събира 171% повече пари. Другите две групи не се променят.
+**Contact with the people who benefit.** Grant and colleagues ran a field experiment in an organization raising donations for scholarships [1]. Phone fundraisers were divided into three groups. The first group briefly met a student who had received a scholarship thanks to their work. The second read a letter from such a student and discussed it. The third had no contact at all. A month later the first group spent 142% more time on the phone and raised 171% more money. The other two groups did not change.
 
-В лабораторни експерименти авторите проверяват механизма. Уважителният контакт с хората, които имат полза от работата, увеличава упоритостта в задачата. Ефектът минава през **възприетото въздействие**: оценката, че собствената работа наистина променя нещо за някого.
+In laboratory experiments the authors tested the mechanism. Respectful contact with people who benefit from the work increased persistence on the task. The effect ran through **perceived impact**: the evaluation that one's own work really changes something for someone.
 
-**Хората сами променят работата си.** **Преоформянето на работата** (job crafting) е това, което хората правят сами, за да приближат работата си до своите силни страни и до това, което смятат за важно. Те търсят нови предизвикателства, търсят ресурси или намаляват пречките. Опреа и колеги обобщават интервенциите, които учат хората да правят това [2]. Интервенциите увеличават преоформянето, но ефектът е малък. Най-голям е ефектът върху намаляването на пречките. Интервенциите, в които участниците правят планове с цели, полезни едновременно за организацията и за тях самите, имат умерен ефект върху ангажираността.
+**People change their own work.** **Job crafting** is what people do on their own to bring their work closer to their strengths and to what they consider important. They seek new challenges, seek resources or reduce hindrances. Oprea and colleagues summarized interventions that teach people to do this [2]. The interventions increase job crafting, but the effect is small. The largest effect is on reducing hindrances. Interventions in which participants make plans with goals beneficial to both the organization and themselves have a moderate effect on engagement.
 
-**Механизмът на преоформянето.** Холман и колеги обобщават 58 извадки с общо над 20 000 служители [3]. Преоформянето влияе на резултатите чрез промени в характеристиките на работата. Но има и цена: преоформянето, насочено към изискванията, и чрез добавяне на предизвикателства, и чрез намаляване на пречките, е свързано с повече напрежение, защото увеличава изискванията.
+**The mechanism of job crafting.** Holman and colleagues summarized 58 samples with over 20,000 employees in total [3]. Job crafting affects outcomes through changes in job characteristics. But there is also a cost: crafting aimed at demands, both by adding challenges and by reducing hindrances, is associated with more strain, because it increases demands.
 
-**Обучение да подобряваш собствената си работа.** Прегледът на Даниелс и колеги от Lesson 051 намира, че благосъстоянието и представянето могат да се подобрят, когато хората се обучават сами да подобряват работата си [4].
+**Training to improve one's own work.** The review by Daniels and colleagues from Lesson 051 found that well-being and performance can improve when people are trained to improve their own work [4].
 
-**Какъв вид доказателства са това.** Експериментът на Грант е полеви, с група за сравнение, но в една организация и с един вид работа. Метаанализите на преоформянето обобщават много изследвания, но ефектите са малки. Метаанализът на Холман използва данни от едно измерване и не може да покаже причина и следствие.
+**What kind of evidence this is.** Grant's experiment is a field experiment with a comparison group, but in one organization and with one kind of work. The job crafting meta-analyses summarize many studies, but the effects are small. Holman's meta-analysis uses single-measurement data and cannot show cause and effect.
 
-## 3. Логиката: нервната система учи от обратната връзка за въздействието
+## 3. The logic: the nervous system learns from feedback about impact
 
-*Тук тълкуваме.* В NSS 063 видяхме, че нервната система учи кое си струва усилието чрез връзката между действие и резултат. В Lesson 044 видяхме, че когато тази връзка изчезне, усилието спира. Оценката за смисъл не идва от това колко важна е работата по принцип. Идва от данни: виждам ли, че това, което правя, има ефект върху някого.
+*Here we interpret.* In NSS 063 we saw that the nervous system learns what is worth the effort through the link between action and outcome. In Lesson 044 we saw that when this link disappears, effort stops. The evaluation of meaning does not come from how important the work is in principle. It comes from data: do I see that what I do has an effect on someone.
 
-Видеото за мисията не дава такива данни. То говори за компанията, не за конкретното усилие на конкретния човек. Нервната система на хората в екипа на платформата продължава да получава същата обратна връзка: тишина, когато работят, и оплаквания, когато нещо се счупи. Срещите с екипите, които използват платформата, дават нещо различно: конкретна история за конкретно въздействие. Това е възприето въздействие.
+The mission video does not provide such data. It talks about the company, not about the specific effort of a specific person. The nervous systems of the people on the platform team keep getting the same feedback: silence when they work, and complaints when something breaks. The sessions with the teams that use the platform provide something different: a concrete story about a concrete impact. That is perceived impact.
 
-Разликата между писмото и срещата в експеримента на Грант е интересна. И двете носят същата информация: работата ти помага на този студент. Само срещата променя поведението. *Тук също тълкуваме.* Едно обяснение е, че живият човек носи по-силен сигнал от текста. Лицето и гласът се четат по-бързо и по-дълбоко от думите (Lesson 030, NSS 082). Но авторите не изследват това пряко.
+The difference between the letter and the meeting in Grant's experiment is interesting. Both carry the same information: your work helps this student. Only the meeting changes behavior. *Here too we interpret.* One explanation is that a live person carries a stronger signal than text. Face and voice are read faster and more deeply than words (Lesson 030, NSS 082). But the authors did not study this directly.
 
-Преоформянето показва другия път към смисъла: хората сами да променят работата си. Ефектът е малък, а понякога има цена. *Тук тълкуваме отново.* Ако човек добавя предизвикателства към работа, която вече е тежка, той увеличава собствените си изисквания. Смисълът може да се купи с ресурс, който човек вече няма (Lesson 052).
+Job crafting shows the other route to meaning: people changing their own work. The effect is small, and sometimes there is a cost. *Here we interpret again.* If a person adds challenges to work that is already heavy, they increase their own demands. Meaning can be bought with resources a person no longer has (Lesson 052).
 
-## 4. Какво показват изследванията
+## 4. What the research shows
 
-**Контактът с хората, които имат полза, увеличава усилието.** Краткият личен контакт има голям ефект, а писмото не [1].
+**Contact with the people who benefit increases effort.** Brief personal contact has a large effect; a letter does not [1].
 
-**Механизмът е възприетото въздействие.** Ефектът минава през оценката, че работата наистина променя нещо за някого [1].
+**The mechanism is perceived impact.** The effect runs through the evaluation that the work really changes something for someone [1].
 
-**Обучението за преоформяне на работата има малък ефект.** Най-силно действа върху намаляването на пречките [2].
+**Job crafting training has a small effect.** It works most strongly on reducing hindrances [2].
 
-**Преоформянето може да има цена.** То може да увеличи напрежението, когато увеличава изискванията [3].
+**Job crafting can have a cost.** It can increase strain when it increases demands [3].
 
-**Хората могат да се научат да подобряват работата си.** Това е свързано с по-добро благосъстояние и представяне [4].
+**People can learn to improve their own work.** This is associated with better well-being and performance [4].
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Вътрешните екипи са най-изложени на загуба на смисъл.** Екипите, които обслужват други екипи, рядко виждат крайния резултат. Тяхната обратна връзка е предимно отрицателна: обаждат им се, когато нещо се счупи.
+**Internal teams are most exposed to a loss of meaning.** Teams that serve other teams rarely see the end result. Their feedback is mostly negative: people call when something breaks.
 
-**Мисията на компанията не е смисъл за отделния човек.** Хората могат да вярват в мисията и пак да смятат, че собственото им усилие не променя нищо.
+**The company mission is not meaning for the individual.** People can believe in the mission and still think their own effort changes nothing.
 
-**Благодарността не е същото като въздействието.** „Благодаря за добрата работа“ е признание. „Заради това, което направи, този човек получи кредита си“ е въздействие. Второто дава на нервната система данни за връзката между действие и резултат.
+**Gratitude is not the same as impact.** "Thanks for the good work" is recognition. "Because of what you did, this person got their loan" is impact. The second gives the nervous system data about the link between action and outcome.
 
-**Смисълът не може да се нареди.** Може да се създадат условия хората да видят въздействието си. Не може да им се каже да го почувстват.
+**Meaning can't be ordered.** You can create conditions in which people see their impact. You can't tell them to feel it.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-- Виждат ли хората кой използва резултата от работата им?
-- Могат ли да разкажат конкретна история за човек, на когото работата им е помогнала?
-- Обратната връзка, която получават, за въздействието ли е, или само за оценката?
-- Чуват ли само за проблемите, или и за това, което е проработило?
-- Имат ли възможност сами да променят нещо в работата си?
+- Do people see who uses the result of their work?
+- Can they tell a concrete story about a person their work has helped?
+- Is the feedback they get about impact, or only about evaluation?
+- Do they hear only about problems, or also about what worked?
+- Do they have the opportunity to change something in their work themselves?
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**Смисълът не е изявление за мисията.** Изявлението описва целта на организацията. Смисълът е оценката, че моето усилие допринася за нещо.
+**Meaning is not a mission statement.** The statement describes the organization's goal. Meaning is the evaluation that my effort contributes to something.
 
-**Въздействието не е похвала.** Похвалата казва, че някой е доволен. Въздействието показва какво се е променило заради работата.
+**Impact is not praise.** Praise says someone is pleased. Impact shows what changed because of the work.
 
-**Преоформянето не е повече работа.** То е промяна в работата към това, което човек смята за важно. Но ако се превърне в добавяне на още задачи, може да увеличи напрежението.
+**Job crafting is not more work.** It is changing the work toward what a person considers important. But if it turns into adding more tasks, it can increase strain.
 
-**Смисълът не е оправдание за претоварване.** Работата със смисъл може да изтощава толкова, колкото и тази без смисъл. Смисълът не компенсира липсата на ресурси или на възможност да спреш.
+**Meaning is not an excuse for overload.** Meaningful work can exhaust as much as meaningless work. Meaning does not make up for a lack of resources or of the ability to stop.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-**Ситуация 1.** Счетоводен отдел обработва фактури за доставчици. Служителите никога не говорят с доставчиците. Ръководителят организира среща с един малък доставчик, който разказва, че плащането навреме миналата година му е позволило да запази двама служители. Седмици след това отделът обработва фактурите на малките доставчици по-бързо.
+**Situation 1.** An accounts payable department processes supplier invoices. Employees never talk to suppliers. The manager arranges a meeting with a small supplier, who explains that being paid on time last year allowed him to keep two employees. For weeks afterward, the department processes small suppliers' invoices faster.
 
-*Прочит.* Срещата дава данни за въздействието, които отделът никога не е имал. Това е контактът с човек, който има полза от работата, от експеримента на Грант. Нервната система свързва действието (обработката на фактура) с конкретен резултат (двама запазени служители). Оценката за смисъл се променя не за работата изобщо, а точно за тази част от нея, която е станала видима.
+*Reading.* The meeting gives impact data the department never had. This is the contact with a beneficiary from Grant's experiment. The nervous system links the action (processing an invoice) with a concrete outcome (two jobs kept). The evaluation of meaning changes not for the work in general but for exactly the part of it that has become visible.
 
-**Ситуация 2.** Компания провежда работилница по преоформяне на работата. Служителите правят планове как да добавят нови предизвикателства в работата си. Три месеца по-късно част от тях съобщават за повече ангажираност, а друга част за повече умора.
+**Situation 2.** A company runs a job crafting workshop. Employees make plans for adding new challenges to their work. Three months later some report more engagement, and others more fatigue.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Метаанализът на Холман показва, че преоформянето, насочено към изискванията, може да увеличи напрежението. За хората, които са имали ресурс, новите предизвикателства са станали източник на смисъл. За тези, които вече са били натоварени, те са станали още едно изискване. Интервенцията е една и съща, но оценката на нервната система зависи от баланса между изискванията и ресурсите на всеки човек.
+Holman's meta-analysis shows that job crafting aimed at demands can increase strain. For people who had resources, the new challenges became a source of meaning. For those already loaded, they became one more demand. The intervention is the same, but the nervous system's evaluation depends on each person's balance of demands and resources.
 
 </details>
 
-**Ситуация 3.** След спад в ангажираността ръководството разпраща имейл с благодарност към всички служители и пише, че „работата на всеки е важна за нашата мисия“. Ангажираността в следващата анкета не се променя.
+**Situation 3.** After a drop in engagement, leadership sends a thank-you email to all employees saying that "everyone's work is important to our mission". Engagement in the next survey doesn't change.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Имейлът е признание, но не дава данни за въздействие. Той казва, че работата е важна, без да показва какво е променила. Освен това е еднакъв за всички, значи не е свързан с ничие конкретно усилие. В експеримента на Грант дори писмото от човек, който има полза, не променя поведението. Общ имейл от ръководството е още по-далеч от това, което нервната система може да използва.
+The email is recognition, but it gives no impact data. It says the work is important without showing what it changed. And it is the same for everyone, so it isn't linked to anyone's specific effort. In Grant's experiment, even a letter from a beneficiary didn't change behavior. A general email from leadership is even further from what the nervous system can use.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво показва полевият експеримент на Грант и колеги?</summary>
+<summary>1. What does the field experiment by Grant and colleagues show?</summary>
 
-Че кратката среща с човек, който има полза от работата, увеличава усилието и резултатите значително: 142% повече време на телефона и 171% повече събрани пари месец по-късно. Писмото от такъв човек не дава ефект.
-
-</details>
-
-<details>
-<summary>2. Какво е възприето въздействие и защо е важно?</summary>
-
-Оценката, че собствената работа наистина променя нещо за някого. В експериментите на Грант ефектът на контакта върху упоритостта минава през нея. Тя е механизмът, чрез който смисълът се връща.
+That a brief meeting with someone who benefits from the work substantially increases effort and results: 142% more time on the phone and 171% more money raised a month later. A letter from such a person has no effect.
 
 </details>
 
 <details>
-<summary>3. Какъв е ефектът на интервенциите за преоформяне на работата?</summary>
+<summary>2. What is perceived impact, and why does it matter?</summary>
 
-Малък. Най-силен е върху намаляването на пречките. Интервенциите, в които хората правят планове с цели, полезни и за организацията, и за тях самите, имат умерен ефект върху ангажираността.
-
-</details>
-
-<details>
-<summary>4. Каква цена може да има преоформянето на работата?</summary>
-
-Когато е насочено към изискванията, то може да увеличи напрежението, защото добавя изисквания. За човек, който вече е натоварен, смисълът може да струва ресурс, който няма.
+The evaluation that one's own work really changes something for someone. In Grant's experiments the effect of contact on persistence runs through it. It is the mechanism through which meaning is restored.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Всички знаят мисията ни, значи работата им има смисъл.“ Какво пропуска?</summary>
+<summary>3. What is the effect of job crafting interventions?</summary>
 
-Че оценката за смисъл не идва от мисията на организацията, а от данни за въздействието на собственото усилие. Хората може да вярват в мисията и пак да не виждат какво променя тяхната работа.
+Small. It is strongest on reducing hindrances. Interventions in which people make plans with goals beneficial to both the organization and themselves have a moderate effect on engagement.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. What cost can job crafting have?</summary>
 
-Оценката за смисъл идва от данни за връзката между собственото усилие и въздействието му върху някого. Кратък личен контакт с хората, които имат полза от работата, увеличава значително усилието, а писмото от тях не. Механизмът е възприетото въздействие. Интервенциите, които учат хората сами да преоформят работата си, имат малък ефект и могат да увеличат напрежението, когато добавят изисквания. Изявленията за мисията и общите благодарности не дават на нервната система данните, от които тя има нужда. Вътрешните екипи, които рядко виждат крайния резултат, са най-изложени на загуба на смисъл.
+When aimed at demands, it can increase strain, because it adds demands. For someone already loaded, meaning may cost resources they don't have.
 
-**Следва:** Lesson 056 — Being Able to Stop: Availability and Recovery. Какви организационни мерки помагат на нервната система да спре.
+</details>
+
+<details>
+<summary>5. A manager says: "Everyone knows our mission, so their work has meaning." What is he missing?</summary>
+
+That the evaluation of meaning comes not from the organization's mission but from data about the impact of one's own effort. People may believe in the mission and still not see what their own work changes.
+
+</details>
+
+## In brief
+
+The evaluation of meaning comes from data about the link between one's own effort and its impact on someone. Brief personal contact with the people who benefit from the work substantially increases effort, while a letter from them does not. The mechanism is perceived impact. Interventions that teach people to craft their own jobs have a small effect and can increase strain when they add demands. Mission statements and general thanks do not give the nervous system the data it needs. Internal teams that rarely see the end result are most exposed to a loss of meaning.
+
+**Next:** Lesson 056 — Being Able to Stop: Availability and Recovery. What organizational measures help the nervous system stop.
 
 ---
 
-## Източници
+## Sources
 
 1. Grant AM, Campbell EM, Chen G, Cottone K, Lapedis D, Lee K (2007). Impact and the art of motivation maintenance: the effects of contact with beneficiaries on persistence behavior. *Organizational Behavior and Human Decision Processes*, 103(1), 53–67. DOI: [10.1016/j.obhdp.2006.05.004](https://doi.org/10.1016/j.obhdp.2006.05.004)
 2. Oprea BT, Barzin L, Vîrgă D, Iliescu D, Rusu A (2019). Effectiveness of job crafting interventions: a meta-analysis and utility analysis. *European Journal of Work and Organizational Psychology*. DOI: [10.1080/1359432X.2019.1646728](https://doi.org/10.1080/1359432X.2019.1646728)

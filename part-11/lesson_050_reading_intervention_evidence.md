@@ -1,169 +1,169 @@
 # Lesson 050 — How to Read the Evidence on Interventions
 
-**Основна концепция:** Доказателства за интервенции  
-**Основа от NSS:** [NSS 054 — The Predicting Brain: Sensation and Meaning](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain)  
-**Предпоставки:** Lesson 001 — Work as an Environment the Nervous System Reads  
-**Свързани уроци:** Lessons 049, 057, 058
+**Core concept:** Evidence on interventions  
+**Foundation in NSS:** [NSS 054 — The Predicting Brain: Sensation and Meaning](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain)  
+**Prerequisites:** Lesson 001 — Work as an Environment the Nervous System Reads  
+**Related lessons:** Lessons 049, 057, 058
 
 ---
 
-> **Водещ въпрос:** Защо е трудно да се разбере дали една интервенция в работата помага и как да четем изследванията за това?
+> **Guiding question:** Why is it hard to tell whether an intervention at work helps, and how should we read the research on it?
 
-**Къде сме.** Част XI е за това какво помага. Преди да стигнем до конкретните интервенции, трябва да знаем как да четем доказателствата за тях. Тези доказателства са по-трудни за събиране от почти всичко, което видяхме досега. Този урок не засяга едно от шестте измерения. Той дава начина, по който ще четем следващите уроци: всяка интервенция е промяна в средата, която трябва да промени някоя от оценките на нервната система.
+**Where we are.** Part XI is about what helps. Before we get to specific interventions, we need to know how to read the evidence about them. This evidence is harder to gather than almost anything we have seen so far. This lesson does not concern one of the six dimensions. It gives the way we will read the following lessons: every intervention is a change in the environment that has to change one of the nervous system's evaluations.
 
-## 1. Двете мерки, които „не проработиха“
+## 1. The two measures that "didn't work"
 
-Голяма компания въвежда две мерки за натоварването на служителите. Първата е приложение за медитация и управление на стреса, безплатно за всички. Втората е пилот в два отдела: екипите сами ще разпределят смените и приоритетите си. След година компанията провежда същото проучване като преди. Нито една от двете мерки не показва разлика. Отделът по човешки ресурси заключава, че и двете не работят, и спира пилота.
+A large company introduces two measures for employee workload. The first is a meditation and stress-management app, free for everyone. The second is a pilot in two departments: teams will allocate their own shifts and priorities. A year later the company runs the same survey as before. Neither measure shows a difference. HR concludes that neither works and ends the pilot.
 
-Някой поглежда по-внимателно. Приложението е използвано редовно от около 8% от служителите. В пилотните отдели промяната е обявена, но на практика ръководителите продължават да одобряват всяко разпределение, а планът за смените пак идва отгоре. Хората са разбрали, че „сега решават сами“, но не са видели това да се случва.
+Someone takes a closer look. The app was used regularly by about 8% of employees. In the pilot departments the change was announced, but in practice managers kept approving every allocation, and the shift plan still came from above. People understood that "now you decide", but they never saw it happen.
 
-Изводът „не работи“ е бил направен за две мерки, които всъщност не са били изпробвани.
+The conclusion "it doesn't work" was drawn for two measures that had never actually been tried.
 
-## 2. Механизмът: какво знаем за доказателствата
+## 2. The mechanism: what we know about the evidence
 
-**Три нива на действие.** Изследванията на интервенциите за натоварване в работата обикновено ги делят на три нива [1]. **Първичните** променят източника в самата работа: натоварването, контрола, организацията. **Вторичните** помагат на хората да се справят с това, което работата изисква, например чрез обучения за справяне със стреса. **Третичните** лекуват и подпомагат хората, които вече са засегнати. Ламонтейн и колеги преглеждат 90 оценки на такива интервенции и ги класират по това доколко прилагат системен подход [1]. Високо класирани са тези, които действат едновременно върху организацията и върху хората. Средно класирани са само организационните, а ниско класирани само индивидуалните. Изводът им е, че индивидуалните интервенции имат благоприятен ефект главно върху отделния човек, докато организационните и комбинираните са полезни и за хората, и за организацията.
+**Three levels of action.** Research on workplace stress interventions usually divides them into three levels [1]. **Primary** interventions change the source in the work itself: workload, control, organization. **Secondary** ones help people cope with what the work demands, for example through stress-management training. **Tertiary** ones treat and support people who are already affected. LaMontagne and colleagues reviewed 90 evaluations of such interventions and rated them by how far they took a systems approach [1]. Rated high were those acting on the organization and on people at the same time. Rated moderate were organizational ones alone, and rated low were individual ones alone. Their conclusion is that individual interventions have favorable effects mainly on the individual, whereas organizational and combined ones benefit both people and the organization.
 
-**Доказателствата са наклонени към индивидуалното.** Ричардсън и Ротстийн обобщават 36 експериментални изследвания с 55 интервенции за управление на стреса в работата, с общо 2 847 участници [2]. Когнитивно-поведенческите програми дават последователно по-големи ефекти от останалите. Но авторите отбелязват две неща. Организационните интервенции са рядкост в извадката. А ефектите са измерени главно чрез психологически показатели, а не чрез физиологични или организационни.
+**The evidence is tilted toward the individual.** Richardson and Rothstein summarized 36 experimental studies with 55 workplace stress-management interventions and 2,847 participants in total [2]. Cognitive-behavioral programs produced consistently larger effects than the others. But the authors note two things. Organizational interventions were rare in the sample. And effects were measured mainly with psychological indicators, not physiological or organizational ones.
 
-**Дали интервенцията изобщо е стигнала до хората.** Рандъл, Грифитс и Кокс описват проблем, който е почти неизбежен в организациите: интервенцията не стига до всички, които се водят „в интервенционната група“ [3]. Някои хора не участват, при други промяната не се случва, при трети става частично. Авторите предлагат да се измерва кой реално е бил изложен на интервенцията и да се сравняват хората по това, а не по формалното разпределение. Чрез такъв анализ в две изследвания те показват ефекти, които при обичайното сравнение остават скрити.
+**Whether the intervention reached people at all.** Randall, Griffiths and Cox describe a problem that is almost unavoidable in organizations: the intervention does not reach everyone counted as "in the intervention group" [3]. Some people don't take part, for others the change doesn't happen, for others it happens partly. The authors propose measuring who was actually exposed to the intervention and comparing people on that basis, rather than by formal assignment. Using this kind of analysis in two studies, they showed effects that remained hidden in the usual comparison.
 
-**Черната кутия.** Нилсен и Рандъл отбелязват, че организационните интервенции дават непоследователни резултати, макар да се основават на теория [4]. Според тях изследванията трябва да оценяват и процеса: какви психологически и организационни механизми пречат или помагат на интервенцията. Само крайният резултат не казва защо нещо е проработило или не.
+**The black box.** Nielsen and Randall note that organizational interventions give inconsistent results even though they are grounded in theory [4]. In their view, research needs to evaluate the process too: which psychological and organizational mechanisms hinder or help an intervention. The final outcome alone does not tell you why something worked or didn't.
 
-**Самото изследване променя поведението.** Ефектът на Хоторн е идеята, че хората се държат различно, когато знаят, че ги изследват. Систематичен преглед на изследванията, проектирани специално да го проверят, намира, че повечето от тях показват някакъв ефект [5]. Но изследванията са толкова различни, че почти нищо не може да се каже със сигурност за размера му, за условията, при които действа, и за механизма. Авторите заключават, че понятието трябва да се замени с по-точни.
+**The study itself changes behavior.** The Hawthorne effect is the idea that people behave differently when they know they are being studied. A systematic review of studies designed specifically to test it found that most of them show some effect [5]. But the studies are so different that almost nothing can be said with confidence about its size, the conditions under which it operates or its mechanism. The authors conclude that the concept needs to be replaced with more precise ones.
 
-## 3. Логиката: една интервенция минава през три стъпки
+## 3. The logic: an intervention goes through three steps
 
-*Тук тълкуваме.* Курсът тръгва от това, че нервната система чете средата и прави оценки: ще се справя ли, мога ли да влияя, знам ли какво предстои, в безопасност ли съм сред тези хора, има ли смисъл, ще мога ли да спра. В NSS 054 видяхме, че мозъкът постоянно предвижда и коригира предвижданията си по това, което се случва. Една интервенция помага само ако промени някое от тези предвиждания.
+*Here we interpret.* The course starts from the idea that the nervous system reads the environment and makes evaluations: will I cope, can I influence this, do I know what's coming, am I safe with these people, is there a point, will I be able to stop. In NSS 054 we saw that the brain constantly predicts and corrects its predictions by what happens. An intervention helps only if it changes one of these predictions.
 
-Това дава три стъпки, през които всяка интервенция трябва да мине:
+That gives three steps every intervention has to go through:
 
-1. **Промяната трябва да се случи.** Не да бъде обявена, а да се случи в ежедневната работа.
-2. **Промяната трябва да промени оценката.** Хората трябва да усетят, че вече имат повече влияние, повече предвидимост, повече безопасност.
-3. **Променената оценка трябва да промени състоянието.** Едва тогава може да се очаква ефект върху натоварването, здравето или работата.
+1. **The change has to happen.** Not be announced, but happen in day-to-day work.
+2. **The change has to change the evaluation.** People have to feel that they now have more influence, more predictability, more safety.
+3. **The changed evaluation has to change the state.** Only then can an effect on load, health or work be expected.
 
-Всяка от трите стъпки може да се провали. В пилота от раздел 1 провалът е на първата стъпка: на хората е казано, че решават, но решенията продължават да идват отгоре. За нервната система това не е повече влияние. Може дори да е по-малко, защото обещанието, което не се изпълнява, е и нарушение на предвидимостта и на доверието (Lesson 047).
+Each of the three steps can fail. In the pilot from section 1 the failure is at the first step: people were told they decide, but decisions kept coming from above. For the nervous system this is not more influence. It may even be less, because a promise that isn't kept is also a breach of predictability and trust (Lesson 047).
 
-Когато едно изследване не намери ефект, въпросът е на коя стъпка е спряла интервенцията. Изследването на Рандъл и колеги показва какво става, ако не се зададе този въпрос: ефектът при хората, които наистина са били засегнати от промяната, се губи сред хората, при които тя не се е случила [3].
+When a study finds no effect, the question is at which step the intervention stopped. The study by Randall and colleagues shows what happens if this question isn't asked: the effect in people who really were affected by the change gets lost among people for whom it didn't happen [3].
 
-Има и втори извод. Индивидуалните интервенции се изследват по-лесно: могат да се дадат на една група и да не се дадат на друга, а резултатът може да се измери с въпросник. Организационните засягат цели отдели, не могат да бъдат дадени „наполовина“ и се случват в среда, която се променя по много други причини. Затова има много повече изследвания на индивидуалните интервенции. Това не значи, че те са по-ефективни. Значи, че е по-лесно да се докаже, че имат ефект.
+There is a second conclusion. Individual interventions are easier to study: they can be given to one group and not another, and the result can be measured with a questionnaire. Organizational ones affect whole departments, can't be given "halfway" and happen in an environment that changes for many other reasons. That is why there are many more studies of individual interventions. This does not mean they are more effective. It means it is easier to prove they have an effect.
 
-## 4. Какво показват изследванията
+## 4. What the research shows
 
-**Системният подход е най-добре подкрепен.** Интервенциите, които променят работата и едновременно помагат на хората, дават ефект и на двете нива [1].
+**The systems approach is best supported.** Interventions that change the work and help people at the same time produce effects at both levels [1].
 
-**Индивидуалните програми имат измерим ефект, но тесен.** Когнитивно-поведенческите програми намаляват психологическото напрежение [2]. Но те не променят източника му, затова не може да се очаква да променят организационни показатели.
+**Individual programs have a measurable but narrow effect.** Cognitive-behavioral programs reduce psychological strain [2]. But they don't change its source, so they cannot be expected to change organizational indicators.
 
-**Организационните интервенции дават непоследователни резултати.** Част от причината е в самите интервенции, а част в начина, по който се изпълняват и изследват [4].
+**Organizational interventions give inconsistent results.** Part of the reason lies in the interventions themselves, and part in how they are implemented and studied [4].
 
-**Изпълнението е част от резултата.** Една и съща идея може да проработи в един отдел и да не проработи в друг, защото в единия е изпълнена, а в другия само обявена [3].
+**Implementation is part of the result.** The same idea can work in one department and not in another, because in one it was implemented and in the other only announced [3].
 
-**Самото внимание има ефект, но той е неясен.** Когато една интервенция показва ефект, част от него може да идва от това, че хората знаят, че са наблюдавани [5].
+**Attention itself has an effect, but it is unclear.** When an intervention shows an effect, part of it may come from people knowing they are being observed [5].
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Опитахме това, не работи“ често значи „обявихме това“.** В организациите е обичайно да се оценява мярката, а не дали тя е стигнала до хората. Отделът по човешки ресурси в раздел 1 не е сгрешил в измерването. Сгрешил е в това какво е измерил.
+**"We tried that, it didn't work" often means "we announced that".** In organizations it is common to evaluate the measure, not whether it reached people. HR in section 1 didn't make a mistake in measuring. It made a mistake in what it measured.
 
-**Участието не е ефект.** Броят на изтеглянията на приложение или на присъствалите на обучение е мярка за стъпка нула. Той не казва нищо за това дали оценката на някого се е променила.
+**Participation is not an effect.** The number of app downloads or training attendees is a measure of step zero. It says nothing about whether anyone's evaluation has changed.
 
-**Пилотите с ентусиасти изглеждат по-добре.** Хората, които се включват доброволно, често са тези, които вече имат ресурс. Резултатът при тях не казва какво ще стане с останалите.
+**Pilots with enthusiasts look better.** People who volunteer are often those who already have resources. Their results don't say what will happen with everyone else.
 
-**Когато говориш за интервенции, изкушението е да цитираш само ефектите.** Честният разказ включва и това колко трудно се доказват те. Слушателите, които са опитвали интервенции в собствените си организации, ще разпознаят това.
+**When you talk about interventions, the temptation is to cite only the effects.** An honest account includes how hard they are to prove. Listeners who have tried interventions in their own organizations will recognize this.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Признаци, че едно твърдение за интервенция е слабо подкрепено:
+Signs that a claim about an intervention is weakly supported:
 
-- Единственото доказателство е проучване на удовлетвореността веднага след обучението.
-- Няма група за сравнение или групата за сравнение е избрана различно.
-- Резултатите идват от доставчика на интервенцията.
-- Участниците са се включили доброволно, а изводът се прави за всички.
-- Не е измерено дали промяната се е случила, а само дали е била въведена.
-- Отчетен е само крайният резултат, без нищо за процеса.
+- The only evidence is a satisfaction survey right after the training.
+- There is no comparison group, or the comparison group was selected differently.
+- The results come from the intervention's provider.
+- Participants volunteered, but the conclusion is drawn for everyone.
+- Whether the change happened was not measured, only whether it was introduced.
+- Only the final outcome is reported, with nothing about the process.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Не е намерен ефект“ не значи „няма ефект“.** Може интервенцията да не е била изпълнена, да не е стигнала до хората или изследването да е твърде малко.
+**"No effect was found" does not mean "there is no effect".** The intervention may not have been implemented, may not have reached people, or the study may have been too small.
 
-**„Намерен е ефект“ не значи „ще работи при нас“.** Ефектът зависи от това как е изпълнена интервенцията и в каква среда.
+**"An effect was found" does not mean "it will work for us".** The effect depends on how the intervention was implemented and in what environment.
 
-**Повече изследвания не значи по-добра интервенция.** Индивидуалните мерки са изследвани повече, защото се изследват по-лесно.
+**More studies do not mean a better intervention.** Individual measures have been studied more because they are easier to study.
 
-**Статистически значим не значи важен.** Малък ефект в голямо изследване може да е значим, но да не променя почти нищо в живота на хората.
+**Statistically significant does not mean important.** A small effect in a large study may be significant but change almost nothing in people's lives.
 
-**Процесът не е извинение.** Изследването на процеса не служи, за да се обясни всеки провал с „лошо изпълнение“. То служи, за да се разбере на коя стъпка е спряла интервенцията.
+**Process is not an excuse.** Studying the process is not for explaining every failure as "poor implementation". It is for understanding at which step the intervention stopped.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-**Ситуация 1.** Доставчик на програма за устойчивост показва, че 92% от участниците са оценили програмата като „полезна“ или „много полезна“, а самооценката им за стрес е спаднала с 15% след шест седмици.
+**Situation 1.** The provider of a resilience program shows that 92% of participants rated the program "useful" or "very useful", and their self-rated stress fell by 15% after six weeks.
 
-*Прочит.* Удовлетвореността не е ефект. Спадът в самооценката е измерен при хора, които са избрали да участват и знаят, че са наблюдавани, без група за сравнение. Не се знае какво би станало със стреса им за шест седмици и без програмата. Програмата е вторична интервенция: тя не променя нищо в работата. Дори ако ефектът е истински, той засяга отделния човек, а не източника на натоварването.
+*Reading.* Satisfaction is not an effect. The drop in self-rated stress was measured in people who chose to take part and knew they were being observed, with no comparison group. Nobody knows what would have happened to their stress over six weeks without the program. The program is a secondary intervention: it changes nothing in the work. Even if the effect is real, it affects the individual, not the source of the load.
 
-**Ситуация 2.** В една болница се въвежда нов модел на смените, разработен заедно със сестрите. В едното отделение отсъствията намаляват, а в другото не. Ръководството се чуди дали моделът работи.
+**Situation 2.** A hospital introduces a new shift model developed together with the nurses. On one ward absences fall; on another they don't. Management wonders whether the model works.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Първият въпрос е дали моделът е изпълнен еднакво и в двете отделения. Може в едното да е спазван, а в другото да се е отстъпвало от него при първия недостиг на персонал. Вторият въпрос е дали сестрите и в двете отделения оценяват, че имат повече влияние и предвидимост. Ако в едното оценката не се е променила, моделът не е стигнал до механизма. Разликата между отделенията не казва дали идеята е добра, а къде е спряла.
+The first question is whether the model was implemented the same way on both wards. On one it may have been followed, and on the other abandoned at the first staff shortage. The second question is whether the nurses on both wards feel they have more influence and predictability. If the evaluation didn't change on one ward, the model didn't reach the mechanism. The difference between the wards doesn't tell you whether the idea is good, but where it stopped.
 
 </details>
 
-**Ситуация 3.** Консултант казва: „Има стотици изследвания, които доказват, че обученията за управление на стреса работят. За организационните промени почти няма доказателства. Затова препоръчвам обучения.“
+**Situation 3.** A consultant says: "There are hundreds of studies proving that stress-management training works. There's almost no evidence for organizational change. So I recommend training."
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Броят на изследванията отразява колко лесно се изследва нещо, а не колко добре работи. Обученията се изследват лесно, организационните промени трудно. Освен това прегледите, които сравняват подходите, намират, че организационните и комбинираните интервенции имат ефект и на организационно ниво, а индивидуалните главно на индивидуално. Препоръката подменя „най-лесно доказуемо“ с „най-ефективно“.
+The number of studies reflects how easy something is to study, not how well it works. Training is easy to study; organizational change is hard. Moreover, reviews comparing the approaches find that organizational and combined interventions have effects at the organizational level too, while individual ones work mainly at the individual level. The recommendation swaps "easiest to prove" for "most effective".
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Кои са трите нива на интервенциите и с какво се различават?</summary>
+<summary>1. What are the three levels of intervention, and how do they differ?</summary>
 
-Първичните променят източника в работата. Вторичните помагат на хората да се справят с изискванията. Третичните подпомагат вече засегнатите. Прегледите намират, че комбинацията от организационни и индивидуални интервенции дава ефект на двете нива, а индивидуалните главно на индивидуално.
-
-</details>
-
-<details>
-<summary>2. През кои три стъпки трябва да мине една интервенция според логиката на урока?</summary>
-
-Промяната трябва да се случи в ежедневната работа, да промени оценката на нервната система и променената оценка да промени състоянието. Всяка стъпка може да се провали.
+Primary ones change the source in the work. Secondary ones help people cope with the demands. Tertiary ones support those already affected. Reviews find that a combination of organizational and individual interventions produces effects at both levels, while individual ones work mainly at the individual level.
 
 </details>
 
 <details>
-<summary>3. Защо има много повече изследвания на индивидуалните интервенции?</summary>
+<summary>2. According to the lesson's logic, what three steps must an intervention go through?</summary>
 
-Защото се изследват по-лесно: могат да се дадат на една група и да не се дадат на друга, а резултатът се мери с въпросник. Организационните засягат цели отдели и се случват в среда, която се променя и по други причини.
-
-</details>
-
-<details>
-<summary>4. Какво показват Рандъл и колеги, като измерват кой реално е бил изложен на интервенцията?</summary>
-
-Че ефектите, които остават скрити при обичайното сравнение по формално разпределение, стават видими, когато хората се сравняват според това дали промяната наистина ги е достигнала.
+The change has to happen in day-to-day work, it has to change the nervous system's evaluation, and the changed evaluation has to change the state. Each step can fail.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Приложението беше свалено от 3 000 души, значи мярката е успешна.“ Какво пропуска?</summary>
+<summary>3. Why are there many more studies of individual interventions?</summary>
 
-Че свалянето е мярка за достъп, а не за ефект. Не казва колко хора го използват, дали оценката им се е променила и дали състоянието им е различно. Освен това приложението не променя нищо в самата работа.
+Because they are easier to study: they can be given to one group and not another, and the result is measured with a questionnaire. Organizational ones affect whole departments and happen in an environment that also changes for other reasons.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. What do Randall and colleagues show by measuring who was actually exposed to the intervention?</summary>
 
-Интервенциите в работата действат на три нива: върху източника в работата, върху справянето на хората и върху помощта за вече засегнатите. Прегледите намират, че комбинацията от организационни и индивидуални интервенции е най-добре подкрепена, а индивидуалните действат главно върху отделния човек. Индивидуалните мерки са изследвани много повече, защото се изследват по-лесно, а не защото са по-ефективни. Всяка интервенция трябва да мине през три стъпки: да се случи, да промени оценката и да промени състоянието. Когато изследване не намери ефект, въпросът е на коя стъпка е спряла. Самото изследване също влияе на поведението, но не знаем колко.
+That effects that stay hidden in the usual comparison by formal assignment become visible when people are compared by whether the change actually reached them.
 
-**Следва:** Lesson 051 — Giving Back Influence: Job Redesign and Participation. Какво показват изследванията за промени, които дават на хората повече влияние върху работата им.
+</details>
+
+<details>
+<summary>5. A manager says: "The app was downloaded by 3,000 people, so the measure is a success." What is he missing?</summary>
+
+That downloads measure access, not effect. They don't say how many people use it, whether their evaluation has changed or whether their state is different. And the app changes nothing in the work itself.
+
+</details>
+
+## In brief
+
+Workplace interventions act at three levels: on the source in the work, on people's coping and on support for those already affected. Reviews find that a combination of organizational and individual interventions is best supported, while individual ones act mainly on the individual. Individual measures have been studied much more because they are easier to study, not because they are more effective. Every intervention has to go through three steps: happen, change the evaluation and change the state. When a study finds no effect, the question is at which step it stopped. The study itself also affects behavior, but we don't know by how much.
+
+**Next:** Lesson 051 — Giving Back Influence: Job Redesign and Participation. What research shows about changes that give people more influence over their work.
 
 ---
 
-## Източници
+## Sources
 
 1. LaMontagne AD, Keegel T, Louie AM, Ostry A, Landsbergis PA (2007). A systematic review of the job-stress intervention evaluation literature, 1990–2005. *International Journal of Occupational and Environmental Health*, 13(3), 268–280.
 2. Richardson KM, Rothstein HR (2008). Effects of occupational stress management intervention programs: a meta-analysis. *Journal of Occupational Health Psychology*, 13(1), 69–93. DOI: [10.1037/1076-8998.13.1.69](https://doi.org/10.1037/1076-8998.13.1.69)

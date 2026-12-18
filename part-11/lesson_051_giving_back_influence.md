@@ -1,166 +1,166 @@
 # Lesson 051 — Giving Back Influence: Job Redesign and Participation
 
-**Основна концепция:** Връщане на влиянието  
-**Основа от NSS:** [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
-**Предпоставки:** Lesson 005 — Control: The Same Load With and Without Influence; Lesson 050 — How to Read the Evidence on Interventions  
-**Свързани уроци:** Lessons 044, 052, 056
+**Core concept:** Giving back influence  
+**Foundation in NSS:** [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
+**Prerequisites:** Lesson 005 — Control: The Same Load With and Without Influence; Lesson 050 — How to Read the Evidence on Interventions  
+**Related lessons:** Lessons 044, 052, 056
 
 ---
 
-> **Водещ въпрос:** Какво показват изследванията за промени, които дават на хората повече влияние върху работата им?
+> **Guiding question:** What does research show about changes that give people more influence over their work?
 
-**Къде сме.** В Lesson 005 видяхме, че едно и също натоварване се преживява различно в зависимост от това дали човек може да влияе на него. Това е измерението **влияние**: оценката „Мога ли да влияя на това, което ми се случва?“. Тук питаме обратния въпрос: ако една организация реши да върне влияние на хората, променя ли се нещо? Използваме трите стъпки от Lesson 050: промяната трябва да се случи, да промени оценката и чак тогава да промени състоянието.
+**Where we are.** In Lesson 005 we saw that the same load is experienced differently depending on whether a person can influence it. This is the dimension of **influence**: the evaluation "Can I influence what happens to me?" Here we ask the reverse question: if an organization decides to give influence back to people, does anything change? We use the three steps from Lesson 050: the change has to happen, it has to change the evaluation, and only then can it change the state.
 
-## 1. Два отдела в един кол център
+## 1. Two departments in one call center
 
-Кол център има два отдела с еднаква работа. Служителите работят по сценарии, времето на всеки разговор се следи, а почивките се разпределят централно.
+A call center has two departments doing the same work. Employees work from scripts, every call is timed, and breaks are allocated centrally.
 
-В първия отдел ръководството събира малки групи служители и ги пита какво им пречи. След няколко срещи се въвеждат промени. Екипите сами разпределят почивките си в рамките на смяната. Служителите могат да решават някои проблеми на клиентите, без да ги прехвърлят нагоре. Всеки получава седмични данни за собствената си работа, а не само оценка от ръководителя.
+In the first department, management brings together small groups of employees and asks what gets in their way. After a few meetings, changes are introduced. Teams allocate their own breaks within the shift. Employees can solve some customer problems without escalating them. Everyone gets weekly data on their own work, not just their manager's rating.
 
-Във втория отдел се провежда обучение на тема „Ти имаш силата“. На стената се закача плакат с ценностите на компанията. Сценариите, следенето и почивките остават същите.
+In the second department, a training called "You Have the Power" is held. A poster with the company's values goes up on the wall. The scripts, the monitoring and the breaks stay the same.
 
-След година в първия отдел отсъствията по болест са намалели, а във втория не. Ръководството на втория отдел казва, че хората „не са приели посланието“.
+A year later sickness absence has fallen in the first department, but not in the second. Management of the second department says people "didn't buy into the message".
 
-## 2. Механизмът: какво показват изследванията
+## 2. The mechanism: what the research shows
 
-**Систематичен преглед.** Ийгън и колеги преглеждат изследвания на организационни интервенции, които увеличават участието и контрола на служителите [1]. Намират 18 изследвания, 12 от които с група за сравнение. Осем контролирани и три неконтролирани изследвания показват някакви ползи за здравето, особено за психичното здраве, включително по-малко тревожност и депресия. Тези ползи се появяват, когато контролът на служителите наистина се е увеличил. По-непоследователно се появяват и когато изискванията са намалели или подкрепата се е увеличила. Някои ефекти може да са краткотрайни или повлияни от други едновременни промени. Две изследвания на интервенции с участие, проведени едновременно със съкращения, показват влошаване на здравето.
+**A systematic review.** Egan and colleagues reviewed studies of organizational interventions that increase employee participation and control [1]. They found 18 studies, 12 with a comparison group. Eight controlled and three uncontrolled studies showed some health benefits, especially for mental health, including less anxiety and depression. These benefits appeared when employee control had actually increased. They appeared less consistently when demands decreased or support increased. Some effects may have been short-lived or influenced by other simultaneous changes. Two studies of participatory interventions carried out at the same time as downsizing showed a deterioration in health.
 
-**Контролът като механизъм.** Бонд и Бънс провеждат дългосрочен квазиексперимент [2]. Интервенцията е **изследване чрез действие с участие**: служителите сами анализират работата си и предлагат промени, които увеличават свободата им да избират как да работят. След една година интервенционната група има по-добро психично здраве, по-малко отсъствия по болест и по-добра самооценка на представянето. Ключовото е, че подобренията минават през увеличения контрол. Контролът е механизмът, чрез който интервенцията действа.
+**Control as the mechanism.** Bond and Bunce conducted a long-term quasi-experiment [2]. The intervention was **participatory action research**: employees analyzed their own work and proposed changes that increased their freedom to choose how to work. After one year the intervention group had better mental health, less sickness absence and better self-rated performance. Crucially, the improvements ran through increased control. Control was the mechanism through which the intervention worked.
 
-Бонд, Флаксман и Бънс повтарят изследването в кол център [3]. Интервенцията отново подобрява психичното здраве и намалява отсъствията, отново чрез увеличен контрол. Ефектът е по-силен при хората с по-голяма **психологическа гъвкавост**, т.е. по-голяма способност да действат според целите си, дори когато изпитват неприятни мисли и чувства.
+Bond, Flaxman and Bunce repeated the study in a call center [3]. The intervention again improved mental health and reduced absence, again through increased control. The effect was stronger for people with greater **psychological flexibility**, that is, a greater ability to act in line with their goals even while experiencing unpleasant thoughts and feelings.
 
-**Няколко характеристики наведнъж.** Холман и Акстел изследват промяна в работата на кол център [4]. Интервенцията увеличава два елемента: контрола и обратната връзка. Чрез тях се подобряват благосъстоянието на служителите, чувството им, че организацията спазва неписаните си обещания, и представянето им според оценката на ръководителите.
+**Several characteristics at once.** Holman and Axtell studied a work redesign in a call center [4]. The intervention increased two elements: control and feedback. Through them, employees' well-being, their sense that the organization was keeping its unwritten promises and their performance as rated by managers all improved.
 
-**Гъвкавостта зависи от това за кого е.** Преглед на Кокрейн за гъвкавите условия на работа разделя гъвкавостта, която дава избор на служителя, от тази, която се определя от работодателя [5]. Когато служителите сами съставят графика на смените си, или сами решават кога и как да се пенсионират постепенно, здравето им се подобрява. Подобряват се кръвното налягане, умората, психичното здраве и съня. Гъвкавостта, наложена от интересите на организацията, като срочни договори или принудително непълно работно време, има неясни или отрицателни ефекти. Авторите предупреждават, че доказателствата са малко и методически ограничени.
+**Flexibility depends on whom it is for.** A Cochrane review of flexible working conditions separates flexibility that gives the employee choice from flexibility determined by the employer [5]. When employees set their own shift schedules, or decide for themselves when and how to phase into retirement, their health improves. Blood pressure, fatigue, mental health and sleep improve. Flexibility imposed by the organization's interests, such as fixed-term contracts or involuntary part-time work, has unclear or negative effects. The authors warn that the evidence is scarce and methodologically limited.
 
-**По-широка картина.** Даниелс и колеги преглеждат 33 изследвания на промени в работата [6]. Благосъстоянието и представянето могат да се подобрят, когато служителите се обучават сами да подобряват работата си, когато обучението се комбинира с промяна в работата и когато цялата система се променя едновременно. Доказателствата за обучение само на ръководителите са недостатъчни. Подходите с участие дават смесени резултати. Успешното изпълнение е свързано с участието и ангажираността на служителите, с ангажимента на ръководството и с връзката на интервенцията с останалите системи в организацията.
+**A wider picture.** Daniels and colleagues reviewed 33 studies of work redesign [6]. Well-being and performance can improve when employees are trained to improve their own work, when training is combined with job change, and when the whole system changes at once. The evidence for training managers alone is insufficient. Participatory approaches give mixed results. Successful implementation is linked to employee participation and engagement, management commitment and the intervention's connection with the rest of the organization's systems.
 
-## 3. Логиката: влиянието трябва да се усети
+## 3. The logic: influence has to be felt
 
-*Тук тълкуваме.* Изследването на Бонд и Бънс е важно за курса, защото показва точно втората стъпка от Lesson 050. Интервенцията не помага сама по себе си. Тя помага, защото променя оценката на хората за това колко контрол имат. Нервната система не реагира на организационната схема. Тя реагира на ежедневния опит: мога ли да реша кога да почина, мога ли да реша проблема на клиента, виждам ли какво е станало с работата ми.
+*Here we interpret.* Bond and Bunce's study matters for the course because it shows exactly the second step from Lesson 050. The intervention does not help by itself. It helps because it changes people's evaluation of how much control they have. The nervous system does not react to the org chart. It reacts to daily experience: can I decide when to take a break, can I solve the customer's problem, can I see what happened with my work.
 
-Във втория отдел от раздел 1 нищо от това не се е променило. Плакатът „Ти имаш силата“ дори може да влоши нещата. Той казва на хората, че имат влияние, а опитът им казва обратното. Разминаването между думите и опита е нарушение на предвидимостта и на доверието (Lesson 047).
+In the second department from section 1, none of this changed. The "You Have the Power" poster may even make things worse. It tells people they have influence, while their experience tells them the opposite. The gap between words and experience is a breach of predictability and trust (Lesson 047).
 
-Прегледът на Кокрейн показва същото от друга страна. Гъвкав график, който служителят избира, е влияние. Гъвкав график, който работодателят налага, е несигурност. Формата е еднаква, оценката е противоположна.
+The Cochrane review shows the same thing from another angle. A flexible schedule the employee chooses is influence. A flexible schedule the employer imposes is uncertainty. The form is the same; the evaluation is opposite.
 
-Най-тревожният резултат е за участието по време на съкращения [1]. *Тук също тълкуваме.* Когато хората са поканени да участват, докато работата им е застрашена, нервната система оценява преди всичко безопасността. Участието в такава ситуация може да се преживее като участие в собственото съкращаване. Увеличеното влияние не компенсира загубата на безопасност.
+The most troubling result concerns participation during downsizing [1]. *Here too we interpret.* When people are invited to participate while their jobs are under threat, the nervous system evaluates safety above all. Participation in such a situation can be experienced as taking part in one's own layoff. Increased influence does not make up for lost safety.
 
-Ефектът на психологическата гъвкавост показва, че влиянието трябва и да може да бъде използвано [3]. Едно и също пространство за избор е ресурс за един човек и още едно изискване за друг.
+The effect of psychological flexibility shows that influence also has to be usable [3]. The same room for choice is a resource for one person and one more demand for another.
 
-## 4. Какво показват изследванията
+## 4. What the research shows
 
-**Увеличеният контрол помага, когато наистина се е увеличил.** Ползите за психичното здраве се появяват там, където хората реално имат повече контрол [1][2].
+**Increased control helps when it has actually increased.** The mental health benefits appear where people really do have more control [1][2].
 
-**Контролът е механизмът.** Изследванията, които проверяват това, показват, че подобренията минават през оценката за контрол [2][3][4].
+**Control is the mechanism.** Studies that test this show that the improvements run through the evaluation of control [2][3][4].
 
-**Изборът на служителя е различен от гъвкавостта на работодателя.** Самостоятелното съставяне на графика помага. Наложената гъвкавост не помага или вреди [5].
+**Employee choice differs from employer flexibility.** Setting one's own schedule helps. Imposed flexibility doesn't help or does harm [5].
 
-**Участието само по себе си не е достатъчно.** Подходите с участие дават смесени резултати. По-добре работят интервенциите, които обучават хората сами да променят работата си и които са вградени в цялата система [6].
+**Participation by itself is not enough.** Participatory approaches give mixed results. Interventions work better when they train people to change their own work and are built into the whole system [6].
 
-**Контекстът може да обърне ефекта.** Участие по време на съкращения е свързано с влошаване на здравето [1].
+**Context can reverse the effect.** Participation during downsizing is associated with a deterioration in health [1].
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Овластяването“ без власт е обратното на влияние.** Когато хората чуват, че имат влияние, но не могат да променят нищо, нервната им система регистрира разминаване. Това е по-лошо от честото „решенията се вземат горе“.
+**"Empowerment" without power is the opposite of influence.** When people hear they have influence but can't change anything, their nervous system registers a mismatch. This is worse than an honest "decisions are made at the top".
 
-**Ръководителите често се страхуват, че ще изгубят контрол.** Изследванията не показват, че връщането на влияние води до хаос. Показват обратното: по-добро представяне [2][4].
+**Managers often fear they will lose control.** Research does not show that giving back influence leads to chaos. It shows the opposite: better performance [2][4].
 
-**Хората не винаги използват веднага новото влияние.** Ако досега предложенията им са били пренебрегвани, нервната система очаква, че и сега ще бъде така. Влиянието трябва да бъде потвърдено няколко пъти, преди оценката да се промени.
+**People don't always use new influence right away.** If their suggestions have been ignored until now, the nervous system expects the same this time. Influence has to be confirmed several times before the evaluation changes.
 
-**Не всяка свобода се преживява като влияние.** За човек, който е вече претоварен, още един избор може да е още едно изискване.
+**Not every freedom is experienced as influence.** For someone already overloaded, one more choice may be one more demand.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Въпроси, които показват дали една интервенция наистина е върнала влияние:
+Questions that show whether an intervention has really given back influence:
 
-- Кой решава кога почиват хората и как се разпределя работата?
-- Колко от предложенията на служителите са изпълнени и знаят ли те за това?
-- Могат ли хората да откажат гъвкавостта, или тя им е наложена?
-- Виждат ли хората резултатите от собствената си работа, без посредник?
-- Описват ли самите служители работата си по различен начин след промяната?
+- Who decides when people take breaks and how work is allocated?
+- How many employee suggestions have been implemented, and do employees know about it?
+- Can people decline the flexibility, or is it imposed on them?
+- Do people see the results of their own work without an intermediary?
+- Do employees themselves describe their work differently after the change?
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**Влиянието не е повече отговорност без ресурс.** Да прехвърлиш решения на хората, без да им дадеш време, информация и правомощия, е увеличаване на изискванията, а не на влиянието.
+**Influence is not more responsibility without resources.** Handing decisions to people without giving them time, information and authority increases demands, not influence.
 
-**Участието не е консултация след решението.** Когато хората са питани за мнение, след като решението е взето, нервната им система регистрира, че мнението им не променя нищо.
+**Participation is not consultation after the decision.** When people are asked for their opinion after the decision has been made, their nervous system registers that their opinion changes nothing.
 
-**Гъвкавостта на работодателя не е влияние на служителя.** Срочният договор и принудителното непълно работно време са гъвкавост, но не за човека, който ги има.
+**Employer flexibility is not employee influence.** A fixed-term contract and involuntary part-time work are flexibility, but not for the person who has them.
 
-**Влиянието не е неограничена свобода.** Интервенциите в изследванията дават влияние в определени граници: почивки в рамките на смяната, решения в рамките на правилата. Границите са част от предвидимостта.
+**Influence is not unlimited freedom.** The interventions in the studies give influence within set limits: breaks within the shift, decisions within the rules. The limits are part of predictability.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-**Ситуация 1.** Болница въвежда система, в която сестрите сами съставят графика на смените в рамките на определени правила. След шест месеца сестрите казват, че спят по-добре и се чувстват по-малко изморени, макар че броят на смените е същият.
+**Situation 1.** A hospital introduces a system in which nurses build their own shift schedules within set rules. Six months later the nurses say they sleep better and feel less tired, although the number of shifts is the same.
 
-*Прочит.* Натоварването е същото, но оценката за влиянието се е променила. Сестрите могат да предвидят смените си и да ги съчетаят с живота си. Това е изборът на служителя, за който прегледът на Кокрейн показва подобрения в умората и съня. Правилата не намаляват ефекта. Те дават рамка, в която изборът е предвидим и за останалите.
+*Reading.* The load is the same, but the evaluation of influence has changed. The nurses can predict their shifts and fit them around their lives. This is employee choice, for which the Cochrane review shows improvements in fatigue and sleep. The rules don't reduce the effect. They provide a framework in which the choice is predictable for everyone else too.
 
-**Ситуация 2.** Технологична компания обявява, че от сега нататък „всеки екип сам избира как да работи“. Месец по-късно трима ръководители на екипи са сменени, защото „техните екипи не постигат целите“. Останалите екипи спират да променят каквото и да било.
+**Situation 2.** A tech company announces that from now on "every team chooses how to work". A month later three team leads are replaced because "their teams aren't hitting targets". The other teams stop changing anything.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Влиянието е дадено с думи, но смяната на ръководителите е показала, че използването му може да има цена. Оценката за безопасност надделява над оценката за влияние. Екипите имат формално повече свобода, но нервната им система е научила, че да я използваш е рисковано. Резултатът е по-малко реално влияние, отколкото преди обявяването.
+Influence was given in words, but replacing the team leads showed that using it can have a cost. The evaluation of safety overrides the evaluation of influence. The teams formally have more freedom, but their nervous systems have learned that using it is risky. The result is less real influence than before the announcement.
 
 </details>
 
-**Ситуация 3.** Завод провежда работилници, в които служителите предлагат подобрения в работата. Работилниците се провеждат в същия месец, в който е обявено, че 15% от работните места ще бъдат съкратени. Отсъствията по болест се увеличават.
+**Situation 3.** A factory runs workshops in which employees propose improvements to their work. The workshops take place in the same month it is announced that 15% of jobs will be cut. Sickness absence rises.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Това е ситуацията, която прегледът на Ийгън и колеги свързва с влошаване на здравето. Участието е предложено в момент, когато безопасността е застрашена. Хората може да се чувстват поканени да участват в процес, който може да ги засегне. Нервната система оценява първо безопасността, а участието не компенсира загубата ѝ. Работилниците може да са добра идея, но не и в този момент.
+This is the situation Egan and colleagues' review links with deteriorating health. Participation is offered at a time when safety is under threat. People may feel invited to take part in a process that could affect them. The nervous system evaluates safety first, and participation does not make up for its loss. The workshops may be a good idea, but not at this moment.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво показва изследването на Бонд и Бънс за механизма на интервенцията?</summary>
+<summary>1. What does Bond and Bunce's study show about the intervention's mechanism?</summary>
 
-Че подобренията в психичното здраве, отсъствията и представянето минават през увеличения контрол. Интервенцията действа, защото променя оценката на хората за това колко контрол имат.
-
-</details>
-
-<details>
-<summary>2. Каква е разликата между двата вида гъвкавост в прегледа на Кокрейн?</summary>
-
-Гъвкавостта, която дава избор на служителя, като самостоятелното съставяне на графика на смените, подобрява здравето. Гъвкавостта, определена от интересите на организацията, като срочните договори или принудителното непълно работно време, има неясни или отрицателни ефекти.
+That the improvements in mental health, absence and performance run through increased control. The intervention works because it changes people's evaluation of how much control they have.
 
 </details>
 
 <details>
-<summary>3. Защо участие по време на съкращения може да влоши здравето?</summary>
+<summary>2. What is the difference between the two kinds of flexibility in the Cochrane review?</summary>
 
-Защото нервната система оценява първо безопасността. Когато работата е застрашена, участието не компенсира тази заплаха и може да се преживее като участие в процес, който може да засегне самия човек.
-
-</details>
-
-<details>
-<summary>4. Какво показва ефектът на психологическата гъвкавост?</summary>
-
-Че влиянието трябва и да може да бъде използвано. Едно и също пространство за избор помага повече на хората, които могат да действат според целите си, дори при неприятни мисли и чувства.
+Flexibility that gives the employee choice, such as setting one's own shift schedule, improves health. Flexibility determined by the organization's interests, such as fixed-term contracts or involuntary part-time work, has unclear or negative effects.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Казахме им, че са овластени, но нищо не се промени.“ Какво пропуска?</summary>
+<summary>3. Why can participation during downsizing worsen health?</summary>
 
-Че нервната система реагира на опита, а не на думите. Ако хората не могат реално да решават повече неща, оценката за влиянието не се променя. Разминаването между думите и опита може дори да подкопае доверието.
+Because the nervous system evaluates safety first. When jobs are under threat, participation does not make up for that threat and can be experienced as taking part in a process that may affect the person themselves.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. What does the effect of psychological flexibility show?</summary>
 
-Интервенциите, които връщат влияние, подобряват психичното здраве, когато контролът наистина се е увеличил. Изследванията, които проверяват механизма, показват, че ефектът минава през оценката за контрол. Гъвкавостта помага, когато е избор на служителя, и не помага или вреди, когато е наложена от работодателя. Участието само по себе си дава смесени резултати, а по време на съкращения е свързано с влошаване на здравето. Влиянието трябва да се случи в ежедневната работа, да бъде потвърдено многократно и да може да бъде използвано.
+That influence also has to be usable. The same room for choice helps more those who can act in line with their goals even with unpleasant thoughts and feelings.
 
-**Следва:** Lesson 052 — Rebalancing Demands and Resources. Какво помага на нервната система да оцени, че ще се справи.
+</details>
+
+<details>
+<summary>5. A manager says: "We told them they're empowered, but nothing changed." What is he missing?</summary>
+
+That the nervous system reacts to experience, not to words. If people can't actually decide more things, the evaluation of influence doesn't change. The gap between words and experience can even undermine trust.
+
+</details>
+
+## In brief
+
+Interventions that give back influence improve mental health when control has actually increased. Studies that test the mechanism show that the effect runs through the evaluation of control. Flexibility helps when it is the employee's choice and doesn't help or does harm when imposed by the employer. Participation by itself gives mixed results, and during downsizing it is associated with deteriorating health. Influence has to happen in day-to-day work, be confirmed repeatedly and be usable.
+
+**Next:** Lesson 052 — Rebalancing Demands and Resources. What helps the nervous system judge that it will cope.
 
 ---
 
-## Източници
+## Sources
 
 1. Egan M et al. (2007). The psychosocial and health effects of workplace reorganisation. 1. A systematic review of organisational-level interventions that aim to increase employee control. *Journal of Epidemiology and Community Health*, 61(11), 945–954. DOI: [10.1136/jech.2006.054965](https://doi.org/10.1136/jech.2006.054965)
 2. Bond FW, Bunce D (2001). Job control mediates change in a work reorganization intervention for stress reduction. *Journal of Occupational Health Psychology*, 6(4), 290–302.
