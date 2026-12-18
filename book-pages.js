@@ -195,5 +195,9 @@ window.BOOK_PAGES = [
   {
     "file": "part-10/lesson_049_brain_myths.md",
     "label": "049 Brain Myths in Corporate Training"
+  },
+  {
+    "file": "part-11/lesson_050_reading_intervention_evidence.md",
+    "label": "050 How to Read the Evidence on Interventions"
   }
 ];

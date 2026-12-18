@@ -964,10 +964,131 @@ parts:
   roman: XI
   title: 'What Helps: Interventions and the Evidence'
   core: false
-  status: planned
-  note: 'Какво показват изследванията за интервенциите: какво работи, какво не, защо организационните промени имат по-голям
-    ефект от индивидуалните. Пише се след ядрото.'
-  lessons: []
+  note: 'Подредено по шестте измерения: всяка интервенция се чете през оценката, която променя. Във всеки урок се разделя какво може организацията, екипът и отделният човек.'
+  lessons:
+  - id: '050'
+    title: 'How to Read the Evidence on Interventions'
+    concept: Доказателства за интервенции
+    question: Защо е трудно да се разбере дали една интервенция в работата помага и как да четем изследванията за това?
+    dimensions: []
+    prerequisites:
+    - '001'
+    related:
+    - '049'
+    - '057'
+    nss:
+    - '054'
+    lenses: []
+  - id: '051'
+    title: 'Giving Back Influence: Job Redesign and Participation'
+    concept: Връщане на влиянието
+    question: Какво показват изследванията за промени, които дават на хората повече влияние върху работата им?
+    dimensions:
+    - влияние
+    prerequisites:
+    - '005'
+    - '050'
+    related:
+    - '044'
+    nss: []
+    lenses: []
+  - id: '052'
+    title: 'Rebalancing Demands and Resources'
+    concept: Баланс на изискванията и ресурсите
+    question: Какво помага на нервната система да оцени, че ще се справи?
+    dimensions:
+    - справяне
+    prerequisites:
+    - '002'
+    - '050'
+    related:
+    - '016'
+    - '033'
+    nss: []
+    lenses: []
+  - id: '053'
+    title: 'Predictability During Change'
+    concept: Предвидимост при промяна
+    question: Какво показват изследванията за комуникацията и участието при реорганизации и технологични промени?
+    dimensions:
+    - предвидимост
+    prerequisites:
+    - '006'
+    - '050'
+    related:
+    - '010'
+    - '046'
+    nss: []
+    lenses: []
+  - id: '054'
+    title: 'Building Safety Among People'
+    concept: Безопасност сред хората
+    question: Какво променя оценката, че е безопасно да бъдеш уязвим пред другите в екипа?
+    dimensions:
+    - безопасност сред хората
+    prerequisites:
+    - '024'
+    - '050'
+    related:
+    - '045'
+    - '047'
+    - '048'
+    nss: []
+    lenses: []
+  - id: '055'
+    title: 'Making Effort Visible: Meaning and Impact'
+    concept: Видимост на усилието
+    question: Какво връща оценката, че усилието има смисъл?
+    dimensions:
+    - смисъл
+    prerequisites:
+    - '044'
+    - '050'
+    related:
+    - '043'
+    nss: []
+    lenses: []
+  - id: '056'
+    title: 'Being Able to Stop: Availability and Recovery'
+    concept: Възможност за спиране
+    question: Какви организационни мерки помагат на нервната система да спре?
+    dimensions:
+    - спиране
+    prerequisites:
+    - '040'
+    - '050'
+    related:
+    - '039'
+    - '041'
+    nss: []
+    lenses: []
+  - id: '057'
+    title: 'What Does Not Work, or Works Weakly'
+    concept: Какво не работи
+    question: Кои популярни мерки имат слаби доказателства и защо въпреки това са широко разпространени?
+    dimensions: []
+    prerequisites:
+    - '050'
+    related:
+    - '049'
+    nss: []
+    lenses: []
+  - id: '058'
+    title: 'Reading an Organization: From Observation to Mechanism'
+    concept: Как се чете една организация
+    question: Как от наблюдавано поведение се стига до механизма и от механизма до действие?
+    dimensions:
+    - справяне
+    - влияние
+    - предвидимост
+    - безопасност сред хората
+    - смисъл
+    - спиране
+    prerequisites:
+    - '050'
+    related: []
+    nss: []
+    lenses: []
 - number: 12
   roman: XII
   title: Field Notes

@@ -58,3 +58,5 @@
   * [048 Conflict Between Two Mobilized Nervous Systems](/part-09/lesson_048_conflict.md)
 * **Част X — Митове и точност**
   * [049 Brain Myths in Corporate Training](/part-10/lesson_049_brain_myths.md)
+* **Част XI — Какво помага: интервенции и доказателства**
+  * [050 How to Read the Evidence on Interventions](/part-11/lesson_050_reading_intervention_evidence.md)
