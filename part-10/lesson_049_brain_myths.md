@@ -1,164 +1,164 @@
 # Lesson 049 — Brain Myths in Corporate Training
 
-**Основна концепция:** Митове за мозъка  
-**Основа от NSS:** [NSS 049 — The Amygdala](https://undercurremt.github.io/NSS/#/part-05/lesson_049_the_amygdala), [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
-**Предпоставки:** няма  
-**Свързани уроци:** Lessons 032, 037, 043, 047
+**Core concept:** Brain myths  
+**Foundation in NSS:** [NSS 049 — The Amygdala](https://undercurremt.github.io/NSS/#/part-05/lesson_049_the_amygdala), [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
+**Prerequisites:** none  
+**Related lessons:** Lessons 032, 037, 043, 047
 
 ---
 
-> **Водещ въпрос:** Кои популярни твърдения за мозъка в корпоративните обучения не са верни, откъде идват и какво е установено всъщност?
+> **Guiding question:** Which popular claims about the brain in corporate training are not true, where do they come from, and what has actually been established?
 
-**Къде сме.** Този урок е различен от останалите. Той не добавя нов механизъм и не засяга някое от шестте измерения. Той проверява инструментите. Когато говориш за нервната система в организации, ще срещнеш твърдения, които звучат научно, но не са. Някои от тях са в презентациите на колегите ти, други в учебниците по лидерство. Целта е да можеш да ги разпознаеш, да знаеш какво е вярно в тях и какво не, и да не ги повтаряш сам.
+**Where we are.** This lesson is different from the others. It adds no new mechanism and does not concern any of the six dimensions. It checks the tools. When you talk about the nervous system in organizations, you will meet claims that sound scientific but are not. Some are in your colleagues' presentations, others in leadership textbooks. The goal is to be able to recognize them, to know what is true in them and what is not, and not to repeat them yourself.
 
-## 1. Двудневното обучение
+## 1. The two-day training
 
-Компания организира обучение по лидерство. На първия слайд има рисунка на мозък в три слоя: „влечугов мозък“ отдолу, „емоционален мозък“ в средата и „рационален мозък“ отгоре. Обучителят обяснява, че под стрес „влечуговият мозък поема контрола“ и „амигдалата отвлича мисленето“. След това участниците попълват тест дали са с „лява“ или „дясна“ доминантност, за да се разбере кой е аналитик и кой е творец. Следва тест за стил на учене: визуален, слухов или кинестетичен. Обучителят казва, че използваме само 10% от мозъка си, показва крива с „оптималното ниво на стрес“ и обяснява, че похвалата дава „доза допамин“, а доверието е „окситоцин“.
+A company runs a leadership training. The first slide shows a drawing of a brain in three layers: the "reptilian brain" at the bottom, the "emotional brain" in the middle and the "rational brain" on top. The trainer explains that under stress "the reptilian brain takes over" and "the amygdala hijacks your thinking". Then participants take a test of whether they are "left-brain" or "right-brain" dominant, to find out who is an analyst and who is a creative. Next comes a learning-styles test: visual, auditory or kinesthetic. The trainer says we use only 10% of our brain, shows a curve with the "optimal level of stress" and explains that praise gives "a hit of dopamine" and trust is "oxytocin".
 
-Участниците излизат доволни. Обучението е било интересно и ясно. Почти всичко в него е или погрешно, или изкривено.
+Participants leave satisfied. The training was interesting and clear. Almost everything in it was either wrong or distorted.
 
-## 2. Механизмът: какво е вярно и какво не
+## 2. The mechanism: what is true and what is not
 
-**Колко са разпространени митовете.** Деккер и колеги питат 242 учители във Великобритания и Нидерландия за 32 твърдения за мозъка, 15 от които са митове [1]. Средно учителите вярват на 49% от митовете, особено на тези, свързани с търговски образователни програми. В същото време около 70% от твърденията с общи знания за мозъка получават верен отговор. По-добрите общи знания не предпазват от вярата в митове. Хауърд-Джоунс описва сходни резултати в няколко държави и посочва, че повечето митове са изкривявания на истински научни факти [2].
+**How widespread the myths are.** Dekker and colleagues asked 242 teachers in the UK and the Netherlands about 32 statements about the brain, 15 of which were myths [1]. On average teachers believed 49% of the myths, especially those linked to commercial education programs. At the same time about 70% of the statements of general brain knowledge were answered correctly. Better general knowledge did not protect against belief in myths. Howard-Jones describes similar results in several countries and points out that most myths are distortions of genuine scientific facts [2].
 
-**„Влечуговият мозък“.** Идеята, че човешкият мозък е натрупан на слоеве, с древен влечугов мозък отдолу и нов рационален отгоре, идва от теорията за „тройния мозък“ от средата на XX век. Чезарио, Джонсън и Айстен показват, че тя няма основа в еволюционната биология [3]. Мозъците на гръбначните не са се развили чрез добавяне на нови слоеве върху стари. Всички гръбначни имат сходни основни части, които са се променяли заедно. Авторите призовават психолозите да изоставят този модел.
+**The "reptilian brain".** The idea that the human brain is built up in layers, with an ancient reptilian brain at the bottom and a new rational one on top, comes from the "triune brain" theory of the mid-20th century. Cesario, Johnson and Eisthen show that it has no basis in evolutionary biology [3]. Vertebrate brains did not evolve by adding new layers on top of old ones. All vertebrates have similar basic parts that changed together. The authors call on psychologists to abandon the model.
 
-**„Амигдалата отвлича мисленето“.** Амигдалата участва в откриването на заплахи и в мобилизирането на защитни реакции (NSS 049). „Отвличането от амигдалата“ е популярен израз, а не научен термин. Учените, които изследват заплахата, спорят за нещо друго. Леду и Пайн твърдят, че е грешка амигдалата да се смята за „център на страха“: веригите около нея управляват поведенческите и физиологичните реакции към заплаха, а съзнателното преживяване на страх зависи от други системи [4]. Фанселоу и Пенингтън възразяват, че реакциите и преживяването са свързани и образуват единен отговор [5]. Спорът е за това как точно е устроен отговорът на заплаха. Нито една от страните не го описва като структура, която „изключва“ разума.
+**"The amygdala hijacks your thinking".** The amygdala is involved in detecting threats and mobilizing defensive responses (NSS 049). "Amygdala hijack" is a popular phrase, not a scientific term. Researchers who study threat argue about something else. LeDoux and Pine argue that it is a mistake to treat the amygdala as a "fear center": the circuits around it control behavioral and physiological responses to threat, while the conscious experience of fear depends on other systems [4]. Fanselow and Pennington counter that the responses and the experience are linked and form a unified response [5]. The dispute is about exactly how the threat response is organized. Neither side describes it as a structure that "switches off" reason.
 
-**„Ляв“ и „десен“ мозък.** Някои функции наистина са разположени предимно в едното полукълбо: езикът по-често вляво, някои аспекти на вниманието вдясно. Нилсен и колеги изследват мозъчни сканирания на 1 011 души между 7 и 29 години [6]. Намират области, специализирани в едното полукълбо, но не намират хора, при които цялото ляво или цялото дясно полукълбо е по-силно. „Левомозъчният аналитик“ и „десномозъчният творец“ не съществуват.
+**"Left" and "right" brain.** Some functions really are located mainly in one hemisphere: language more often on the left, some aspects of attention on the right. Nielsen and colleagues examined brain scans of 1,011 people aged 7 to 29 [6]. They found regions specialized in one hemisphere, but did not find people in whom the whole left or the whole right hemisphere was stronger. The "left-brain analyst" and the "right-brain creative" do not exist.
 
-**Стиловете на учене.** Пашлър и колеги проверяват дали има доказателства, че хората учат по-добре, когато обучението съвпада с предпочитания им стил [7]. Те посочват, че хората наистина имат предпочитания. Но за да се докаже, че съвпадението помага, е нужен определен вид експеримент, а почти никое изследване не отговаря на него. Тези, които отговарят, не подкрепят идеята. Заключението им е, че няма достатъчно доказателства, за да се използват тестове за стил на учене в обучението.
+**Learning styles.** Pashler and colleagues examined whether there is evidence that people learn better when instruction matches their preferred style [7]. They note that people do have preferences. But proving that matching helps requires a particular kind of experiment, and almost no study meets that standard. Those that do don't support the idea. Their conclusion is that there is not enough evidence to justify using learning-style tests in education.
 
-**„Използваме само 10% от мозъка си.“** Това е един от най-разпространените митове в проучванията сред учители [2]. Няма данни, които да го подкрепят. Мозъкът използва всичките си части, макар и не всички едновременно и не с еднаква сила.
+**"We use only 10% of our brain."** This is one of the most widespread myths in surveys of teachers [2]. No data support it. The brain uses all of its parts, though not all at once and not with equal intensity.
 
-**„Оптималното ниво на стрес“.** Кривата във формата на обърнато U, която показва, че представянето е най-добро при средна възбуда, обикновено се приписва на Йеркс и Додсън. Тейген проследява историята ѝ [8]. Оригиналното изследване от 1908 г. е с мишки, които се учат да избират бяла вместо черна кутия, като получават електрически удар с различна сила при грешка [9]. Става дума за скоростта на формиране на навик при различна трудност на различаването. Не става дума за стрес, представяне на хора или работа. Съвременният „закон“ е събран по-късно от други автори и приписан на Йеркс и Додсън.
+**The "optimal level of stress".** The inverted-U curve, showing that performance is best at moderate arousal, is usually attributed to Yerkes and Dodson. Teigen traces its history [8]. The original 1908 study was with mice learning to choose a white box instead of a black one, receiving an electric shock of varying strength for errors [9]. It concerned how fast a habit forms at different levels of discrimination difficulty. It was not about stress, human performance or work. The modern "law" was assembled later by other authors and attributed to Yerkes and Dodson.
 
-**„Доза допамин“.** Допаминът често се описва като вещество на удоволствието. Беридж и Робинсън показват, че животни, при които допаминът е силно намален, продължават да реагират нормално на вкуса на сладко и горчиво и могат да учат нови предпочитания [10]. Те предлагат, че допаминът е свързан с **желанието** (колко привлекателна изглежда наградата), а не с **харесването** (удоволствието от нея). Това разграничение е в основата на NSS 063 и Lesson 043.
+**"A hit of dopamine".** Dopamine is often described as the pleasure chemical. Berridge and Robinson show that animals with severely depleted dopamine still react normally to sweet and bitter tastes and can learn new preferences [10]. They propose that dopamine is linked to **wanting** (how attractive a reward seems), not to **liking** (the pleasure of it). This distinction underlies NSS 063 and Lesson 043.
 
-**„Хормонът на доверието“ и „батерията на волята“.** Двата мита разгледахме по-рано. Ефектът на окситоцина върху доверието не се повтаря добре (Lesson 047). Идеята, че волята се изтощава като ресурс, не издържа голяма проверка в много лаборатории (Lesson 032).
+**"The trust hormone" and "the willpower battery".** We looked at these two myths earlier. The effect of oxytocin on trust does not replicate well (Lesson 047). The idea that willpower is depleted like a resource did not survive a large multi-lab test (Lesson 032).
 
-## 3. Логиката: защо митовете оцеляват и защо са важни
+## 3. The logic: why myths survive and why they matter
 
-*Тук тълкуваме.* Хауърд-Джоунс отбелязва, че почти всеки мит има зрънце истина [2]. Амигдалата наистина участва в заплахата. Полукълбата наистина се различават. Хората наистина имат предпочитания как да учат. Възбудата наистина влияе на представянето. Митът взема това зрънце и го превръща в проста, пълна и приложима история.
+*Here we interpret.* Howard-Jones notes that almost every myth has a grain of truth [2]. The amygdala really is involved in threat. The hemispheres really do differ. People really do have preferences about how they learn. Arousal really does affect performance. The myth takes this grain and turns it into a simple, complete and usable story.
 
-Тези истории оцеляват, защото вършат работа за слушателя. Те обясняват много с малко. Дават етикети за хората („ти си десномозъчен“). Дават лесно действие („открий стила си“). Често се продават заедно с тест или програма. Деккер и колеги намират, че точно митовете, свързани с търговски програми, са най-разпространени [1].
+These stories survive because they do a job for the listener. They explain a lot with little. They give labels for people ("you're right-brained"). They offer an easy action ("find your style"). They are often sold together with a test or a program. Dekker and colleagues found that exactly the myths linked to commercial programs were the most widespread [1].
 
-За този курс митовете имат особено значение. Целият курс тръгва от механизма към следствията. Ако механизмът е грешен, следствията също ще бъдат грешни, а с тях и това, което хората ще опитат да променят. „Влечуговият мозък поема контрола“ описва стреса като битка между стара, примитивна част и нова, разумна част. Тогава решението изглежда като „укротяване“ на примитивната част. Механизмът, който разглеждахме в курса, е друг: нервната система като цяло оценява средата и пренасочва ресурса си според оценката (Lesson 037). Тогава въпросът е какво в средата предизвиква тази оценка. Различният механизъм води към различни действия.
+For this course, myths matter particularly. The whole course goes from mechanism to consequences. If the mechanism is wrong, the consequences will be wrong too, and so will what people try to change. "The reptilian brain takes over" describes stress as a battle between an old, primitive part and a new, rational part. Then the solution looks like "taming" the primitive part. The mechanism we have examined in the course is different: the nervous system as a whole evaluates the environment and redirects its resources according to that evaluation (Lesson 037). Then the question is what in the environment triggers that evaluation. A different mechanism leads to different actions.
 
-Има и практическа страна, която засяга всеки, който говори пред хора. Един мит в презентацията може да подкопае доверието на знаещите слушатели към всичко останало (Lesson 047). А митовете са изкусителни, защото правят добри слайдове.
+There is also a practical side that affects anyone who speaks to an audience. One myth in a presentation can undermine knowledgeable listeners' trust in everything else (Lesson 047). And myths are tempting, because they make good slides.
 
-## 4. Какво решава дали едно твърдение е мит
+## 4. What decides whether a claim is a myth
 
-**Приписва ли сложна психологическа функция на една структура или вещество.** „Центърът на страха“, „хормонът на доверието“, „молекулата на удоволствието“. Мозъкът рядко работи така.
+**Does it attribute a complex psychological function to a single structure or substance.** "The fear center", "the trust hormone", "the pleasure molecule". The brain rarely works that way.
 
-**Разделя ли хората на типове по мозъка им.** „Левомозъчни“, „визуални учащи“. Хората се различават, но рядко по начин, който се поставя в две или три кутии.
+**Does it sort people into types by their brains.** "Left-brained", "visual learners". People differ, but rarely in a way that fits into two or three boxes.
 
-**Описва ли мозъка като битка между части.** „Емоцията срещу разума“, „влечугото срещу човека“. Частите на мозъка работят заедно.
+**Does it describe the brain as a battle between parts.** "Emotion versus reason", "the reptile versus the human". The parts of the brain work together.
 
-**Идва ли с тест или продукт.** Не значи непременно, че е мит, но е причина да се провери.
+**Does it come with a test or a product.** That doesn't necessarily make it a myth, but it is a reason to check.
 
-**Казва ли оригиналното изследване това, което му се приписва.** Кривата на Йеркс и Додсън е най-добрият пример: оригиналът е за мишки и навици, а не за хора и стрес.
+**Does the original study say what is attributed to it.** The Yerkes-Dodson curve is the best example: the original is about mice and habits, not people and stress.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Хората вярват на митовете, защото са полезни истории, а не защото са глупави.** Изследването на Деккер показва, че знанието за мозъка не предпазва. Учителите, които знаят повече, също вярват на митове.
+**People believe myths because they are useful stories, not because they are stupid.** Dekker's study shows that knowledge about the brain does not protect. Teachers who know more also believe myths.
 
-**Митът често носи реално наблюдение.** Хората, които казват, че „под стрес не мога да мисля“, описват нещо вярно. Митът за „отвличането от амигдалата“ им дава грешно обяснение за вярното наблюдение. Задачата е да се запази наблюдението и да се смени обяснението.
+**A myth often carries a real observation.** People who say "under stress I can't think" are describing something true. The "amygdala hijack" myth gives them the wrong explanation for a true observation. The task is to keep the observation and replace the explanation.
 
-**Говорещият е най-изложен.** Когато трябва да обясниш нещо сложно за двайсет минути, митът е най-лесният път. Затова този урок е последен преди частта за интервенциите: ще ти трябва, когато започнеш да говориш.
+**The speaker is the most exposed.** When you have to explain something complex in twenty minutes, a myth is the easiest path. That is why this lesson comes last before the part on interventions: you will need it when you start speaking.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-- „Влечуговият мозък“, „гущерът в нас“, „примитивният мозък поема“.
-- „Амигдалата отвлича…“, „центърът на страха“.
-- „Ти си левомозъчен“, „десномозъчното мислене“.
-- „Открий своя стил на учене“.
-- „Използваме само 10% от мозъка си“.
-- „Оптималното ниво на стрес“, с крива и позоваване на Йеркс и Додсън.
-- „Доза допамин“, „хормонът на доверието“, „батерията на волята“.
+- "The reptilian brain", "the lizard inside us", "the primitive brain takes over".
+- "The amygdala hijacks…", "the fear center".
+- "You're left-brained", "right-brain thinking".
+- "Find your learning style".
+- "We use only 10% of our brain".
+- "The optimal level of stress", with a curve and a reference to Yerkes and Dodson.
+- "A hit of dopamine", "the trust hormone", "the willpower battery".
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**Митът не е опростяване.** Всяко обяснение опростява. Въпросът е дали опростяването запазва механизма. „Под натиск гъвкавото мислене отстъпва“ е опростяване. „Влечуговият мозък поема контрола“ е погрешен механизъм.
+**A myth is not a simplification.** Every explanation simplifies. The question is whether the simplification preserves the mechanism. "Under pressure flexible thinking gives way" is a simplification. "The reptilian brain takes over" is a wrong mechanism.
 
-**Опровергаването на мита не прави вярно обратното.** Няма „ляв“ и „десен“ тип хора, но полукълбата се различават. Амигдалата не е център на страха, но участва в заплахата. Допаминът не е удоволствие, но е свързан с мотивацията.
+**Debunking a myth doesn't make the opposite true.** There are no "left" and "right" types of people, but the hemispheres do differ. The amygdala is not the fear center, but it is involved in threat. Dopamine is not pleasure, but it is linked to motivation.
 
-**Научният спор не е мит.** Рамката на Леду и Пайн се оспорва [5]. Това е нормален спор за това как точно работи нещо. Митът е твърдение, което е опровергано или никога не е имало основа.
+**A scientific dispute is not a myth.** LeDoux and Pine's framework is contested [5]. That is a normal dispute about exactly how something works. A myth is a claim that has been disproved or never had a basis.
 
-**И моделите в този курс са опростявания.** Шестте измерения не са структури в мозъка. Те са начин да се организират оценките, които нервната система прави. Важно е да се казва това открито.
+**The models in this course are simplifications too.** The six dimensions are not structures in the brain. They are a way to organize the evaluations the nervous system makes. It matters to say this openly.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-**Ситуация 1.** На среща за благосъстоянието на служителите HR представя слайд: „Под натиск амигдалата отвлича префронталната кора. Затова трябва да научим служителите да контролират амигдалата си.“
+**Situation 1.** At a meeting on employee well-being, HR shows a slide: "Under pressure the amygdala hijacks the prefrontal cortex. So we need to teach employees to control their amygdala."
 
-*Прочит.* В твърдението има зрънце истина: под натиск гъвкавото мислене отстъпва (Lesson 037), а амигдалата участва в отговора на заплаха. Но „отвличането“ представя мозъка като битка между части, а решението прехвърля задачата върху служителя. Механизмът от курса е друг: нервната система като цяло реагира на оценка на средата. Тогава първият въпрос е какво в средата поддържа оценката за заплаха, а не как служителят да „контролира“ една структура.
+*Reading.* There is a grain of truth in the claim: under pressure flexible thinking gives way (Lesson 037), and the amygdala is involved in the threat response. But "hijacking" presents the brain as a battle between parts, and the solution shifts the task onto the employee. The mechanism in the course is different: the nervous system as a whole reacts to an evaluation of the environment. Then the first question is what in the environment sustains the threat evaluation, not how the employee can "control" one structure.
 
-**Ситуация 2.** Консултант предлага екипите да се съставят така, че във всеки да има „левомозъчни“ и „десномозъчни“ хора, според кратък тест.
+**Situation 2.** A consultant proposes composing teams so that each has "left-brain" and "right-brain" people, based on a short test.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Тестът мери нещо, вероятно предпочитания или самооценка, но не мери доминантност на полукълбо. Изследването с над хиляда сканирания не намира хора с по-силно цяло ляво или дясно полукълбо. Разнообразието на гледните точки в екипа може да е полезно, но не трябва да се основава на мозъчен етикет. Етикетът може да навреди, като ограничи какво се очаква от хората.
+The test measures something, probably preferences or self-perception, but it doesn't measure hemispheric dominance. The study with over a thousand scans found no people with a stronger whole left or right hemisphere. Diversity of perspectives in a team can be useful, but it shouldn't be based on a brain label. The label can do harm by limiting what is expected of people.
 
 </details>
 
-**Ситуация 3.** Мениджърка казва: „Малко стрес е полезен. Йеркс и Додсън са доказали, че има оптимално ниво.“ И увеличава натиска върху екипа преди всеки срок.
+**Situation 3.** A manager says: "A little stress is good for you. Yerkes and Dodson proved there's an optimal level." And she increases the pressure on the team before every deadline.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Оригиналното изследване на Йеркс и Додсън е за мишки, които учат навик при удари с различна сила. Не е за хора, работа или стрес. Съвременната крива е сглобена по-късно от други автори. Вярно е, че възбудата влияе на представянето и че зависимостта не е проста. Но от това не следва, че натискът подобрява работата. Lesson 037 показа, че под натиск сложното и гъвкаво мислене страда най-много.
+The original Yerkes and Dodson study is about mice learning a habit with shocks of varying strength. It is not about people, work or stress. The modern curve was assembled later by other authors. It is true that arousal affects performance and that the relationship is not simple. But it doesn't follow that pressure improves work. Lesson 037 showed that under pressure complex and flexible thinking suffers most.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво показва изследването на Деккер и колеги?</summary>
+<summary>1. What does the study by Dekker and colleagues show?</summary>
 
-Учителите средно вярват на 49% от митовете за мозъка, особено на тези, свързани с търговски програми. По-добрите общи знания за мозъка не предпазват от вярата в митове.
-
-</details>
-
-<details>
-<summary>2. Защо моделът на „тройния мозък“ е погрешен?</summary>
-
-Защото мозъците на гръбначните не са се развили чрез добавяне на нови слоеве върху стари. Всички гръбначни имат сходни основни части, които са се променяли заедно. Моделът няма основа в еволюционната биология.
+Teachers on average believe 49% of brain myths, especially those linked to commercial programs. Better general knowledge of the brain does not protect against belief in myths.
 
 </details>
 
 <details>
-<summary>3. Какво всъщност изследват Йеркс и Додсън през 1908 г.?</summary>
+<summary>2. Why is the "triune brain" model wrong?</summary>
 
-Колко бързо мишки се научават да избират бяла вместо черна кутия, когато получават електрически удар с различна сила при грешка, при различна трудност на различаването. Изследването не е за стрес и представяне на хора. Кривата за „оптималния стрес“ е изградена по-късно от други автори.
-
-</details>
-
-<details>
-<summary>4. Какво разграничение правят Беридж и Робинсън за допамина?</summary>
-
-Между желанието (колко привлекателна изглежда наградата) и харесването (удоволствието от нея). Допаминът е свързан повече с желанието. Животни със силно намален допамин продължават да реагират нормално на вкуса.
+Because vertebrate brains did not evolve by adding new layers on top of old ones. All vertebrates have similar basic parts that changed together. The model has no basis in evolutionary biology.
 
 </details>
 
 <details>
-<summary>5. Защо митовете са особено важни за курс, който тръгва от механизма?</summary>
+<summary>3. What did Yerkes and Dodson actually study in 1908?</summary>
 
-Защото грешният механизъм води до грешни следствия и до грешни действия. Ако стресът е „битка с влечуговия мозък“, решението изглежда като контрол на човека. Ако нервната система реагира на оценка на средата, решението е в средата.
+How quickly mice learned to choose a white box instead of a black one when receiving an electric shock of varying strength for errors, at different levels of discrimination difficulty. The study is not about stress or human performance. The "optimal stress" curve was built later by other authors.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. What distinction do Berridge and Robinson make about dopamine?</summary>
 
-Митовете за мозъка са широко разпространени, а общите знания не предпазват от тях. Повечето имат зрънце истина, превърнато в проста история. „Влечуговият мозък“ няма основа в еволюционната биология. Амигдалата участва в заплахата, но не е център на страха. Полукълбата се различават, но хората не са „левомозъчни“ или „десномозъчни“. За стиловете на учене няма достатъчно доказателства. Кривата на „оптималния стрес“ идва от изследване на навици при мишки. Допаминът е свързан с желанието, а не с удоволствието. Митовете са важни, защото грешният механизъм води към грешните действия, а говорещият пред хора е най-изкушен да ги използва.
+Between wanting (how attractive a reward seems) and liking (the pleasure of it). Dopamine is linked more to wanting. Animals with severely depleted dopamine still react normally to taste.
 
-**Следва:** Част XI, „What Helps: Interventions and the Evidence“. Какво показват изследванията за това какво помага. Съдържанието на тази част ще решим заедно.
+</details>
+
+<details>
+<summary>5. Why do myths matter especially for a course that starts from the mechanism?</summary>
+
+Because a wrong mechanism leads to wrong consequences and wrong actions. If stress is a "battle with the reptilian brain", the solution looks like controlling the person. If the nervous system reacts to an evaluation of the environment, the solution lies in the environment.
+
+</details>
+
+## In brief
+
+Brain myths are widespread, and general knowledge does not protect against them. Most have a grain of truth turned into a simple story. The "reptilian brain" has no basis in evolutionary biology. The amygdala is involved in threat, but it is not the fear center. The hemispheres differ, but people are not "left-brained" or "right-brained". There is not enough evidence for learning styles. The "optimal stress" curve comes from a study of habit learning in mice. Dopamine is linked to wanting, not to pleasure. Myths matter because a wrong mechanism leads to the wrong actions, and anyone speaking to an audience is most tempted to use them.
+
+**Next:** Lesson 050 — How to Read the Evidence on Interventions. Part XI, "What Helps: Interventions and the Evidence", begins: what research shows about what helps.
 
 ---
 
-## Източници
+## Sources
 
 1. Dekker S, Lee NC, Howard-Jones P, Jolles J (2012). Neuromyths in education: prevalence and predictors of misconceptions among teachers. *Frontiers in Psychology*, 3, 429. DOI: [10.3389/fpsyg.2012.00429](https://doi.org/10.3389/fpsyg.2012.00429)
 2. Howard-Jones PA (2014). Neuroscience and education: myths and messages. *Nature Reviews Neuroscience*, 15(12), 817–824. DOI: [10.1038/nrn3817](https://doi.org/10.1038/nrn3817)
