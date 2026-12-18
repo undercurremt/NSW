@@ -1,152 +1,152 @@
 # Lesson 004 — Why People React Differently to the Same Workplace
 
-**Основна концепция:** Индивидуални различия в оценката  
-**Основа от NSS:** [NSS 059 — Capacity Under Load](https://undercurremt.github.io/NSS/#/part-06/lesson_059_capacity_under_load), [NSS 065 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-08/lesson_065_habituation_and_sensitization), [NSS 067 — Generalization](https://undercurremt.github.io/NSS/#/part-08/lesson_067_generalization), [NSS 075 — Temperament](https://undercurremt.github.io/NSS/#/part-09/lesson_075_temperament), [NSS 078 — Why People Differ](https://undercurremt.github.io/NSS/#/part-09/lesson_078_why_people_differ)  
-**Предпоставки:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources  
-**Свързани уроци:** Lessons 003, 007, 042
+**Core concept:** Individual differences in the evaluation  
+**Foundation in NSS:** [NSS 059 — Capacity Under Load](https://undercurremt.github.io/NSS/#/part-06/lesson_059_capacity_under_load), [NSS 065 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-08/lesson_065_habituation_and_sensitization), [NSS 067 — Generalization](https://undercurremt.github.io/NSS/#/part-08/lesson_067_generalization), [NSS 075 — Temperament](https://undercurremt.github.io/NSS/#/part-09/lesson_075_temperament), [NSS 078 — Why People Differ](https://undercurremt.github.io/NSS/#/part-09/lesson_078_why_people_differ)  
+**Prerequisites:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources  
+**Related lessons:** Lessons 003, 007, 042
 
 ---
 
-> **Водещ въпрос:** Защо едни и същи условия на работа изчерпват един човек, а друг ги понася, и какво от това е устройство, а не избор?
+> **Guiding question:** Why do the same working conditions drain one person while another handles them, and how much of that is wiring rather than choice?
 
-**Къде сме.** Досега описвахме оценката за безопасност така, сякаш тя зависи само от условията. Условията обаче не се оценяват от абстрактна нервна система, а от конкретна: с определена чувствителност, история, моментно състояние и ресурси. Този урок е за това защо едни и същи условия водят до различни оценки при различните хора. Той засяга всичките шест измерения, но тук ще го показваме главно през първото, справянето.
+**Where we are.** So far we have described the safety evaluation as if it depended only on conditions. But conditions are not evaluated by an abstract nervous system; they are evaluated by a particular one, with a certain sensitivity, history, current state and resources. This lesson is about why the same conditions lead to different evaluations in different people. It touches all six dimensions, but here we show it mainly through the first, coping.
 
-## 1. Една реорганизация, три реакции
+## 1. One reorganization, three reactions
 
-Компания обявява реорганизация. Трима души от един екип научават едно и също в един и същ момент. Първият се оживява: вижда възможност, пита, предлага. Втората спи лошо седмици наред, проверява чата вечер и чете всяко съобщение на ръководството по няколко пъти. Третият почти не реагира.
+A company announces a reorganization. Three people from one team hear the same news at the same moment. The first perks up: he sees an opportunity, asks questions, makes suggestions. The second sleeps badly for weeks, checks Slack in the evenings and rereads every message from management several times. The third barely reacts.
 
-Обичайното обяснение е, че първият е „устойчив“, втората „не издържа на стрес“, а третият е „спокоен човек“. То описва резултата като черта на характера. Механизмът от този урок показва, че зад всяка от трите реакции стои една и съща оценка, направена от три различни нервни системи.
+The usual explanation is that the first is "resilient", the second "can't take stress" and the third is "a calm person". It describes the outcome as a character trait. The mechanism in this lesson shows that behind each of the three reactions is the same evaluation, made by three different nervous systems.
 
-## 2. Една и съща оценка, различни параметри
+## 2. The same evaluation, different settings
 
-Оценката за безопасност винаги е резултат от две неща: условията и нервната система, която ги оценява. Изследванията и уроците от NSS показват четири източника на разлика при втората.
+The safety evaluation is always the product of two things: the conditions and the nervous system evaluating them. Research and the NSS lessons point to four sources of difference in the latter.
 
-**Чувствителност.** Хората се различават по това колко силно им влияе средата. В изследване на 906 възрастни хората се разделят на три групи: около 31% с висока чувствителност, около 40% със средна и около 29% с ниска [1]. Различията са непрекъснати, но групите са ясно различими. Важното е какво точно означава високата чувствителност. Според теорията за диференциалната податливост по-чувствителните хора не са просто по-уязвими. Те са по-силно повлияни от средата **в двете посоки**: страдат повече в лоша среда и печелят повече в добра [2]. Част от това е вродено (NSS 075), част се оформя в развитието (NSS 078).
+**Sensitivity.** People differ in how strongly their environment affects them. In a study of 906 adults, people fall into three groups: about 31% highly sensitive, about 40% medium and about 29% low [1]. The differences are continuous, but the groups are clearly distinguishable. What matters is what high sensitivity actually means. According to differential susceptibility theory, more sensitive people are not simply more vulnerable. They are more strongly affected by their environment **in both directions**: they suffer more in a bad environment and gain more in a good one [2]. Part of this is innate (NSS 075); part is shaped during development (NSS 078).
 
-**История.** Нервната система учи от опита си. Сигнал, който в миналото е предшествал вреда, получава по-голяма тежест (NSS 065), а сходни сигнали започват да се оценяват по същия начин (NSS 067). Човек, който е преживял съкращения, оценява думата „реорганизация“ различно от човек, за когото тя досега е означавала само нова схема.
+**History.** The nervous system learns from experience. A signal that preceded harm in the past gets more weight (NSS 065), and similar signals start to be evaluated the same way (NSS 067). Someone who has been through layoffs evaluates the word "reorganization" differently from someone for whom it has so far meant only a new org chart.
 
-**Моментен капацитет.** Една и съща нервна система реагира различно в различни моменти. Недоспиването, натоварването извън работата и вече продължаващата мобилизация правят реакцията на същия сигнал по-силна (NSS 059). Това е разлика не между хората, а в един човек във времето.
+**Current capacity.** The same nervous system reacts differently at different times. Lack of sleep, load outside work and ongoing mobilization make the reaction to the same signal stronger (NSS 059). This is a difference not between people but within one person over time.
 
-**Ресурси и позиция.** Опит с подобни ситуации, мрежа от хора, финансова сигурност, ценени умения, сигурно място в организацията. Те влизат директно в оценката на справянето (Lesson 002): с повече ресурси едни и същи изисквания изглеждат по-поносими.
+**Resources and position.** Experience with similar situations, a network of people, financial security, valued skills, a secure place in the organization. These feed directly into the evaluation of coping (Lesson 002): with more resources, the same demands look more bearable.
 
-Нито един от тези четири източника не е избор, и нито един не е „слабост“. Те са параметри на оценката.
+None of these four sources is a choice, and none is a "weakness". They are settings of the evaluation.
 
-## 3. Логиката: защо хората изобщо се различават
+## 3. The logic: why people differ at all
 
-*Тук тълкуваме, стъпвайки на една теория.* Защо нервните системи не са еднакво чувствителни? Изследователите на диференциалната податливост предлагат еволюционно обяснение [2]. Средата, в която ще живее един човек, е непредвидима. Ако всички в една група реагират еднакво, всички ще се окажат еднакво неподготвени, когато средата се промени. Когато някои са по-чувствителни, а други по-малко, групата като цяло има хора, подходящи за различни условия. По-чувствителните извличат повече от добрата среда и по-бързо забелязват промяната към лошо. По-малко чувствителните понасят по-добре трудните условия. Теорията е правдоподобна, но е по-трудно да се докаже от самите различия, които описва.
+*Here we interpret, building on one theory.* Why are nervous systems not equally sensitive? Researchers of differential susceptibility offer an evolutionary explanation [2]. The environment a person will live in is unpredictable. If everyone in a group reacts the same way, everyone will be equally unprepared when the environment changes. When some are more sensitive and others less, the group as a whole has people suited to different conditions. The more sensitive get more out of a good environment and notice a turn for the worse sooner. The less sensitive cope better with hard conditions. The theory is plausible, but it is harder to prove than the differences it describes.
 
-Логиката на историята е по-проста. Нервната система учи, за да предвижда. Ако една реорганизация в миналото е довела до загуба, предвиждането „реорганизацията води до загуба“ е разумно заключение от наличните данни, а не ирационален страх. Тя просто стъпва на друг опит.
+The logic of history is simpler. The nervous system learns in order to predict. If a past reorganization led to loss, the prediction "reorganization leads to loss" is a reasonable conclusion from the available data, not an irrational fear. It simply rests on different experience.
 
-## 4. Кога различията се виждат най-силно
+## 4. When the differences show most
 
-Различията между хората не се проявяват еднакво във всякакви условия. При ясни условия, например при ясна лоша новина или при ясна добра среда, реакциите на хората се доближават. При неясни условия оценката зависи повече от това, което човек носи в себе си, защото средата дава по-малко информация. Хората се различават и по това колко им тежи неяснотата сама по себе си, и при някои тя предизвиква много по-силна реакция [3].
+Differences between people do not show equally under all conditions. Under clear conditions, such as clearly bad news or a clearly good environment, people's reactions converge. Under unclear conditions the evaluation depends more on what a person brings with them, because the environment provides less information. People also differ in how much ambiguity itself weighs on them, and in some it provokes a much stronger reaction [3].
 
-*Тук тълкуваме.* Затова при реорганизации, при новини без подробности и при промени, чийто край не се вижда, различията в екипа изведнъж стават много видими. Те са били там и преди, но средата не ги е показвала.
+*Here we interpret.* That is why, during reorganizations, news without details and changes with no visible end, differences within a team suddenly become very visible. They were there before, but the environment did not reveal them.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Устойчивост“ е описание на резултат, а не на причина.** Човекът, който изглежда устойчив, може да е с по-ниска чувствителност, с по-благоприятна история, в по-добро моментно състояние или с повече ресурси. Отвън тези четири неща изглеждат еднакво. Затова призивът „бъдете по-устойчиви“ няма към какво да се насочи.
+**"Resilience" describes an outcome, not a cause.** The person who looks resilient may have lower sensitivity, a more favorable history, a better current state or more resources. From outside these four look the same. That is why the call to "be more resilient" has nothing to aim at.
 
-**Най-чувствителните хора показват първи какво прави средата.** Ако средата се влошава, при тях напрежението се вижда по-рано. Ако се подобрява, те разцъфват повече от другите. Ръководител, който гледа само средната реакция на екипа, вижда промяната по-късно от човек, който гледа най-чувствителните.
+**The most sensitive people are the first to show what the environment is doing.** If the environment worsens, tension shows in them earlier. If it improves, they flourish more than others. A manager who watches only the team's average reaction sees the change later than one who watches the most sensitive people.
 
-**Еднаквото отношение не създава еднакви условия.** Публична обратна връзка е неутрална за един човек и сигнал в измерението „безопасност сред хората“ за друг. Едно и също отношение създава различни условия за различните нервни системи.
+**Equal treatment does not create equal conditions.** Public feedback is neutral for one person and a signal in the dimension "safety among people" for another. The same treatment creates different conditions for different nervous systems.
 
-**Реакцията, която изглежда несъразмерна, обикновено е съразмерна на нещо.** Ако не на настоящата ситуация, то на историята или на моментния капацитет. Въпросът „защо реагира толкова силно?“ има отговор, и той рядко е „защото е такъв човек“.
+**A reaction that looks disproportionate is usually proportionate to something.** If not to the present situation, then to history or to current capacity. The question "why is she reacting so strongly?" has an answer, and it is rarely "because that's how she is".
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-**Чувствителността** се вижда като постоянство: човекът по принцип забелязва повече подробности, реагира по-силно на тон и атмосфера и има нужда от повече време за възстановяване, но и се ангажира по-дълбоко, когато средата е добра.
+**Sensitivity** shows as consistency: the person generally notices more detail, reacts more strongly to tone and atmosphere and needs more time to recover, but also engages more deeply when the environment is good.
 
-**Историята** се вижда като избирателност: реакцията е силна към определени сигнали и нормална към други. Например силна реакция на публична критика и спокойствие при голямо техническо натоварване.
+**History** shows as selectivity: the reaction is strong to certain signals and normal to others. For example, a strong reaction to public criticism and calm under heavy technical load.
 
-**Моментният капацитет** се вижда като промяна: човекът реагира различно от обичайното си поведение, без условията на работа да са се променили.
+**Current capacity** shows as change: the person reacts differently from their usual behavior without working conditions having changed.
 
-**Ресурсите** се виждат в позицията: новите, по-младите и тези с по-несигурно място в организацията реагират по-силно на едни и същи сигнали.
+**Resources** show in position: newcomers, younger people and those with a less secure place in the organization react more strongly to the same signals.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Чувствителен значи слаб.“** Високата чувствителност означава по-силно влияние на средата в двете посоки, включително по-голяма полза от добрата среда.
+**"Sensitive means weak."** High sensitivity means a stronger influence of the environment in both directions, including greater benefit from a good environment.
 
-**„Нереагиращият е устойчив.“** Може да е. Може и да е с ниска чувствителност, с по-малко заложено или вече оттеглен (Lesson 003).
+**"The one who doesn't react is resilient."** Maybe. They may also have low sensitivity, less at stake, or have already withdrawn (Lesson 003).
 
-**„Трябва вече да го е преодолял.“** Наученото от нервната система не изчезва с решение. То се променя чрез нов опит (NSS 068).
+**"She should be over it by now."** What the nervous system has learned does not disappear by decision. It changes through new experience (NSS 068).
 
-**„Щом е въпрос на индивидуални различия, средата няма значение.“** Обратното: за по-чувствителните хора средата има още по-голямо значение.
+**"If it's about individual differences, the environment doesn't matter."** The opposite: for more sensitive people the environment matters even more.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: кой от четирите източника (чувствителност, история, моментен капацитет, ресурси) обяснява разликата и какво състояние следва от това.
+For each situation, ask: which of the four sources (sensitivity, history, current capacity, resources) explains the difference, and what state follows from it.
 
-**Ситуация 1 (решена).** Да се върнем на тримата от реорганизацията. Първият е в компанията от петнадесет години, преживял е две реорганизации без загуба и познава хората, които вземат решения. Втората е в компанията от шест месеца, преди това е работила във фирма, която съкращава половината си служители, и в момента спи по четири часа заради бебе. Третият е решил да напусне след половин година.
+**Situation 1 (worked).** Back to the three people from the reorganization. The first has been with the company for fifteen years, has been through two reorganizations without loss and knows the people who make the decisions. The second has been with the company for six months, previously worked at a firm that laid off half its staff, and is currently sleeping four hours a night because of a baby. The third has decided to leave in six months.
 
-*Прочит.* При първия ресурсите са големи (опит, мрежа), а историята казва, че реорганизацията не носи вреда: оценката е предизвикателство. При втората и трите останали източника работят в една посока: историята дава голяма тежест на сигнала, моментният капацитет е нисък, а ресурсите в новата компания са малки. Оценката е заплаха, и тя е разумна при наличните данни. При третия реорганизацията засяга малко, защото залогът е малък: той вече не е ангажиран с бъдещето си тук. Трима души, една новина, три различни оценки, и нито една от тях не е въпрос на характер.
+*Reading.* For the first, resources are large (experience, network), and history says reorganization brings no harm: the evaluation is challenge. For the second, three of the sources point the same way: history gives the signal great weight, current capacity is low, and resources in the new company are small. The evaluation is threat, and it is reasonable given the available data. For the third, the reorganization matters little because the stakes are low: he is no longer invested in his future here. Three people, one piece of news, three different evaluations, and none of them is a matter of character.
 
-**Ситуация 2.** Ръководител забелязва, че един от хората в екипа реагира много силно на коментари пред другите, макар че е спокоен, когато получава същата обратна връзка насаме. При тежки технически проблеми е един от най-спокойните.
+**Situation 2.** A manager notices that one person in the team reacts very strongly to comments made in front of others, although he is calm when he gets the same feedback one-on-one. During serious technical problems he is one of the calmest.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Реакцията е избирателна: силна в измерението „безопасност сред хората“ и нормална в справянето. Това подсказва история, а не обща чувствителност или нисък капацитет. Публичната оценка вероятно е свързана с минал опит, в който е имала последици. Неговата нервна система не е „слаба“. Тя дава по-голяма тежест на един конкретен вид сигнал.
+The reaction is selective: strong in the dimension "safety among people" and normal in coping. This suggests history rather than general sensitivity or low capacity. Public judgment is probably linked to a past experience in which it had consequences. His nervous system is not "weak". It gives more weight to one particular kind of signal.
 
 </details>
 
-**Ситуация 3.** Колега, който години наред е един от най-спокойните в екипа, от два месеца е раздразнителен и забравя неща. На работа нищо не се е променило.
+**Situation 3.** A colleague who for years has been one of the calmest people on the team has been irritable and forgetful for two months. Nothing has changed at work.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Промяна в един и същ човек, без промяна в условията на работа, подсказва моментния капацитет. Нещо извън работата вероятно изразходва капацитета му: болест в семейството, проблеми със съня, друго натоварване. Същата работа сега се оценява от нервна система с по-малко капацитет, и реакцията е по-силна (NSS 059, Lesson 002).
+A change in the same person without a change in working conditions points to current capacity. Something outside work is probably using up his capacity: illness in the family, sleep problems, another load. The same work is now being evaluated by a nervous system with less capacity, and the reaction is stronger (NSS 059, Lesson 002).
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Защо „устойчивост“ не обяснява защо един човек понася натоварването, а друг не?</summary>
+<summary>1. Why does "resilience" not explain why one person handles the load and another does not?</summary>
 
-Защото описва резултата, а не причината. Зад него може да стои по-ниска чувствителност, по-благоприятна история, по-добро моментно състояние или повече ресурси. Отвън четирите изглеждат еднакво.
-
-</details>
-
-<details>
-<summary>2. Какво точно означава според теорията за диференциалната податливост, че един човек е по-чувствителен?</summary>
-
-Че средата му влияе по-силно в двете посоки: страда повече в лоша среда и печели повече в добра. Високата чувствителност не е просто уязвимост.
+Because it describes the outcome, not the cause. Behind it may be lower sensitivity, a more favorable history, a better current state or more resources. From outside the four look the same.
 
 </details>
 
 <details>
-<summary>3. Защо при неясни ситуации, например реорганизация без подробности, различията между хората стават по-видими?</summary>
+<summary>2. According to differential susceptibility theory, what exactly does it mean that a person is more sensitive?</summary>
 
-Защото когато средата дава по-малко информация, оценката зависи повече от това, което човек носи в себе си: чувствителност, история, капацитет, ресурси. Хората се различават и по това колко им тежи самата неяснота.
-
-</details>
-
-<details>
-<summary>4. Как би различил реакция, дължаща се на история, от реакция, дължаща се на нисък моментен капацитет?</summary>
-
-Историята се вижда като избирателност: силна реакция към определени сигнали и нормална към други, устойчиво във времето. Ниският капацитет се вижда като промяна: човекът реагира различно от обичайното си поведение на много неща наведнъж.
+That the environment affects them more strongly in both directions: they suffer more in a bad environment and gain more in a good one. High sensitivity is not simply vulnerability.
 
 </details>
 
 <details>
-<summary>5. Защо е грешка да се заключи, че щом реакциите зависят от индивидуални различия, условията на работа нямат значение?</summary>
+<summary>3. Why do differences between people become more visible in unclear situations, such as a reorganization without details?</summary>
 
-Защото оценката винаги е резултат и от условията, и от нервната система. За по-чувствителните хора средата има дори по-голямо значение, в лошата и в добрата посока.
+Because when the environment provides less information, the evaluation depends more on what a person brings: sensitivity, history, capacity, resources. People also differ in how much the ambiguity itself weighs on them.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. How would you tell a reaction due to history from one due to low current capacity?</summary>
 
-Едни и същи условия се оценяват от различни нервни системи, и затова водят до различни състояния. Разликите идват от четири източника: чувствителност, история, моментен капацитет и ресурси. Нито един от тях не е избор или слабост. По-чувствителните хора са повлияни от средата по-силно в двете посоки, а историята кара нервната система да дава по-голяма тежест на сигнали, които в миналото са довели до вреда. Различията се виждат най-силно при неясни условия, и затова „устойчивост“ описва резултата, а не причината.
+History shows as selectivity: a strong reaction to certain signals and a normal one to others, stable over time. Low capacity shows as change: the person reacts differently from their usual behavior, to many things at once.
 
-**Следва:** Lesson 005 — Control: The Same Load With and Without Influence. Второто измерение: защо едно и също натоварване действа различно, когато човек може да влияе на хода на нещата.
+</details>
+
+<details>
+<summary>5. Why is it a mistake to conclude that, since reactions depend on individual differences, working conditions do not matter?</summary>
+
+Because the evaluation always results from both the conditions and the nervous system. For more sensitive people the environment matters even more, in both the bad and the good direction.
+
+</details>
+
+## In brief
+
+The same conditions are evaluated by different nervous systems, and so they lead to different states. The differences come from four sources: sensitivity, history, current capacity and resources. None of them is a choice or a weakness. More sensitive people are affected more strongly by the environment in both directions, and history makes the nervous system give more weight to signals that led to harm in the past. The differences show most under unclear conditions, which is why "resilience" describes the outcome, not the cause.
+
+**Next:** Lesson 005 — Control: The Same Load With and Without Influence. The second dimension: why the same load acts differently when a person can influence how things turn out.
 
 ---
 
-## Източници
+## Sources
 
 1. Lionetti F, Aron A, Aron EN, Burns GL, Jagiellowicz J, Pluess M (2018). Dandelions, tulips and orchids: evidence for the existence of low-sensitive, medium-sensitive and high-sensitive individuals. *Translational Psychiatry*, 8, 24. DOI: [10.1038/s41398-017-0090-6](https://doi.org/10.1038/s41398-017-0090-6)
 2. Belsky J, Pluess M (2009). Beyond diathesis stress: differential susceptibility to environmental influences. *Psychological Bulletin*, 135(6), 885–908. DOI: [10.1037/a0017376](https://doi.org/10.1037/a0017376)

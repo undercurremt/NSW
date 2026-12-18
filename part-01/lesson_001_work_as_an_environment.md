@@ -1,154 +1,154 @@
 # Lesson 001 — Work as an Environment the Nervous System Reads
 
-**Основна концепция:** Оценката за безопасност в организационна среда  
-**Основа от NSS:** [NSS 014 — Neuroception](https://undercurremt.github.io/NSS/#/part-03/lesson_014_neuroception), [NSS 018 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-03/lesson_018_the_defense_cascade), [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load), [NSS 081 — Social Signals and the Body](https://undercurremt.github.io/NSS/#/part-10/lesson_081_social_signals_and_the_body)  
-**Свързани уроци:** Lessons 002, 003, 005, 022
+**Core concept:** The safety evaluation in an organizational environment  
+**Foundation in NSS:** [NSS 014 — Neuroception](https://undercurremt.github.io/NSS/#/part-03/lesson_014_neuroception), [NSS 018 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-03/lesson_018_the_defense_cascade), [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load), [NSS 081 — Social Signals and the Body](https://undercurremt.github.io/NSS/#/part-10/lesson_081_social_signals_and_the_body)  
+**Related lessons:** Lessons 002, 003, 005, 022
 
 ---
 
-> **Водещ въпрос:** Какво от работната среда оценява нервната система и защо реагира на това като на физически условия?
+> **Guiding question:** What in the work environment does the nervous system evaluate, and why does it react to it as if it were a physical condition?
 
-**Къде сме.** Това е първият урок. В NSS основата беше невроцепцията: нервната система непрекъснато оценява дали е в безопасност, и от тази оценка зависи състоянието ѝ: безопасност, мобилизация, защитна мобилизация или оттегляне (NSS 014–018). Този курс прилага същата основа към организационната среда. Урокът въвежда картата, по която ще вървим: шестте измерения на оценката за безопасност на работа.
+**Where we are.** This is the first lesson. In NSS the foundation was neuroception: the nervous system constantly evaluates whether it is safe, and its state depends on that evaluation: safety, mobilization, defensive mobilization or withdrawal (NSS 014–018). This course applies the same foundation to the organizational environment. This lesson introduces the map we will follow: the six dimensions of the safety evaluation at work.
 
-## 1. Ден, в който не се е случило нищо
+## 1. A day when nothing happened
 
-Вторник. Няма инцидент, няма конфликт, задачите са обичайни. Вечерта обаче раменете са стегнати, а заспиването е трудно. Какво се е случило през деня? Сутринта е обявен „организационен преглед“, без подробности. Ръководителят е отменил срещата един на един, без да обясни защо. Колега е написал в чата „да го обсъдим утре“, без да каже какво. Срокът на една задача е преместен с една седмица по-рано.
+Tuesday. No incident, no conflict, the usual tasks. Yet by the evening your shoulders are tight and it is hard to fall asleep. What happened during the day? In the morning an email announced an "organizational review", with no details. Your manager cancelled your 1:1 without saying why. A colleague wrote in Slack, "let's talk tomorrow", without saying about what. The deadline on one task moved a week earlier.
 
-Нищо от това не е събитие в обичайния смисъл. Никой не е бил критикуван, нищо не се е провалило. Обичайното обяснение „нищо не се е случило, значи няма причина за напрежение“ тук не обяснява нищо. Нервната система не е реагирала на събития. Тя е реагирала на условия.
+None of this is an event in the usual sense. Nobody was criticized, nothing failed. The usual explanation, "nothing happened, so there is no reason to be tense", explains nothing here. The nervous system did not react to events. It reacted to conditions.
 
-## 2. Нервната система оценява условия, не трудност
+## 2. The nervous system evaluates conditions, not difficulty
 
-Може да се очаква, че стресовата реакция зависи от това колко трудна е работата. Изследванията показват друго. Обобщение на 208 лабораторни изследвания, в които хора изпълняват трудни задачи, показва, че стресовата ос се включва силно само при определени условия: когато човекът няма влияние върху хода на задачата или когато е наблюдаван и оценяван [1]. Трудни задачи без тези условия предизвикват слаба реакция. Това е добре установено.
+You might expect the stress response to depend on how hard the work is. The research shows something else. A synthesis of 208 laboratory studies in which people performed difficult tasks shows that the stress axis switches on strongly only under certain conditions: when the person has no influence over how the task unfolds, or when they are being watched and judged [1]. Difficult tasks without these conditions produce a weak response. This is well established.
 
-В организационна среда сигналите за тези условия са предимно социални и символни: тон, мълчание, покана без тема, ново име в организационната схема, кой е информиран пръв. Нервната система ги обработва по същия начин като всеки друг сигнал за опасност или безопасност (NSS 014, 081): бързо и предимно без участието на съзнанието.
+In an organization the signals for these conditions are mostly social and symbolic: a tone of voice, a silence, a meeting invite with no agenda, a new name on the org chart, who was told first. The nervous system processes them the same way it processes any other signal of danger or safety (NSS 014, 081): quickly, and mostly without conscious involvement.
 
-Резултатът от оценката е състояние. При **безопасност** вниманието е свободно, човек може да е любопитен, да пита, да поема риск, да е в контакт с другите. При **мобилизация** той е готов за действие и вниманието е върху задачата. При **защитна мобилизация** вниманието се стеснява към това как да се предпази. При **оттегляне** усилието спира. Състоянието определя какво човек забелязва, как говори и как решава. Затова то не е вътрешна работа на отделния човек, а нещо, което се вижда в работата на целия екип.
+The result of the evaluation is a state. In **safety**, attention is free: a person can be curious, ask questions, take risks, stay in contact with others. In **mobilization**, they are ready for action and attention is on the task. In **defensive mobilization**, attention narrows to self-protection. In **withdrawal**, effort stops. The state determines what a person notices, how they speak and how they decide. That is why it is not a private matter for the individual but something you can see in the work of the whole team.
 
-## 3. Шестте измерения
+## 3. The six dimensions
 
-На работа оценката за безопасност има шест измерения. Въпросите по-долу са кратки имена на всяко измерение, а не описание на това, което прави нервната система: тя не задава въпроси, а оценява условия.
+At work the safety evaluation has six dimensions. The questions below are short names for each dimension, not a description of what the nervous system does: it does not ask questions, it evaluates conditions.
 
-1. **Справяне: „Ще се справя ли?“** Нервната система оценява изискванията спрямо ресурсите: времето, знанията, подкрепата. Сигнали: нов срок, нова технология, напускане на колега. Lessons 002–004.
-2. **Влияние: „Мога ли да влияя?“** Оценява дали действията на човека променят хода на нещата. Сигнали: решения, взети без него, одобрения на три нива, темпо, наложено отвън. Lesson 005.
-3. **Предвидимост: „Знам ли какво предстои?“** Оценява доколко може да се предвиди какво ще се случи и кога. Сигнали: промени без подробности, слухове, мълчание. Lessons 006–012.
-4. **Безопасност сред хората: „В безопасност ли съм сред тези хора?“** Оценява оценяването, мястото в групата, принадлежността, доверието. Сигнали: публична критика, кой е поканен, кой не е, как отговаря ръководителят. Lessons 022–031.
-5. **Смисъл: „Има ли смисъл?“** Оценява дали усилието води до нещо и дали е възнаградено справедливо. Сигнали: проект, спрян след месеци работа, признание, дадено на друг. Lessons 025, 043–044.
-6. **Спиране: „Ще мога ли да спра?“** Оценява дали мобилизацията може да приключи и тялото да се възстанови. Сигнали: съобщения вечер, задачи без край, on-call. Lessons 038–042.
+1. **Coping: "Will I cope?"** The nervous system evaluates demands against resources: time, knowledge, support. Signals: a new deadline, a new technology, a colleague leaving. Lessons 002–004.
+2. **Influence: "Can I influence this?"** It evaluates whether a person's actions change how things turn out. Signals: decisions made without them, three levels of sign-off, a pace imposed from outside. Lesson 005.
+3. **Predictability: "Do I know what's coming?"** It evaluates how far one can foresee what will happen and when. Signals: changes without details, rumors, silence. Lessons 006–012.
+4. **Safety among people: "Am I safe with these people?"** It evaluates being judged, one's place in the group, belonging, trust. Signals: public criticism, who is invited and who is not, how the manager responds. Lessons 022–031.
+5. **Meaning: "Is there a point?"** It evaluates whether effort leads to something and is rewarded fairly. Signals: a project killed after months of work, credit given to someone else. Lessons 025, 043–044.
+6. **Stopping: "Will I be able to stop?"** It evaluates whether mobilization can end and the body can recover. Signals: messages in the evening, tasks with no end, on-call. Lessons 038–042.
 
-Измеренията не са шест вида стрес. Те са шест страни на една оценка, и резултатът е едно състояние. Освен това се засилват едно друго. Реорганизация без подробности засяга предвидимостта. Тя обаче намалява и влиянието, защото човек не знае върху какво да действа. Прави оценяването по-заплашително, защото не се знае по какви критерии ще се оценява. И пречи на спирането, защото нищо не е решено. Затова реорганизациите удрят толкова силно: един сигнал засяга няколко измерения наведнъж.
+The dimensions are not six kinds of stress. They are six sides of one evaluation, and the result is one state. They also reinforce each other. A reorganization without details affects predictability. But it also reduces influence, because a person does not know what to act on. It makes being judged more threatening, because nobody knows the criteria. And it gets in the way of stopping, because nothing is settled. That is why reorganizations hit so hard: one signal affects several dimensions at once.
 
-Да се върнем към вторника. „Организационен преглед“ без подробности засяга предвидимостта и безопасността сред хората. Отменената среща без обяснение засяга безопасността сред хората и предвидимостта. Преместеният срок засяга справянето и влиянието. Четири незначителни сигнала засягат четири от шестте измерения.
+Back to Tuesday. An "organizational review" with no details affects predictability and safety among people. The cancelled 1:1 with no explanation affects safety among people and predictability. The moved deadline affects coping and influence. Four minor signals touch four of the six dimensions.
 
-## 4. Защо нервната система следи условията
+## 4. Why the nervous system tracks conditions
 
-От NSS 003 и 054 знаем, че мозъкът подготвя тялото предварително, въз основа на предвиждания. Условията на средата са информацията, от която прави тези предвиждания. В среда, в която човек няма влияние, не може да предвиди какво предстои или е постоянно оценяван, предвиждането „може да се наложи бърза защитна реакция“ е разумно, и тялото се подготвя за нея.
+From NSS 003 and 054 we know that the brain prepares the body in advance, based on predictions. The conditions of the environment are the information it builds those predictions from. In an environment where a person has no influence, cannot foresee what is coming or is constantly being judged, the prediction "a fast defensive response may be needed" is reasonable, and the body prepares for it.
 
-*Тук тълкуваме, стъпвайки на една теория.* Някои изследователи на стреса предлагат да се гледа на защитната мобилизация като на изходно положение, което се задържа само когато нервната система регистрира безопасност [2]. Части от тази идея са добре установени: ученето на безопасност е активен процес (NSS 068), а мозъчната кора наистина задържа бързите защитни реакции. Теорията като цяло не е доказана. Тя обаче обяснява вторника: продължителното напрежение може да идва не от лоши събития, а от **липсата на сигнали за безопасност**. А организациите произвеждат или не произвеждат такива сигнали постоянно, най-често без да го осъзнават.
+*Here we interpret, building on one theory.* Some stress researchers propose that defensive mobilization should be seen as the default position, which is held back only when the nervous system registers safety [2]. Parts of this idea are well established: learning safety is an active process (NSS 068), and the cortex does hold back fast defensive reactions. The theory as a whole is not proven. But it explains Tuesday: lasting tension may come not from bad events but from **the absence of safety signals**. And organizations produce, or fail to produce, such signals all the time, usually without realizing it.
 
-Мобилизацията, която в кратък срок защитава, износва тялото, когато се включва твърде често или не приключва (NSS 058) [3]. В работна среда най-добре изследваното условие е съчетанието от високи изисквания и малко влияние. Данни от около 200 000 души от 13 европейски дългосрочни изследвания показват, че хората с такава работа имат с около една пета по-висок риск от първо сърдечно събитие през следващите години [4]. Това е връзка, установена при наблюдение, а не доказана причина, и засяга само две от шестте измерения.
+Mobilization, which protects in the short term, wears the body down when it switches on too often or does not end (NSS 058) [3]. At work the best-studied condition is the combination of high demands and little influence. Data from about 200,000 people in 13 European long-term studies show that people in such jobs have roughly a one-fifth higher risk of a first coronary event in the following years [4]. This is an association found by observation, not a proven cause, and it covers only two of the six dimensions.
 
-Колко силно се включва мобилизацията зависи от три неща: колко измерения са засегнати едновременно, колко дълго трае това и в какво състояние условието заварва човека. Тялото, което вече е мобилизирано или недоспало, реагира по-силно на същия сигнал (NSS 059).
+How strongly mobilization switches on depends on three things: how many dimensions are affected at once, how long this lasts, and what state the condition finds the person in. A body that is already mobilized or short of sleep reacts more strongly to the same signal (NSS 059).
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към това, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to what we see every day.*
 
-**Поведението често е прочит на средата, а не черта на характера.** Един и същ човек в два различни екипа може да изглежда като двама различни хора: в единия пита, предлага и рискува, в другия отговаря кратко и прави само поисканото. Характерът му не се е сменил. Сменила се е оценката на средата.
+**Behavior is often a reading of the environment, not a character trait.** The same person in two different teams can look like two different people: in one they ask, suggest and take risks; in the other they answer briefly and do only what is asked. Their character has not changed. The evaluation of the environment has.
 
-**Ръководителите гледат събитията, нервните системи гледат условията.** Най-честото неразбиране в организациите е „нищо не се е случило, защо екипът е напрегнат?“. Отговорът често е в това, което е спряло да се случва: информацията е спряла да идва, срещите са станали по-редки, решенията се вземат някъде другаде.
+**Managers look at events; nervous systems look at conditions.** The most common misunderstanding in organizations is "nothing has happened, why is the team tense?" The answer is often in what has stopped happening: information has stopped flowing, meetings have become rarer, decisions are being made somewhere else.
 
-**Организацията изпраща сигнали непрекъснато, дори когато не възнамерява.** Кой е поканен на срещата, кой научава пръв, колко бързо идва отговорът, какво се казва на общата среща и какво не се казва. Всеки от тези сигнали се чете в някое от шестте измерения.
+**The organization sends signals all the time, even when it does not intend to.** Who is invited to the meeting, who hears first, how quickly an answer comes, what is said at the all-hands and what is left unsaid. Each of these signals is read in one of the six dimensions.
 
-**Един и същ сигнал засяга различни хора различно.** Отменената среща е нищо за човек със сигурна позиция и ясно бъдеще в екипа. За човек на изпитателен срок тя е сигнал в измерението „безопасност сред хората“. Какво ще оцени нервната система зависи и от това, което човек вече знае и има.
+**The same signal affects different people differently.** A cancelled 1:1 means nothing to someone with a secure position and a clear future in the team. For someone on probation it is a signal in the dimension "safety among people". What the nervous system evaluates also depends on what a person already knows and has.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре оценката рядко се усеща в момента. Тя се усеща по-късно: като умора в края на деня, несъразмерна на усилието (NSS 045), като стегнати рамене, забелязани чак вечерта (NSS 035), като трудност да се изключиш. Състоянието се познава най-добре по вниманието. При безопасност то е върху задачата и хората, с любопитство. При защитна мобилизация е върху възможните заплахи и върху себе си. При оттегляне не е върху нищо конкретно.
+From the inside, the evaluation is rarely felt in the moment. It is felt later: as tiredness at the end of the day out of proportion to the effort (NSS 045), as tight shoulders noticed only in the evening (NSS 035), as difficulty switching off. The state is best recognized by attention. In safety, attention is on the task and the people, with curiosity. In defensive mobilization it is on possible threats and on oneself. In withdrawal it is on nothing in particular.
 
-Отвън защитната мобилизация в екип се вижда като по-кратки отговори, по-малко въпроси, по-предпазливо писане, повече хора в копие на имейлите, повече слухове. Понякога се вижда като обратното: прекалена отстъпчивост и съгласие с всичко.
+From the outside, defensive mobilization in a team shows up as shorter answers, fewer questions, more careful writing, more people on cc, more rumors. Sometimes it shows up as the opposite: excessive compliance and agreeing with everything.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Стресът е в главата.“** Оценката започва в нервната система, но състоянието е телесно и измеримо.
+**"Stress is all in your head."** The evaluation starts in the nervous system, but the state is bodily and measurable.
 
-**„Щом не се е случило нищо лошо, няма причина за напрежение.“** Липсата на лошо събитие не е същото като наличието на сигнал за безопасност.
+**"If nothing bad happened, there is no reason to be tense."** The absence of a bad event is not the same as the presence of a safety signal.
 
-**„Шестте измерения са шест вида стрес.“** Те са страни на една оценка, и резултатът е едно състояние.
+**"The six dimensions are six kinds of stress."** They are sides of one evaluation, and the result is one state.
 
-**„Човек избира как да реагира.“** Голяма част от оценката става без участието на съзнанието. Изборът, доколкото го има, идва след нея.
+**"People choose how to react."** Much of the evaluation happens without conscious involvement. Choice, to the extent there is any, comes after it.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: кои измерения са засегнати, какво състояние е вероятно и как то се вижда в поведението.
+For each situation, ask: which dimensions are affected, what state is likely, and how does it show in behavior.
 
-**Ситуация 1 (решена).** Компанията обявява: „От следващия месец екипите ще бъдат реорганизирани около продуктите. Подробности в следващите седмици.“ Минават две седмици без подробности.
+**Situation 1 (worked).** The company announces: "From next month, teams will be reorganized around products. Details in the coming weeks." Two weeks pass with no details.
 
-*Прочит.* Предвидимост: не се знае какво ще се случи и кога. Влияние: няма върху какво да се действа. Безопасност сред хората: не се знае кой ще е ръководителят, какво ще е мястото на всеки в новата структура. Спиране: нищо не е решено, затова мобилизацията не може да приключи. Едно изречение засяга четири измерения, а двете седмици мълчание удължават действието му. Вероятното състояние при много хора е защитна мобилизация. Тя се вижда като повече разговори с влиятелни хора, по-малко рискови решения в работата и много слухове. Слуховете не са „драма“. Те са опит на хората да си върнат предвидимостта, като сами запълнят липсващата информация.
+*Reading.* Predictability: nobody knows what will happen or when. Influence: there is nothing to act on. Safety among people: nobody knows who their manager will be or where they will fit in the new structure. Stopping: nothing is settled, so mobilization cannot end. One sentence touches four dimensions, and two weeks of silence extend its effect. The likely state for many people is defensive mobilization. It shows up as more conversations with influential people, fewer risky decisions at work and a lot of rumors. The rumors are not "drama". They are people's attempt to restore predictability by filling in the missing information themselves.
 
-**Ситуация 2.** Нов архитект започва да преглежда кода на един разработчик. Коментира много, публично и кратко. Разработчикът започва да прави по-малки и по-безопасни промени, а темпото му пада.
+**Situation 2.** A new architect starts reviewing a developer's code. He comments a lot, publicly and tersely. The developer starts making smaller, safer changes, and his pace drops.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Безопасност сред хората: оценяването е публично. Справяне: не е ясно какво точно иска архитектът, затова изискванията са неясни. Влияние: решенията му се отменят отвън. Вероятното състояние е защитна мобилизация. По-малките и по-безопасни промени са начин да се намали изложеността на оценка. Това не е мързел и не е липса на умение, а логичен резултат от оценката на средата.
+Safety among people: the judging is public. Coping: it is not clear exactly what the architect wants, so the demands are unclear. Influence: his decisions are overruled from outside. The likely state is defensive mobilization. Smaller, safer changes are a way to reduce exposure to judgment. This is not laziness or lack of skill but a logical result of the evaluation of the environment.
 
 </details>
 
-**Ситуация 3.** Екип завършва успешно голяма миграция след три месеца интензивна работа. Вместо облекчение хората са без енергия седмици наред. Ръководителят е изненадан: „Нали успяхме?“
+**Situation 3.** A team successfully completes a large migration after three months of intense work. Instead of relief, people are drained for weeks. The manager is surprised: "But we succeeded?"
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Има два възможни прочита. Първият е в измерението „спиране“: мобилизацията най-сетне е приключила и сега се вижда цената ѝ. Това е нормалното възстановяване след дълго натоварване, и енергията се връща с почивка. Вторият е в измерението „смисъл“: ако успехът не е бил забелязан или веднага е последван от следващия спешен проект, нервната система може да оцени, че усилието не води до нищо. Тогава енергията не се връща и след почивка. Двата прочита се различават по това какво става след няколко седмици.
+There are two possible readings. The first is in the dimension "stopping": mobilization has finally ended, and now its cost becomes visible. This is the normal recovery after long load, and energy returns with rest. The second is in the dimension "meaning": if the success went unnoticed or was immediately followed by the next urgent project, the nervous system may evaluate that effort leads nowhere. Then energy does not return even after rest. The two readings differ in what happens after a few weeks.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Ръководител казва: „Нищо не се е променило, защо екипът е напрегнат?“ Къде би търсил отговора?</summary>
+<summary>1. A manager says: "Nothing has changed, why is the team tense?" Where would you look for the answer?</summary>
 
-В условията, а не в събитията: какво се е променило в шестте измерения. Най-често това е предвидимостта и потокът на информация: какво е спряло да се случва, кой вече не е информиран, къде се вземат решенията.
-
-</details>
-
-<details>
-<summary>2. Защо обявена реорганизация без подробности често натоварва повече от ясно, но неприятно решение?</summary>
-
-Защото засяга няколко измерения наведнъж: предвидимост, влияние, безопасност сред хората и спиране. Ясното решение, дори неприятно, възстановява предвидимостта и позволява мобилизацията да приключи.
+In the conditions, not the events: what has changed in the six dimensions. Most often it is predictability and the flow of information: what has stopped happening, who is no longer informed, where decisions are being made.
 
 </details>
 
 <details>
-<summary>3. Една и съща отменена среща не засяга един човек, а друг я преживява тежко. Защо?</summary>
+<summary>2. Why does an announced reorganization without details often weigh more than a clear but unpleasant decision?</summary>
 
-Защото оценката зависи и от това какво човек вече има: сигурна позиция, история с ръководителя, ясно бъдеще в екипа. За единия сигналът е без значение, за другия засяга измерението „безопасност сред хората“.
-
-</details>
-
-<details>
-<summary>4. Защо шестте измерения не бива да се разглеждат като шест отделни източника на стрес?</summary>
-
-Защото те са страни на една оценка, която води до едно състояние. Освен това се засилват едно друго: несигурността намалява влиянието и прави оценяването по-заплашително.
+Because it affects several dimensions at once: predictability, influence, safety among people and stopping. A clear decision, even an unpleasant one, restores predictability and lets mobilization end.
 
 </details>
 
 <details>
-<summary>5. Какво показват европейските данни за високите изисквания и малкото влияние и какво не показват?</summary>
+<summary>3. The same cancelled meeting does not affect one person, while another takes it hard. Why?</summary>
 
-Показват, че хората с такава работа имат с около една пета по-висок риск от първо сърдечно събитие. Не доказват, че работата е причината, защото са наблюдения, а не експеримент, и обхващат само две от шестте измерения.
+Because the evaluation also depends on what a person already has: a secure position, a history with the manager, a clear future in the team. For one, the signal is irrelevant; for the other, it touches the dimension "safety among people".
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why should the six dimensions not be treated as six separate sources of stress?</summary>
 
-Нервната система не реагира на това колко е трудна работата, а оценява условията в нея. На работа тази оценка за безопасност има шест измерения: справяне, влияние, предвидимост, безопасност сред хората, смисъл и спиране. Те са страни на една оценка, засилват се едно друго и водят до едно състояние, което определя какво човек забелязва, как говори и как решава. Липсата на лошо събитие не е сигнал за безопасност, затова хората могат да са напрегнати в ден, в който не се е случило нищо.
+Because they are sides of one evaluation that leads to one state. They also reinforce each other: uncertainty reduces influence and makes being judged more threatening.
 
-**Следва:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources. Първото измерение отблизо: защо количеството работа само по себе си не казва колко натоварва тя.
+</details>
+
+<details>
+<summary>5. What do the European data on high demands and low influence show, and what do they not show?</summary>
+
+They show that people in such jobs have roughly a one-fifth higher risk of a first coronary event. They do not prove that the job is the cause, because they are observations, not an experiment, and they cover only two of the six dimensions.
+
+</details>
+
+## In brief
+
+The nervous system does not react to how hard the work is; it evaluates the conditions of the work. At work this safety evaluation has six dimensions: coping, influence, predictability, safety among people, meaning and stopping. They are sides of one evaluation, they reinforce each other and they lead to one state, which determines what a person notices, how they speak and how they decide. The absence of a bad event is not a safety signal, which is why people can be tense on a day when nothing happened.
+
+**Next:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources. The first dimension up close: why the amount of work alone does not tell you how heavy it is.
 
 ---
 
-## Източници
+## Sources
 
 1. Dickerson SS, Kemeny ME (2004). Acute stressors and cortisol responses: a theoretical integration and synthesis of laboratory research. *Psychological Bulletin*, 130(3), 355–391. DOI: [10.1037/0033-2909.130.3.355](https://doi.org/10.1037/0033-2909.130.3.355)
 2. Brosschot JF, Verkuil B, Thayer JF (2018). Generalized Unsafety Theory of Stress: unsafe environments and conditions, and the default stress response. *International Journal of Environmental Research and Public Health*, 15(3), 464. DOI: [10.3390/ijerph15030464](https://doi.org/10.3390/ijerph15030464)

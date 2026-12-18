@@ -1,156 +1,156 @@
 # Lesson 003 — Challenge or Threat
 
-**Основна концепция:** Предизвикателство или заплаха  
-**Основа от NSS:** [NSS 014 — Neuroception](https://undercurremt.github.io/NSS/#/part-03/lesson_014_neuroception), [NSS 016 — Sympathetic Mobilization](https://undercurremt.github.io/NSS/#/part-03/lesson_016_sympathetic_mobilization), [NSS 017 — The Dorsal Vagal State](https://undercurremt.github.io/NSS/#/part-03/lesson_017_the_dorsal_vagal_state), [NSS 018 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-03/lesson_018_the_defense_cascade)  
-**Предпоставки:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources  
-**Свързани уроци:** Lessons 004, 005, 022, 044
+**Core concept:** Challenge or threat  
+**Foundation in NSS:** [NSS 014 — Neuroception](https://undercurremt.github.io/NSS/#/part-03/lesson_014_neuroception), [NSS 016 — Sympathetic Mobilization](https://undercurremt.github.io/NSS/#/part-03/lesson_016_sympathetic_mobilization), [NSS 017 — The Dorsal Vagal State](https://undercurremt.github.io/NSS/#/part-03/lesson_017_the_dorsal_vagal_state), [NSS 018 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-03/lesson_018_the_defense_cascade)  
+**Prerequisites:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources  
+**Related lessons:** Lessons 004, 005, 022, 044
 
 ---
 
-> **Водещ въпрос:** Защо едно и също натоварване може да се регистрира като предизвикателство или като заплаха и какво различно прави човек във всяко от двете състояния?
+> **Guiding question:** Why can the same load register as a challenge or as a threat, and what does a person do differently in each of the two states?
 
-**Къде сме.** В Lesson 001 видяхме, че нервната система на работа оценява условия, и разделихме тази оценка на шест измерения. В Lesson 002 разгледахме първото, **справянето**: съотношението между изискванията и ресурсите и защо то решава дали мобилизацията може да приключи. Този урок остава в същото измерение, но разглежда момента, в който оценката се прави, и двете състояния, до които тя води.
+**Where we are.** In Lesson 001 we saw that at work the nervous system evaluates conditions, and we split that evaluation into six dimensions. In Lesson 002 we looked at the first, **coping**: the ratio between demands and resources, and why it decides whether mobilization can end. This lesson stays in the same dimension but looks at the moment the evaluation is made and at the two states it leads to.
 
-## 1. Една и съща мобилизация?
+## 1. The same mobilization?
 
-Двама души научават, че след три дни трябва да представят решение пред ръководството. И двамата се стягат, вниманието им се стеснява. Отвън изглеждат еднакво: и двамата са „под напрежение“. Единият прекарва трите дни съсредоточен и работата напредва. Другият ги прекарва в тревога, връща се към едно и също и накрая представя нещо по-слабо, отколкото може.
+Two people learn that in three days they must present a solution to senior management. Both tense up; their attention narrows. From outside they look the same: both are "under pressure". One spends the three days focused, and the work moves forward. The other spends them anxious, going over the same thing again and again, and in the end presents something weaker than they are capable of.
 
-Лесно е да се каже, че вторият „понася стреса по-зле“. Това обаче не обяснява нищо. Двамата не са в едно и също състояние с различна сила. Те са в две различни състояния.
+It is easy to say the second person "handles stress worse". But that explains nothing. The two are not in the same state at different intensities. They are in two different states.
 
-## 2. Двете форми
+## 2. The two forms
 
-Когато една задача е важна и изходът ѝ не е сигурен, тялото се мобилизира (NSS 016). Мобилизацията обаче има две форми, които са измеримо различни и в тялото, и в поведението [1, 2].
+When a task matters and its outcome is uncertain, the body mobilizes (NSS 016). But mobilization has two forms, which differ measurably both in the body and in behavior [1, 2].
 
-**Предизвикателство** е мобилизация, насочена към действието. Ресурсите на тялото отиват там, където ще се свърши работата, а вниманието е върху задачата: какво трябва да се направи и в какъв ред. Напрежението е съпроводено с енергия.
+**Challenge** is mobilization directed at action. The body's resources go where the work will be done, and attention is on the task: what needs to be done and in what order. The tension comes with energy.
 
-**Заплаха** е мобилизация, насочена към защитата. Тя струва на тялото повече, а дава по-малко за самата задача. Вниманието се връща към човека: какво ще стане, ако не стане, как ще изглеждам. Напрежението е съпроводено с тревога.
+**Threat** is mobilization directed at protection. It costs the body more and gives less to the task itself. Attention turns back to the person: what happens if it doesn't work, how will I look. The tension comes with anxiety.
 
-Тази разлика е измерена многократно в лаборатория от началото на 90-те години и е добре установена: двете форми се различават и по това как работи тялото, и по това как се представя човекът.
+This difference has been measured many times in the lab since the early 1990s and is well established: the two forms differ both in how the body works and in how the person performs.
 
-В езика на състоянията от NSS предизвикателството прилича на мобилизация, в която усещането за безопасност не е изчезнало: човек е напрегнат, но остава в контакт със задачата и с хората около себе си. Заплахата е защитна мобилизация (NSS 016, 018): усещането за безопасност е изчезнало и тялото се готви да се пази. *Това съпоставяне е наше.* Изследванията на предизвикателството и заплахата не използват езика на поливагалната теория, но описват същата разлика.
+In the language of states from NSS, challenge resembles mobilization in which the sense of safety has not disappeared: a person is tense but stays in contact with the task and with the people around them. Threat is defensive mobilization (NSS 016, 018): the sense of safety is gone and the body prepares to protect itself. *This mapping is ours.* Research on challenge and threat does not use the language of polyvagal theory, but it describes the same difference.
 
-## 3. Защо са две форми
+## 3. Why there are two forms
 
-Ако тялото просто се мобилизира, защо го прави по два различни начина? Тук преминаваме от измереното към тълкуването.
+If the body simply mobilizes, why does it do so in two different ways? Here we move from what has been measured to interpretation.
 
-Двете форми са две различни подготовки за това, което предстои. При предизвикателство нервната система е оценила, че усилието ще доведе до резултат, и тялото се подготвя да **действа**. При заплаха тя е оценила, че човек може да пострада, и тялото се подготвя за **възможна вреда**: целта вече не е да постигне резултат, а да ограничи щетите.
+The two forms are two different preparations for what is coming. In challenge, the nervous system has evaluated that effort will lead to a result, and the body prepares to **act**. In threat, it has evaluated that the person may get hurt, and the body prepares for **possible harm**: the goal is no longer to achieve a result but to limit the damage.
 
-*Тук тълкуваме.* Изследователите на модела обясняват заплахата по подобен начин. Обяснението не е доказано, но е правдоподобно, защото съвпада с това, което знаем за защитните реакции (NSS 018) и с измерената разлика в тялото. Ако го приемем, следва нещо важно: заплахата не е „по-слаба“ мобилизация. Тя е мобилизация за друга задача. Човекът в заплаха не се опитва да се справи по-зле. Тялото му се подготвя да се предпази, а не да постигне резултат.
+*Here we interpret.* The researchers behind the model explain threat in a similar way. The explanation is not proven, but it is plausible, because it fits what we know about defensive reactions (NSS 018) and the measured difference in the body. If we accept it, something important follows: threat is not a "weaker" mobilization. It is mobilization for a different task. A person in threat is not trying to do worse. Their body is preparing to protect itself, not to achieve a result.
 
-## 4. Какво решава посоката
+## 4. What decides the direction
 
-Посоката се решава от оценката в първото измерение, справянето. Нервната система сравнява изискванията на ситуацията с ресурсите, с които човек разполага [2]. Когато ресурсите изглеждат достатъчни, мобилизацията тръгва към предизвикателство. Когато изискванията изглеждат по-големи, тръгва към заплаха.
+The direction is decided by the evaluation in the first dimension, coping. The nervous system compares the demands of the situation with the resources the person has [2]. When resources look sufficient, mobilization moves toward challenge. When demands look larger, it moves toward threat.
 
-Три неща в това сравнение не са очевидни.
+Three things about this comparison are not obvious.
 
-**Първо, изискванията не са само задачата.** Те включват и това какво е заложено: кой ще гледа, какво става при неуспех, какво не се знае. Една и съща презентация има различни изисквания пред екипа и пред борда, защото залогът е различен.
+**First, demands are not only the task.** They include what is at stake: who will be watching, what happens if it fails, what is unknown. The same presentation makes different demands in front of the team and in front of the board, because the stakes are different.
 
-**Второ, ресурсите не са само уменията.** Те включват време, опит с подобни ситуации, хора, на които може да се разчита, и влияние върху хода на нещата. Затова един и същ човек може да е в предизвикателство в една ситуация и в заплаха в друга, без самият той да се е променил.
+**Second, resources are not only skills.** They include time, experience with similar situations, people one can rely on, and influence over how things unfold. That is why the same person can be in challenge in one situation and in threat in another without having changed.
 
-**Трето, сравнението не е съзнателна сметка.** Голяма част от него е бърза и не стига до съзнанието, като всяка оценка за опасност и безопасност (NSS 014). Човек често не може да каже в коя от двете форми е, и още по-малко може да я смени с решение.
+**Third, the comparison is not a conscious calculation.** Much of it is fast and does not reach awareness, like any evaluation of danger and safety (NSS 014). A person often cannot say which form they are in, and even less can they switch it by deciding to.
 
-Има и трета възможност. Когато задачата не е важна за човека или той се е отказал, мобилизация изобщо няма [3]. Това е отговорът „няма смисъл да питам“. Безразличието също е състояние. В по-силната си форма то се доближава до оттеглянето от NSS 017, при което тялото спира да вкарва сили в нещо, което не може да промени. За него е Lesson 044.
+There is also a third possibility. When the task does not matter to the person, or they have given up, there is no mobilization at all [3]. This is the "no point asking" response. Indifference is a state too. In its stronger form it approaches the withdrawal of NSS 017, in which the body stops putting energy into something it cannot change. Lesson 044 is about this.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Сковаността не е липса на умение.** Човек, който на презентация говори по-зле, отколкото на среща в екипа, обикновено не е забравил какво знае. Той е в заплаха: вниманието му е върху възможния неуспех и върху това как изглежда, а мисленето става по-тясно. Изследванията потвърждават, че заплахата влошава представянето и решенията [4, 5]. Ако се оценява само представянето, се оценява състоянието, а не човекът.
+**Freezing up is not a lack of skill.** Someone who speaks worse in a presentation than in a team meeting has usually not forgotten what they know. They are in threat: their attention is on possible failure and on how they look, and their thinking narrows. Research confirms that threat worsens performance and decisions [4, 5]. If you judge only the performance, you are judging the state, not the person.
 
-**„Бъди уверен“ не стига до мястото, където се решава.** Посоката не се избира, а е резултат от сравнение между изисквания и ресурси. Насърчението „ще се справиш“ не променя нито едното, нито другото. Посоката се променя, когато се промени нещо в самото сравнение: повече време, по-малък залог при неуспех, човек до теб. В лабораторни експерименти дори само информацията, че напрежението преди задача помага на представянето, премества хората към предизвикателство [6]. Това показва, че оценката има значение, но и че тя е оценка на нещо: тя се мести, когато се мести информацията.
+**"Be confident" does not reach the place where this is decided.** The direction is not chosen; it is the result of a comparison between demands and resources. Encouragement like "you'll be fine" changes neither. The direction changes when something in the comparison itself changes: more time, lower stakes if it fails, a person beside you. In lab experiments, even just the information that pre-task tension helps performance moves people toward challenge [6]. This shows that the evaluation matters, but also that it is an evaluation of something: it shifts when the information shifts.
 
-**Едно и също натоварване не носи един и същ ефект.** Изследванията на работната среда отдавна се опитват да разделят натоварванията на „добри“ и „лоши“: големият обем и кратките срокове като предизвикващи, неяснотата и бюрокрацията като пречещи [7]. По-новите прегледи показват, че и двата вида са свързани с изтощение, и предлагат да се гледа не натоварването, а как го оценява конкретният човек [8]. Механизмът от този урок обяснява защо: едно и също натоварване е предизвикателство за човек с ресурси и заплаха за човек без тях.
+**The same load does not have the same effect.** Workplace research has long tried to divide demands into "good" and "bad": high volume and tight deadlines as challenging, ambiguity and red tape as hindering [7]. More recent reviews show that both kinds are associated with exhaustion, and suggest looking not at the demand but at how the specific person evaluates it [8]. The mechanism in this lesson explains why: the same load is a challenge for a person with resources and a threat for a person without them.
 
-**Липсата на реакция не е спокойствие.** Колегата, който не показва никакво напрежение при сериозна промяна, може да е спокоен. Може обаче и да е спрял да се мобилизира, защото е стигнал до извода, че усилието няма значение. Отвън двете изглеждат еднакво. Разликата е в това дали човекът изобщо е ангажиран.
+**No reaction is not calm.** The colleague who shows no tension at all during a major change may be calm. But they may also have stopped mobilizing, because they have concluded that effort makes no difference. From outside the two look the same. The difference is whether the person is engaged at all.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-И двете форми са напрежение. Затова по силата на напрежението не може да се каже в коя форма е някой, включително самият ти.
+Both forms are tension. So you cannot tell from the intensity of the tension which form someone is in, including yourself.
 
-Разликата се вижда в посоката на вниманието. При предизвикателство то е върху задачата, при заплаха се връща към човека и към възможната загуба. Отвън заплахата често се вижда като повтаряне на едно и също, отлагане на започването, прекалена подготовка на дребни неща или обратното, избягване на подготовката. Отвътре тя се усеща като тревога и като мислене, което е по-тясно и по-бавно от обикновено.
+The difference shows in the direction of attention. In challenge it is on the task; in threat it turns back to the person and to possible loss. From outside, threat often looks like going over the same thing repeatedly, putting off starting, over-preparing small details or, the opposite, avoiding preparation. From inside it feels like anxiety and thinking that is narrower and slower than usual.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Предизвикателството е добрият стрес, значи е безплатно.“** Предизвикателството също е мобилизация. Тя е по-ефективна, но продължителното предизвикателство също изтощава. То не решава нищо в измерението „спиране“: и предизвикателството трябва да може да приключи.
+**"Challenge is good stress, so it's free."** Challenge is also mobilization. It is more efficient, but prolonged challenge also wears you down. It solves nothing in the dimension "stopping": challenge, too, has to be able to end.
 
-**„Напрегнат значи в заплаха.“** Напрежението е и в двете форми. Разликата е накъде отива вниманието.
+**"Tense means threatened."** Tension is present in both forms. The difference is where attention goes.
 
-**„Хората са или такива, или такива.“** Посоката зависи от ситуацията и от ресурсите в момента. Има и устойчиви различия между хората, но те са тема на Lesson 004.
+**"People are either one type or the other."** The direction depends on the situation and on the resources at that moment. There are also stable differences between people, but they are the topic of Lesson 004.
 
-**„Въпрос на нагласа.“** Оценката има значение, но тя е оценка на реални неща. Когато ресурсите липсват, заплахата е точен отговор, а не грешна нагласа.
+**"It's a matter of mindset."** The evaluation matters, but it is an evaluation of real things. When resources are missing, threat is an accurate response, not a wrong mindset.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-Целта на упражнението е да свикнеш да минаваш от поведението към механизма. За всяка ситуация питай: какво е заложено (изисквания), с какво разполага човекът (ресурси), в коя форма е и какво следва от това.
+The aim of the exercise is to get used to moving from behavior to mechanism. For each situation, ask: what is at stake (demands), what does the person have (resources), which form are they in, and what follows from that.
 
-**Ситуация 1 (решена).** В 2 през нощта продукционната система спира. Дежурният инженер е в екипа от три месеца. Седи пред логовете и не прави нищо. Пет минути по-късно се включва по-опитен колега и казва: „Тук съм. Първо ще върнем последната версия, ако не стане, мислим нататък. Нищо няма да се счупи повече от това, което е.“ След минута младият вече работи.
+**Situation 1 (worked).** At 2 a.m. the production system goes down. The on-call engineer has been on the team for three months. He sits in front of the logs and does nothing. Five minutes later a more experienced colleague joins the call and says: "I'm here. First we roll back the last release; if that doesn't work, we'll think from there. Nothing is going to break worse than it already is." A minute later the junior engineer is working.
 
-*Прочит.* Изискванията: спешност, нощ, никой не гледа, но залогът при грешка изглежда огромен. Ресурсите: малко опит с такива ситуации, сам. Сравнението дава „няма да се справя“, той е в заплаха, вниманието му е върху възможната грешка, затова замръзва пред логовете. Колегата не му казва „успокой се“. Той променя и двете страни на сравнението: добавя ресурс (опит и присъствие) и намалява залога (има безопасен първи ход, нищо няма да стане по-лошо). Посоката се сменя и вниманието се връща към задачата.
+*Reading.* Demands: urgency, night, nobody watching, but the stakes of a mistake look huge. Resources: little experience with such situations, alone. The comparison gives "I won't cope"; he is in threat, his attention is on a possible mistake, so he freezes in front of the logs. The colleague does not tell him to calm down. He changes both sides of the comparison: he adds a resource (experience and presence) and lowers the stakes (there is a safe first move; nothing will get worse). The direction shifts and attention returns to the task.
 
-**Ситуация 2.** Екип, който преди месец работеше с ентусиазъм по проект с много кратък срок, научава, че от следващото тримесечие представянето на всеки ще се оценява по нови показатели, измервани автоматично. Какви са показателите, още не е ясно. Обемът работа не се променя, но темпото пада, а дискусиите стават по-предпазливи.
+**Situation 2.** A team that a month ago worked enthusiastically on a project with a very tight deadline learns that from next quarter everyone's performance will be assessed on new, automatically measured metrics. What the metrics are is not yet clear. The amount of work does not change, but the pace drops and discussions become more cautious.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Обемът е същият, но изискванията са други: добавена е оценка, а и не се знае по какво. Ресурсите не са се увеличили, напротив: липсва информация как да се справиш. Сравнението се мести от „ще се справя“ към „не знам дали ще се справя“. Екипът минава от предизвикателство към заплаха: вниманието отива към това как ще изглежда всеки в показателите, затова темпото пада и хората стават предпазливи. Причината не е обемът, а промененият залог и липсващата информация.
+The volume is the same, but the demands are different: assessment has been added, and nobody knows on what basis. Resources have not grown; on the contrary, information on how to cope is missing. The comparison moves from "I'll cope" to "I don't know if I'll cope". The team shifts from challenge to threat: attention goes to how each person will look on the metrics, so the pace drops and people become cautious. The cause is not the volume but the changed stakes and the missing information.
 
 </details>
 
-**Ситуация 3.** Колега с десет години опит не реагира по никакъв начин на поредното преструктуриране. Не задава въпроси, не възразява, отговаря кратко, задачите си върши, но нищо повече. Ръководителят го описва като „спокоен, не се стресира“.
+**Situation 3.** A colleague with ten years of experience shows no reaction at all to yet another restructuring. He asks no questions, raises no objections, answers briefly, does his tasks but nothing more. His manager describes him as "calm, doesn't get stressed".
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Може да е спокоен, но описанието пасва и на третата възможност: той не се мобилизира, защото е стигнал до извода, че усилието няма значение. Липсата на въпроси и възражения при голяма промяна е по-скоро знак за оттегляне, отколкото за спокойствие. Спокойният човек обикновено остава ангажиран: пита, коментира, има мнение. Тук оценката вече не е в измерението „справяне“, а в измерението „смисъл“: усилието няма значение. Механизмът е в Lesson 044.
+He may be calm, but the description also fits the third possibility: he is not mobilizing because he has concluded that effort makes no difference. No questions and no objections during a big change are more a sign of withdrawal than of calm. A calm person usually stays engaged: asks, comments, has an opinion. Here the evaluation is no longer in the dimension "coping" but in the dimension "meaning": effort makes no difference. The mechanism is in Lesson 044.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Двама колеги изглеждат еднакво напрегнати преди демо пред клиент. Можеш ли да кажеш кой в коя форма е?</summary>
+<summary>1. Two colleagues look equally tense before a client demo. Can you tell which form each is in?</summary>
 
-Не по силата на напрежението, защото то е и в двете форми. По-добър знак е накъде отива вниманието им: към задачата (какво ще покажа, в какъв ред) или към възможния неуспех (какво ако не стане, какво ще си помислят).
-
-</details>
-
-<details>
-<summary>2. Защо според механизма „бъди уверен“ рядко променя състоянието на човек в заплаха?</summary>
-
-Защото посоката е резултат от сравнението между изисквания и ресурси, а насърчението не променя нито едното, нито другото. Посоката се мести, когато се промени нещо в сравнението: повече ресурс, по-малък залог, информация.
+Not from the intensity of the tension, because it is present in both forms. A better sign is where their attention goes: to the task (what I'll show, in what order) or to possible failure (what if it doesn't work, what will they think).
 
 </details>
 
 <details>
-<summary>3. Един и същ срок е бил предизвикателство през март и е заплаха през юни, след като са обявени съкращения. Какво се е променило?</summary>
+<summary>2. According to the mechanism, why does "be confident" rarely change the state of a person in threat?</summary>
 
-Не задачата, а залогът. След обявяването на съкращенията неуспехът може да има много по-големи последици, а и не се знае кой ще бъде засегнат. Изискванията в сравнението са нараснали, без ресурсите да са се променили.
-
-</details>
-
-<details>
-<summary>4. Защо от логиката на двете форми е разбираемо, че решенията в заплаха са по-лоши?</summary>
-
-Защото при заплаха човек не се подготвя да спечели, а да ограничи щетите. Вниманието отива към възможната загуба и към себе си, а не към задачата. Той решава друга задача: как да не пострада, а не кое е най-доброто решение. Това е тълкуване, но съвпада с измерената разлика в представянето.
+Because the direction results from the comparison between demands and resources, and encouragement changes neither. The direction shifts when something in the comparison changes: more resources, lower stakes, information.
 
 </details>
 
 <details>
-<summary>5. По какво безразличието се различава от спокойствието, ако отвън изглеждат еднакво?</summary>
+<summary>3. The same deadline was a challenge in March and is a threat in June, after layoffs have been announced. What has changed?</summary>
 
-Спокойният човек остава ангажиран: не е мобилизиран, защото оценява, че ще се справи или че нищо не го заплашва, но продължава да пита и да има мнение. При безразличието мобилизацията липсва, защото човекът е стигнал до извода, че усилието няма значение, и ангажираността изчезва.
+Not the task but the stakes. After the layoff announcement, failure may have much bigger consequences, and nobody knows who will be affected. The demands in the comparison have grown without the resources changing.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why does the logic of the two forms make it understandable that decisions made under threat are worse?</summary>
 
-Когато една задача е важна, човек се мобилизира по един от два начина. При предизвикателство мобилизацията е насочена към действието и вниманието е върху задачата. При заплаха тя е насочена към защитата: струва повече, а вниманието отива към възможния неуспех. Посоката се решава от бързото сравнение между това, което е заложено, и това, с което човек разполага, и се мести само когато се мести нещо в това сравнение. Затова поведението, което виждаме, често казва повече за ситуацията и залога, отколкото за човека.
+Because under threat a person is not preparing to win but to limit damage. Attention goes to possible loss and to oneself, not to the task. They are solving a different problem: how not to get hurt, not what the best decision is. This is interpretation, but it matches the measured difference in performance.
 
-**Следва:** Lesson 004 — Why People React Differently to the Same Workplace. Защо едни и същи условия изчерпват един човек, а друг ги понася, и какво от това е устройство, а не избор.
+</details>
+
+<details>
+<summary>5. How does indifference differ from calm if they look the same from outside?</summary>
+
+A calm person stays engaged: they are not mobilized because they evaluate that they will cope or that nothing threatens them, but they keep asking and having opinions. In indifference mobilization is absent because the person has concluded that effort makes no difference, and engagement disappears.
+
+</details>
+
+## In brief
+
+When a task matters, a person mobilizes in one of two ways. In challenge, mobilization is directed at action and attention is on the task. In threat, it is directed at protection: it costs more, and attention goes to possible failure. The direction is decided by a fast comparison between what is at stake and what the person has, and it shifts only when something in that comparison shifts. That is why the behavior we see often says more about the situation and the stakes than about the person.
+
+**Next:** Lesson 004 — Why People React Differently to the Same Workplace. Why the same conditions drain one person while another handles them, and how much of that is wiring rather than choice.
 
 ---
 
-## Източници
+## Sources
 
 1. Tomaka J, Blascovich J, Kelsey RM, Leitten CL (1993). Subjective, physiological, and behavioral effects of threat and challenge appraisal. *Journal of Personality and Social Psychology*, 65(2), 248–260. DOI: [10.1037/0022-3514.65.2.248](https://doi.org/10.1037/0022-3514.65.2.248)
 2. Seery MD (2011). Challenge or threat? Cardiovascular indexes of resilience and vulnerability to potential stress in humans. *Neuroscience & Biobehavioral Reviews*, 35(7), 1603–1610. DOI: [10.1016/j.neubiorev.2011.03.003](https://doi.org/10.1016/j.neubiorev.2011.03.003)
