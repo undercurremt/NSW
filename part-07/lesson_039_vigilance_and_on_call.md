@@ -1,159 +1,159 @@
 # Lesson 039 — Vigilance and Being On Call
 
-**Основна концепция:** Очакване и бдителност  
-**Основа от NSS:** [NSS 003 — Anticipation and Allostasis](https://undercurremt.github.io/NSS/#/part-01/lesson_003_anticipation_and_allostasis), [NSS 016 — Sympathetic Mobilization](https://undercurremt.github.io/NSS/#/part-03/lesson_016_sympathetic_mobilization), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
-**Предпоставки:** Lesson 006 — Uncertainty: Not Knowing as a Load; Lesson 038 — Stress That Lives in Thought  
-**Свързани уроци:** Lessons 008, 033, 040, 041
+**Core concept:** Anticipation and vigilance  
+**Foundation in NSS:** [NSS 003 — Anticipation and Allostasis](https://undercurremt.github.io/NSS/#/part-01/lesson_003_anticipation_and_allostasis), [NSS 016 — Sympathetic Mobilization](https://undercurremt.github.io/NSS/#/part-03/lesson_016_sympathetic_mobilization), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
+**Prerequisites:** Lesson 006 — Uncertainty: Not Knowing as a Load; Lesson 038 — Stress That Lives in Thought  
+**Related lessons:** Lessons 008, 033, 040, 041
 
 ---
 
-> **Водещ въпрос:** Какво прави тялото, когато трябва да е готово нещо да се случи, без да знае кога?
+> **Guiding question:** What does the body do when it has to be ready for something to happen without knowing when?
 
-**Къде сме.** В Lesson 038 видяхме, че мисълта може да продължи мобилизацията след края на работата. В този урок готовността не е мисъл, която човек не може да спре, а изискване на самата работа: дежурство, очакване да се отговори на съобщения, телефон, който трябва да е наблизо. Засегнати са две измерения. **Спирането**, защото работата формално е свършила, но не напълно. И **предвидимостта**, защото човекът знае, че нещо може да се случи, но не знае дали и кога.
+**Where we are.** In Lesson 038 we saw that thought can prolong mobilization after work ends. In this lesson, readiness is not a thought a person cannot stop but a requirement of the job itself: being on call, the expectation of replying to messages, a phone that has to be nearby. Two dimensions are involved. **Stopping**, because the work has formally ended, but not completely. And **predictability**, because the person knows something may happen, but not whether or when.
 
-## 1. Дежурната седмица
+## 1. The on-call week
 
-Системен инженер е дежурен една седмица в месеца. През тази седмица вечерите и уикендът са формално свободни, но телефонът трябва да е до него, а при сигнал трябва да реагира до петнадесет минути. Тази седмица няма нито един сигнал. Въпреки това в края ѝ е по-изморен от обичайното, спи по-зле и казва, че „не е почивал никак“.
+A systems engineer is on call one week a month. During that week his evenings and weekend are formally free, but his phone has to be with him, and if an alert comes he must respond within fifteen minutes. This week there is not a single alert. Even so, at the end of it he is more tired than usual, sleeps worse and says he "didn't rest at all".
 
-Нищо не се е случило. Той не е работил нито минута извънредно. И все пак тялото му се държи така, сякаш е работил.
+Nothing happened. He did not work a single minute of overtime. And yet his body behaves as if he had worked.
 
-## 2. Механизмът: самата възможност струва
+## 2. The mechanism: the possibility itself has a cost
 
-**Дежурството без обаждания.** Изследване проследява 132 служители от 13 компании, които имат както дежурни периоди, през които трябва да са на разположение извън работно време, така и периоди, в които са напълно свободни [1]. Това позволява да се сравни един и същ човек, с една и съща работа, в двете условия. Част от участниците дават и проби за кортизол сутрин. В дните след дежурство хората започват деня с по-лошо настроение: по-уморени, по-напрегнати. Кортизоловата реакция при събуждане е по-висока, което е признак за по-голяма готовност на стресовата ос (NSS 057). Ефектът минава през възстановяването: дежурството пречи на хората да се откъснат от работата. И най-важното: ефектът се появява дори когато обаждане не е имало. Самата възможност пречи на възстановяването.
+**On call without calls.** One study followed 132 employees from 13 companies who had both on-call periods, during which they had to be available outside working hours, and periods in which they were completely free [1]. This made it possible to compare the same person, with the same job, under both conditions. Some participants also gave morning cortisol samples. On the days after on-call duty, people started the day in a worse mood: more tired, more tense. The cortisol awakening response was higher, a sign of greater readiness of the stress axis (NSS 057). The effect ran through recovery: being on call kept people from detaching from work. And most importantly: the effect appeared even when there had been no call. The possibility itself interfered with recovery.
 
-**Очакването е по-тежко от времето.** Друго изследване разглежда очакванията на организациите служителите да следят имейлите си извън работно време [2]. То показва, че тези очаквания са свързани с емоционално изтощение и по-трудно откъсване от работата, а чрез тях и с по-слаб баланс между работа и личен живот и с повече намерение за напускане. Времето, което хората действително прекарват в отговаряне на имейли вечер, не е основната причина за тези последици. Значение има очакването.
+**The expectation weighs more than the time.** Another study looked at organizational expectations that employees monitor their email outside working hours [2]. It shows that these expectations are associated with emotional exhaustion and more difficulty detaching from work, and through them with poorer work–life balance and greater turnover intention. The time people actually spend answering email in the evening is not the main cause of these consequences. What matters is the expectation.
 
-**Очакването стига и до семейството.** Продължение на същата линия изследвания показва, че очакването да се следят имейли извън работно време предизвиква тревожност, която влошава здравето на служителите и отношенията им с партньорите, а влошава и здравето на самите партньори [3].
+**The expectation reaches the family too.** A continuation of the same line of research shows that the expectation of monitoring email outside working hours creates anxiety that harms employees' health and their relationships with their partners, and also harms the partners' own health [3].
 
-## 3. Логиката: готовността е мобилизация, дори без действие
+## 3. The logic: readiness is mobilization, even without action
 
-*Тук тълкуваме.* В NSS 003 видяхме, че нервната система подготвя тялото за това, което предвижда, преди то да се е случило. Дежурството е работа, чието съдържание е предвиждането. Човекът не знае дали ще има сигнал, но знае, че трябва да е готов. За нервната система това означава, че ситуацията не е приключила: опасността не е тук, но може да дойде всеки момент.
+*Here we interpret.* In NSS 003 we saw that the nervous system prepares the body for what it predicts, before it happens. Being on call is work whose content is prediction. The person does not know whether there will be an alert, but knows they must be ready. For the nervous system this means the situation has not ended: the danger is not here, but it could come at any moment.
 
-Затова дежурството засяга две измерения едновременно.
+That is why being on call affects two dimensions at once.
 
-**Предвидимостта** е частична. Човекът знае какво може да се случи, но не и дали и кога. Това е видът несигурност, който в Lesson 006 видяхме като особено натоварващ: известна е възможността, неизвестно е времето.
+**Predictability** is partial. The person knows what might happen, but not whether or when. This is the kind of uncertainty we saw in Lesson 006 as especially burdensome: the possibility is known, the timing is not.
 
-**Спирането** е формално, но не реално. В Lesson 008 видяхме, че нервната система се успокоява не когато заплахата отсъства, а когато получи сигнал, че е безопасно. При дежурството сигналът за безопасност липсва по определение: целият смисъл на дежурството е, че нещо може да се случи. Затова нервната система не може да спре мобилизацията, дори когато вечерта минава тихо.
+**Stopping** is formal, not real. In Lesson 008 we saw that the nervous system calms down not when the threat is absent but when it receives a signal that it is safe. When on call, the safety signal is missing by definition: the whole point of being on call is that something might happen. So the nervous system cannot end mobilization, even when the evening passes quietly.
 
-Изследването с имейлите добавя още нещо. Не е нужно дежурството да е официално. Достатъчно е човек да вярва, че от него се очаква да е на разположение. Очакването, дори неписано, създава същата готовност.
+The email study adds something more. Being on call does not have to be official. It is enough for a person to believe they are expected to be available. The expectation, even unwritten, creates the same readiness.
 
-## 4. Какво решава колко тежи готовността
+## 4. What decides how much readiness weighs
 
-**Колко ясни са границите.** Дежурство с ясно начало и край е по-поносимо от постоянно, неписано очакване за достъпност. Във второто няма момент, в който сигналът за безопасност може да дойде.
+**How clear the boundaries are.** On-call duty with a clear start and end is more bearable than a constant, unwritten expectation of availability. In the latter there is no moment when the safety signal can come.
 
-**Колко често.** Дежурство една седмица в месеца оставя три седмици за възстановяване. Постоянната достъпност не оставя нищо.
+**How often.** On call one week a month leaves three weeks for recovery. Constant availability leaves none.
 
-**Колко бързо трябва да се реагира.** Колкото по-кратко е времето за отговор, толкова по-висока е готовността и толкова по-малко човек може да се ангажира с нещо друго.
+**How fast one has to respond.** The shorter the response time, the higher the readiness and the less a person can engage with anything else.
 
-**Колко сериозни са последиците.** Готовност за срив в платежна система тежи повече от готовност за въпрос, който може да почака до сутринта.
+**How serious the consequences are.** Readiness for an outage in a payment system weighs more than readiness for a question that can wait until morning.
 
-**Има ли кой да поеме.** Когато дежурството е споделено и има резервен човек, отговорността е по-малка.
+**Whether someone else can take over.** When on-call duty is shared and there is a backup, the responsibility is smaller.
 
-**Колко е изрично.** Ясно казано, че вечер не се очаква отговор, отменя неписаното очакване. Мълчанието по въпроса го оставя в сила [2].
+**How explicit it is.** Saying clearly that no reply is expected in the evening cancels the unwritten expectation. Silence on the matter leaves it in force [2].
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Не е имало обаждания, значи не е работил“ е неточно.** Готовността е работа за нервната система, дори когато нищо не се случва.
+**"There were no calls, so he didn't work" is inaccurate.** Readiness is work for the nervous system, even when nothing happens.
 
-**Неписаните очаквания тежат колкото писаните.** Ръководител, който изпраща имейли в 22:00 и казва „отговори, когато можеш“, създава очакване, ако хората не знаят дали „когато можеш“ значи утре сутрин или до половин час.
+**Unwritten expectations weigh as much as written ones.** A manager who sends emails at 10 p.m. and says "reply when you can" creates an expectation if people don't know whether "when you can" means tomorrow morning or within half an hour.
 
-**Телефонът е дежурство.** Служебният телефон в джоба вечер, с включени известия, поддържа частична готовност, дори когато човек не го поглежда.
+**The phone is being on call.** A work phone in your pocket in the evening, with notifications on, maintains partial readiness, even when you don't look at it.
 
-**Дежурните хора спят по-лошо.** Нервната система, която очаква сигнал, не навлиза напълно в покой. Това ще видим в Lesson 041.
+**People on call sleep worse.** A nervous system expecting a signal does not fully enter rest. We will see this in Lesson 041.
 
-**Цената стига до вкъщи.** Готовността не остава при човека. Тя променя вечерите, разговорите и отношенията с близките [3].
+**The cost reaches home.** Readiness doesn't stay with the person. It changes evenings, conversations and relationships with family [3].
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре готовността се усеща като леко напрежение, което не изчезва, като трудност да се потопиш в нещо, като проверяване на телефона без причина, като сепване при звук, подобен на известие, като умора в края на дежурство без събития.
+From the inside, readiness feels like a slight tension that doesn't go away, difficulty getting absorbed in anything, checking the phone for no reason, startling at a sound like a notification, tiredness at the end of an uneventful on-call week.
 
-Отвън се вижда като разсеяност вечер, отказ от дейности, които не позволяват да си на линия, като отговори на имейли в късни часове, като раздразнителност към близките, които искат пълно внимание.
+From outside it shows as distraction in the evenings, turning down activities that don't allow staying reachable, replying to emails late at night, irritability toward family who want full attention.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Дежурство без събития е почивка.“** Изследването с дежурните показва, че ефектът върху настроението и кортизола се появява дори без обаждания [1].
+**"An uneventful on-call week is rest."** The on-call study shows that the effect on mood and cortisol appears even without calls [1].
 
-**„Проблемът е в часовете, прекарани в отговаряне.“** Данните сочат, че по-важно е очакването, а не времето [2].
+**"The problem is the hours spent replying."** The data point to the expectation, not the time, as more important [2].
 
-**„Достатъчно е да не отговаряш.“** Ако човек вярва, че се очаква да отговори, неотговарянето не премахва готовността. Трябва да се промени очакването.
+**"It's enough not to reply."** If a person believes they are expected to reply, not replying does not remove the readiness. The expectation has to change.
 
-**„Това засяга само дежурните инженери.“** Неписаната постоянна достъпност засяга всеки, който вярва, че трябва да е на разположение.
+**"This only affects on-call engineers."** Unwritten constant availability affects everyone who believes they have to be reachable.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: какво се очаква от човека; ясно ли е кога очакването свършва; може ли нервната система да получи сигнал за безопасност; колко дълго продължава готовността.
+For each situation, ask: what is expected of the person; is it clear when the expectation ends; can the nervous system receive a safety signal; how long does readiness last.
 
-**Ситуация 1 (решена).** Системният инженер от началото на урока. Седмица дежурство без нито един сигнал, а в края е по-изморен и спи по-зле.
+**Situation 1 (worked).** The systems engineer from the start of the lesson. A week on call without a single alert, and at the end he is more tired and sleeps worse.
 
-*Прочит.* Работата през дежурството е самата готовност. Нервната му система знае, че нещо може да се случи всеки момент, но не и кога, т.е. предвидимостта е частична. Сигналът за безопасност липсва по определение, защото дежурството съществува, за да покрие възможността за събитие. Затова мобилизацията не може да спре, дори когато вечерите минават тихо. Петнадесетте минути за реакция поддържат високо ниво на готовност. Умората и лошият сън не са от работа, а от седмица, в която нервната система не е получила разрешение да спре.
+*Reading.* The work during on-call duty is the readiness itself. His nervous system knows something could happen at any moment, but not when, so predictability is partial. The safety signal is missing by definition, because on-call duty exists to cover the possibility of an event. That is why mobilization cannot stop, even when the evenings pass quietly. The fifteen-minute response time keeps readiness high. The tiredness and poor sleep come not from work but from a week in which the nervous system never received permission to stop.
 
-**Ситуация 2.** Нова директорка изпраща имейли до екипа си късно вечер, защото тогава има време. Тя никога не е казвала, че очаква отговор. След месец няколко души отговарят веднага, а другите казват, че се чувстват виновни, когато не отговарят.
+**Situation 2.** A new director emails her team late at night, because that is when she has time. She has never said she expects a reply. A month later several people reply immediately, and the others say they feel guilty when they don't.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Директорката не е поставила изрично очакване, но и не е казала, че такова няма. Имейлът от човека, който определя почти всичко (Lesson 026), късно вечер, без указание, се чете като очакване. Някои отговарят веднага, за да се предпазят. Други не отговарят, но носят вината, т.е. остават в готовност, без да действат. И в двата случая вечерите на екипа са се превърнали в неофициално дежурство. Изречението „Пиша вечер, защото тогава ми е удобно, отговори в работно време“ би отменило очакването.
+The director has not set an explicit expectation, but she hasn't said there isn't one either. An email from the person who determines almost everything (Lesson 026), late at night, with no indication, is read as an expectation. Some reply immediately to protect themselves. Others don't reply but carry the guilt, that is, they stay in readiness without acting. Either way, the team's evenings have turned into unofficial on-call duty. A sentence like "I write in the evenings because it suits me; reply during working hours" would cancel the expectation.
 
 </details>
 
-**Ситуация 3.** Екип въвежда правило: дежурният има резервен колега, а след всяко дежурство има един свободен ден, през който не се очаква нищо. Хората казват, че дежурството вече е по-поносимо, макар задълженията да са същите.
+**Situation 3.** A team introduces a rule: the person on call has a backup colleague, and after every on-call week there is a free day on which nothing is expected. People say on-call duty is now more bearable, although the duties are the same.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Резервният колега намалява отговорността: ако дежурният пропусне нещо, някой друг ще поеме. Това намалява сериозността на възможните последици и следователно нивото на готовност. Свободният ден след дежурството дава ясен край, т.е. момент, в който нервната система може да получи сигнал, че очакването е свършило. Задълженията са същите, но спирането вече е възможно.
+The backup colleague reduces responsibility: if the person on call misses something, someone else will take over. This lowers the seriousness of possible consequences and therefore the level of readiness. The free day after on-call duty gives a clear end, a moment when the nervous system can receive a signal that the expectation is over. The duties are the same, but stopping is now possible.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво показва изследването, което сравнява едни и същи хора в дежурни и свободни периоди?</summary>
+<summary>1. What does the study comparing the same people in on-call and free periods show?</summary>
 
-Че след дежурни дни хората започват деня с по-лошо настроение и по-висока кортизолова реакция при събуждане, че ефектът минава през по-слабото възстановяване и че се появява дори когато обаждане не е имало.
-
-</details>
-
-<details>
-<summary>2. Кое е по-важно за последиците от имейлите извън работно време: времето, прекарано в тях, или очакването?</summary>
-
-Очакването. Изследването показва, че организационното очакване да се следят имейлите е свързано с изтощение и трудно откъсване, а времето, действително прекарано в отговаряне, не е основната причина.
+That after on-call days people start the day in a worse mood and with a higher cortisol awakening response, that the effect runs through weaker recovery, and that it appears even when there was no call.
 
 </details>
 
 <details>
-<summary>3. Защо при дежурство нервната система не може да получи сигнал за безопасност?</summary>
+<summary>2. What matters more for the consequences of after-hours email: the time spent on it or the expectation?</summary>
 
-Защото смисълът на дежурството е, че нещо може да се случи всеки момент. Възможността е постоянна, затова липсва сигналът, че ситуацията е приключила.
-
-</details>
-
-<details>
-<summary>4. Кои две измерения засяга дежурството и как?</summary>
-
-Предвидимостта, защото човекът знае какво може да се случи, но не и дали и кога. Спирането, защото работата е формално свършила, но готовността продължава.
+The expectation. The study shows that the organizational expectation of monitoring email is associated with exhaustion and difficulty detaching, while the time actually spent replying is not the main cause.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Никой не те кара да отговаряш вечер.“ Защо това може да не е достатъчно?</summary>
+<summary>3. Why can't the nervous system receive a safety signal when on call?</summary>
 
-Защото значение има не дали някой изрично кара, а какво човекът вярва, че се очаква. Ако ръководителят пише вечер и не казва ясно, че не очаква отговор, неписаното очакване остава и с него готовността.
+Because the point of being on call is that something could happen at any moment. The possibility is constant, so the signal that the situation is over is missing.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Which two dimensions does being on call affect, and how?</summary>
 
-Готовността да реагираш е мобилизация, дори когато нищо не се случва. Изследване, което сравнява едни и същи хора в дежурни и свободни периоди, показва, че след дежурство настроението е по-лошо и кортизоловата реакция при събуждане по-висока, дори без нито едно обаждане. Изследванията на имейлите извън работно време показват, че значение има очакването, а не времето, прекарано в отговаряне, и че последиците стигат до семействата. Дежурството засяга предвидимостта, защото възможността е известна, а времето не, и спирането, защото по определение липсва сигнал, че е безопасно. Колко тежи зависи от това колко ясни са границите, колко често, колко бързо трябва да се реагира, какви са последиците и дали очакването е изрично отменено.
+Predictability, because the person knows what might happen but not whether or when. Stopping, because the work has formally ended but readiness continues.
 
-**Следва:** Lesson 040 — Recovery from Work: What Actually Restores. Ако мисълта и готовността пречат на спирането, какво реално помага на нервната система да се възстанови.
+</details>
+
+<details>
+<summary>5. A manager says: "Nobody's making you reply in the evening." Why might that not be enough?</summary>
+
+Because what matters is not whether anyone explicitly requires it, but what the person believes is expected. If the manager writes in the evening and does not say clearly that no reply is expected, the unwritten expectation remains, and readiness with it.
+
+</details>
+
+## In brief
+
+Readiness to respond is mobilization, even when nothing happens. A study comparing the same people in on-call and free periods shows that after on-call duty, mood is worse and the cortisol awakening response higher, even without a single call. Studies of after-hours email show that what matters is the expectation, not the time spent replying, and that the consequences reach families. Being on call affects predictability, because the possibility is known and the timing is not, and stopping, because by definition there is no signal that it is safe. How much it weighs depends on how clear the boundaries are, how often, how fast one must respond, what the consequences are and whether the expectation has been explicitly cancelled.
+
+**Next:** Lesson 040 — Recovery from Work: What Actually Restores. If thought and readiness get in the way of stopping, what actually helps the nervous system recover?
 
 ---
 
-## Източници
+## Sources
 
 1. Dettmers J, Vahle-Hinz T, Bamberg E, et al. (2016). Extended work availability and its relation with start-of-day mood and cortisol. *Journal of Occupational Health Psychology*, 21(1), 105–118. DOI: [10.1037/a0039602](https://doi.org/10.1037/a0039602)
 2. Belkin LY, Becker WJ, Conroy SA (2020). The invisible leash: the impact of organizational expectations for email monitoring after-hours on employee resources, well-being, and turnover intentions. *Group & Organization Management*, 45(5), 709–740. DOI: [10.1177/1059601120933143](https://doi.org/10.1177/1059601120933143)
-3. Becker WJ, Belkin LY, Conroy SA, Tuskey S. Killing me softly: organizational e-mail monitoring expectations' impact on employee and significant other well-being. *Journal of Management* (публикувана онлайн 2019).
+3. Becker WJ, Belkin LY, Conroy SA, Tuskey S. Killing me softly: organizational e-mail monitoring expectations' impact on employee and significant other well-being. *Journal of Management* (published online 2019).

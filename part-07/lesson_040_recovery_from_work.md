@@ -1,168 +1,168 @@
 # Lesson 040 — Recovery from Work: What Actually Restores
 
-**Основна концепция:** Възстановяване  
-**Основа от NSS:** [NSS 022 — Moving Between States](https://undercurremt.github.io/NSS/#/part-03/lesson_022_moving_between_states), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
-**Предпоставки:** Lesson 032 — Mental Effort and Fatigue; Lesson 038 — Stress That Lives in Thought  
-**Свързани уроци:** Lessons 005, 035, 039, 041
+**Core concept:** Recovery  
+**Foundation in NSS:** [NSS 022 — Moving Between States](https://undercurremt.github.io/NSS/#/part-03/lesson_022_moving_between_states), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
+**Prerequisites:** Lesson 032 — Mental Effort and Fatigue; Lesson 038 — Stress That Lives in Thought  
+**Related lessons:** Lessons 005, 035, 039, 041
 
 ---
 
-> **Водещ въпрос:** Какво реално възстановява след работа и защо почивката понякога не стига?
+> **Guiding question:** What actually restores people after work, and why is rest sometimes not enough?
 
-**Къде сме.** В Lesson 038 и Lesson 039 видяхме два начина, по които натоварването продължава след работа: чрез мисълта и чрез готовността. Този урок разглежда обратното: какво позволява на нервната система наистина да спре. Основното измерение е **спирането**. Ще видим, че възстановяването не е просто отсъствие на работа, а определени преживявания, и че най-натоварените хора имат най-малко достъп до тях.
+**Where we are.** In Lessons 038 and 039 we saw two ways load continues after work: through thought and through readiness. This lesson looks at the opposite: what lets the nervous system really stop. The main dimension is **stopping**. We will see that recovery is not simply the absence of work but particular experiences, and that the most heavily loaded people have the least access to them.
 
-## 1. Двете отпуски
+## 1. Two vacations
 
-Две колежки от един екип вземат по две седмици отпуска в един и същи месец. Едната отива на планина, без интернет, ходи, чете, учи се да кара каяк. Другата остава вкъщи, защото проект има критичен срок, и „само понякога“ поглежда имейлите. И двете се връщат. След няколко седмици и двете казват, че вече не помнят да са били в отпуска.
+Two colleagues on the same team each take two weeks off in the same month. One goes to the mountains with no internet; she hikes, reads and learns to kayak. The other stays home, because a project has a critical deadline, and "only now and then" checks her email. Both come back. A few weeks later both say they no longer remember having been on vacation.
 
-Отпуските са различни. Резултатът след няколко седмици е подобен. Защо почивката изчезва толкова бързо, и какво все пак прави разлика?
+The vacations were different. The result a few weeks later is similar. Why does rest disappear so quickly, and what does make a difference?
 
-## 2. Механизмът: възстановяването е процес, не време
+## 2. The mechanism: recovery is a process, not time
 
-**Усилието иска възстановяване.** Моделът на усилието и възстановяването, предложен в края на 90-те години, описва основната логика [1]. Работата изисква усилие, а усилието води до краткосрочни реакции в тялото и ума: умора, напрежение, мобилизация. Тези реакции са нормални и обратими, при условие че след работата системите, натоварени по време на нея, вече не се натоварват. Ако човек продължи да ги натоварва, възстановяването е непълно и на следващия ден той започва от по-ниско ниво. С времето непълното възстановяване се натрупва.
+**Effort calls for recovery.** The effort–recovery model, proposed in the late 1990s, describes the basic logic [1]. Work requires effort, and effort leads to short-term reactions in body and mind: fatigue, strain, mobilization. These reactions are normal and reversible, provided that after work the systems loaded during it are no longer loaded. If a person keeps loading them, recovery is incomplete and the next day they start from a lower level. Over time incomplete recovery accumulates.
 
-**Четирите преживявания.** През 2007 г. е разработен въпросник, който разграничава четири преживявания, свързани с възстановяването [2]. **Психологическо откъсване**: да не мислиш и да не се занимаваш с работата в свободното време. **Отпускане**: състояние на ниска активация и спокойствие. **Овладяване**: дейности, които предизвикват, учат и дават усещане за компетентност извън работата. **Контрол**: възможност сам да решаваш какво да правиш в свободното си време и как. Важно е, че тези преживявания не са свързани с конкретна дейност: едно и също нещо, четене или катерене, може да е възстановяващо за един и не за друг.
+**The four experiences.** In 2007 a questionnaire was developed that distinguishes four experiences linked to recovery [2]. **Psychological detachment**: not thinking about or dealing with work in one's free time. **Relaxation**: a state of low activation and calm. **Mastery**: activities that challenge, teach and give a sense of competence outside work. **Control**: being able to decide for oneself what to do in one's free time and how. Importantly, these experiences are not tied to a particular activity: the same thing, reading or climbing, may be restorative for one person and not for another.
 
-**Какво показват данните.** Метаанализ на 54 извадки с над 26 хиляди души установява, че психологическото откъсване е по-силно свързано с по-малка умора от отпускането и контрола, а контролът е по-силно свързан с енергия и жизненост от останалите [3]. Друг метаанализ на 91 извадки с над 38 хиляди служители показва, че откъсването е свързано с по-малко изтощение, по-добър сън, повече благополучие и по-добро изпълнение на работата, и че работата в свободното време е свързана със средно силно намаляване на откъсването [4].
+**What the data show.** A meta-analysis of 54 samples with over 26,000 people found that psychological detachment is more strongly associated with less fatigue than relaxation and control are, while control is more strongly associated with energy and vigor than the others [3]. Another meta-analysis of 91 samples with over 38,000 employees shows that detachment is associated with less exhaustion, better sleep, greater well-being and better job performance, and that working in one's free time is associated with a moderately strong reduction in detachment [4].
 
-**Отпуската изчезва бързо.** Метаанализ на изследванията на отпуските показва, че отпуската подобрява здравето и благополучието, но ефектът изчезва скоро след връщането на работа [5].
+**Vacation fades quickly.** A meta-analysis of vacation research shows that vacations improve health and well-being, but the effect fades soon after returning to work [5].
 
-**Парадоксът.** Обзор на изследванията на възстановяването описва това, което авторката нарича **парадокс на възстановяването** [6]. Хората, които имат най-голяма нужда от възстановяване, защото работата им е най-натоварваща, имат най-малко от него. Високото натоварване води до по-малко откъсване, по-малко сън, по-малко движение. Колкото повече е нужно, толкова по-трудно е.
+**The paradox.** A review of recovery research describes what the author calls the **recovery paradox** [6]. The people who most need recovery, because their work is most demanding, get the least of it. High load leads to less detachment, less sleep, less movement. The more it is needed, the harder it is.
 
-## 3. Логиката: възстановяването е преминаване в друго състояние
+## 3. The logic: recovery is a move into another state
 
-*Тук тълкуваме.* В NSS 022 видяхме, че нервната система преминава между състояния. Възстановяването е преминаването от състоянието на мобилизация, в което работата я е поставила, към състояние на безопасност и покой. Това не се случва автоматично, когато работата свърши. То изисква нервната система да получи сигнал, че натоварването е спряло.
+*Here we interpret.* In NSS 022 we saw that the nervous system moves between states. Recovery is the move from the state of mobilization that work has put it in toward a state of safety and rest. This does not happen automatically when work ends. It requires the nervous system to receive a signal that the load has stopped.
 
-Ако погледнем четирите преживявания през шестте измерения, виждаме, че те са отговор на част от въпросите, които работата е оставила отворени.
+If we look at the four experiences through the six dimensions, we see that they answer some of the questions work has left open.
 
-**Откъсването** отговаря на **спирането**. То е моментът, в който оценката, че нещо предстои или не е приключило, наистина спира (Lesson 038). Затова е най-силно свързано с по-малка умора.
+**Detachment** answers **stopping**. It is the moment when the evaluation that something is coming or has not finished really stops (Lesson 038). That is why it is most strongly linked to less fatigue.
 
-**Отпускането** е самото състояние на покой, към което нервната система преминава, когато получи сигнал за безопасност.
+**Relaxation** is the state of rest itself, which the nervous system moves into when it receives a safety signal.
 
-**Овладяването** отговаря на **справянето** и **смисъла**. Предизвикателство, което човек сам е избрал и в което напредва, дава преживяване на компетентност, което работата може да не дава.
+**Mastery** answers **coping** and **meaning**. A challenge a person has chosen and in which they are making progress gives an experience of competence that work may not give.
 
-**Контролът** отговаря на **влиянието**. В свободното си време човек сам решава. Когато работата отнема влияние, контролът извън нея го връща (Lesson 005).
+**Control** answers **influence**. In their free time a person decides for themselves. When work takes away influence, control outside it gives it back (Lesson 005).
 
-От тази гледна точка става ясно защо отпуската изчезва бързо. Тя възстановява, но не променя условията, които са създали натоварването. При връщането същите условия отново поставят нервната система в същото състояние. Възстановяването е нещо, което трябва да се случва всеки ден, а не да се натрупва за веднъж в годината.
+From this point of view it becomes clear why vacation fades quickly. It restores, but it does not change the conditions that created the load. On return, the same conditions put the nervous system back in the same state. Recovery is something that has to happen every day, not be saved up once a year.
 
-И става ясно и парадоксът. Високото натоварване създава отворени задачи, несигурност, готовност. Те пречат на откъсването, т.е. точно на преживяването, което е най-силно свързано с намаляването на умората.
+And the paradox becomes clear too. High load creates open tasks, uncertainty, readiness. These get in the way of detachment, exactly the experience most strongly linked to reduced fatigue.
 
-## 4. Какво решава дали почивката възстановява
+## 4. What decides whether rest restores
 
-**Има ли откъсване.** Свободно време, в което работата е в ума или в телефона, възстановява малко [3, 4].
+**Whether there is detachment.** Free time in which work is in your head or your phone restores little [3, 4].
 
-**Колко отворено остава.** Незавършени задачи, неяснота и готовност пречат на откъсването (Lesson 038, Lesson 039).
+**How much stays open.** Unfinished tasks, ambiguity and readiness get in the way of detachment (Lesson 038, Lesson 039).
 
-**Има ли контрол.** Свободно време, запълнено със задължения, които човек не е избрал, възстановява по-малко от време, за което той сам решава.
+**Whether there is control.** Free time filled with obligations a person did not choose restores less than time they decide about themselves.
 
-**Какво предизвикателство има.** Дейностите, в които човек напредва и учи нещо ново, дават възстановяване, което пасивната почивка не дава.
+**What challenge there is.** Activities in which a person makes progress and learns something new give a kind of recovery that passive rest does not.
 
-**Колко често.** Ежедневното възстановяване е по-важно от отпуските, защото ефектът на отпуската изчезва скоро след връщането [5].
+**How often.** Daily recovery matters more than vacations, because the effect of a vacation fades soon after returning [5].
 
-**Колко е натоварена работата.** Колкото по-голямо е натоварването, толкова по-трудно е възстановяването [6].
+**How demanding the work is.** The greater the load, the harder recovery is [6].
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Вземи си отпуска“ не е решение.** Отпуската помага, но ако условията на работата не се променят, ефектът изчезва скоро.
+**"Take a vacation" is not a solution.** Vacation helps, but if work conditions don't change, the effect fades soon.
 
-**Най-натоварените почиват най-лошо.** Това не е лична слабост, а предвидим резултат: натоварването пречи на възстановяването.
+**The most loaded people rest worst.** This is not a personal weakness but a predictable result: load gets in the way of recovery.
 
-**Хобито не е лукс.** Дейност, в която човек напредва и сам решава, дава две от четирите преживявания: овладяване и контрол.
+**A hobby is not a luxury.** An activity in which a person makes progress and decides for themselves provides two of the four experiences: mastery and control.
 
-**Лаптопът на плажа струва.** „Само понякога“ да проверяваш имейла е достатъчно, за да пречи на откъсването, защото поддържа работата отворена в ума.
+**The laptop on the beach has a cost.** Checking email "only now and then" is enough to get in the way of detachment, because it keeps work open in the mind.
 
-**Възстановяването е въпрос на организацията, не само на човека.** Работа, която оставя много отворени неща, постоянна готовност и малко влияние, прави възстановяването трудно, каквото и да прави човекът в свободното си време.
+**Recovery is a matter for the organization, not only the person.** Work that leaves many things open, constant readiness and little influence makes recovery hard, whatever a person does in their free time.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре липсата на възстановяване се усеща като умора сутрин, преди работният ден да е започнал, като усещане, че почивката не е помогнала, като трудност да се насладиш на свободното време, като мисли за работата в моменти на покой.
+From the inside, a lack of recovery feels like tiredness in the morning before the workday has started, a sense that rest didn't help, difficulty enjoying free time, thoughts about work in moments of quiet.
 
-Отвън се вижда като работа вечер и в уикенда, отказ от хобита и движение в натоварени периоди, отпуски, след които човекът е бързо толкова уморен, колкото преди, раздразнителност в началото на седмицата.
+From outside it shows as working evenings and weekends, dropping hobbies and exercise in busy periods, vacations after which the person is soon as tired as before, irritability at the start of the week.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Почивката е отсъствие на работа.“** Възстановяването изисква определени преживявания, най-вече откъсване. Свободно време без тях възстановява малко.
+**"Rest is the absence of work."** Recovery requires particular experiences, above all detachment. Free time without them restores little.
 
-**„Отпуската презарежда за месеци.“** Ефектът ѝ изчезва скоро след връщането [5].
+**"A vacation recharges you for months."** Its effect fades soon after returning [5].
 
-**„Ако не може да почива, проблемът е в него.“** Парадоксът на възстановяването показва, че натоварването само пречи на възстановяването [6].
+**"If he can't rest, the problem is him."** The recovery paradox shows that load itself gets in the way of recovery [6].
 
-**„Отпускането е единственият начин.“** Овладяването, т.е. активното предизвикателство извън работата, също възстановява.
+**"Relaxation is the only way."** Mastery, that is, active challenge outside work, also restores.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: има ли откъсване, отпускане, овладяване, контрол; какво остава отворено; променени ли са условията, които създават натоварването.
+For each situation, ask: is there detachment, relaxation, mastery, control; what stays open; have the conditions that create the load changed.
 
-**Ситуация 1 (решена).** Двете колежки от началото на урока. Едната е в планината без интернет, другата вкъщи с имейлите. Скоро след връщането и двете не помнят отпуската.
+**Situation 1 (worked).** The two colleagues from the start of the lesson. One is in the mountains with no internet; the other is at home with email. Soon after returning, neither remembers the vacation.
 
-*Прочит.* Първата има всичките четири преживявания: откъсване (без интернет), отпускане, овладяване (каякът) и контрол. Втората има малко откъсване, защото проектът остава отворен в ума и в телефона. Отпуската на първата вероятно е възстановила повече. Но и при двете ефектът изчезва скоро, защото при връщането условията са същите: същото натоварване, същите отворени неща, същата готовност. Отпуската възстановява, но не променя това, което създава натоварването.
+*Reading.* The first has all four experiences: detachment (no internet), relaxation, mastery (the kayak) and control. The second has little detachment, because the project stays open in her mind and on her phone. The first one's vacation probably restored more. But for both the effect fades soon, because on return the conditions are the same: the same load, the same open items, the same readiness. Vacation restores, but it does not change what creates the load.
 
-**Ситуация 2.** Мениджър в натоварен период спира да ходи на тренировки и да свири на китара, защото „няма време“. След два месеца казва, че е по-уморен от всякога, въпреки че спи повече.
+**Situation 2.** In a busy period a manager stops going to the gym and playing guitar because he "doesn't have time". Two months later he says he is more tired than ever, even though he sleeps more.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Тренировките и китарата са му давали овладяване и контрол: предизвикателство, в което напредва и за което сам решава. Вероятно са му давали и откъсване, защото изискват пълно внимание. Като ги е спрял, той е премахнал точно преживяванията, които са най-силно свързани с възстановяването. Сънят е важен, но не заменя откъсването и контрола. Това е парадоксът на възстановяването: натоварването го е накарало да се откаже от това, което му е било най-нужно.
+The gym and the guitar gave him mastery and control: a challenge in which he makes progress and which he decides about himself. They probably also gave him detachment, because they require full attention. By stopping them, he removed exactly the experiences most strongly linked to recovery. Sleep matters, but it does not replace detachment and control. This is the recovery paradox: load made him give up what he needed most.
 
 </details>
 
-**Ситуация 3.** Компания въвежда правило: никакви имейли и съобщения от 19:00 до 8:00 и през уикенда, освен при дежурство. След три месеца хората съобщават за по-малко умора, макар обемът на работа да не се е променил.
+**Situation 3.** A company introduces a rule: no emails or messages from 7 p.m. to 8 a.m. or on weekends, except for on-call. Three months later people report less fatigue, although the volume of work hasn't changed.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Правилото не намалява работата, но дава ясна граница, след която нервната система може да получи сигнал, че работата е спряла. То премахва неписаното очакване за достъпност (Lesson 039) и прави откъсването възможно. Тъй като откъсването е преживяването, най-силно свързано с по-малка умора, ефектът е видим без промяна в обема.
+The rule does not reduce the work, but it gives a clear boundary after which the nervous system can receive a signal that work has stopped. It removes the unwritten expectation of availability (Lesson 039) and makes detachment possible. Since detachment is the experience most strongly linked to reduced fatigue, the effect is visible with no change in volume.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Кои са четирите преживявания на възстановяването?</summary>
+<summary>1. What are the four recovery experiences?</summary>
 
-Психологическо откъсване, отпускане, овладяване и контрол.
-
-</details>
-
-<details>
-<summary>2. Кое преживяване е най-силно свързано с по-малка умора и кое с повече енергия според метаанализа?</summary>
-
-Психологическото откъсване е най-силно свързано с по-малка умора, а контролът с повече енергия и жизненост.
+Psychological detachment, relaxation, mastery and control.
 
 </details>
 
 <details>
-<summary>3. Колко дълго трае ефектът от отпуската?</summary>
+<summary>2. According to the meta-analysis, which experience is most strongly linked to less fatigue, and which to more energy?</summary>
 
-Кратко. Отпуската подобрява здравето и благополучието, но ефектът изчезва скоро след връщането на работа.
-
-</details>
-
-<details>
-<summary>4. Какво е парадоксът на възстановяването?</summary>
-
-Че хората с най-голяма нужда от възстановяване, защото работата им е най-натоварваща, имат най-малко от него, защото високото натоварване пречи на откъсването, съня и другите възстановяващи дейности.
+Psychological detachment is most strongly linked to less fatigue, and control to more energy and vigor.
 
 </details>
 
 <details>
-<summary>5. Служител казва: „Бях на отпуска преди месец, не мога пак да съм изморен.“ Какво пропуска?</summary>
+<summary>3. How long does the effect of a vacation last?</summary>
 
-Че ефектът на отпуската изчезва скоро след връщането и че възстановяването трябва да се случва всеки ден. Ако условията на работата са същите, натоварването се връща.
+Not long. Vacation improves health and well-being, but the effect fades soon after returning to work.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. What is the recovery paradox?</summary>
 
-Възстановяването не е просто отсъствие на работа. То е преминаване от мобилизация към покой, което изисква нервната система да получи сигнал, че натоварването е спряло. Изследванията разграничават четири преживявания: откъсване, отпускане, овладяване и контрол. Откъсването е най-силно свързано с по-малка умора, а контролът с повече енергия. Ефектът на отпуската изчезва скоро след връщането, защото условията на работата не се променят. А парадоксът на възстановяването е, че най-натоварените хора имат най-малко достъп до него. Затова възстановяването е въпрос и на човека, и на това колко отворено, несигурно и постоянно достъпно е натоварването, което работата оставя.
+That the people who most need recovery, because their work is most demanding, get the least of it, because high load gets in the way of detachment, sleep and other restorative activities.
 
-**Следва:** Lesson 041 — Sleep: Where Recovery Happens. Най-голямото ежедневно възстановяване и как работата през деня решава какво ще стане с него.
+</details>
+
+<details>
+<summary>5. An employee says: "I was on vacation a month ago; I can't be tired again." What is he missing?</summary>
+
+That the effect of a vacation fades soon after returning and that recovery has to happen every day. If work conditions are the same, the load comes back.
+
+</details>
+
+## In brief
+
+Recovery is not simply the absence of work. It is a move from mobilization to rest, which requires the nervous system to receive a signal that the load has stopped. Research distinguishes four experiences: detachment, relaxation, mastery and control. Detachment is most strongly linked to less fatigue, and control to more energy. The effect of a vacation fades soon after returning, because work conditions do not change. And the recovery paradox is that the most heavily loaded people have the least access to it. That is why recovery is a matter both for the person and for how open, uncertain and constantly available the load left by work is.
+
+**Next:** Lesson 041 — Sleep: Where Recovery Happens. The biggest daily recovery, and how work during the day decides what happens to it.
 
 ---
 
-## Източници
+## Sources
 
 1. Meijman TF, Mulder G (1998). Psychological aspects of workload. In: Drenth PJD, Thierry H, de Wolff CJ (eds.), *Handbook of Work and Organizational Psychology*, Vol. 2: Work Psychology. Hove: Psychology Press.
 2. Sonnentag S, Fritz C (2007). The Recovery Experience Questionnaire: development and validation of a measure for assessing recuperation and unwinding from work. *Journal of Occupational Health Psychology*, 12(3), 204–221. DOI: [10.1037/1076-8998.12.3.204](https://doi.org/10.1037/1076-8998.12.3.204)

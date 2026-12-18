@@ -1,166 +1,166 @@
 # Lesson 042 — Burnout: What Is Known
 
-**Основна концепция:** Прегаряне  
-**Основа от NSS:** [NSS 045 — Heaviness and Sudden Fatigue](https://undercurremt.github.io/NSS/#/part-04/lesson_045_heaviness_and_sudden_fatigue), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load), [NSS 069 — When Effort Fails](https://undercurremt.github.io/NSS/#/part-08/lesson_069_when_effort_fails)  
-**Предпоставки:** Lesson 040 — Recovery from Work: What Actually Restores  
-**Свързани уроци:** Lessons 004, 025, 035, 044
+**Core concept:** Burnout  
+**Foundation in NSS:** [NSS 045 — Heaviness and Sudden Fatigue](https://undercurremt.github.io/NSS/#/part-04/lesson_045_heaviness_and_sudden_fatigue), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load), [NSS 069 — When Effort Fails](https://undercurremt.github.io/NSS/#/part-08/lesson_069_when_effort_fails)  
+**Prerequisites:** Lesson 040 — Recovery from Work: What Actually Restores  
+**Related lessons:** Lessons 004, 025, 035, 044
 
 ---
 
-> **Водещ въпрос:** Какво е прегарянето, какво е установено за него и с какво се бърка?
+> **Guiding question:** What is burnout, what has been established about it, and what is it confused with?
 
-**Къде сме.** Тази част разгледа как натоварването продължава след работа: в мисълта, в готовността, в съня, и колко трудно е възстановяването, когато натоварването е високо. Последният урок пита какво става, когато това продължи месеци и години. Засегнати са две измерения. **Спирането**, защото прегарянето е резултат от натоварване, което не е спряло. И **смисълът**, защото една от неговите съставки е отдалечаването от самата работа. Ще видим и нещо, което рядко се казва: колко малко всъщност е установено.
+**Where we are.** This part has looked at how load continues after work: in thought, in readiness, in sleep, and how hard recovery is when load is high. The last lesson asks what happens when this goes on for months and years. Two dimensions are involved. **Stopping**, because burnout is the result of load that has not stopped. And **meaning**, because one of its components is distancing from the work itself. We will also see something that is rarely said: how little has actually been established.
 
-## 1. Думата, която всички използват
+## 1. The word everyone uses
 
-В един екип за година трима души казват, че са „прегорели“. Единият е работил по шестдесет часа седмично месеци наред и вече не може да се съсредоточи. Вторият работи нормални часове, но казва, че работата му е изгубила смисъл и че отдавна не му пука. Третият е преминал през тежък развод и е изтощен от всичко, не само от работата. Ръководителят им се пита дали трите случая са едно и също.
+Over a year, three people on one team say they are "burned out". The first has been working sixty-hour weeks for months and can no longer concentrate. The second works normal hours but says his work has lost its meaning and he stopped caring long ago. The third has been through a painful divorce and is exhausted by everything, not only by work. Their manager wonders whether the three cases are the same thing.
 
-Отговорът е, че думата се използва за различни неща. А и науката не е съвсем сигурна какво точно назовава.
+The answer is that the word is used for different things. And science is not entirely sure what exactly it names.
 
-## 2. Механизмът: какво е установено и какво не
+## 2. The mechanism: what has been established and what has not
 
-**Какво казва Световната здравна организация.** В 11-ата ревизия на Международната класификация на болестите прегарянето е описано като **професионален феномен**, а не като медицинско състояние [1]. То е определено като синдром, произтичащ от хроничен стрес на работното място, с който не е успешно справено. Има три измерения: изчерпване на енергията или изтощение; увеличена мисловна дистанция от работата или негативизъм и цинизъм към нея; намалена професионална ефективност. Определението изрично ограничава понятието до работата и казва, че не трябва да се използва за преживявания в други области на живота.
+**What the World Health Organization says.** In the 11th revision of the International Classification of Diseases, burnout is described as an **occupational phenomenon**, not a medical condition [1]. It is defined as a syndrome resulting from chronic workplace stress that has not been successfully managed. It has three dimensions: energy depletion or exhaustion; increased mental distance from one's job, or negativism or cynicism about it; and reduced professional efficacy. The definition explicitly limits the concept to work and says it should not be applied to experiences in other areas of life.
 
-**Откъде идва определението.** Трите измерения идват от изследванията, започнали през 70-те години, и от най-използвания въпросник за прегаряне [2]. Изследователите, които са го създали, описват и шест области на работата, в които несъответствието между човека и работата води към прегаряне: **натоварване, контрол, възнаграждение, общност, справедливост и ценности**. Прегарянето според тях е предимно резултат от условията, а не от слабост на човека.
+**Where the definition comes from.** The three dimensions come from research that began in the 1970s and from the most widely used burnout questionnaire [2]. The researchers who created it also describe six areas of work in which a mismatch between person and job leads toward burnout: **workload, control, reward, community, fairness and values**. On their view, burnout is mainly a result of conditions, not of a person's weakness.
 
-**Каква е връзката с депресията.** Систематичен обзор на 92 изследвания стига до извода, че разликата между прегарянето и депресията е **концептуално крехка** [3]. Не е ясно как крайното състояние на прегаряне се различава от клиничната депресия, а данните за това дали прегарянето е отделно явление са противоречиви, като по-новите изследвания поставят под съмнение отделността му. Авторите посочват и липсата на общоприети диагностични критерии.
+**What is the relationship with depression.** A systematic review of 92 studies concludes that the distinction between burnout and depression is **conceptually fragile** [3]. It is unclear how the end state of burnout differs from clinical depression, and the evidence on whether burnout is a distinct phenomenon is contradictory, with more recent studies casting doubt on its distinctness. The authors also point to the lack of agreed diagnostic criteria.
 
-**Има ли биологичен белег.** Систематичен обзор на 31 изследвания, разгледал 38 биологични показателя, включително кортизола, кръвното налягане и имунни маркери, не открива нито един надежден белег на прегарянето [4]. Метаанализите не намират разлики в кортизоловата реакция при събуждане, в кортизола в кръвта и в кръвното налягане. Авторите обясняват това отчасти с непоследователните начини, по които прегарянето е определяно и мерено в изследванията.
+**Is there a biological marker.** A systematic review of 31 studies examining 38 biological measures, including cortisol, blood pressure and immune markers, found not a single reliable marker of burnout [4]. Meta-analyses found no differences in the cortisol awakening response, in blood cortisol or in blood pressure. The authors explain this partly by the inconsistent ways burnout has been defined and measured across studies.
 
-## 3. Логиката: трите измерения през шестте
+## 3. The logic: the three dimensions through the six
 
-*Тук тълкуваме.* Как може да се разбере прегарянето през това, което сме видели в курса? Ако погледнем шестте области на работата, описани от изследователите на прегарянето, те почти съвпадат с шестте измерения на оценката за безопасност.
+*Here we interpret.* How can burnout be understood through what we have seen in the course? If we look at the six areas of work described by burnout researchers, they almost coincide with the six dimensions of the safety evaluation.
 
-**Натоварването** съответства на **справянето**: стигат ли ресурсите за изискванията. **Контролът** съответства на **влиянието**. **Възнаграждението** и **справедливостта** съответстват на **смисъла** и **безопасността сред хората**, както видяхме в Lesson 025. **Общността** съответства на **безопасността сред хората**. **Ценностите** съответстват на **смисъла**. Две от нашите измерения липсват в списъка: **предвидимостта** и **спирането**. Но точно те са темата на последните уроци.
+**Workload** corresponds to **coping**: are resources enough for the demands. **Control** corresponds to **influence**. **Reward** and **fairness** correspond to **meaning** and **safety among people**, as we saw in Lesson 025. **Community** corresponds to **safety among people**. **Values** correspond to **meaning**. Two of our dimensions are missing from the list: **predictability** and **stopping**. But these are exactly the subject of the recent lessons.
 
-Ако приемем това съответствие, прегарянето може да се прочете като дългото последствие от ситуация, в която оценката по няколко измерения е неблагоприятна и спирането не е възможно. Трите му съставки тогава изглеждат като три различни реакции на една и съща оценка.
+If we accept this correspondence, burnout can be read as the long consequence of a situation in which the evaluation is unfavorable on several dimensions and stopping is not possible. Its three components then look like three different responses to the same evaluation.
 
-**Изтощението** е цената на мобилизацията, която не е спирала (NSS 058). Това е умората от Lesson 032, но без възстановяването от Lesson 040.
+**Exhaustion** is the cost of mobilization that has not stopped (NSS 058). It is the fatigue of Lesson 032, but without the recovery of Lesson 040.
 
-**Дистанцията и цинизмът** са оттегляне. Когато усилието дълго не води до нищо, нервната система намалява ангажираността (NSS 069). Цинизмът може да се разбере като защита: ако не ти пука, няма какво да загубиш. Това е близо до скуката от Lesson 035, но идва от другата страна: не от твърде малко, а от твърде много без смисъл.
+**Distance and cynicism** are withdrawal. When effort leads nowhere for a long time, the nervous system reduces engagement (NSS 069). Cynicism can be understood as protection: if you don't care, you have nothing to lose. This is close to the boredom of Lesson 035, but it comes from the other side: not from too little, but from too much without meaning.
 
-**Намалената ефективност** е следствие от двете. Изтощен човек, който се е отдръпнал от работата, наистина постига по-малко. И знае, че постига по-малко.
+**Reduced efficacy** follows from the other two. An exhausted person who has withdrawn from their work really does achieve less. And knows they achieve less.
 
-Това тълкувание е наше. То е съвместимо с данните, но не е доказано. И не решава въпроса дали крайното състояние се различава от депресията.
+This interpretation is ours. It is consistent with the data, but it is not proven. And it does not settle the question of whether the end state differs from depression.
 
-## 4. Какво решава дали натоварването води до прегаряне
+## 4. What decides whether load leads to burnout
 
-**Колко дълго.** Прегарянето е резултат от хроничен, не от краткотраен стрес [1].
+**How long.** Burnout results from chronic, not short-term, stress [1].
 
-**Колко области са засегнати.** Високото натоварване с добър контрол, справедливост и общност е различна ситуация от високо натоварване без тях [2].
+**How many areas are affected.** High workload with good control, fairness and community is a different situation from high workload without them [2].
 
-**Има ли възстановяване.** Натоварване, след което има откъсване и сън, се понася. Натоварване без тях се натрупва (Lesson 040, Lesson 041).
+**Whether there is recovery.** Load followed by detachment and sleep is tolerated. Load without them accumulates (Lesson 040, Lesson 041).
 
-**Има ли смисъл.** Работа, която се преживява като безсмислена или противоречаща на ценностите на човека, води към цинизъм по-бързо.
+**Whether there is meaning.** Work experienced as pointless or contrary to a person's values leads to cynicism faster.
 
-**Има ли изход.** Когато човек може да промени условията, да откаже, да смени ролята, натоварването не е безизходно. Когато не може, оттеглянето е единственият останал отговор.
+**Whether there is a way out.** When a person can change the conditions, refuse, change role, the load is not hopeless. When they cannot, withdrawal is the only response left.
 
-**Какъв е човекът.** Хората се различават по чувствителност (Lesson 004). Но определението и изследванията поставят акцента върху условията.
+**What the person is like.** People differ in sensitivity (Lesson 004). But the definition and the research put the emphasis on conditions.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Думата се използва за различни неща.** Изтощение от прекалено много работа, загуба на смисъл, лични трудности, депресия. Различните неща изискват различно разбиране.
+**The word is used for different things.** Exhaustion from too much work, loss of meaning, personal difficulties, depression. Different things call for different understanding.
 
-**Цинизмът е сигнал, не характер.** Колега, който е станал циничен, често е бил силно ангажиран преди. Цинизмът може да е знак, че усилието дълго не е водило до нищо.
+**Cynicism is a signal, not character.** A colleague who has become cynical was often highly engaged before. Cynicism may be a sign that effort has led nowhere for a long time.
 
-**Прегарянето не е само индивидуален въпрос.** Шестте области са условия на работата. Да се изпрати човек на курс за управление на стреса, без да се променят условията, е да се лекува следствието.
+**Burnout is not only an individual matter.** The six areas are conditions of work. Sending a person on a stress-management course without changing the conditions is treating the consequence.
 
-**Границата с депресията е важна.** Ако прегарянето и депресията не могат да се разграничат ясно, човек, който казва, че е прегорял, може да има нужда от професионална помощ, а не само от отпуска.
+**The boundary with depression matters.** If burnout and depression cannot be clearly distinguished, a person who says they are burned out may need professional help, not just time off.
 
-**Липсата на белег не значи липса на страдание.** Това, че няма надежден биологичен показател, не означава, че преживяването не е реално. Означава, че понятието е неясно.
+**The absence of a marker does not mean the absence of suffering.** The lack of a reliable biological measure does not mean the experience isn't real. It means the concept is unclear.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре прегарянето се описва като изтощение, което почивката не премахва, като безразличие към работата, която преди е имала значение, като усещане, че каквото и да правиш, няма значение, като съмнение в собствената компетентност, като тежест сутрин при мисълта за работа (NSS 045).
+From the inside, burnout is described as exhaustion that rest does not remove, indifference to work that used to matter, a sense that whatever you do makes no difference, doubt in your own competence, heaviness in the morning at the thought of work (NSS 045).
 
-Отвън се вижда като оттегляне от инициативи, цинизъм в разговорите, по-ниско качество на работата при човек, който е бил силен, отсъствия, търсене на изход. Тези признаци обаче не различават прегарянето от депресията и от други състояния.
+From outside it shows as withdrawal from initiatives, cynicism in conversation, lower quality of work from someone who used to be strong, absences, looking for a way out. These signs, however, do not distinguish burnout from depression or from other conditions.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Прегарянето е диагноза.“** Световната здравна организация го описва като професионален феномен, а не като медицинско състояние [1].
+**"Burnout is a diagnosis."** The World Health Organization describes it as an occupational phenomenon, not a medical condition [1].
 
-**„Прегарянето е ясно различно от депресията.“** Систематичният обзор намира разликата за концептуално крехка [3].
+**"Burnout is clearly different from depression."** The systematic review finds the distinction conceptually fragile [3].
 
-**„Може да се измери с кортизол.“** Не е открит надежден биологичен белег [4].
+**"It can be measured with cortisol."** No reliable biological marker has been found [4].
 
-**„Прегарянето е от прекалено много работа.“** Натоварването е една от шест области. Липсата на контрол, справедливост, общност и смисъл може да води към прегаряне и при умерено натоварване [2].
+**"Burnout comes from too much work."** Workload is one of six areas. A lack of control, fairness, community and meaning can lead toward burnout even with moderate workload [2].
 
-**„Прегарянето засяга всичко в живота.“** Определението на Световната здравна организация изрично го ограничава до работата [1]. Изтощението, което обхваща всичко, е повод да се помисли за друго.
+**"Burnout affects everything in life."** The World Health Organization's definition explicitly limits it to work [1]. Exhaustion that covers everything is a reason to consider something else.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: кои области на работата са засегнати; колко дълго; има ли възстановяване и изход; кои от трите съставки присъстват; има ли нещо, което излиза извън работата.
+For each situation, ask: which areas of work are affected; for how long; is there recovery and a way out; which of the three components are present; is there anything that goes beyond work.
 
-**Ситуация 1 (решена).** Тримата души от началото на урока. Първият работи по 60 часа седмично месеци наред. Вторият работи нормално, но работата е изгубила смисъл. Третият е изтощен след развод.
+**Situation 1 (worked).** The three people from the start of the lesson. The first works sixty-hour weeks for months. The second works normally, but his work has lost its meaning. The third is exhausted after a divorce.
 
-*Прочит.* Първият има изтощение от продължително натоварване без възстановяване. Това е основно засягане на справянето и спирането. Ако има и цинизъм и намалена ефективност, картината отговаря на определението. Вторият има основно дистанция и цинизъм, свързани със смисъла и ценностите. Натоварването не е високо, но несъответствието в смисъла може да води към същото оттегляне. Третият е изтощен от всичко, не само от работата. По определението на Световната здравна организация понятието не трябва да се прилага извън работата. Неговото състояние може да е друго и да изисква друго разбиране. Трите случая не са едно и също, макар да се наричат еднакво.
+*Reading.* The first has exhaustion from prolonged load without recovery. This mainly affects coping and stopping. If there is also cynicism and reduced efficacy, the picture fits the definition. The second has mainly distance and cynicism, linked to meaning and values. The workload is not high, but the mismatch in meaning can lead to the same withdrawal. The third is exhausted by everything, not only by work. By the World Health Organization's definition the concept should not be applied outside work. His state may be something else and call for a different understanding. The three cases are not the same, even though they go by the same name.
 
-**Ситуация 2.** Компания отговаря на високото текучество с програма за устойчивост: курсове по дишане и медитация. Натоварването, графикът и начинът на вземане на решения остават същите. След година текучеството е същото.
+**Situation 2.** A company responds to high turnover with a stress-management program: breathing and meditation courses. The workload, the schedule and the way decisions are made stay the same. A year later turnover is the same.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Програмата е насочена към човека, а условията, които водят към прегаряне, са в шестте области на работата. Натоварването, контролът и вероятно справедливостта и общността не са променени. Курсовете може да помагат на отделни хора, но не променят оценката, която нервната система прави всеки ден на работното място. Затова текучеството остава. Това е лечение на следствието.
+The program targets the person, while the conditions that lead toward burnout lie in the six areas of work. Workload, control and probably fairness and community have not changed. The courses may help individuals, but they do not change the evaluation the nervous system makes every day at work. That is why turnover stays the same. This is treating the consequence.
 
 </details>
 
-**Ситуация 3.** Служител, който казва, че е прегорял, е в отпуска три седмици. След връщането казва, че нищо не се е променило: не изпитва радост от нищо, спи лошо и мисли, че нищо няма смисъл, включително извън работата.
+**Situation 3.** An employee who says he is burned out takes three weeks off. On return he says nothing has changed: he takes no pleasure in anything, sleeps badly and thinks nothing has any point, including outside work.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Състоянието не се е подобрило с отпуската и излиза извън работата: липса на радост от всичко, лош сън, усещане за безсмисленост на всичко. Това надхвърля определението за прегаряне, което е ограничено до работата, и се припокрива с признаци на депресия. Тъй като границата между двете е крехка, тук е важно човекът да потърси професионална оценка. Не е задача на колегите или ръководителя да поставят диагноза, но е важно да не се приеме, че „това е само прегаряне и ще мине с почивка“.
+The state has not improved with time off and goes beyond work: no pleasure in anything, poor sleep, a sense that nothing has any point. This exceeds the definition of burnout, which is limited to work, and overlaps with signs of depression. Since the boundary between the two is fragile, it is important here for the person to seek a professional assessment. It is not the job of colleagues or the manager to diagnose, but it matters not to assume that "it's just burnout and will pass with rest".
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Как Световната здравна организация описва прегарянето и кои са трите му измерения?</summary>
+<summary>1. How does the World Health Organization describe burnout, and what are its three dimensions?</summary>
 
-Като професионален феномен, а не медицинско състояние: синдром, произтичащ от хроничен стрес на работното място, с който не е успешно справено. Трите измерения са изтощение, увеличена мисловна дистанция или цинизъм към работата и намалена професионална ефективност.
-
-</details>
-
-<details>
-<summary>2. Кои са шестте области на работата, свързани с прегарянето, и как съответстват на шестте измерения на курса?</summary>
-
-Натоварване (справяне), контрол (влияние), възнаграждение и справедливост (смисъл и безопасност сред хората), общност (безопасност сред хората), ценности (смисъл). Предвидимостта и спирането не са сред шестте области, но са засегнати в предишните уроци.
+As an occupational phenomenon, not a medical condition: a syndrome resulting from chronic workplace stress that has not been successfully managed. The three dimensions are exhaustion, increased mental distance or cynicism toward the job, and reduced professional efficacy.
 
 </details>
 
 <details>
-<summary>3. Какво казва систематичният обзор за връзката между прегарянето и депресията?</summary>
+<summary>2. What are the six areas of work linked to burnout, and how do they correspond to the course's six dimensions?</summary>
 
-Че разликата е концептуално крехка, че не е ясно как крайното състояние на прегаряне се различава от клиничната депресия и че по-новите изследвания поставят под съмнение отделността на прегарянето.
-
-</details>
-
-<details>
-<summary>4. Има ли надежден биологичен белег на прегарянето?</summary>
-
-Не. Систематичният обзор на 38 показателя не открива нито един надежден белег, отчасти заради непоследователното определяне и измерване на прегарянето.
+Workload (coping), control (influence), reward and fairness (meaning and safety among people), community (safety among people), values (meaning). Predictability and stopping are not among the six areas, but they were covered in the preceding lessons.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Ще пратим екипа на курс по управление на стреса, за да не прегорят.“ Какво пропуска?</summary>
+<summary>3. What does the systematic review say about the relationship between burnout and depression?</summary>
 
-Че прегарянето е свързано предимно с условията на работата: натоварване, контрол, възнаграждение, общност, справедливост, ценности. Курсът може да помогне на отделни хора, но ако условията не се променят, той лекува следствието, а не причината.
+That the distinction is conceptually fragile, that it is unclear how the end state of burnout differs from clinical depression, and that more recent studies cast doubt on burnout's distinctness.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Is there a reliable biological marker of burnout?</summary>
 
-Световната здравна организация описва прегарянето като професионален феномен, а не като медицинско състояние, с три измерения: изтощение, дистанция или цинизъм към работата и намалена ефективност. Изследователите свързват го с несъответствия в шест области на работата, които почти съвпадат с шестте измерения на курса. Но много неща не са установени: разликата с депресията е концептуално крехка, а надежден биологичен белег не е открит. Може да се тълкува прегарянето като дългото последствие от неблагоприятна оценка по няколко измерения, без възможност за спиране, при което изтощението е цената на мобилизацията, а цинизмът е оттегляне. Думата обаче се използва за различни неща и не трябва да замества професионалната оценка, когато състоянието излиза извън работата.
+No. The systematic review of 38 measures found not a single reliable marker, partly because of inconsistent definition and measurement of burnout.
 
-**Следва:** Lesson 043 — What Drives Engagement: Seeking and Play at Work. Началото на част VIII, „Мотивация и смисъл“: какво кара хората да се ангажират с работата си.
+</details>
+
+<details>
+<summary>5. A manager says: "We'll send the team on a stress-management course so they don't burn out." What is he missing?</summary>
+
+That burnout is linked mainly to conditions of work: workload, control, reward, community, fairness, values. The course may help individuals, but if the conditions don't change, it treats the consequence, not the cause.
+
+</details>
+
+## In brief
+
+The World Health Organization describes burnout as an occupational phenomenon, not a medical condition, with three dimensions: exhaustion, distance or cynicism toward work, and reduced efficacy. Researchers link it to mismatches in six areas of work that almost coincide with the course's six dimensions. But much has not been established: the distinction from depression is conceptually fragile, and no reliable biological marker has been found. Burnout can be interpreted as the long consequence of an unfavorable evaluation on several dimensions with no possibility of stopping, in which exhaustion is the cost of mobilization and cynicism is withdrawal. The word, however, is used for different things and should not replace a professional assessment when the state extends beyond work.
+
+**Next:** Lesson 043 — What Drives Engagement: Seeking and Play at Work. The start of Part VIII, "Motivation and Meaning": what makes people engage with their work.
 
 ---
 
-## Източници
+## Sources
 
 1. World Health Organization (2019). Burn-out an "occupational phenomenon": International Classification of Diseases. [who.int](https://www.who.int/news-room/detail/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases)
 2. Maslach C, Leiter MP (2016). Understanding the burnout experience: recent research and its implications for psychiatry. *World Psychiatry*, 15(2), 103–111. DOI: [10.1002/wps.20311](https://doi.org/10.1002/wps.20311)

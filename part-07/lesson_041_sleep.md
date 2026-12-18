@@ -1,160 +1,160 @@
 # Lesson 041 — Sleep: Where Recovery Happens
 
-**Основна концепция:** Сън и работно натоварване  
-**Основа от NSS:** [NSS 047 — Brainstem and Hypothalamus](https://undercurremt.github.io/NSS/#/part-05/lesson_047_brainstem_and_hypothalamus), [NSS 057 — The Slow Axis: Cortisol](https://undercurremt.github.io/NSS/#/part-06/lesson_057_the_slow_axis_cortisol)  
-**Предпоставки:** Lesson 040 — Recovery from Work: What Actually Restores  
-**Свързани уроци:** Lessons 026, 037, 038, 039
+**Core concept:** Sleep and workload  
+**Foundation in NSS:** [NSS 047 — Brainstem and Hypothalamus](https://undercurremt.github.io/NSS/#/part-05/lesson_047_brainstem_and_hypothalamus), [NSS 057 — The Slow Axis: Cortisol](https://undercurremt.github.io/NSS/#/part-06/lesson_057_the_slow_axis_cortisol)  
+**Prerequisites:** Lesson 040 — Recovery from Work: What Actually Restores  
+**Related lessons:** Lessons 026, 037, 038, 039
 
 ---
 
-> **Водещ въпрос:** Как натоварването през деня се отразява на съня и как сънят решава с какъв капацитет започва следващият ден?
+> **Guiding question:** How does load during the day affect sleep, and how does sleep decide what capacity the next day starts with?
 
-**Къде сме.** В Lesson 040 видяхме, че възстановяването изисква нервната система да получи сигнал, че натоварването е спряло. Сънят е мястото, където това се случва в най-голяма степен всеки ден. Основното измерение е **спирането**, в най-буквалния му смисъл. Ще видим, че сънят и работата си влияят в двете посоки: работата решава какъв ще бъде сънят, а сънят решава с какво ще се влезе в работата на следващия ден.
+**Where we are.** In Lesson 040 we saw that recovery requires the nervous system to receive a signal that the load has stopped. Sleep is where this happens to the greatest degree every day. The main dimension is **stopping**, in its most literal sense. We will see that sleep and work influence each other in both directions: work decides what sleep will be like, and sleep decides what one brings into work the next day.
 
-## 1. Нощта преди прегледа
+## 1. The night before the review
 
-Ръководител на отдел има годишен преглед на резултатите си в девет сутринта. Ляга навреме, заспива сравнително лесно, но се буди в 3:40 и не може да заспи отново. Сутринта на прегледа е раздразнителен, отговаря рязко на въпрос на член на екипа си, а на самия преглед губи нишката два пъти. След това се извинява на колегата, когото е срязал, и казва, че „просто не е спал“.
+A department head has his annual performance review at nine in the morning. He goes to bed on time, falls asleep fairly easily, but wakes at 3:40 and cannot get back to sleep. On the morning of the review he is irritable, snaps at a question from a member of his team, and in the review itself loses his train of thought twice. Afterward he apologizes to the colleague he snapped at and says he "just didn't sleep".
 
-Обичайното обяснение е, че е бил притеснен. Но той е спал. Въпросът е какъв е бил сънят и какво е направил той на следващия ден.
+The usual explanation is that he was worried. But he did sleep. The question is what that sleep was like and what it did to him the next day.
 
-## 2. Механизмът: работата в съня и сънят в работата
+## 2. The mechanism: work in sleep and sleep in work
 
-**Очакването на следващия ден.** Обзор на изследванията на стреса и съня установява, че стресът е тясно свързан с нарушен сън [1]. Сред факторите особено важно изглежда **очакването на големи изисквания или усилие на следващия ден**. Записите на съня показват, че стресът е свързан с по-кратък и по-накъсан сън и вероятно с намаляване на най-дълбокия сън. Обзорът посочва и обратната посока: скъсеният или нарушен сън повишава стресовите показатели, например кортизола, и така може да засили ефектите на стреса.
+**Anticipating the next day.** A review of research on stress and sleep finds that stress is closely linked to disturbed sleep [1]. Among the factors, **anticipating high demands or effort the next day** seems especially important. Sleep recordings show that stress is associated with shorter, more fragmented sleep and probably with a reduction in the deepest sleep. The review also points to the reverse direction: shortened or disturbed sleep raises stress markers such as cortisol and so may amplify the effects of stress.
 
-**Тревогата намалява дълбокия сън.** В изследване със записи на съня хората, които очакват със загриженост следващия работен ден, имат по-малко от най-дълбоката фаза на съня [2]. Тази фаза е свързана с възстановяването. Нервната система, която предвижда утрешния ден, не навлиза напълно в покой (Lesson 038).
+**Worry reduces deep sleep.** In a study with sleep recordings, people who anticipated the next workday with apprehension had less of the deepest stage of sleep [2]. This stage is linked to recovery. A nervous system predicting tomorrow does not fully enter rest (Lesson 038).
 
-**Връзката е в двете посоки.** Двугодишно проследяване на представителна извадка от работещи в Швеция показва, че високите изисквания в работата предсказват по-късни нарушения на съня. Но и нарушеният сън предсказва по-късно по-високо възприемани изисквания, повече стрес, по-малко подкрепа и по-малко контрол в работата [3]. Лошият сън прави работата да изглежда по-тежка.
+**The link runs both ways.** A two-year follow-up of a representative sample of working people in Sweden shows that high job demands predict later sleep disturbances. But disturbed sleep also predicts later higher perceived demands, more stress, less support and less control at work [3]. Poor sleep makes work seem heavier.
 
-**Сънят на ръководителя стига до екипа.** В изследване с 88 ръководители и техните подчинени ръководителите отговарят всяка сутрин в продължение на две седмици за съня си, а подчинените всяка вечер за поведението на ръководителя и за собствената си ангажираност [4]. След нощ с лошо качество на съня ръководителите проявяват повече враждебно поведение към подчинените, а в тези дни ангажираността на екипа е по-ниска. Един и същ ръководител може да е груб в един ден и любезен в друг. Авторите обясняват механизма с изчерпване на ресурса за самоконтрол, теория, която видяхме в Lesson 032, че не се потвърждава при голямо повторение. Връзката в данните остава. Обяснението ѝ е отворено.
+**A leader's sleep reaches the team.** In a study of 88 leaders and their subordinates, leaders reported on their sleep every morning for two weeks, and subordinates reported every evening on the leader's behavior and their own engagement [4]. After a night of poor-quality sleep, leaders showed more hostile behavior toward subordinates, and on those days the team's engagement was lower. The same leader could be rude one day and kind the next. The authors explain the mechanism by depletion of self-control resources, a theory that, as we saw in Lesson 032, did not hold up in a large replication. The association in the data remains. Its explanation is open.
 
-**Липсата на сън отдалечава от хората.** Поредица от изследвания показва, че след безсънна нощ хората искат по-голяма дистанция от другите, а другите ги възприемат като по-малко привлекателни за общуване и се чувстват по-самотни след контакт с тях [5]. В една от частите дори обикновената вариация в съня от нощ до нощ предсказва колко самотен ще се чувства човек на следващия ден.
+**Lack of sleep pushes people apart.** A series of studies shows that after a sleepless night people want more distance from others, and others see them as less appealing to interact with and feel lonelier after contact with them [5]. In one part, even ordinary night-to-night variation in sleep predicted how lonely a person would feel the next day.
 
-## 3. Логиката: сънят е спирането, което нервната система не може да симулира
+## 3. The logic: sleep is the stopping the nervous system cannot fake
 
-*Тук тълкуваме.* В NSS 047 видяхме, че сънят се управлява от дълбоки системи на мозъка, които решават кога организмът може да премине в покой. За да навлезе в най-дълбокия сън, нервната система трябва да прецени, че е безопасно да намали бдителността. Това е най-пълната форма на **спиране**, до която тя изобщо стига.
+*Here we interpret.* In NSS 047 we saw that sleep is governed by deep brain systems that decide when the organism can move into rest. To enter the deepest sleep, the nervous system has to judge that it is safe to lower vigilance. This is the most complete form of **stopping** it ever reaches.
 
-Затова всичко, което видяхме в предишните уроци, се отразява на съня. Упоритото мислене (Lesson 038) и готовността (Lesson 039) са сигнали, че нещо предстои. Нервната система, която предвижда утрешния преглед, не може напълно да намали бдителността. Тя заспива, но плитко, или се буди в ранните часове, когато бавната ос започва да се подготвя за деня (NSS 057). Ранното събуждане преди важен ден не е случайност, а предвиждане.
+That is why everything we saw in previous lessons affects sleep. Perseverative cognition (Lesson 038) and readiness (Lesson 039) are signals that something is coming. A nervous system predicting tomorrow's review cannot fully lower vigilance. It falls asleep, but shallowly, or wakes in the early hours when the slow axis starts preparing for the day (NSS 057). Waking early before an important day is not chance but prediction.
 
-Обратната посока е също толкова важна. Сънят решава с какъв капацитет започва денят. След лош сън задържането на реакциите към другите страда [4], а хората се отдръпват от контакт [5]. Вероятно засегнати са и функциите, които видяхме да отслабват под стрес в Lesson 037. Човекът започва деня с по-малко резерв. Изискванията изглеждат по-големи, контролът по-малък, другите по-малко подкрепящи [3]. Тоест лошият сън променя самата оценка на работата по шестте измерения.
+The reverse direction is just as important. Sleep decides what capacity the day starts with. After poor sleep, holding back reactions toward others suffers [4], and people withdraw from contact [5]. The functions we saw weaken under stress in Lesson 037 are probably affected too. The person starts the day with less reserve. Demands seem greater, control smaller, others less supportive [3]. In other words, poor sleep changes the very evaluation of work along the six dimensions.
 
-Така се получава кръг. Натоварването нарушава съня, а нарушеният сън прави натоварването да изглежда и да бъде по-голямо. И тъй като хората си влияят (Lesson 031), кръгът не остава при един човек. Ръководителят, който не е спал, предава напрежението на екипа си [4].
+So a cycle forms. Load disturbs sleep, and disturbed sleep makes the load seem, and be, greater. And since people influence each other (Lesson 031), the cycle doesn't stay with one person. A leader who hasn't slept passes the strain on to the team [4].
 
-## 4. Какво решава как работата се отразява на съня
+## 4. What decides how work affects sleep
 
-**Какво предстои утре.** Очакването на големи изисквания на следващия ден е един от най-силните фактори [1, 2].
+**What is coming tomorrow.** Anticipating high demands the next day is one of the strongest factors [1, 2].
 
-**Колко е отворено вечер.** Незавършени задачи, конфликти, неяснота поддържат мисълта и бдителността преди заспиване (Lesson 038).
+**How much is open in the evening.** Unfinished tasks, conflicts and ambiguity keep thought and vigilance going before sleep (Lesson 038).
 
-**Има ли готовност.** Дежурството и неписаната достъпност пречат на навлизането в дълбок покой (Lesson 039).
+**Whether there is readiness.** Being on call and unwritten availability get in the way of entering deep rest (Lesson 039).
 
-**Колко е късно работата.** Работа и съобщения до последния момент преди лягане не оставят време на нервната система да премине от мобилизация към покой.
+**How late the work goes on.** Work and messages right up to bedtime leave the nervous system no time to move from mobilization to rest.
 
-**Какъв е графикът.** Ранното ставане, нощната и сменната работа нарушават съня независимо от психологическото натоварване.
+**What the schedule is.** Early starts, night work and shift work disturb sleep regardless of psychological load.
 
-**Колко дълго продължава.** Една лоша нощ се възстановява. Месеци на нарушен сън се натрупват [3].
+**How long it lasts.** One bad night is recovered from. Months of disturbed sleep accumulate [3].
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Сутрешната раздразнителност често е нощта.** Колега, който е рязък сутринта, може би не е ядосан на никого. Може би не е спал добре.
+**Morning irritability is often the night.** A colleague who is curt in the morning may not be angry at anyone. Maybe they didn't sleep well.
 
-**Ръководителите, които не спят, струват на екипа.** Сънят на ръководителя не е личен въпрос. Той се отразява на поведението му и чрез него на ангажираността на хората [4].
+**Leaders who don't sleep cost their teams.** A leader's sleep is not a private matter. It affects their behavior and, through it, people's engagement [4].
 
-**Култура на недоспиването.** Среди, в които късната работа и ранните срещи са знак за отдаденост, систематично отслабват капацитета на хората да решават, да учат и да общуват.
+**A culture of sleep deprivation.** Environments in which late work and early meetings are a sign of dedication systematically weaken people's capacity to decide, learn and communicate.
 
-**Безсънието преди важен ден е предвиждане.** То не е слабост. То е нервна система, която се подготвя.
+**Sleeplessness before an important day is prediction.** It is not weakness. It is a nervous system preparing.
 
-**Самотата в натоварени периоди.** Хората в натоварени периоди често се отдръпват от колегите. Част от това може да е натоварването, част може да е сънят [5].
+**Loneliness in busy periods.** People in busy periods often withdraw from colleagues. Part of that may be the load; part may be sleep [5].
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре връзката между работа и сън се усеща като мисли за работата при лягане, ранно събуждане преди важни дни, усещане, че сънят не е освежил, раздразнителност и трудност да се съсредоточиш на сутринта, нежелание за контакт с хора.
+From the inside, the link between work and sleep feels like thoughts about work at bedtime, waking early before important days, a sense that sleep didn't refresh you, irritability and difficulty concentrating in the morning, not wanting contact with people.
 
-Отвън се вижда като имейли, изпратени късно през нощта или много рано сутринта, раздразнителност в сутрешните срещи, грешки в началото на деня, по-малко търпение към колегите, оттегляне от общите разговори в натоварени периоди.
+From outside it shows as emails sent late at night or very early in the morning, irritability in morning meetings, mistakes at the start of the day, less patience with colleagues, withdrawal from shared conversations in busy periods.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Сънят е личен въпрос.“** Той е свързан с условията на работа и се отразява на поведението към другите [3, 4].
+**"Sleep is a private matter."** It is linked to working conditions and affects behavior toward others [3, 4].
 
-**„Спал е осем часа, значи е отпочинал.“** Качеството и дълбочината на съня зависят от натоварването и очакванията [1, 2].
+**"He slept eight hours, so he's rested."** The quality and depth of sleep depend on load and anticipation [1, 2].
 
-**„Връзката е само в една посока.“** Работата нарушава съня, но и нарушеният сън прави работата да изглежда по-тежка [3].
+**"The link runs only one way."** Work disturbs sleep, but disturbed sleep also makes work seem heavier [3].
 
-**„Изследването с ръководителите доказва изчерпването на самоконтрола.“** Връзката между лошия сън и враждебното поведение е в данните. Обяснението чрез изчерпващ се ресурс е под въпрос (Lesson 032).
+**"The leader study proves self-control depletion."** The link between poor sleep and hostile behavior is in the data. The explanation through a depleting resource is in question (Lesson 032).
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: какво е отворено вечер; какво предстои утре; каква е готовността; как сънят ще промени оценката и поведението на следващия ден.
+For each situation, ask: what is open in the evening; what is coming tomorrow; what readiness is there; how will sleep change the evaluation and behavior the next day.
 
-**Ситуация 1 (решена).** Ръководителят от началото на урока. Буди се в 3:40 преди прегледа, рязък е сутринта, губи нишката на прегледа.
+**Situation 1 (worked).** The department head from the start of the lesson. He wakes at 3:40 before the review, is curt in the morning, loses his thread in the review.
 
-*Прочит.* Прегледът е важен, засяга оценката му и е утре сутрин, т.е. очакване на голямо изискване на следващия ден. Нервната му система предвижда и не може напълно да намали бдителността. Той заспива, но сънят е плитък и прекъснат в ранните часове. Сутринта започва с по-малко капацитет: работната памет и гъвкавостта са отслабени, затова губи нишката. Търпението му към другите е по-малко, затова срязва колегата. Обяснението „притеснен беше“ е вярно, но непълно: притеснението е нарушило съня, а нарушеният сън е променил деня.
+*Reading.* The review is important, affects how he is evaluated and is tomorrow morning, that is, anticipation of a high demand the next day. His nervous system is predicting and cannot fully lower vigilance. He falls asleep, but his sleep is shallow and broken in the early hours. The morning starts with less capacity: working memory and flexibility are weakened, so he loses the thread. His patience with others is lower, so he snaps at the colleague. "He was worried" is true but incomplete: the worry disturbed his sleep, and the disturbed sleep changed his day.
 
-**Ситуация 2.** В екип по време на голям проект хората работят до полунощ и започват в 8:00. След месец ретроспективите стават по-напрегнати, хората се обвиняват, а някои спират да идват на неформалните обеди.
+**Situation 2.** During a big project, people on a team work until midnight and start at 8:00. After a month, retrospectives get tenser, people blame each other, and some stop coming to the informal lunches.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Месец на недоспиване се натрупва. Отслабеният капацитет прави работата да изглежда по-тежка, контролът по-малък, другите по-малко подкрепящи. Търпението намалява и ретроспективите стават по-напрегнати. Отдръпването от общите обеди може да е отчасти ефект на съня: след недоспиване хората търсят дистанция от другите. Проблемът не е само в натоварването, а в кръга натоварване, сън, оценка, отношения.
+A month of sleep deprivation accumulates. Reduced capacity makes work seem heavier, control smaller and others less supportive. Patience drops and retrospectives get tenser. Withdrawing from the shared lunches may be partly an effect of sleep: after sleep deprivation people seek distance from others. The problem is not only the load but the cycle of load, sleep, evaluation and relationships.
 
 </details>
 
-**Ситуация 3.** Директорка, известна с това, че изпраща имейли в 23:30, забелязва, че понякога е груба на сутрешните срещи, а друг път е търпелива и внимателна. Не разбира разликата.
+**Situation 3.** A director known for sending emails at 11:30 p.m. notices that she is sometimes rude in morning meetings and at other times patient and attentive. She doesn't understand the difference.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Имейлите в 23:30 показват, че работата продължава до късно, т.е. нервната ѝ система няма време да премине от мобилизация към покой. В нощите с лош сън на следващия ден тя е по-рязка. Изследването с ръководителите показва точно това: един и същ човек може да е груб в един ден и любезен в друг според качеството на съня си. Разликата не е в характера ѝ, а в нощта преди това.
+The 11:30 p.m. emails show that work goes on until late, so her nervous system has no time to move from mobilization to rest. After nights of poor sleep she is curter the next day. The leader study shows exactly this: the same person can be rude one day and kind the next, depending on the quality of their sleep. The difference is not in her character but in the night before.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Кой фактор изглежда особено важен за връзката между стреса и съня според обзора?</summary>
+<summary>1. According to the review, which factor seems especially important for the link between stress and sleep?</summary>
 
-Очакването на големи изисквания или усилие на следващия ден.
-
-</details>
-
-<details>
-<summary>2. Какво показва изследването със записите на съня при хора, които се тревожат за следващия работен ден?</summary>
-
-Че те имат по-малко от най-дълбоката фаза на съня, свързана с възстановяването.
+Anticipating high demands or effort the next day.
 
 </details>
 
 <details>
-<summary>3. В какви две посоки е връзката между работата и съня според двугодишното проследяване?</summary>
+<summary>2. What does the sleep-recording study show about people who worry about the next workday?</summary>
 
-Високите изисквания предсказват по-късни нарушения на съня, а нарушеният сън предсказва по-късно по-високо възприемани изисквания, повече стрес, по-малко подкрепа и по-малко контрол.
-
-</details>
-
-<details>
-<summary>4. Какво показва изследването с ръководителите и защо обяснението му трябва да се приема с внимание?</summary>
-
-Че след нощ с лошо качество на съня ръководителите са по-враждебни към подчинените, а ангажираността на екипа е по-ниска. Авторите го обясняват с изчерпване на самоконтрола, теория, която не се потвърждава при голямо повторение. Връзката е в данните, механизмът е отворен.
+That they have less of the deepest stage of sleep, the one linked to recovery.
 
 </details>
 
 <details>
-<summary>5. Защо сънят е „най-пълната форма на спиране“?</summary>
+<summary>3. According to the two-year follow-up, in what two directions does the link between work and sleep run?</summary>
 
-Защото за да навлезе в най-дълбокия сън, нервната система трябва да прецени, че е безопасно да намали бдителността. Всичко, което поддържа предвиждане и готовност, пречи на това.
+High demands predict later sleep disturbances, and disturbed sleep predicts later higher perceived demands, more stress, less support and less control.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. What does the leader study show, and why should its explanation be treated with caution?</summary>
 
-Сънят е мястото, където спирането се случва в най-голяма степен всеки ден, защото за да навлезе в дълбокия сън, нервната система трябва да прецени, че е безопасно да намали бдителността. Очакването на голямо изискване на следващия ден е особено свързано с нарушения на съня, а тревогата за него намалява най-дълбоката фаза. Връзката е в двете посоки: натоварването нарушава съня, а нарушеният сън прави работата да изглежда по-тежка и по-малко контролируема. Сънят на ръководителя се отразява на поведението му и на ангажираността на екипа, а липсата на сън отдалечава хората един от друг.
+That after a night of poor-quality sleep leaders are more hostile toward subordinates and team engagement is lower. The authors explain it by self-control depletion, a theory that did not hold up in a large replication. The association is in the data; the mechanism is open.
 
-**Следва:** Lesson 042 — Burnout: What Is Known. Какво става, когато натоварването, мисълта, готовността и липсата на възстановяване продължат дълго.
+</details>
+
+<details>
+<summary>5. Why is sleep "the most complete form of stopping"?</summary>
+
+Because to enter the deepest sleep, the nervous system has to judge that it is safe to lower vigilance. Anything that maintains prediction and readiness gets in the way of this.
+
+</details>
+
+## In brief
+
+Sleep is where stopping happens to the greatest degree every day, because to enter deep sleep the nervous system has to judge that it is safe to lower vigilance. Anticipating a high demand the next day is especially linked to sleep disturbance, and worry about it reduces the deepest stage. The link runs both ways: load disturbs sleep, and disturbed sleep makes work seem heavier and less controllable. A leader's sleep affects their behavior and the team's engagement, and lack of sleep pushes people apart.
+
+**Next:** Lesson 042 — Burnout: What Is Known. What happens when load, thought, readiness and a lack of recovery go on for a long time.
 
 ---
 
-## Източници
+## Sources
 
 1. Åkerstedt T (2006). Psychosocial stress and impaired sleep. *Scandinavian Journal of Work, Environment & Health*, 32(6), 493–501. DOI: [10.5271/sjweh.1054](https://doi.org/10.5271/sjweh.1054)
 2. Kecklund G, Åkerstedt T (2004). Apprehension of the subsequent working day is associated with a low amount of slow wave sleep. *Biological Psychology*, 66(2), 169–176. DOI: [10.1016/j.biopsycho.2003.10.004](https://doi.org/10.1016/j.biopsycho.2003.10.004)

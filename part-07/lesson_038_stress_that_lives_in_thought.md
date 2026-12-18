@@ -1,158 +1,158 @@
 # Lesson 038 — Stress That Lives in Thought
 
-**Основна концепция:** Продължителна мисловна активация  
-**Основа от NSS:** [NSS 012 — Heart Rate Variability and Vagal Tone](https://undercurremt.github.io/NSS/#/part-02/lesson_012_heart_rate_variability_and_vagal_tone), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
-**Предпоставки:** Lesson 006 — Uncertainty: Not Knowing as a Load  
-**Свързани уроци:** Lessons 033, 039, 040, 041
+**Core concept:** Prolonged activation through thought  
+**Foundation in NSS:** [NSS 012 — Heart Rate Variability and Vagal Tone](https://undercurremt.github.io/NSS/#/part-02/lesson_012_heart_rate_variability_and_vagal_tone), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
+**Prerequisites:** Lesson 006 — Uncertainty: Not Knowing as a Load  
+**Related lessons:** Lessons 033, 039, 040, 041
 
 ---
 
-> **Водещ въпрос:** Защо тялото остава мобилизирано и след като натоварването е свършило?
+> **Guiding question:** Why does the body stay mobilized after the load has ended?
 
-**Къде сме.** Част VI разглеждаше какво се случва с ума по време на работа. Част VII разглежда какво става след нея. Основното измерение тук е **спирането**: оценката дали натоварването може да приключи. Досега в курса спирането беше въпрос на условията: може ли човек да прекъсне, да откаже, да си почине. В тази част ще видим, че има и втори вид спиране, който не зависи от това дали работата е свършила, а от това дали тя е свършила в ума.
+**Where we are.** Part VI looked at what happens to the mind during work. Part VII looks at what happens after it. The main dimension here is **stopping**: the evaluation of whether the load can end. So far in the course, stopping has been a question of conditions: can a person interrupt, refuse, rest. In this part we will see that there is a second kind of stopping, which depends not on whether the work has ended but on whether it has ended in the mind.
 
-## 1. Неделята
+## 1. Sunday
 
-Ръководителка на проект има трудна среща в понеделник с клиент, който е недоволен. Подготовката е готова още в петък. Уикендът е свободен, времето е хубаво, тя е с близките си. Въпреки това в събота сутрин, в неделя следобед и в неделя вечер се улавя, че мислено води срещата: какво ще каже клиентът, какво ще отговори тя, какво ще стане, ако той поиска отстъпка. В понеделник сутрин е изморена, сякаш не е почивала.
+A project manager has a difficult meeting on Monday with an unhappy client. Her preparation is done on Friday. The weekend is free, the weather is nice, she is with her family. Even so, on Saturday morning, Sunday afternoon and Sunday evening she catches herself running the meeting in her head: what the client will say, how she will answer, what happens if he asks for a discount. On Monday morning she is tired, as if she had not rested.
 
-Нищо не се е случило през уикенда. Срещата още не е започнала. И все пак тялото е работило два дни.
+Nothing happened over the weekend. The meeting has not started yet. And still the body has been working for two days.
 
-## 2. Механизмът: стресът продължава, докато продължава мисълта
+## 2. The mechanism: stress lasts as long as the thought does
 
-**Хипотезата за упоритото мислене.** През 2006 г. е предложена идея, която променя начина, по който се гледа на стреса и здравето [1]. Дотогава моделите се съсредоточават главно върху реакцията по време на стресовото събитие. Авторите посочват, че тези реакции обикновено са кратки и сами по себе си рядко вредят. Вредно става, когато активирането **продължава**. А най-честият начин то да продължи е **упоритото мислене**: тревогата за това, което предстои, и превъртането на това, което е минало. Хипотезата е, че упоритото мислене удължава емоционалното и телесното активиране и преди, и след стресовото събитие. Авторите събират данни, че тревогата, превъртането и очакването на стрес са свързани с повишена активност на сърдечно-съдовата, хормоналната, имунната и вегетативната система.
+**The perseverative cognition hypothesis.** In 2006 an idea was proposed that changed how stress and health are viewed [1]. Until then, models focused mainly on the response during the stressful event. The authors point out that these responses are usually brief and rarely harmful in themselves. What becomes harmful is activation that **continues**. And the most common way for it to continue is **perseverative cognition**: worry about what is coming and rumination about what has passed. The hypothesis is that perseverative cognition prolongs emotional and bodily activation both before and after the stressful event. The authors gather data showing that worry, rumination and anticipation of stress are linked to increased activity of the cardiovascular, hormonal, immune and autonomic systems.
 
-**Какво показват данните.** Метаанализ от 2016 г. обединява 60 изследвания със здрави хора [2]. Той показва, че упоритото мислене е свързано с промени в сърдечно-съдовата, вегетативната и хормоналната активност. Сред показателите е и вариабилността на сърдечния ритъм, която в NSS 012 срещнахме като признак за това колко гъвкаво нервната система може да се върне към покой. Ефектът зависи от това дали се мери моментното мислене или склонността към него, дали става дума за тревога или за превъртане, и от качеството на изследванията.
+**What the data show.** A 2016 meta-analysis pooled 60 studies of healthy people [2]. It shows that perseverative cognition is associated with changes in cardiovascular, autonomic and hormonal activity. Among the measures is heart rate variability, which we met in NSS 012 as a sign of how flexibly the nervous system can return to rest. The effect depends on whether momentary thinking or the tendency toward it is measured, whether it is worry or rumination, and on the quality of the studies.
 
-**Мисълта не трябва да е осъзната.** По-късното развитие на същата теория, което срещнахме в Lesson 001, предполага, че голяма част от продължителното активиране може да идва от оценки на опасност, които не стигат до съзнанието [3]. Човек може да не мисли за работата и пак тялото му да е в готовност, защото нервната система не е получила сигнал, че е безопасно.
+**The thought does not have to be conscious.** A later development of the same theory, which we met in Lesson 001, suggests that much prolonged activation may come from evaluations of danger that do not reach awareness [3]. A person may not be thinking about work and still their body is on alert, because the nervous system has not received a signal that it is safe.
 
-## 3. Логиката: събитието свършва, оценката не
+## 3. The logic: the event ends, the evaluation does not
 
-*Тук тълкуваме.* Защо мисълта може да държи тялото мобилизирано, както самото събитие?
+*Here we interpret.* Why can a thought keep the body mobilized just as the event itself does?
 
-В Lesson 006 видяхме, че нервната система не чака опасността, за да реагира: тя реагира на това, което предвижда (NSS 003). Мисълта за срещата в понеделник е предвиждане. За нервната система тя е информация, че предстои нещо, за което трябва да е готова. Затова мобилизацията тръгва, макар срещата да е след два дни. Всяко ново превъртане е ново предвиждане и нов повод за готовност.
+In Lesson 006 we saw that the nervous system does not wait for danger to react: it reacts to what it predicts (NSS 003). The thought of the Monday meeting is a prediction. For the nervous system it is information that something is coming for which it must be ready. That is why mobilization starts, even though the meeting is two days away. Each new replay is a new prediction and a new reason for readiness.
 
-Същото важи и за миналото. Превъртането на трудна среща след края ѝ е повтаряне на ситуация, която не е приключила в оценката. Нервната система не различава ясно между това, което се случва, и това, което човек мислено преживява отново.
+The same applies to the past. Replaying a difficult meeting after it has ended is repeating a situation that has not ended in the evaluation. The nervous system does not clearly distinguish between what is happening and what a person is mentally reliving.
 
-Оттук следва нещо важно за курса. Досега **спирането** беше въпрос на условия: може ли човек да откаже, да прекъсне, да си тръгне. Упоритото мислене показва, че условията не стигат. Човек може да е вкъщи, да е в почивен ден, да няма нищо за правене, и все пак за нервната му система натоварването да не е спряло. Спирането изисква не само край на работата, а и край на оценката, че нещо предстои или че нещо не е приключило.
+From this follows something important for the course. So far, **stopping** has been a question of conditions: can a person refuse, interrupt, leave. Perseverative cognition shows that conditions are not enough. A person can be at home, on a day off, with nothing to do, and yet for their nervous system the load has not stopped. Stopping requires not only the end of work but the end of the evaluation that something is coming or that something has not finished.
 
-Това обяснява и защо упоритото мислене е толкова важно за здравето. Кратката реакция по време на трудна среща е нормална и полезна. Но ако след това идват часове превъртане, и преди нея дни тревога, общото време на мобилизация е многократно по-голямо от самото събитие. Именно продължителността, а не силата на реакцията, се натрупва като алостатичен товар (NSS 058).
+This also explains why perseverative cognition matters so much for health. A brief response during a difficult meeting is normal and useful. But if it is followed by hours of rumination, and preceded by days of worry, the total time in mobilization is many times longer than the event itself. It is the duration, not the strength, of the response that accumulates as allostatic load (NSS 058).
 
-## 4. Какво решава колко дълго продължава мисленето
+## 4. What decides how long the thinking goes on
 
-**Колко е отворено.** Незавършени задачи, неразрешени конфликти, предстоящи решения, за които няма информация, държат мисълта активна (Lesson 033).
+**How much is open.** Unfinished tasks, unresolved conflicts, upcoming decisions with no information keep the thought active (Lesson 033).
 
-**Колко е несигурно.** Колкото по-малко човек знае какво ще стане, толкова повече нервната система се опитва да го предвиди чрез мислене (Lesson 006).
+**How uncertain it is.** The less a person knows about what will happen, the more the nervous system tries to predict it through thinking (Lesson 006).
 
-**Колко е важно.** Събития, които засягат мястото на човека, неговата оценка или бъдещето му, се превъртат повече (Lesson 022).
+**How important it is.** Events that affect a person's place, their evaluation or their future are replayed more (Lesson 022).
 
-**Има ли влияние.** Когато човек може да направи нещо, мисълта има къде да отиде: към план и действие. Когато не може, тя се върти около същото.
+**Whether there is influence.** When a person can do something, the thought has somewhere to go: toward a plan and action. When they cannot, it circles around the same thing.
 
-**Какво прави човек вместо това.** Дейност, която изцяло ангажира вниманието, оставя по-малко място за упоритото мислене (Lesson 040).
+**What the person does instead.** An activity that fully engages attention leaves less room for perseverative cognition (Lesson 040).
 
-**Склонността на човека.** Хората се различават по склонността си към тревога и превъртане (Lesson 004). Но и при най-спокойните условията на работата могат да я усилят.
+**The person's tendency.** People differ in their tendency toward worry and rumination (Lesson 004). But even for the calmest, work conditions can intensify it.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Почивният ден не е почивка, ако работата е в ума.** Човек, който се връща от уикенд изморен, не непременно е работил. Може би е мислил за работата. За тялото разликата е малка.
+**A day off isn't rest if the work is in your head.** A person who comes back from a weekend tired did not necessarily work. They may have been thinking about work. For the body the difference is small.
 
-**Неделната вечер е тежка за мнозина.** Предстоящата седмица започва да се предвижда още преди да е дошла. Тревогата от неделя вечер е мобилизация за понеделник.
+**Sunday evening is hard for many people.** The coming week starts being predicted before it arrives. Sunday-evening anxiety is mobilization for Monday.
 
-**Неразрешеният конфликт струва повече от разрешения.** Трудният разговор продължава около час. Мисленето за това, което не е казано, може да продължи седмици.
+**An unresolved conflict costs more than a resolved one.** A difficult conversation lasts about an hour. Thinking about what was not said can last weeks.
 
-**Неяснотата е най-скъпа.** Съобщението „Да поговорим в понеделник“ в петък следобед дава на нервната система два дни за предвиждане без информация (Lesson 030).
+**Ambiguity is the most expensive.** A message saying "Let's talk on Monday" on a Friday afternoon gives the nervous system two days of predicting without information (Lesson 030).
 
-**Хората с най-голяма отговорност мислят най-много.** Те имат най-много отворени неща и най-много поводи за предвиждане. Това не винаги се вижда, защото те изглеждат спокойни, но то се натрупва.
+**The people with the most responsibility think the most.** They have the most open items and the most reasons to predict. This is not always visible, because they look calm, but it accumulates.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре упоритото мислене се усеща като мисли, които се връщат сами, като мислени разговори с колеги и клиенти, като трудност да присъстваш в това, което правиш в момента, като напрежение в тялото без видима причина, като умора след почивка.
+From the inside, perseverative cognition feels like thoughts that come back on their own, imaginary conversations with colleagues and clients, difficulty being present in what you are doing, tension in the body with no visible cause, tiredness after rest.
 
-Отвън се вижда като разсеяност в свободното време, проверяване на телефона за работни съобщения, разговори вкъщи, които се връщат към работата, трудно заспиване (Lesson 041), раздразнителност в неделя вечер.
+From outside it shows as distraction in free time, checking the phone for work messages, conversations at home that drift back to work, difficulty falling asleep (Lesson 041), irritability on Sunday evenings.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Мисленето за работа е знак за ангажираност.“** Мисленето, което води към решение, е полезно. Мисленето, което се върти около същото без изход, удължава мобилизацията без полза.
+**"Thinking about work is a sign of engagement."** Thinking that leads to a solution is useful. Thinking that circles around the same thing with no way out prolongs mobilization to no purpose.
 
-**„Ако не работи, значи почива.“** Тялото може да е мобилизирано само от мисълта [1, 2].
+**"If he's not working, he's resting."** The body can be mobilized by thought alone [1, 2].
 
-**„Стресът вреди със силата си.“** Хипотезата и данните сочат, че по-важна е продължителността на активирането, а не неговата сила [1].
+**"Stress harms through its intensity."** The hypothesis and the data point to the duration of activation, rather than its intensity, as more important [1].
 
-**„Ако не мисли за работата, значи е спокоен.“** Активирането може да продължи и без съзнателно мислене, ако нервната система не е получила сигнал за безопасност [3].
+**"If she's not thinking about work, she's calm."** Activation can continue without conscious thought if the nervous system has not received a safety signal [3].
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: кое е отворено; колко е несигурно; има ли влияние; колко дълго продължава мобилизацията в сравнение със самото събитие.
+For each situation, ask: what is open; how uncertain is it; is there influence; how long does mobilization last compared with the event itself.
 
-**Ситуация 1 (решена).** Ръководителката от началото на урока. Срещата е в понеделник, подготовката е готова в петък, а уикендът минава в мислено водене на срещата.
+**Situation 1 (worked).** The project manager from the start of the lesson. The meeting is on Monday, the preparation is done on Friday, and the weekend passes in mentally running the meeting.
 
-*Прочит.* Срещата е важна, засяга оценката ѝ пред клиента и вероятно пред собственото ѝ ръководство. Изходът е несигурен, защото не знае какво ще поиска клиентът. До понеделник тя не може да направи нищо, т.е. няма влияние. Мисълта няма къде да отиде, освен да предвижда. Всяко превъртане е ново предвиждане и нов повод за мобилизация. Срещата ще продължи час, но мобилизацията за нея е продължила два дни. Умората в понеделник не е от работата, а от продължителността на мобилизацията.
+*Reading.* The meeting is important; it affects how she is evaluated by the client and probably by her own management. The outcome is uncertain because she doesn't know what the client will ask for. Until Monday she can do nothing, so there is no influence. The thought has nowhere to go except prediction. Each replay is a new prediction and a new reason for mobilization. The meeting will last an hour, but mobilization for it has lasted two days. Her tiredness on Monday comes not from work but from the duration of mobilization.
 
-**Ситуация 2.** Инженер получава в петък в 17:30 съобщение от ръководителя си: „Трябва да обсъдим инцидента от сряда.“ Нищо повече. Цял уикенд се чуди дали ще има последствия. В понеделник се оказва, че ръководителят иска да обсъди подобрения в процеса.
+**Situation 2.** An engineer gets a message from his manager at 5:30 p.m. on Friday: "We need to discuss Wednesday's incident." Nothing more. All weekend he wonders whether there will be consequences. On Monday it turns out the manager wants to discuss process improvements.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Съобщението отваря нещо важно (оценката на работата му), несигурно (без информация какво точно), без влияние (не може да направи нищо до понеделник). Нервната система няма как да затвори въпроса и го предвижда отново и отново. Мобилизацията продължава два дни, а разговорът е безобиден. Едно изречение с контекст, например „нищо тревожно, искам да подобрим процеса“, би затворило оценката и би спестило уикенда.
+The message opens something important (the evaluation of his work), uncertain (no information on what exactly), without influence (he can do nothing until Monday). The nervous system has no way to close the question and predicts it again and again. Mobilization lasts two days, and the conversation is harmless. One sentence of context, for example "nothing to worry about, I want to improve the process", would close the evaluation and save the weekend.
 
 </details>
 
-**Ситуация 3.** Две колежки имат еднакво натоварване. Едната излиза от работа и рядко се сеща за нея до сутринта. Другата се връща мислено към деня всяка вечер. След година втората съобщава за повече умора и по-лош сън, макар работата им да е същата.
+**Situation 3.** Two colleagues have the same workload. One leaves work and rarely thinks about it until morning. The other goes back over the day in her head every evening. After a year, the second reports more fatigue and worse sleep, although their work is the same.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Натоварването през работния ден е еднакво, но продължителността на активирането е различна. При втората колежка мобилизацията продължава вечер чрез превъртане и предвиждане. Нейното общо време в мобилизация е по-голямо, а времето за възстановяване по-малко. Разликата може да идва от склонност, но и от различни условия, например повече отворени задачи или повече несигурност в нейната роля. Натрупаната разлика се вижда в умората и в съня.
+The load during the workday is the same, but the duration of activation is different. For the second colleague, mobilization continues in the evening through rumination and prediction. Her total time in mobilization is greater and her time for recovery smaller. The difference may come from a tendency, but also from different conditions, for example more open tasks or more uncertainty in her role. The accumulated difference shows in fatigue and sleep.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво твърди хипотезата за упоритото мислене?</summary>
+<summary>1. What does the perseverative cognition hypothesis claim?</summary>
 
-Че тревогата за бъдещето и превъртането на миналото удължават емоционалното и телесното активиране преди и след стресовите събития, и че именно това продължително активиране, а не кратките реакции по време на събитията, свързва стреса с влошеното здраве.
-
-</details>
-
-<details>
-<summary>2. Какво показва метаанализът от 2016 г.?</summary>
-
-Че упоритото мислене е свързано с промени в сърдечно-съдовата, вегетативната и хормоналната активност при здрави хора, като ефектът зависи от вида мислене, от начина на измерване и от качеството на изследванията.
+That worry about the future and rumination about the past prolong emotional and bodily activation before and after stressful events, and that it is this prolonged activation, not the brief responses during the events, that links stress with poorer health.
 
 </details>
 
 <details>
-<summary>3. Защо мисълта за предстоящо събитие може да мобилизира тялото?</summary>
+<summary>2. What does the 2016 meta-analysis show?</summary>
 
-Защото нервната система реагира на предвиденото, а мисълта за събитието е предвиждане. Всяко превъртане е нов сигнал, че предстои нещо, за което трябва да е готова.
-
-</details>
-
-<details>
-<summary>4. Какво добавя урокът към разбирането за спирането?</summary>
-
-Че спирането не е само въпрос на условия, като край на работата или почивен ден. То изисква и край на оценката, че нещо предстои или не е приключило. Без него тялото продължава да е мобилизирано, дори когато работата е спряла.
+That perseverative cognition is associated with changes in cardiovascular, autonomic and hormonal activity in healthy people, with the effect depending on the type of thinking, the measurement method and the quality of the studies.
 
 </details>
 
 <details>
-<summary>5. Ръководител пише в петък следобед: „Да поговорим в понеделник.“ Каква е цената?</summary>
+<summary>3. Why can the thought of an upcoming event mobilize the body?</summary>
 
-Съобщението отваря нещо важно без информация и без възможност за действие до понеделник. Нервната система на получателя може да предвижда разговора целия уикенд, т.е. да е мобилизирана два дни заради едно кратко изречение.
+Because the nervous system reacts to what it predicts, and the thought of the event is a prediction. Each replay is a new signal that something is coming for which it must be ready.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. What does the lesson add to the understanding of stopping?</summary>
 
-Стресовите събития обикновено са кратки. Вредата идва от активирането, което продължава след тях или започва преди тях. Най-честият път за това е упоритото мислене: тревогата за предстоящото и превъртането на миналото. Метаанализ на 60 изследвания свързва упоритото мислене с промени в сърдечно-съдовата, вегетативната и хормоналната активност. Активирането може да продължи и без съзнателна мисъл, ако нервната система не е получила сигнал за безопасност. Това разширява разбирането за спирането: не стига работата да свърши, трябва да свърши и оценката, че нещо предстои или не е приключило. Мисленето продължава по-дълго, когато нещо е отворено, несигурно, важно и без влияние.
+That stopping is not only a question of conditions, such as the end of work or a day off. It also requires the end of the evaluation that something is coming or has not finished. Without it, the body stays mobilized even when the work has stopped.
 
-**Следва:** Lesson 039 — Vigilance and Being On Call. Какво става, когато предвиждането не е мисъл, а изискване на самата работа: да си на разположение.
+</details>
+
+<details>
+<summary>5. A manager writes on Friday afternoon: "Let's talk on Monday." What is the cost?</summary>
+
+The message opens something important without information and without the possibility of action until Monday. The recipient's nervous system may predict the conversation all weekend, that is, be mobilized for two days because of one short sentence.
+
+</details>
+
+## In brief
+
+Stressful events are usually brief. The harm comes from activation that continues after them or starts before them. The most common route is perseverative cognition: worry about what is coming and rumination about the past. A meta-analysis of 60 studies links perseverative cognition with changes in cardiovascular, autonomic and hormonal activity. Activation can continue even without conscious thought if the nervous system has not received a safety signal. This widens the understanding of stopping: it is not enough for the work to end; the evaluation that something is coming or has not finished must end too. Thinking goes on longer when something is open, uncertain, important and beyond one's influence.
+
+**Next:** Lesson 039 — Vigilance and Being On Call. What happens when prediction is not a thought but a requirement of the job itself: being available.
 
 ---
 
-## Източници
+## Sources
 
 1. Brosschot JF, Gerin W, Thayer JF (2006). The perseverative cognition hypothesis: a review of worry, prolonged stress-related physiological activation, and health. *Journal of Psychosomatic Research*, 60(2), 113–124. DOI: [10.1016/j.jpsychores.2005.06.074](https://doi.org/10.1016/j.jpsychores.2005.06.074)
 2. Ottaviani C, Thayer JF, Verkuil B, Lonigro A, Medea B, Couyoumdjian A, Brosschot JF (2016). Physiological concomitants of perseverative cognition: a systematic review and meta-analysis. *Psychological Bulletin*, 142(3), 231–259. DOI: [10.1037/bul0000036](https://doi.org/10.1037/bul0000036)
