@@ -1,160 +1,160 @@
 # Lesson 035 — Too Little: Underload and Boredom
 
-**Основна концепция:** Недонатоварване и скука  
-**Основа от NSS:** [NSS 020 — Blended States: Play](https://undercurremt.github.io/NSS/#/part-03/lesson_020_blended_states_play), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
-**Предпоставки:** Lesson 032 — Mental Effort and Fatigue  
-**Свързани уроци:** Lessons 025, 036, 043, 044
+**Core concept:** Underload and boredom  
+**Foundation in NSS:** [NSS 020 — Blended States: Play](https://undercurremt.github.io/NSS/#/part-03/lesson_020_blended_states_play), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
+**Prerequisites:** Lesson 032 — Mental Effort and Fatigue  
+**Related lessons:** Lessons 025, 036, 043, 044
 
 ---
 
-> **Водещ въпрос:** Защо твърде малкото натоварване и липсата на предизвикателство също натоварват?
+> **Guiding question:** Why do too little load and a lack of challenge also weigh on people?
 
-**Къде сме.** Досега в тази част натоварването идваше от твърде много: усилие, прекъсвания, шум. Този урок разглежда обратното: работа, в която има твърде малко за вниманието или твърде малко смисъл. Основното измерение е **смисълът**: оценката дали това, което човек прави, води до нещо, което има значение. Ще видим, че скуката не е липса на натоварване, а негов отделен вид.
+**Where we are.** So far in this part, load came from too much: effort, interruptions, noise. This lesson looks at the opposite: work with too little for attention or too little meaning. The main dimension is **meaning**: the evaluation of whether what a person does leads to something that matters. We will see that boredom is not an absence of load but a distinct kind of it.
 
-## 1. Повишението, което не беше
+## 1. The move that wasn't a step up
 
-Опитна специалистка по данни е преместена в нов екип след реорганизация. Новата ѝ роля е да поддържа отчети, които вече работят. Задачите са малко и прости. В първите седмици се радва на спокойствието. След два месеца е по-изморена, отколкото е била в най-натоварения период на предишната си работа. Не може да се съсредоточи дори в малкото, което има да прави, проверява телефона постоянно, денят ѝ се струва безкраен. Започва да се пита дали не е изгубила способностите си.
+An experienced data specialist is moved to a new team after a reorg. Her new role is to maintain reports that already work. The tasks are few and simple. In the first weeks she enjoys the calm. After two months she is more tired than she was in the busiest period of her previous job. She can't concentrate even on the little she has to do, checks her phone constantly, and the day feels endless. She starts wondering whether she has lost her abilities.
 
-Колегите ѝ казват: „Какъв ти е проблемът, имаш лесна работа.“ Тя не знае какво да отговори.
+Her colleagues say: "What's your problem? You've got an easy job." She doesn't know what to say.
 
-## 2. Механизмът: скуката е неуспешно ангажиране
+## 2. The mechanism: boredom is failed engagement
 
-**Какво е скука.** Обзор, който събира философски, психологически и неврологични теории за скуката, предлага определение, основано на вниманието [1]. Скуката е неприятно състояние, при което човек **иска да бъде ангажиран с нещо удовлетворяващо, но не успява**. Той не може да задържи вниманието си върху това, което има пред себе си, и усеща, че причината е в средата. Важно е, че скуката не е просто отсъствие на дейност. Тя е желание за ангажираност, което не намира къде да отиде.
+**What boredom is.** A review bringing together philosophical, psychological and neurological theories of boredom proposes a definition based on attention [1]. Boredom is an unpleasant state in which a person **wants to be engaged with something satisfying but cannot manage it**. They cannot keep their attention on what is in front of them and feel that the cause lies in the environment. Importantly, boredom is not simply the absence of activity. It is a desire for engagement that finds nowhere to go.
 
-**Две отделни причини.** Модел от 2018 г. разделя скуката на две съставки [2]. Първата е **вниманието**: несъответствие между това, което задачата изисква, и умствените ресурси на човека. Тук е важно, че несъответствието може да е и в двете посоки: задачата може да е твърде лесна, но може да е и твърде трудна, за да се задържи вниманието. Втората е **смисълът**: несъответствие между дейността и целите, които човек цени, или липса на такива цели. Авторите показват в експерименти, че всяка от двете съставки сама може да предизвика скука.
+**Two separate causes.** A 2018 model divides boredom into two components [2]. The first is **attention**: a mismatch between what the task demands and the person's mental resources. Importantly, the mismatch can go either way: the task may be too easy, but it may also be too hard for attention to hold. The second is **meaning**: a mismatch between the activity and the goals a person values, or the absence of such goals. The authors show in experiments that each component alone can produce boredom.
 
-**Какво знаем.** Обзор на изследванията установява няколко постоянни връзки [3]. Скуката е свързана с негативни емоции, с мисли, които не са свързани със задачата, с усещане, че времето тече по-бавно, с намалено усещане за влияние и както с недостатъчна, така и с прекомерна стимулация. По отношение на телесното състояние данните са противоречиви: при някои хора и ситуации скуката е свързана с понижено, при други с повишено възбуждение.
+**What we know.** A review of the research establishes several consistent links [3]. Boredom is associated with negative emotions, with thoughts unrelated to the task, with a sense that time is passing more slowly, with a reduced sense of agency, and with both insufficient and excessive stimulation. As for bodily state, the data are contradictory: in some people and situations boredom is linked to lower arousal, in others to higher.
 
-**Колко неприятно е да няма нищо.** В поредица от изследвания хората са оставени сами в стая без телефон и без занимание, само със собствените си мисли, за до 15 минути [4]. Повечето го намират за неприятно. В едно от изследванията участниците имат възможност да си дадат лек електрически удар, който преди това са оценили като толкова неприятен, че биха платили, за да го избегнат. 67% от мъжете и 25% от жените си дават поне един удар. Резултатът е спорен и не трябва да се преувеличава, но показва колко силно хората предпочитат да правят нещо пред това да не правят нищо.
+**How unpleasant it is to have nothing.** In a series of studies people were left alone in a room without a phone or anything to do, with only their thoughts, for up to 15 minutes [4]. Most found it unpleasant. In one study participants had the option of giving themselves a mild electric shock that they had previously rated as so unpleasant they would pay to avoid it. 67% of men and 25% of women gave themselves at least one shock. The result is disputed and should not be overstated, but it shows how strongly people prefer doing something to doing nothing.
 
-## 3. Логиката: нервната система търси ангажираност
+## 3. The logic: the nervous system seeks engagement
 
-*Тук тълкуваме.* В NSS 063 срещнахме системата на подхода: нервната система е изградена да търси, да изследва, да се ангажира. Когато среда предлага достатъчно предизвикателство и смисъл, тази система работи и състоянието е съчетание от мобилизация и безопасност, близко до играта (NSS 020).
+*Here we interpret.* In NSS 063 we met the approach system: the nervous system is built to seek, to explore, to engage. When an environment offers enough challenge and meaning, this system works and the state is a blend of mobilization and safety, close to play (NSS 020).
 
-Скуката е сигнал, че това не се случва. Системата на подхода е активна, т.е. човекът иска да се ангажира, но не намира към какво. Това е важно: скуката не е почивка. Тя е мобилизация, която няма къде да отиде, или оттегляне, което идва след нея.
+Boredom is the signal that this is not happening. The approach system is active, that is, the person wants to engage, but finds nothing to engage with. This matters: boredom is not rest. It is mobilization with nowhere to go, or the withdrawal that comes after it.
 
-Затова скуката може да изглежда по два начина. При единия човекът е неспокоен, търси стимули, проверява телефона, прекъсва се сам. При другия е отпуснат, бавен, без енергия. И двата са отговор на една и съща оценка: тук няма какво да ангажира вниманието и няма смисъл.
+That is why boredom can look two ways. In one, the person is restless, seeks stimulation, checks the phone, interrupts themselves. In the other, they are slack, slow, without energy. Both are responses to the same evaluation: there is nothing here to engage attention, and no point.
 
-От гледна точка на шестте измерения скуката засяга най-пряко **смисъла**: нервната система оценява, че усилието не води до нищо ценно. Но тя засяга и **влиянието**: малката работа обикновено означава и малко решения, а скуката е свързана с намалено усещане за влияние [3].
+In terms of the six dimensions, boredom most directly affects **meaning**: the nervous system evaluates that effort leads to nothing of value. But it also affects **influence**: little work usually means few decisions, and boredom is associated with a reduced sense of agency [3].
 
-Специалистката от примера не е изгубила способностите си. Тя е в среда, в която способностите ѝ нямат приложение. Усещането, че времето тече бавно, трудността да се съсредоточи в малкото и умората са всичките предвидими части на тази оценка.
+The specialist in the example has not lost her abilities. She is in an environment where her abilities have no use. The sense that time is slow, the difficulty concentrating on the little there is and the fatigue are all predictable parts of this evaluation.
 
-## 4. Какво решава колко натоварва недонатоварването
+## 4. What decides how much underload weighs
 
-**Колко голямо е несъответствието.** Колкото по-голяма е разликата между способностите на човека и изискванията на задачата, толкова по-силна е скуката от вниманието [2].
+**How large the mismatch is.** The bigger the gap between a person's abilities and the task's demands, the stronger the attention-based boredom [2].
 
-**Има ли смисъл.** Проста задача, която има ясна полза, отегчава по-малко от проста задача, чийто смисъл не се вижда [2].
+**Whether there is meaning.** A simple task with a clear benefit is less boring than a simple task whose point is not visible [2].
 
-**Колко дълго.** Кратката скука е сигнал. Продължителната се натрупва и води към оттегляне.
+**How long it lasts.** Brief boredom is a signal. Prolonged boredom accumulates and leads toward withdrawal.
 
-**Има ли влияние.** Ако човекът може да промени задачата, да предложи нещо, да поеме нещо ново, скуката е временна. Ако не може, тя е постоянна.
+**Whether there is influence.** If the person can change the task, propose something, take on something new, boredom is temporary. If not, it is constant.
 
-**Какво казва средата.** В среда, в която натовареността е знак за стойност, малката работа добавя и социално натоварване: човекът се чувства по-малко ценен (Lesson 023).
+**What the environment says.** In an environment where being busy is a sign of worth, little work also adds social load: the person feels less valued (Lesson 023).
 
-**Какво е било преди.** Преходът от високо към ниско натоварване, както при специалистката, прави несъответствието по-видимо.
+**What came before.** A transition from high to low load, as with the specialist, makes the mismatch more visible.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Лесната работа“ не е лесна.** Хората, които имат твърде малко за правене, често са по-изморени и по-недоволни от тези, които имат твърде много. Околните рядко го разбират.
+**An "easy job" isn't easy.** People with too little to do are often more tired and more dissatisfied than those with too much. Those around them rarely understand.
 
-**Скуката прави хората да търсят прекъсвания.** Проверяването на телефона, постоянните съобщения, новините не винаги са разсейване от работата. Понякога са опит да се намери нещо, което ангажира вниманието.
+**Boredom makes people seek interruptions.** Checking the phone, constant messaging, the news are not always distraction from work. Sometimes they are an attempt to find something that engages attention.
 
-**Скучаещите правят грешки.** Простата задача, изпълнявана без ангажираност, е податлива на пропуски. Това ще видим по-подробно в Lesson 036.
+**Bored people make mistakes.** A simple task done without engagement is prone to lapses. We will see this in more detail in Lesson 036.
 
-**Опитните хора са по-изложени.** Колкото повече може човек, толкова по-лесно задачата става твърде проста за него.
+**Experienced people are more exposed.** The more a person can do, the more easily a task becomes too simple for them.
 
-**Скуката може да е признак, че смисълът е изгубен.** Когато човек казва, че му е скучно в работа, която преди е харесвал, често става дума не за задачите, а за това, че е престанал да вижда смисъла им (Lesson 044).
+**Boredom can be a sign that meaning has been lost.** When a person says they are bored in work they used to like, it is often not about the tasks but about having stopped seeing their point (Lesson 044).
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре скуката се усеща като бавно минаващо време, трудност да се съсредоточиш дори в малкото, неспокойство или обратното, тежест и липса на енергия, желание да правиш каквото и да е друго, раздразнение без повод, въпроси от вида „какво правя тук“.
+From the inside, boredom feels like time passing slowly, difficulty concentrating even on the little there is, restlessness or the opposite, heaviness and lack of energy, wanting to do anything else, irritation for no reason, questions like "what am I doing here".
 
-Отвън се вижда като често проверяване на телефона, търсене на разговори, удължаване на простите задачи, повече грешки в рутинните неща, цинизъм, а при продължителна скука като оттегляне и търсене на друга работа.
+From outside it shows as frequent phone checking, seeking conversation, stretching out simple tasks, more mistakes in routine things, cynicism, and with prolonged boredom, withdrawal and looking for another job.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Скуката е почивка.“** Скуката е неприятно състояние на неуспешно ангажиране. Почивката е състояние без изискване за ангажиране.
+**"Boredom is rest."** Boredom is an unpleasant state of failed engagement. Rest is a state with no demand to engage.
 
-**„Скучаещият е мързелив.“** Скуката включва желание за ангажираност, което не намира къде да отиде [1].
+**"A bored person is lazy."** Boredom includes a desire for engagement that finds nowhere to go [1].
 
-**„Скуката идва само от твърде лесното.“** Тя може да дойде и от твърде трудното, когато вниманието не може да се задържи, и от липсата на смисъл [2].
+**"Boredom comes only from things being too easy."** It can also come from things being too hard, when attention cannot hold, and from a lack of meaning [2].
 
-**„Опитът с електрическите удари доказва, че хората не понасят собствените си мисли.“** Той показва силно предпочитание към дейност пред бездействие при определени условия, но резултатите се тълкуват по различен начин и не трябва да се обобщават прекалено.
+**"The electric shock experiment proves that people can't stand their own thoughts."** It shows a strong preference for activity over inactivity under certain conditions, but the results are interpreted in different ways and should not be overgeneralized.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: съответстват ли изискванията на способностите; има ли смисъл; има ли влияние; колко дълго продължава; как изглежда състоянието.
+For each situation, ask: do the demands match the abilities; is there meaning; is there influence; how long has it lasted; what does the state look like.
 
-**Ситуация 1 (решена).** Специалистката от началото на урока. Малко и прости задачи, повече умора, отколкото в най-натоварения ѝ период, трудност да се съсредоточи, бавно минаващо време.
+**Situation 1 (worked).** The specialist from the start of the lesson. Few, simple tasks, more fatigue than in her busiest period, difficulty concentrating, time passing slowly.
 
-*Прочит.* Изискванията на работата са много под способностите ѝ, т.е. има несъответствие във вниманието. Поддържането на готови отчети не е свързано с целите, които тя цени, т.е. има и несъответствие в смисъла. Двете съставки се събират. Малкото задачи носят и малко решения, т.е. малко влияние. Нервната ѝ система е в състояние на търсене без обект: иска да се ангажира, но няма към какво. Умората не е от работата, а от оценката, че усилието не води до нищо. Тя не е изгубила способностите си, а е в среда, в която те нямат приложение.
+*Reading.* The job's demands are far below her abilities, so there is a mismatch in attention. Maintaining ready-made reports is not connected to the goals she values, so there is also a mismatch in meaning. The two components add up. Few tasks also mean few decisions, so little influence. Her nervous system is in a state of seeking without an object: it wants to engage but has nothing to engage with. The fatigue comes not from the work but from the evaluation that effort leads nowhere. She has not lost her abilities; she is in an environment where they have no use.
 
-**Ситуация 2.** Инженер, който обичайно е бил увлечен в работата си, започва да казва, че му е скучно, макар задачите му да са същите като преди година. Междувременно компанията е отменила продукта, за който работи, но екипът продължава да го поддържа до края на договорите.
+**Situation 2.** An engineer who was usually absorbed in his work starts saying he is bored, although his tasks are the same as a year ago. In the meantime the company has discontinued the product he works on, but the team keeps supporting it until the contracts run out.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Задачите не са се променили, т.е. съставката на вниманието е същата. Променил се е смисълът: работата вече не води към продукт с бъдеще. Скуката идва от несъответствие между дейността и целите, които той цени. Това показва, че скуката може да се появи без промяна в трудността, само от загуба на смисъл.
+The tasks have not changed, so the attention component is the same. What has changed is meaning: the work no longer leads toward a product with a future. The boredom comes from a mismatch between the activity and the goals he values. This shows that boredom can appear with no change in difficulty, from a loss of meaning alone.
 
 </details>
 
-**Ситуация 3.** Двама души в един екип получават една и съща рутинна задача. Единият, нов в професията, е съсредоточен и доволен. Другият, с десет години опит, се оплаква, че е непоносимо скучно, и я прави с грешки.
+**Situation 3.** Two people on a team get the same routine task. One, new to the profession, is focused and content. The other, with ten years' experience, complains that it is unbearably boring and does it with mistakes.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Задачата е еднаква, но несъответствието е различно. За новия тя съответства на способностите му и има смисъл като учене. За опитния тя е далеч под способностите му и не носи нищо ново. Скуката не е свойство на задачата, а на връзката между задачата и човека. Грешките на опитния са предвидими: вниманието му не се задържа върху нещо, което не го ангажира.
+The task is the same, but the mismatch is different. For the newcomer it matches his abilities and has meaning as learning. For the experienced one it is far below his abilities and brings nothing new. Boredom is not a property of the task but of the relationship between the task and the person. The experienced person's mistakes are predictable: his attention does not hold on something that doesn't engage him.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Как обзорът, основан на вниманието, определя скуката?</summary>
+<summary>1. How does the attention-based review define boredom?</summary>
 
-Като неприятно състояние, при което човек иска да бъде ангажиран с нещо удовлетворяващо, но не успява да задържи вниманието си, и усеща, че причината е в средата.
-
-</details>
-
-<details>
-<summary>2. Кои са двете съставки на скуката в модела от 2018 г.?</summary>
-
-Вниманието (несъответствие между изискванията на задачата и умствените ресурси, в двете посоки) и смисълът (несъответствие между дейността и целите, които човек цени). Всяка може да предизвика скука сама.
+As an unpleasant state in which a person wants to be engaged with something satisfying but cannot keep their attention on it, and feels that the cause lies in the environment.
 
 </details>
 
 <details>
-<summary>3. Защо скуката не е почивка?</summary>
+<summary>2. What are the two components of boredom in the 2018 model?</summary>
 
-Защото включва желание за ангажираност, което не намира обект. Тя е мобилизация без посока или оттегляне след нея, а не състояние без изисквания.
-
-</details>
-
-<details>
-<summary>4. Защо опитните хора са по-изложени на скука?</summary>
-
-Защото колкото повече може човек, толкова по-лесно задачата става твърде проста за него, т.е. толкова по-голямо е несъответствието във вниманието.
+Attention (a mismatch between the task's demands and mental resources, in either direction) and meaning (a mismatch between the activity and the goals a person values). Each can produce boredom on its own.
 
 </details>
 
 <details>
-<summary>5. Колега казва: „Как може да си изморен, като почти нищо не правиш?“ Как би обяснил?</summary>
+<summary>3. Why is boredom not rest?</summary>
 
-Че умората не идва от количеството работа, а от оценката, че усилието не води до нищо ценно и че вниманието няма към какво да се ангажира. Скуката е неприятно състояние, което изморява, а не липса на натоварване.
+Because it includes a desire for engagement that finds no object. It is mobilization without direction, or withdrawal after it, not a state without demands.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why are experienced people more exposed to boredom?</summary>
 
-Скуката не е липса на натоварване, а негов отделен вид: състояние, в което човек иска да се ангажира, но не успява. Тя има две съставки. Едната е несъответствие между изискванията на задачата и възможностите на човека, в двете посоки. Другата е несъответствие между дейността и целите, които той цени. Всяка може да предизвика скука сама. Скуката е свързана с негативни емоции, мисли извън задачата, бавно минаващо време и намалено усещане за влияние. Затова работата с твърде малко предизвикателство или смисъл може да изморява повече от натоварената, особено при опитни хора.
+Because the more a person can do, the more easily a task becomes too simple for them, so the greater the mismatch in attention.
 
-**Следва:** Lesson 036 — Supervising Automation. Особен случай на недонатоварване: когато работата е да гледаш как машина работи вместо теб.
+</details>
+
+<details>
+<summary>5. A colleague says: "How can you be tired when you hardly do anything?" How would you explain it?</summary>
+
+That fatigue does not come from the amount of work but from the evaluation that effort leads to nothing of value and that attention has nothing to engage with. Boredom is an unpleasant state that tires, not an absence of load.
+
+</details>
+
+## In brief
+
+Boredom is not an absence of load but a distinct kind of it: a state in which a person wants to engage but cannot. It has two components. One is a mismatch between the task's demands and the person's capabilities, in either direction. The other is a mismatch between the activity and the goals they value. Each can produce boredom on its own. Boredom is associated with negative emotions, off-task thoughts, time passing slowly and a reduced sense of agency. That is why work with too little challenge or meaning can be more tiring than busy work, especially for experienced people.
+
+**Next:** Lesson 036 — Supervising Automation. A special case of underload: when the job is to watch a machine work for you.
 
 ---
 
-## Източници
+## Sources
 
 1. Eastwood JD, Frischen A, Fenske MJ, Smilek D (2012). The unengaged mind: defining boredom in terms of attention. *Perspectives on Psychological Science*, 7(5), 482–495. DOI: [10.1177/1745691612456044](https://doi.org/10.1177/1745691612456044)
 2. Westgate EC, Wilson TD (2018). Boring thoughts and bored minds: the MAC model of boredom and cognitive engagement. *Psychological Review*, 125(5), 689–713. DOI: [10.1037/rev0000097](https://doi.org/10.1037/rev0000097)

@@ -1,160 +1,160 @@
 # Lesson 033 — Interruptions and Switching
 
-**Основна концепция:** Цената на превключването  
-**Основа от NSS:** [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain)  
-**Предпоставки:** Lesson 032 — Mental Effort and Fatigue  
-**Свързани уроци:** Lessons 005, 006, 034, 039
+**Core concept:** The cost of switching  
+**Foundation in NSS:** [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain)  
+**Prerequisites:** Lesson 032 — Mental Effort and Fatigue  
+**Related lessons:** Lessons 005, 006, 034, 039
 
 ---
 
-> **Водещ въпрос:** Какво се случва при всяко прекъсване и какво остава от предишната задача?
+> **Guiding question:** What happens with every interruption, and what is left of the previous task?
 
-**Къде сме.** В Lesson 032 видяхме, че усилието е оценка на цената, а умората е сигналът, че цената е висока. Този урок разглежда едно от най-честите неща, които увеличават цената: прекъсването. Засегнати са две измерения. **Влиянието**, защото при прекъсването някой друг решава къде отива вниманието ти. И **справянето**, защото всяко превключване има цена, която се натрупва незабелязано.
+**Where we are.** In Lesson 032 we saw that effort is an evaluation of cost and fatigue is the signal that the cost is high. This lesson looks at one of the most common things that raise the cost: interruption. Two dimensions are involved. **Influence**, because when you are interrupted someone else decides where your attention goes. And **coping**, because every switch has a cost that accumulates unnoticed.
 
-## 1. Денят без нищо свършено
+## 1. The day with nothing done
 
-Продуктов анализатор започва деня с план: да завърши анализ, който изисква два часа съсредоточаване. В 9:15 получава съобщение с въпрос. В 9:40 колега идва до бюрото. В 10:00 има кратка среща. В 10:30 идва имейл „спешно“. До обед е отговорил на седемнадесет неща и не е написал нито ред от анализа. Вечерта е изтощен и недоволен от себе си, макар да е работил непрекъснато.
+A product analyst starts the day with a plan: to finish an analysis that requires two hours of focus. At 9:15 he gets a message with a question. At 9:40 a colleague comes to his desk. At 10:00 there is a short meeting. At 10:30 an "urgent" email arrives. By lunch he has responded to seventeen things and has not written a single line of the analysis. In the evening he is exhausted and dissatisfied with himself, although he worked nonstop.
 
-Обичайното обяснение е „лоша организация на времето“. Но анализаторът не е решавал кога да бъде прекъснат. И не е почивал. Работил е целия ден, само че не по своята задача.
+The usual explanation is "poor time management". But the analyst did not decide when to be interrupted. And he did not rest. He worked all day, just not on his own task.
 
-## 2. Механизмът: превключването струва, а прекъснатото остава
+## 2. The mechanism: switching costs, and what is interrupted stays
 
-**Цената на самото превключване.** В лабораторни изследвания хората редуват прости задачи, например да преценят дали едно число е четно, а после дали е по-голямо от пет [1]. Веднага след смяна на задачата те отговарят по-бавно и правят повече грешки, отколкото когато повтарят същата задача. Тази **цена на превключването** намалява, ако човек има време да се подготви, но не изчезва. Тя съществува дори при прости, добре упражнявани задачи и дори когато смяната е предвидима.
+**The cost of switching itself.** In laboratory studies people alternate between simple tasks, for example judging whether a number is even and then whether it is greater than five [1]. Immediately after a task change they respond more slowly and make more errors than when repeating the same task. This **switch cost** decreases if a person has time to prepare, but it does not disappear. It exists even with simple, well-practiced tasks and even when the change is predictable.
 
-**Остатъкът от вниманието.** Поредица от изследвания проверява какво става с вниманието, когато човек премине от една работна задача към друга [2]. Хората, които оставят първата задача незавършена, продължават да мислят за нея, докато работят по втората, и се справят с втората по-зле. Авторката нарича това **остатък от вниманието**. Едно от неочакваните открития е, че простото завършване на първата задача не винаги стига. Когато е завършена под натиск на срок, т.е. с ясен край, хората се откъсват от нея по-лесно и се справят по-добре със следващата.
+**Attention residue.** A series of studies examined what happens to attention when a person moves from one work task to another [2]. People who leave the first task unfinished keep thinking about it while working on the second and do worse on the second. The author calls this **attention residue**. One of the unexpected findings is that simply finishing the first task is not always enough. When it was finished under deadline pressure, that is, with a clear end, people detached from it more easily and did better on the next one.
 
-**Прекъснатата работа е по-бърза и по-напрегната.** В лабораторно изследване хората пишат отговори на имейли, като едни са прекъсвани, а други не [3]. Прекъснатите завършват задачата по-бързо, без да е по-лоша. Но съобщават за повече натоварване, стрес, раздразнение, напрежение от времето и усилие. Изглежда, че хората компенсират загубеното време, като работят по-бързо, и плащат за това с напрежение. Това е същият механизъм, който видяхме в Lesson 032: резултатът се пази, а цената се плаща другаде.
+**Interrupted work is faster and more stressful.** In a laboratory study people wrote replies to emails, some being interrupted and others not [3]. The interrupted ones finished the task faster, with no loss of quality. But they reported more workload, stress, frustration, time pressure and effort. It seems that people make up for lost time by working faster and pay for it with strain. This is the same mechanism we saw in Lesson 032: performance is protected and the cost is paid elsewhere.
 
-**Колко е разпокъсана работата.** Наблюдение на 24 души, работещи с информация, проследява как прекарват деня си [4]. Работата им е силно разпокъсана: те остават кратко време в една дейност, преди да превключат, а повече от половината от дейностите им са прекъсвани. Повечето прекъснати задачи се подновяват в същия ден, но между прекъсването и подновяването обикновено има поне две други дейности.
+**How fragmented work is.** An observational study of 24 information workers tracked how they spent their day [4]. Their work was highly fragmented: they stayed in one activity for a short time before switching, and more than half of their activities were interrupted. Most interrupted tasks were resumed the same day, but between the interruption and the resumption there were usually at least two other activities.
 
-## 3. Логиката: прекъсването отнема контрол и оставя нещо отворено
+## 3. The logic: interruption takes away control and leaves something open
 
-*Тук тълкуваме.* Защо прекъсването струва повече от секундите, които отнема?
+*Here we interpret.* Why does an interruption cost more than the seconds it takes?
 
-Първо, то отнема **влияние**. Вниманието е едно от малкото неща в работата, за които човек сам решава. При прекъсването някой друг решава къде да отиде то. Както видяхме в Lesson 005, нервната система следи дали действията на човека определят хода на нещата. Ден от прекъсвания е ден, в който хода го определят другите.
+First, it takes away **influence**. Attention is one of the few things at work that a person decides for themselves. When interrupted, someone else decides where it goes. As we saw in Lesson 005, the nervous system tracks whether a person's actions determine the course of things. A day of interruptions is a day in which the course is set by others.
 
-Второ, прекъснатата задача остава **отворена**. Мозъкът, който предвижда (NSS 054), не затваря нещо, което не е завършено. Той държи наготове какво е било направено, какво предстои, какво не трябва да се забрави. Това е остатъкът от вниманието. Нервната система не може да приключи мобилизацията за тази задача, защото тя не е приключила. Всяко ново прекъсване отваря още една. В края на деня човек носи в ума си пет или шест незавършени неща, всяко от които изисква малко внимание.
+Second, the interrupted task stays **open**. The predicting brain (NSS 054) does not close something that is unfinished. It keeps at the ready what has been done, what comes next, what must not be forgotten. This is attention residue. The nervous system cannot end the mobilization for this task, because the task has not ended. Each new interruption opens another one. By the end of the day a person carries five or six unfinished things in mind, each requiring a little attention.
 
-Трето, прекъсването е **непредвидимо**. Анализаторът не знае кога ще бъде следващото. Затова нервната система поддържа леко повишена готовност през цялото време (Lesson 006). Дори в моментите без прекъсване съсредоточаването е по-плитко, защото следващото може да дойде всеки момент.
+Third, interruption is **unpredictable**. The analyst does not know when the next one will come. So the nervous system maintains slightly elevated readiness the whole time (Lesson 006). Even in the moments without interruption, focus is shallower, because the next one could come at any moment.
 
-Затова умората от ден с прекъсвания е непропорционална на свършената работа. Сметката включва цената на всяко превключване, на всяка отворена задача и на постоянната готовност.
+That is why fatigue from a day of interruptions is out of proportion to the work done. The calculation includes the cost of every switch, of every open task and of constant readiness.
 
-## 4. Какво решава колко струва прекъсването
+## 4. What decides how much an interruption costs
 
-**Кой решава.** Прекъсване, което човек сам избира, например почивка в удобен момент, струва по-малко от прекъсване, наложено отвън.
+**Who decides.** An interruption a person chooses, for example a break at a convenient moment, costs less than one imposed from outside.
 
-**В какъв момент.** Прекъсване в края на част от задачата оставя по-малко остатък от прекъсване в средата на мисъл.
+**At what moment.** An interruption at the end of a part of the task leaves less residue than one in the middle of a thought.
 
-**Има ли ясен край.** Задача, оставена с ясна точка, до която е стигнато, и с бележка какво следва, се отпуска по-лесно от задача, изоставена насред [2].
+**Whether there is a clear end.** A task left at a clear point, with a note about what comes next, is released more easily than one abandoned midway [2].
 
-**Колко сложна е задачата.** Колкото повече неща трябва да се държат в ума, толкова по-голяма е цената на превключването и толкова повече остава отворено.
+**How complex the task is.** The more that has to be held in mind, the greater the switch cost and the more remains open.
 
-**Колко предвидими са прекъсванията.** Прекъсвания в определени часове позволяват подготовка. Прекъсвания по всяко време изискват постоянна готовност.
+**How predictable the interruptions are.** Interruptions at set times allow preparation. Interruptions at any time require constant readiness.
 
-**Колко са отворените задачи.** Всяка незавършена задача добавя своя остатък. Цената не е от едно прекъсване, а от натрупването.
+**How many tasks are open.** Each unfinished task adds its own residue. The cost comes not from one interruption but from the accumulation.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Бърз въпрос“ не е бърз.** Въпросът отнема две минути на този, който пита. На този, който отговаря, той отнема превключване, остатък от вниманието и време да се върне. Цената е асиметрична и питащият не я вижда.
+**A "quick question" isn't quick.** The question takes two minutes for the person asking. For the person answering, it takes a switch, attention residue and time to get back. The cost is asymmetric, and the asker doesn't see it.
 
-**Хората, които „винаги отговарят веднага“, плащат цена.** Бързият отговор изглежда като ефективност. Но всеки бърз отговор е превключване и всеки отваря нещо ново.
+**People who "always reply right away" pay a cost.** A fast reply looks like efficiency. But every fast reply is a switch, and each one opens something new.
 
-**Хората се прекъсват сами.** Когато средата е пълна с прекъсвания, хората започват сами да проверяват съобщенията, дори когато никой не ги търси. Нервната система, свикнала на непредвидимост, проверява дали нещо не е дошло.
+**People interrupt themselves.** When the environment is full of interruptions, people start checking messages on their own, even when nobody is looking for them. A nervous system used to unpredictability checks whether something has come in.
 
-**Ден без прекъсвания е усещан като облекчение.** Не защото е по-лек, а защото в него човек решава къде отива вниманието му.
+**A day without interruptions feels like relief.** Not because it is lighter, but because on that day a person decides where their attention goes.
 
-**Многозадачността е превключване.** Хората, които казват, че работят по няколко неща едновременно, всъщност превключват бързо между тях. Цената на превключването не изчезва с опита [1].
+**Multitasking is switching.** People who say they work on several things at once are actually switching quickly between them. The switch cost does not disappear with experience [1].
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре цената на прекъсванията се усеща като трудност да се върнеш към задачата, като мисли за предишното нещо, докато правиш следващото, като усещане за много работа и малко свършено, като напрежение без ясен източник, като раздразнение към следващото прекъсване, несъразмерно с него.
+From the inside, the cost of interruptions feels like difficulty getting back to the task, thinking about the previous thing while doing the next one, a sense of a lot of work and little done, tension with no clear source, irritation at the next interruption out of proportion to it.
 
-Отвън се вижда като много отворени задачи, повече грешки в детайлите, работа извън работно време, когато „най-после е тихо“, и като хора, които си слагат слушалки, блокират календара или работят от вкъщи, за да могат да довършат нещо.
+From outside it shows as many open tasks, more errors in details, work outside working hours when "it's finally quiet", and people who put on headphones, block their calendar or work from home so they can finish something.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Това е въпрос на организация на времето.“** Организацията помага, но когато прекъсванията идват отвън, човекът не контролира основното: кога ще бъде прекъснат.
+**"It's a matter of time management."** Organization helps, but when interruptions come from outside, the person does not control the main thing: when they will be interrupted.
 
-**„Опитните хора не плащат цена на превключването.“** Лабораторните данни показват, че цената остава дори при упражнени задачи [1].
+**"Experienced people don't pay a switch cost."** Laboratory data show that the cost remains even with practiced tasks [1].
 
-**„Ако резултатът е добър, прекъсванията не са проблем.“** Хората компенсират със скорост и плащат с напрежение [3]. Резултатът може да е добър, а цената да е висока.
+**"If the result is good, interruptions aren't a problem."** People compensate with speed and pay with strain [3]. The result may be good and the cost high.
 
-**„Завърших задачата, значи съм свободен.“** Не винаги. Без ясен край вниманието може да остане при нея [2].
+**"I finished the task, so I'm free."** Not always. Without a clear end, attention can stay with it [2].
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: кой решава кога се превключва; колко задачи остават отворени; предвидими ли са прекъсванията; какво компенсира човекът и с каква цена.
+For each situation, ask: who decides when to switch; how many tasks stay open; are the interruptions predictable; what is the person compensating for and at what cost.
 
-**Ситуация 1 (решена).** Анализаторът от началото на урока. Седемнадесет неща до обед, нито ред от анализа, изтощение вечерта.
+**Situation 1 (worked).** The analyst from the start of the lesson. Seventeen things by lunch, not a line of the analysis, exhaustion in the evening.
 
-*Прочит.* През целия ден някой друг е решавал къде отива вниманието му, т.е. той е загубил влияние върху собствената си работа. Всяко прекъсване е изисквало превключване, а анализът е оставал отворен в ума му като незавършена задача, която отнема внимание. Тъй като не е знаел кога ще дойде следващото прекъсване, нервната му система е поддържала постоянна готовност. Изтощението му е сбор от цената на седемнадесет превключвания, на една постоянно отворена задача и на готовността. Недоволството от себе си е погрешно насочено: проблемът не е в организацията му, а в това, че не е имал контрол върху времето си.
+*Reading.* All day someone else decided where his attention went, so he lost influence over his own work. Each interruption required a switch, and the analysis stayed open in his mind as an unfinished task taking up attention. Since he didn't know when the next interruption would come, his nervous system maintained constant readiness. His exhaustion is the sum of the cost of seventeen switches, of one constantly open task and of readiness. His dissatisfaction with himself is misdirected: the problem is not his organization but the fact that he had no control over his time.
 
-**Ситуация 2.** Мениджърка въвежда в екипа си правило: всеки отговаря на съобщения в рамките на петнадесет минути. Скоростта на отговорите се подобрява. След два месеца екипът е по-уморен и сложните задачи закъсняват.
+**Situation 2.** A manager introduces a rule in her team: everyone replies to messages within fifteen minutes. Response times improve. Two months later the team is more tired and complex tasks are running late.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Правилото превръща всяко съобщение в задължително прекъсване, т.е. отнема на хората контрола върху вниманието им. То прави и прекъсванията непредвидими: всяко може да дойде по всяко време и всяко трябва да бъде обработено бързо. Нервната система поддържа постоянна готовност и никога не стига до дълбоко съсредоточаване. Простите задачи вървят бързо, защото понасят превключването. Сложните закъсняват, защото изискват дълги периоди, които вече не съществуват.
+The rule turns every message into a mandatory interruption, taking away people's control over their attention. It also makes interruptions unpredictable: any one can come at any time and each must be handled quickly. The nervous system maintains constant readiness and never gets to deep focus. Simple tasks go fast because they tolerate switching. Complex ones run late because they require long stretches that no longer exist.
 
 </details>
 
-**Ситуация 3.** Програмист завършва функционалност в петък следобед, без да я пусне, защото тестовете не минават. През уикенда постоянно мисли за нея и не може да си почине. В понеделник оправя проблема за двадесет минути.
+**Situation 3.** A developer finishes a feature on Friday afternoon without shipping it, because the tests are failing. All weekend he keeps thinking about it and cannot rest. On Monday he fixes the problem in twenty minutes.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Задачата е оставена отворена, без ясен край. Нервната система, която предвижда, продължава да я държи наготове, защото не е приключила. Това е остатъкът от вниманието, пренесен в почивката. Проблемът е бил малък, но отвореността е била голяма. Ясна точка в петък, например записано какво точно не работи и какъв е следващият ход, би могла да намали остатъка, защото дава на задачата временен край.
+The task was left open, without a clear end. The predicting nervous system keeps holding it at the ready, because it has not finished. This is attention residue carried into the time off. The problem was small, but the openness was large. A clear stopping point on Friday, for example writing down exactly what isn't working and what the next step is, could reduce the residue, because it gives the task a temporary end.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво е цената на превключването и изчезва ли тя с подготовка?</summary>
+<summary>1. What is the switch cost, and does it disappear with preparation?</summary>
 
-Забавянето и повечето грешки веднага след смяна на задачата в сравнение с повторение на същата. Подготовката я намалява, но не я премахва, дори при прости и предвидими задачи.
-
-</details>
-
-<details>
-<summary>2. Какво е остатък от вниманието и какво помага да се намали?</summary>
-
-Продължаващото мислене за предишна задача, докато човек работи по следващата, което влошава работата по нея. По-лесно се намалява, когато предишната задача има ясен край.
+The slowing and extra errors immediately after a task change compared with repeating the same task. Preparation reduces it but does not remove it, even with simple and predictable tasks.
 
 </details>
 
 <details>
-<summary>3. Какво показва изследването с прекъснатите имейли за цената на прекъсването?</summary>
+<summary>2. What is attention residue, and what helps reduce it?</summary>
 
-Че прекъснатите хора завършват задачата по-бързо и без по-лош резултат, но съобщават за повече натоварване, стрес, раздразнение, напрежение от времето и усилие. Компенсират със скорост и плащат с напрежение.
-
-</details>
-
-<details>
-<summary>4. Кои три неща прави прекъсването според тълкуванието в урока?</summary>
-
-Отнема влияние върху собственото внимание; оставя задачата отворена; прави средата непредвидима и изисква постоянна готовност.
+Continued thinking about a previous task while working on the next one, which worsens work on it. It is reduced more easily when the previous task has a clear end.
 
 </details>
 
 <details>
-<summary>5. Колега казва: „Питам само по един бърз въпрос.“ Защо цената за отговарящия е по-голяма?</summary>
+<summary>3. What does the interrupted email study show about the cost of interruption?</summary>
 
-Защото за отговарящия въпросът включва превключване, остатък от вниманието към прекъснатата задача и време да се върне към нея. Питащият вижда само двете минути на отговора.
+That interrupted people finish the task faster and with no worse result, but report more workload, stress, frustration, time pressure and effort. They compensate with speed and pay with strain.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. According to the interpretation in the lesson, what three things does an interruption do?</summary>
 
-Всяко превключване между задачи има цена, която не изчезва нито с опит, нито с подготовка. Незавършената задача остава в ума и отнема внимание от следващата. Прекъснатите хора често компенсират със скорост, но плащат с напрежение. Работата на много хора е силно разпокъсана. Прекъсването отнема влияние върху собственото внимание, оставя задачи отворени и прави средата непредвидима. Затова денят от прекъсвания изморява несъразмерно на свършеното, а цената зависи от това кой решава, кога, дали задачата има ясен край и колко неща остават отворени.
+It takes away influence over one's own attention; it leaves the task open; it makes the environment unpredictable and requires constant readiness.
 
-**Следва:** Lesson 034 — Noise and Open Space: The Physical Environment. Какво регистрира нервната система в шумна и открита среда, дори когато човек вече не забелязва шума.
+</details>
+
+<details>
+<summary>5. A colleague says: "I'm only asking one quick question." Why is the cost greater for the person answering?</summary>
+
+Because for the person answering, the question involves a switch, attention residue toward the interrupted task and time to get back to it. The asker sees only the two minutes of the answer.
+
+</details>
+
+## In brief
+
+Every switch between tasks has a cost that disappears neither with experience nor with preparation. An unfinished task stays in the mind and takes attention away from the next one. Interrupted people often compensate with speed but pay with strain. Many people's work is highly fragmented. Interruption takes away influence over one's own attention, leaves tasks open and makes the environment unpredictable. That is why a day of interruptions is tiring out of proportion to what was done, and the cost depends on who decides, when, whether the task has a clear end and how many things remain open.
+
+**Next:** Lesson 034 — Noise and Open Space: The Physical Environment. What the nervous system registers in a noisy, open environment, even when a person no longer notices the noise.
 
 ---
 
-## Източници
+## Sources
 
 1. Monsell S (2003). Task switching. *Trends in Cognitive Sciences*, 7(3), 134–140. DOI: [10.1016/S1364-6613(03)00028-7](https://doi.org/10.1016/S1364-6613(03)00028-7)
 2. Leroy S (2009). Why is it so hard to do my work? The challenge of attention residue when switching between work tasks. *Organizational Behavior and Human Decision Processes*, 109(2), 168–181. DOI: [10.1016/j.obhdp.2009.04.002](https://doi.org/10.1016/j.obhdp.2009.04.002)

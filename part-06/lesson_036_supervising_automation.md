@@ -1,162 +1,162 @@
 # Lesson 036 — Supervising Automation
 
-**Основна концепция:** Надзор над автоматизация  
-**Основа от NSS:** [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 065 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-08/lesson_065_habituation_and_sensitization)  
-**Предпоставки:** Lesson 032 — Mental Effort and Fatigue  
-**Свързани уроци:** Lessons 020, 021, 035, 039
+**Core concept:** Supervising automation  
+**Foundation in NSS:** [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 065 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-08/lesson_065_habituation_and_sensitization)  
+**Prerequisites:** Lesson 032 — Mental Effort and Fatigue  
+**Related lessons:** Lessons 020, 021, 035, 039
 
 ---
 
-> **Водещ въпрос:** Защо проверката на работа, извършена от машина, е по-трудна за вниманието, отколкото изглежда, и защо хората започват да ѝ се доверяват без проверка?
+> **Guiding question:** Why is checking work done by a machine harder on attention than it looks, and why do people start trusting it without checking?
 
-**Къде сме.** В Lesson 020 видяхме какво става с ученето, когато инструментът мисли вместо нас. Този урок разглежда друга страна на същото: какво става с **вниманието**, когато работата на човека е да проверява работата на машината. Засегнати са две измерения. **Влиянието**, защото човекът вече не прави нещата, а само ги гледа. И **справянето**, защото надзорът изглежда лесен, а е една от най-трудните задачи за вниманието.
+**Where we are.** In Lesson 020 we saw what happens to learning when the tool thinks for us. This lesson looks at another side of the same thing: what happens to **attention** when a person's job is to check the machine's work. Two dimensions are involved. **Influence**, because the person no longer does things but only watches them. And **coping**, because supervision looks easy but is one of the hardest tasks for attention.
 
-## 1. Прегледът на кода
+## 1. The code review
 
-Екип започва да използва инструмент с изкуствен интелект, който пише голяма част от кода. Работата на опитните програмисти се променя: вместо да пишат, те преглеждат. Първите седмици преглеждат внимателно, намират грешки, поправят. След три месеца инструментът греши рядко. Прегледите стават все по-бързи. Един ден в продукцията излиза грешка в обработката на плащания, която е била в кода, минал през два прегледа. И двамата прегледали казват, че кодът „изглеждал наред“.
+A team starts using an AI tool that writes much of its code. The experienced developers' work changes: instead of writing, they review. In the first weeks they review carefully, find errors, fix them. After three months the tool rarely makes mistakes. Reviews get faster and faster. One day a bug in payment processing reaches production; the code went through two reviews. Both reviewers say the code "looked fine".
 
-Обичайното обяснение е небрежност. Но и двамата са опитни и съвестни. Нещо в самата задача е направило грешката трудна за откриване.
+The usual explanation is carelessness. But both are experienced and conscientious. Something in the task itself made the error hard to catch.
 
-## 2. Механизмът: бдителността е тежка, а доверието се учи
+## 2. The mechanism: vigilance is hard, and trust is learned
 
-**Вниманието спада с времето.** По време на Втората световна война се забелязва, че операторите на радари пропускат все повече сигнали към края на дежурството си. За да изследва това, психолог създава прост тест: стрелка, подобна на часовникова, се движи на малки стъпки, а понякога прави двойна стъпка [1]. Задачата е да се забележат двойните стъпки, които са редки и непредвидими. Откриването спада осезаемо още след първия половин час. Това спадане на бдителността е едно от най-стабилните открития в изследванията на вниманието.
+**Attention declines over time.** During the Second World War it was noticed that radar operators missed more and more signals toward the end of their watch. To study this, a psychologist created a simple test: a pointer, like a clock hand, moves in small steps and occasionally makes a double step [1]. The task is to notice the double steps, which are rare and unpredictable. Detection drops noticeably within the first half hour. This vigilance decrement is one of the most robust findings in attention research.
 
-**Бдителността не е лесна.** Дълго време се смяташе, че задачите за наблюдение са леки и че спадането идва от недостатъчна стимулация, т.е. от скука. Обзор на десетилетия изследвания стига до обратното [2]. Хората оценяват натоварването при задачи за бдителност като високо. Мозъчните показатели и субективните оценки показват, че наблюдението изисква тежка умствена работа и е стресиращо. Да чакаш рядко събитие, което не знаеш кога ще дойде, е изтощително.
+**Vigilance is not easy.** For a long time monitoring tasks were thought to be light, with the decline coming from insufficient stimulation, that is, from boredom. A review of decades of research concludes the opposite [2]. People rate the workload of vigilance tasks as high. Brain measures and subjective ratings show that monitoring requires hard mental work and is stressful. Waiting for a rare event when you don't know when it will come is exhausting.
 
-**Доверието в автоматизацията се учи.** Обзор на изследванията на работата с автоматизирани системи описва две свързани явления [3]. Първото е **самоуспокояването**: когато автоматизацията е надеждна, хората постепенно я наблюдават по-малко, особено когато имат и други задачи. Второто е **пристрастието към автоматизацията**: хората приемат препоръката на системата и пропускат грешки, които тя не е отбелязала, или следват грешна препоръка, въпреки че имат информация, която я опровергава. И двете се срещат и при начинаещи, и при експерти. Те не изчезват с проста практика, а пристрастието не може да бъде предотвратено само с обучение или инструкции.
+**Trust in automation is learned.** A review of research on working with automated systems describes two related phenomena [3]. The first is **complacency**: when automation is reliable, people gradually monitor it less, especially when they have other tasks too. The second is **automation bias**: people accept the system's recommendation and miss errors it did not flag, or follow a wrong recommendation even though they have information that contradicts it. Both occur in novices and in experts. They do not disappear with simple practice, and the bias cannot be prevented by training or instructions alone.
 
-**Иронията.** Още през 1983 г. е описано това, което авторката нарича **ирониите на автоматизацията** [4]. Колкото по-добре работи автоматизацията, толкова по-рядко човекът упражнява уменията, които ще му трябват, когато тя се провали. А когато се провали, от него се очаква да поеме точно в най-трудния и необичаен момент. Автоматизацията не премахва трудностите за човека. Тя ги концентрира в редките моменти, в които той е най-малко подготвен.
+**The irony.** As early as 1983, what the author called the **ironies of automation** were described [4]. The better automation works, the less often the human practices the skills they will need when it fails. And when it fails, they are expected to take over at exactly the hardest and most unusual moment. Automation does not remove difficulties for the human. It concentrates them in the rare moments when the human is least prepared.
 
-## 3. Логиката: вниманието се учи от опита
+## 3. The logic: attention learns from experience
 
-*Тук тълкуваме.* Защо добрите и съвестни хора пропускат грешките на машината?
+*Here we interpret.* Why do good, conscientious people miss the machine's errors?
 
-Първо, наблюдението изисква внимание без **влияние**. Човекът не прави нищо, само чака. Нервната система получава изискване за постоянна готовност, но не получава обратна връзка от собствените си действия. Това е тежко именно защото няма какво да се направи (Lesson 035, Lesson 005).
+First, monitoring requires attention without **influence**. The person does nothing; they only wait. The nervous system receives a demand for constant readiness but gets no feedback from its own actions. This is hard precisely because there is nothing to do (Lesson 035, Lesson 005).
 
-Второ, нервната система **учи**. В NSS 065 видяхме привикването: когато нещо се повтаря без последствия, реакцията към него отслабва. Когато машината е права сто пъти, нервната система научава, че проверката не носи нищо. Това е правилна оценка за досегашния опит. Мозъкът, който предвижда (NSS 054), прогнозира, че и следващият път ще е наред. Вниманието намалява, без човекът да е решил да го намали.
+Second, the nervous system **learns**. In NSS 065 we saw habituation: when something repeats without consequences, the reaction to it weakens. When the machine is right a hundred times, the nervous system learns that checking yields nothing. This is a correct evaluation of experience so far. The predicting brain (NSS 054) forecasts that next time will be fine too. Attention decreases without the person deciding to decrease it.
 
-Трето, грешките на машината са **редки**. Нервната система е изградена да открива промени и необичайни сигнали. Колкото по-рядък е сигналът, толкова по-трудно се задържа готовността за него [1, 2].
+Third, the machine's errors are **rare**. The nervous system is built to detect changes and unusual signals. The rarer the signal, the harder it is to maintain readiness for it [1, 2].
 
-Четвърто, ако човекът сам не прави работата, **уменията му** да я прецени отслабват [4]. Програмистът, който вече не пише такъв код, по-трудно вижда кога той е грешен.
+Fourth, if the person no longer does the work themselves, their **skills** for judging it weaken [4]. A developer who no longer writes that kind of code finds it harder to see when it is wrong.
 
-Затова пропускането на грешки при надзор не е небрежност. То е предвидимият резултат от задача, която изисква постоянно внимание към редки събития, без влияние, и в която опитът систематично учи, че проверката е излишна.
+That is why missing errors during supervision is not carelessness. It is the predictable result of a task that requires constant attention to rare events, without influence, and in which experience systematically teaches that checking is unnecessary.
 
-## 4. Какво решава колко е надежден надзорът
+## 4. What decides how reliable supervision is
 
-**Колко надеждна е машината.** Парадоксално, колкото по-надеждна е, толкова по-слабо се наблюдава [3].
+**How reliable the machine is.** Paradoxically, the more reliable it is, the less closely it is monitored [3].
 
-**Колко дълго трае наблюдението.** Бдителността спада с времето, особено след първия половин час [1].
+**How long monitoring lasts.** Vigilance declines over time, especially after the first half hour [1].
 
-**Какви са другите задачи.** Самоуспокояването е по-силно, когато човекът има и други задачи, които се конкурират за вниманието му [3].
+**What other tasks there are.** Complacency is stronger when the person has other tasks competing for their attention [3].
 
-**Колко активно е участието.** Надзор, при който човекът само одобрява, е по-слаб от надзор, при който той трябва да направи нещо: да обясни, да предскаже, да провери конкретен елемент.
+**How active the involvement is.** Supervision in which the person only approves is weaker than supervision in which they have to do something: explain, predict, check a specific element.
 
-**Колко се упражняват уменията.** Ако човекът продължава понякога да прави работата сам, той запазва уменията, с които да прецени машината [4].
+**How much the skills are practiced.** If the person still sometimes does the work themselves, they keep the skills with which to judge the machine [4].
 
-**Как се вижда грешката.** Грешка, която машината маркира като несигурна, се забелязва по-лесно от грешка, представена със същата увереност като верните отговори.
+**How the error shows up.** An error the machine flags as uncertain is noticed more easily than one presented with the same confidence as correct answers.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Човекът в процеса“ не е гаранция.** Да поставиш човек да одобрява работата на машината изглежда като защита. Но ако задачата е само одобряване, вниманието му ще спада по предвидим начин.
+**"Human in the loop" is not a guarantee.** Putting a person in place to approve the machine's work looks like protection. But if the task is only approval, their attention will decline in a predictable way.
 
-**Прегледът изморява повече, отколкото изглежда.** Хората, чиято работа се е превърнала в проверка на генерирано съдържание, често са изненадани колко изморително е това. Наблюдението е тежка работа [2].
+**Reviewing is more tiring than it looks.** People whose work has turned into checking generated content are often surprised at how tiring it is. Monitoring is hard work [2].
 
-**Доверието расте незабелязано.** Никой не решава да спре да проверява. Проверката просто става по-бърза с всяка седмица, в която машината е права.
+**Trust grows unnoticed.** Nobody decides to stop checking. Checking just gets faster with every week the machine is right.
 
-**Грешките остават за редките, трудните моменти.** Това, което машината прави добре, става все по-рядко поле на човека. Това, което прави зле, е най-необичайното, т.е. точно това, за което човекът е най-малко подготвен [4].
+**Errors are left for the rare, hard moments.** What the machine does well becomes less and less the human's domain. What it does badly is the most unusual, that is, exactly what the human is least prepared for [4].
 
-**Експертите не са защитени.** Пристрастието към автоматизацията се среща и при експерти [3]. Опитът помага да се прецени работата, но не спира намаляването на вниманието.
+**Experts are not protected.** Automation bias occurs in experts too [3]. Experience helps in judging the work but does not stop attention from declining.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре намалялото внимание при надзор се усеща като увереност, че „всичко изглежда наред“, като по-бърз преглед с времето, като трудност да се задържиш на детайлите, като скука, смесена с напрежение, и като изненада, когато грешка мине незабелязано.
+From the inside, reduced attention during supervision feels like confidence that "everything looks fine", reviewing faster over time, difficulty staying on details, boredom mixed with tension, and surprise when an error slips through.
 
-Отвън се вижда като кратки прегледи, одобрения без коментари, рядко отхвърляне на машинни препоръки, загуба на умения да се прави работата ръчно и грешки, които минават през няколко нива проверка.
+From outside it shows as short reviews, approvals without comments, rarely overriding machine recommendations, loss of the skills to do the work by hand, and errors that pass through several levels of checking.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Наблюдението е лесна работа.“** Изследванията показват, че изисква тежка умствена работа и е стресиращо [2].
+**"Monitoring is easy work."** Research shows that it requires hard mental work and is stressful [2].
 
-**„Пропуските са от небрежност.“** Самоуспокояването и пристрастието към автоматизацията се срещат при съвестни хора и при експерти [3].
+**"Misses are due to carelessness."** Complacency and automation bias occur in conscientious people and in experts [3].
 
-**„Достатъчно е да обучим хората да внимават.“** Обучението и инструкциите сами не предотвратяват пристрастието [3].
+**"It's enough to train people to pay attention."** Training and instructions alone do not prevent the bias [3].
 
-**„Колкото по-добра е машината, толкова по-малко рисков е надзорът.“** Колкото по-рядко греши машината, толкова по-слабо се наблюдава и толкова по-неподготвен е човекът, когато тя сгреши [3, 4].
+**"The better the machine, the less risky supervision is."** The less often the machine errs, the less closely it is monitored and the less prepared the human is when it does err [3, 4].
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: какво учи нервната система от опита; колко чести са грешките; какво влияние има човекът; упражнява ли уменията си; колко дълго трае наблюдението.
+For each situation, ask: what does the nervous system learn from experience; how frequent are the errors; what influence does the person have; are they practicing their skills; how long does monitoring last.
 
-**Ситуация 1 (решена).** Програмистите от началото на урока. След три месеца с надежден инструмент прегледите стават бързи, а грешка в плащанията минава през два прегледа.
+**Situation 1 (worked).** The developers from the start of the lesson. After three months with a reliable tool, reviews become fast, and a payments bug passes through two reviews.
 
-*Прочит.* Работата им се е превърнала от правене в наблюдение, т.е. влиянието им е намаляло. Инструментът е бил прав в огромното мнозинство от случаите, така че нервната им система е научила, че проверката рядко носи нещо. Това е правилна оценка за опита, но тя намалява вниманието без съзнателно решение. Грешката е рядка, т.е. точно видът сигнал, който се пропуска най-лесно. Двата прегледа не са независими: и двамата са научили същото от същия опит. Освен това, като пишат по-малко такъв код, уменията им да видят грешка в него постепенно отслабват. Пропускът не е небрежност, а предвидим резултат от задачата.
+*Reading.* Their work has turned from doing into monitoring, so their influence has decreased. The tool was right in the vast majority of cases, so their nervous systems learned that checking rarely yields anything. This is a correct evaluation of experience, but it reduces attention without a conscious decision. The error is rare, exactly the kind of signal that is most easily missed. The two reviews are not independent: both reviewers learned the same thing from the same experience. Moreover, as they write less of that kind of code, their skills for spotting errors in it gradually weaken. The miss is not carelessness but a predictable result of the task.
 
-**Ситуация 2.** Банка използва система, която маркира подозрителни транзакции. Анализаторите преглеждат маркираните и потвърждават или отхвърлят. Системата е права в 98% от случаите. Ръководството забелязва, че анализаторите потвърждават почти всичко, а времето за преглед е паднало под минута.
+**Situation 2.** A bank uses a system that flags suspicious transactions. Analysts review the flagged ones and confirm or reject them. The system is right 98% of the time. Management notices that analysts confirm almost everything, and review time has dropped below a minute.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-При 98% правилни маркировки опитът на анализаторите учи, че потвърждаването е почти винаги правилно. Самоуспокояването и пристрастието към автоматизацията са предвидими. Двата процента, в които системата греши, са редки сигнали, т.е. точно тези, които се пропускат. Ниското време за преглед не е мързел, а знак, че нервната система е спряла да очаква нещо различно. Надзорът тук изглежда като защита, но работи все по-малко.
+With 98% correct flags, the analysts' experience teaches that confirming is almost always right. Complacency and automation bias are predictable. The two percent in which the system errs are rare signals, exactly the ones that get missed. The short review time is not laziness but a sign that the nervous system has stopped expecting anything different. Supervision here looks like protection but works less and less.
 
 </details>
 
-**Ситуация 3.** Екип за поддръжка на инфраструктура има автоматично възстановяване при срив, което работи от две години. Когато за пръв път се проваля в три сутринта, дежурният инженер не може да си спомни как се прави ръчното възстановяване и губи час в търсене на документация.
+**Situation 3.** An infrastructure team has automatic failover that has worked for two years. When it fails for the first time at three in the morning, the on-call engineer cannot remember how to do the manual failover and loses an hour searching for the runbook.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Това е ирония на автоматизацията. Колкото по-добре е работило автоматичното възстановяване, толкова по-рядко инженерите са правили ръчното, т.е. уменията им са отслабнали. Провалът идва в най-трудния момент: необичаен, нощем, под натиск. От човека се очаква да поеме точно когато е най-малко подготвен. Проблемът не е в инженера, а в това, че автоматизацията е концентрирала трудността в редките моменти.
+This is an irony of automation. The better automatic failover worked, the less often the engineers did it manually, so their skills weakened. The failure comes at the hardest moment: unusual, at night, under pressure. The human is expected to take over exactly when they are least prepared. The problem is not the engineer but the fact that automation concentrated the difficulty in the rare moments.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво е спадането на бдителността и кога се появява в класическия тест?</summary>
+<summary>1. What is the vigilance decrement, and when does it appear in the classic test?</summary>
 
-Намаляването на откриването на редки сигнали при продължително наблюдение. В класическия тест то е осезаемо още след първия половин час.
-
-</details>
-
-<details>
-<summary>2. Защо наблюдението не е лесна работа според обзора на изследванията?</summary>
-
-Защото хората оценяват натоварването при него като високо, а мозъчните и субективните показатели показват, че изисква тежка умствена работа и е стресиращо.
+The decline in detecting rare signals during prolonged monitoring. In the classic test it is noticeable within the first half hour.
 
 </details>
 
 <details>
-<summary>3. Каква е разликата между самоуспокояване и пристрастие към автоматизацията?</summary>
+<summary>2. Why is monitoring not easy work, according to the review of research?</summary>
 
-Самоуспокояването е постепенно намаляване на наблюдението на надеждна система. Пристрастието е приемане на препоръката на системата: пропускане на грешки, които тя не е отбелязала, или следване на грешна препоръка въпреки противоречащата информация.
-
-</details>
-
-<details>
-<summary>4. Какво е ирония на автоматизацията?</summary>
-
-Колкото по-добре работи автоматизацията, толкова по-рядко човекът упражнява уменията, които ще му трябват, когато тя се провали. А когато се провали, той трябва да поеме в най-трудния момент, в който е най-малко подготвен.
+Because people rate its workload as high, and brain and subjective measures show that it requires hard mental work and is stressful.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Ще добавим още един човек за преглед, за да няма грешки.“ Защо това може да не е достатъчно?</summary>
+<summary>3. What is the difference between complacency and automation bias?</summary>
 
-Защото и двамата преглеждащи учат от същия опит, че машината рядко греши, и вниманието им намалява по сходен начин. Прегледите не са независими. Пристрастието към автоматизацията засяга и групи, а не само отделни хора.
+Complacency is a gradual reduction in monitoring a reliable system. Bias is accepting the system's recommendation: missing errors it did not flag, or following a wrong recommendation despite contradicting information.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. What is an irony of automation?</summary>
 
-Наблюдението на работа, извършена от машина, изглежда лесно, но изисква постоянна готовност за редки събития, без влияние и без обратна връзка от собствените действия. Изследванията показват, че бдителността спада още след половин час и че наблюдението е тежка, стресираща работа. Когато машината е надеждна, нервната система научава, че проверката рядко носи нещо, и вниманието намалява без съзнателно решение. Това води до самоуспокояване и пристрастие към автоматизацията, които се срещат и при експерти и не изчезват с обучение. Иронията е, че колкото по-добра е автоматизацията, толкова по-неподготвен е човекът в редките моменти, когато тя се провали.
+The better automation works, the less often the human practices the skills they will need when it fails. And when it fails, they have to take over at the hardest moment, when they are least prepared.
 
-**Следва:** Lesson 037 — Thinking Under Pressure. Какво се променя в преценката, паметта и решенията, когато тялото е мобилизирано.
+</details>
+
+<details>
+<summary>5. A manager says: "We'll add another reviewer so there are no errors." Why might that not be enough?</summary>
+
+Because both reviewers learn from the same experience that the machine rarely errs, and their attention declines in a similar way. The reviews are not independent. Automation bias affects groups too, not only individuals.
+
+</details>
+
+## In brief
+
+Monitoring work done by a machine looks easy, but it requires constant readiness for rare events, without influence and without feedback from one's own actions. Research shows that vigilance declines within half an hour and that monitoring is hard, stressful work. When the machine is reliable, the nervous system learns that checking rarely yields anything, and attention decreases without a conscious decision. This leads to complacency and automation bias, which occur in experts too and do not disappear with training. The irony is that the better the automation, the less prepared the human is in the rare moments when it fails.
+
+**Next:** Lesson 037 — Thinking Under Pressure. What changes in judgment, memory and decisions when the body is mobilized.
 
 ---
 
-## Източници
+## Sources
 
 1. Mackworth NH (1948). The breakdown of vigilance during prolonged visual search. *Quarterly Journal of Experimental Psychology*, 1(1), 6–21.
 2. Warm JS, Parasuraman R, Matthews G (2008). Vigilance requires hard mental work and is stressful. *Human Factors*, 50(3), 433–441. DOI: [10.1518/001872008X312152](https://doi.org/10.1518/001872008X312152)

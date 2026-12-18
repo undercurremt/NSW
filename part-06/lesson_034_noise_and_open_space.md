@@ -1,162 +1,162 @@
 # Lesson 034 — Noise and Open Space: The Physical Environment
 
-**Основна концепция:** Физическата среда  
-**Основа от NSS:** [NSS 056 — The Stress Response](https://undercurremt.github.io/NSS/#/part-06/lesson_056_the_stress_response), [NSS 065 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-08/lesson_065_habituation_and_sensitization)  
-**Предпоставки:** Lesson 032 — Mental Effort and Fatigue  
-**Свързани уроци:** Lessons 005, 022, 033
+**Core concept:** The physical environment  
+**Foundation in NSS:** [NSS 056 — The Stress Response](https://undercurremt.github.io/NSS/#/part-06/lesson_056_the_stress_response), [NSS 065 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-08/lesson_065_habituation_and_sensitization)  
+**Prerequisites:** Lesson 032 — Mental Effort and Fatigue  
+**Related lessons:** Lessons 005, 022, 033
 
 ---
 
-> **Водещ въпрос:** Какво регистрира нервната система в шумна и открита работна среда, дори когато човек вече не забелязва шума?
+> **Guiding question:** What does the nervous system register in a noisy, open workplace, even when a person no longer notices the noise?
 
-**Къде сме.** В Lesson 033 видяхме прекъсванията, които идват от хората. Този урок разглежда прекъсванията, които идват от самото пространство: шума, разговорите наоколо, видимостта. Засегнати са две измерения. **Влиянието**, защото човек обикновено не може да управлява звука и погледите около себе си. И **спирането**, защото в открито пространство няма място, където нервната система да не получава нови сигнали.
+**Where we are.** In Lesson 033 we looked at interruptions that come from people. This lesson looks at interruptions that come from the space itself: noise, conversations nearby, visibility. Two dimensions are involved. **Influence**, because a person usually cannot control the sound and the eyes around them. And **stopping**, because in an open space there is nowhere the nervous system does not receive new signals.
 
-## 1. „Вече не го чувам“
+## 1. "I don't hear it anymore"
 
-Счетоводителка работи от три години в открит офис с шестдесет души. Когато я питат за шума, казва: „В началото ме дразнеше, сега вече не го чувам.“ Въпреки това всеки ден прави най-трудната си работа рано сутрин, преди да дойдат колегите, или вкъщи вечер. В края на работния ден е изморена по начин, който трудно обяснява.
+An accountant has worked for three years in an open-plan office with sixty people. When asked about the noise, she says: "At first it bothered me; now I don't hear it anymore." Even so, every day she does her hardest work early in the morning, before her colleagues arrive, or at home in the evening. At the end of the workday she is tired in a way she finds hard to explain.
 
-Казва, че е свикнала. В известен смисъл е права. Въпросът е какво точно е свикнало.
+She says she has gotten used to it. In a sense she is right. The question is what exactly has gotten used to it.
 
-## 2. Механизмът: тялото регистрира това, което съзнанието вече не забелязва
+## 2. The mechanism: the body registers what awareness no longer notices
 
-**Тихият шум и тялото.** В експеримент 40 опитни служителки с административна работа прекарват три часа в работа или в тих офис, или в офис с ниско ниво на шум, възпроизвеждащ обичайния звук в открит офис, включително разговори [1]. Шумът не е силен. Резултатите: при работа в шума се повишава адреналинът в урината, един от показателите за мобилизация (NSS 056). След това, при задача с нерешими пъзели, хората от шумния офис правят по-малко опити, преди да се откажат, което авторите тълкуват като спад в мотивацията. Те и по-рядко нагласяват стола и работното си място. А най-важното: макар да оценяват средата като по-шумна, те **не съобщават за повече стрес** от хората в тихия офис.
+**Low-level noise and the body.** In an experiment, 40 experienced clerical workers spent three hours working either in a quiet office or in an office with low-level noise reproducing the usual sound of an open-plan office, including conversation [1]. The noise was not loud. The results: working in the noise raised urinary adrenaline, one of the markers of mobilization (NSS 056). Afterward, on a task with unsolvable puzzles, people from the noisy office made fewer attempts before giving up, which the authors interpret as a drop in motivation. They also adjusted their chair and workstation less often. And most importantly: although they rated the environment as noisier, they **did not report more stress** than the people in the quiet office.
 
-**Речта е особена.** Лабораторни изследвания сравняват офисен шум с реч и без реч [2]. Шумът с реч влошава и запомнянето на текст, и умственото смятане. Шумът без реч влошава само смятането. Значението на речта не е от значение: речта нарушава работата, дори когато човек не следи какво се казва. Мозъкът обработва речта автоматично, независимо дали човек иска.
+**Speech is special.** Laboratory studies compared office noise with and without speech [2]. Noise with speech impaired both memory for text and mental arithmetic. Noise without speech impaired only arithmetic. The meaning of the speech does not matter: speech disrupts work even when a person is not following what is said. The brain processes speech automatically, whether one wants it to or not.
 
-**Какво казват служителите.** В полево проучване с 88 служители в два офиса почти всички, 99%, съобщават, че концентрацията им се нарушава от различни източници на офисен шум, най-вече от телефони, които звънят на празни бюра, и от разговори наоколо [3].
+**What employees say.** In a field survey of 88 employees in two offices, almost all of them, 99%, reported that their concentration was disrupted by various sources of office noise, above all phones ringing on empty desks and conversations nearby [3].
 
-**Откритото пространство не увеличава разговорите.** Една от основните причини за откритите офиси е, че те ще увеличат общуването. В две големи компании разговорите лице в лице са измерени с носими сензори преди и след преминаване към открито пространство [4]. Разговорите лице в лице **намаляват с около 70%**, а електронната комуникация се увеличава. Хората, изглежда, се оттеглят, когато всичко, което кажат, може да бъде чуто от всички.
+**Open space does not increase conversation.** One of the main reasons for open-plan offices is that they are supposed to increase interaction. In two large companies, face-to-face interaction was measured with wearable sensors before and after a move to open space [4]. Face-to-face interaction **dropped by about 70%**, and electronic communication increased. People seem to withdraw when everything they say can be heard by everyone.
 
-## 3. Логиката: свикването не е спиране
+## 3. The logic: getting used to it is not stopping
 
-*Тук тълкуваме.* В NSS 065 срещнахме привикването: когато един сигнал се повтаря без последствия, реакцията към него отслабва. Това е причината счетоводителката да казва, че вече не чува шума. Но привикването има граници.
+*Here we interpret.* In NSS 065 we met habituation: when a signal repeats without consequences, the reaction to it weakens. That is why the accountant says she no longer hears the noise. But habituation has limits.
 
-Първо, то засяга **забелязването**, не непременно обработката. Речта се обработва автоматично [2]. Нервната система продължава да я анализира, защото гласовете на хората са сред най-важните сигнали, които тя изобщо получава (NSS 081). Тя не може да реши, че гласът наблизо е без значение, преди да го е обработила.
+First, it affects **noticing**, not necessarily processing. Speech is processed automatically [2]. The nervous system keeps analyzing it, because human voices are among the most important signals it receives at all (NSS 081). It cannot decide that a nearby voice is irrelevant before it has processed it.
 
-Второ, шумът в офиса не е постоянен. Той е непредвидим: разговор, смях, телефон, стъпки. Всеки нов звук е малко прекъсване (Lesson 033). Привикването към непредвидим сигнал е по-трудно, отколкото към постоянен.
+Second, office noise is not constant. It is unpredictable: a conversation, laughter, a phone, footsteps. Each new sound is a small interruption (Lesson 033). Habituating to an unpredictable signal is harder than to a constant one.
 
-Трето, шумът е нещо, върху което човек няма **влияние**. В Lesson 005 видяхме опита, в който хората, които са можели да спрат шума с бутон, се справят по-добре след това, дори без да го натискат. В открития офис бутон няма. Нервната система регистрира натоварване, което не може да бъде прекратено.
+Third, noise is something a person has no **influence** over. In Lesson 005 we saw the experiment in which people who could stop the noise with a button did better afterward, even without pressing it. In the open-plan office there is no button. The nervous system registers a load that cannot be ended.
 
-Четвърто, откритото пространство е и **видимост**. Всеки вижда всеки. В Lesson 022 видяхме, че наблюдението от другите е заплаха за социалното положение. Откритото пространство поддържа леко наблюдение през целия ден. Оттеглянето от разговорите, измерено в изследването с компаниите, е логичен отговор: по-малко излагане.
+Fourth, open space also means **visibility**. Everyone sees everyone. In Lesson 022 we saw that being watched by others is a threat to social standing. Open space maintains low-level observation all day. The withdrawal from conversation measured in the company study is a logical response: less exposure.
 
-Затова тялото може да показва мобилизация, а човекът да казва, че не е стресиран [1]. Съзнанието е свикнало. Нервната система продължава да работи.
+That is why the body can show mobilization while the person says they are not stressed [1]. Awareness has gotten used to it. The nervous system keeps working.
 
-## 4. Какво решава колко натоварва средата
+## 4. What decides how much the environment weighs
 
-**Има ли реч.** Разговорите наоколо натоварват повече от шума без реч [2].
+**Whether there is speech.** Conversations nearby weigh more than noise without speech [2].
 
-**Колко е предвидим звукът.** Постоянният шум, например вентилация, се понася по-лесно от непредвидимите звуци и разговори.
+**How predictable the sound is.** Constant noise, such as ventilation, is tolerated more easily than unpredictable sounds and conversations.
 
-**Колко контрол има човекът.** Възможността да отиде в тиха стая, да затвори врата или да избере кога да работи в общото пространство дава влияние върху средата.
+**How much control the person has.** Being able to go to a quiet room, close a door or choose when to work in the shared space gives influence over the environment.
 
-**Какъв е видът работа.** Работа, която изисква задържане на информация в ума, писане, смятане, анализ, страда повече от рутинната.
+**What kind of work it is.** Work that requires holding information in mind, writing, arithmetic, analysis, suffers more than routine work.
 
-**Колко е видим човекът.** Пространство, в което човек е постоянно наблюдаван, добавя социално-оценъчно натоварване.
+**How visible the person is.** A space in which a person is constantly watched adds social-evaluative load.
 
-**Къде се почива.** Почивка в същата шумна среда не позволява нервната система да спре да обработва.
+**Where people take breaks.** A break in the same noisy environment does not let the nervous system stop processing.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Свикнах“ не значи „не ми влияе“.** Хората искрено казват, че не забелязват шума. Но поведението им често показва друго: трудната работа се отлага за тихите часове.
+**"I've gotten used to it" doesn't mean "it doesn't affect me".** People sincerely say they don't notice the noise. But their behavior often shows otherwise: hard work gets put off until the quiet hours.
 
-**Слушалките са опит за контрол.** Те не са знак за необщителност. Те са един от малкото начини човек да си върне влиянието върху звука около себе си, макар и с цената на по-малко контакт.
+**Headphones are an attempt at control.** They are not a sign of being unsociable. They are one of the few ways a person can regain influence over the sound around them, albeit at the cost of less contact.
 
-**Откритите офиси намаляват разговорите.** Когато всеки разговор е чуван от всички, хората преминават към съобщения. Пространството, проектирано за общуване, може да го намали [4].
+**Open offices reduce conversation.** When every conversation is heard by everyone, people switch to messages. A space designed for interaction can reduce it [4].
 
-**Хората търсят тихи места.** Резервирани заседателни зали за една личност, работа от вкъщи в дните с трудни задачи, ранно идване. Това са начини да се намали изложението на сигнали, които нервната система не може да спре да обработва.
+**People look for quiet places.** Booking meeting rooms for one person, working from home on days with hard tasks, coming in early. These are ways to reduce exposure to signals the nervous system cannot stop processing.
 
-**Умората в края на деня е по-голяма, отколкото изглежда.** Част от нея идва от работата. Част идва от обработката на среда, която човек вече не забелязва.
+**End-of-day fatigue is greater than it looks.** Part of it comes from the work. Part comes from processing an environment the person no longer notices.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре натоварването от средата рядко се усеща като „шумно е“. То се усеща като трудност да се съсредоточиш, като препрочитане, като раздразнение от конкретни гласове, като облекчение при тишина, несъразмерно с повода, като желание да си тръгнеш, без да знаеш защо.
+From the inside, load from the environment is rarely felt as "it's noisy". It feels like difficulty concentrating, rereading, irritation at particular voices, relief at silence out of proportion to the occasion, wanting to leave without knowing why.
 
-Отвън се вижда като слушалки, работа рано сутрин или късно вечер, предпочитане на работа от вкъщи за сложни задачи, кратки разговори шепнешком, преминаване от говорене към писане дори между съседи по бюро.
+From outside it shows as headphones, working early in the morning or late in the evening, preferring to work from home for complex tasks, short whispered conversations, switching from talking to writing even between deskmates.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Ако не се оплаква, средата не му влияе.“** В експеримента с тихия шум хората не съобщават за повече стрес, но тялото и поведението им показват ефект [1].
+**"If she doesn't complain, the environment isn't affecting her."** In the low-noise experiment people did not report more stress, but their bodies and behavior showed an effect [1].
 
-**„Свикването решава проблема.“** Привикването намалява забелязването, но речта продължава да се обработва автоматично [2].
+**"Getting used to it solves the problem."** Habituation reduces noticing, but speech continues to be processed automatically [2].
 
-**„Откритото пространство увеличава общуването.“** В измерените компании то го намалява [4].
+**"Open space increases interaction."** In the companies measured, it reduced it [4].
 
-**„Шумът е проблем само когато е силен.“** Ефектите в експеримента са при ниско ниво на шум, типично за офис [1]. Те са умерени, но реални.
+**"Noise is a problem only when it's loud."** The effects in the experiment occurred at a low noise level typical of an office [1]. They are moderate but real.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: какви сигнали получава нервната система; има ли реч; предвидими ли са; има ли контрол; колко е видим човекът; къде може да спре.
+For each situation, ask: what signals does the nervous system receive; is there speech; are they predictable; is there control; how visible is the person; where can they stop.
 
-**Ситуация 1 (решена).** Счетоводителката от началото на урока. „Вече не го чувам“, но трудната работа се прави рано сутрин или вкъщи, а умората в края на деня е трудно обяснима.
+**Situation 1 (worked).** The accountant from the start of the lesson. "I don't hear it anymore", but hard work is done early in the morning or at home, and the end-of-day fatigue is hard to explain.
 
-*Прочит.* Привикването е намалило забелязването, затова тя искрено казва, че не чува шума. Но средата е пълна с реч, която мозъкът обработва автоматично, и с непредвидими звуци, всеки от които е малко прекъсване. Тя няма влияние върху звука и няма място, където да спре да го обработва. Поведението ѝ, отлагането на трудната работа за тихите часове, показва, че нервната ѝ система различава средите, дори когато съзнанието ѝ не го прави. Умората е сбор от работата и от постоянната обработка на средата.
+*Reading.* Habituation has reduced noticing, so she sincerely says she doesn't hear the noise. But the environment is full of speech, which the brain processes automatically, and of unpredictable sounds, each a small interruption. She has no influence over the sound and nowhere to stop processing it. Her behavior, putting off hard work until the quiet hours, shows that her nervous system distinguishes between environments even when her awareness does not. The fatigue is the sum of the work and the constant processing of the environment.
 
-**Ситуация 2.** Компания премахва преградите между бюрата, за да „подобри сътрудничеството“. След шест месеца анкетите показват, че хората се чувстват по-малко свързани, а използването на чата се е удвоило.
+**Situation 2.** A company removes the partitions between desks to "improve collaboration". Six months later surveys show that people feel less connected, and use of the chat has doubled.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Без прегради всеки разговор е чуван и всеки човек е видим. Това добавя социално-оценъчно натоварване: разговорът става публичен. Хората реагират, като намаляват излагането, т.е. преминават към писане. Чатът е по-тих, но пренася по-малко сигнали (Lesson 030). Резултатът е по-малко връзка, а не повече. Пространството е проектирано за общуване, но нервната система го оценява като среда на наблюдение.
+Without partitions every conversation is heard and every person is visible. This adds social-evaluative load: conversation becomes public. People react by reducing exposure, that is, by switching to writing. Chat is quieter but carries fewer signals (Lesson 030). The result is less connection, not more. The space was designed for interaction, but the nervous system evaluates it as an environment of observation.
 
 </details>
 
-**Ситуация 3.** Екип въвежда „тиха зона“, в която не се говори, и стая за разговори до нея. Хората казват, че вече нямат нужда от слушалки, и че разговорите в стаята са по-дълги и по-открити.
+**Situation 3.** A team introduces a "quiet zone" where nobody talks, with a room for conversations next to it. People say they no longer need headphones, and that conversations in the room are longer and more open.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Тихата зона дава на хората среда без реч, в която нервната система не трябва да обработва постоянно гласове. Стаята за разговори дава място, където разговорът не е публичен, т.е. без постоянна видимост. Хората имат избор къде да бъдат, т.е. имат влияние върху средата си. Слушалките стават излишни, защото контролът е върнат по друг начин. Разговорите стават по-открити, защото цената на чуването от всички е премахната.
+The quiet zone gives people an environment without speech, in which the nervous system does not have to process voices constantly. The conversation room gives a place where conversation is not public, that is, without constant visibility. People have a choice about where to be, so they have influence over their environment. Headphones become unnecessary, because control has been returned another way. Conversations become more open, because the cost of being overheard by everyone has been removed.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво показва експериментът с ниското ниво на офисен шум?</summary>
+<summary>1. What does the experiment with low-level office noise show?</summary>
 
-Че три часа работа в такъв шум повишават адреналина, намаляват упоритостта при последващи задачи и правят хората по-малко склонни да нагласяват работното си място, въпреки че те не съобщават за повече стрес.
-
-</details>
-
-<details>
-<summary>2. Защо речта наоколо натоварва повече от шума без реч?</summary>
-
-Защото мозъкът обработва речта автоматично, независимо дали човек следи какво се казва. Лабораторните изследвания показват, че шумът с реч влошава повече задачи от шума без реч, независимо от значението на речта.
+That three hours of work in such noise raises adrenaline, reduces persistence on subsequent tasks and makes people less likely to adjust their workstation, even though they do not report more stress.
 
 </details>
 
 <details>
-<summary>3. Какво се случва с разговорите лице в лице след преминаване към открит офис в измерените компании?</summary>
+<summary>2. Why does speech nearby weigh more than noise without speech?</summary>
 
-Намаляват с около 70%, а електронната комуникация се увеличава.
-
-</details>
-
-<details>
-<summary>4. Каква е разликата между привикване и спиране на обработката?</summary>
-
-Привикването намалява забелязването на сигнала. Но обработката, особено на речта, може да продължи. Човек спира да забелязва шума, но нервната система продължава да работи с него.
+Because the brain processes speech automatically, whether or not a person is following what is said. Laboratory studies show that noise with speech impairs more tasks than noise without speech, regardless of the meaning of the speech.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Никой не се оплаква от офиса, значи всичко е наред.“ Какво пропуска?</summary>
+<summary>3. What happened to face-to-face interaction after the move to an open office in the companies measured?</summary>
 
-Че хората често не съобщават за натоварване, на което са свикнали, но тялото и поведението им може да показват ефект. Признаци са слушалките, отлагането на трудната работа за тихи часове и преминаването към писане.
+It dropped by about 70%, and electronic communication increased.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. What is the difference between habituation and the end of processing?</summary>
 
-Нервната система продължава да обработва средата и когато съзнанието е спряло да я забелязва. В експеримент ниското ниво на офисен шум повишава мобилизацията и намалява упоритостта, без хората да съобщават за повече стрес. Речта се обработва автоматично и нарушава работата, независимо от значението си. Откритото пространство добавя постоянна видимост и в измерените компании намалява разговорите лице в лице. Средата натоварва повече, когато в нея има реч, непредвидими звуци, малко контрол, постоянна видимост и няма място, където да се спре.
+Habituation reduces noticing of the signal. But processing, especially of speech, can continue. A person stops noticing the noise, but the nervous system keeps working with it.
 
-**Следва:** Lesson 035 — Too Little: Underload and Boredom. Обратната страна на натоварването: защо твърде малкото също струва.
+</details>
+
+<details>
+<summary>5. A manager says: "Nobody complains about the office, so everything's fine." What is he missing?</summary>
+
+That people often do not report a load they have gotten used to, but their bodies and behavior may show an effect. Signs include headphones, putting off hard work until quiet hours and switching to writing.
+
+</details>
+
+## In brief
+
+The nervous system keeps processing the environment even when awareness has stopped noticing it. In an experiment, low-level office noise raised mobilization and reduced persistence without people reporting more stress. Speech is processed automatically and disrupts work regardless of its meaning. Open space adds constant visibility and, in the companies measured, reduced face-to-face interaction. The environment weighs more when it contains speech, unpredictable sounds, little control, constant visibility and nowhere to stop.
+
+**Next:** Lesson 035 — Too Little: Underload and Boredom. The other side of load: why too little also has a cost.
 
 ---
 
-## Източници
+## Sources
 
 1. Evans GW, Johnson D (2000). Stress and open-office noise. *Journal of Applied Psychology*, 85(5), 779–783. DOI: [10.1037/0021-9010.85.5.779](https://doi.org/10.1037/0021-9010.85.5.779)
 2. Banbury S, Berry DC (1998). Disruption of office-related tasks by speech and office noise. *British Journal of Psychology*, 89, 499–517.

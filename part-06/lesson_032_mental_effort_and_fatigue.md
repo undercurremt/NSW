@@ -1,162 +1,162 @@
 # Lesson 032 — Mental Effort and Fatigue
 
-**Основна концепция:** Умствено усилие и умора  
-**Основа от NSS:** [NSS 045 — Heaviness and Sudden Fatigue](https://undercurremt.github.io/NSS/#/part-04/lesson_045_heaviness_and_sudden_fatigue), [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
-**Предпоставки:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources  
-**Свързани уроци:** Lessons 016, 033, 035, 040
+**Core concept:** Mental effort and fatigue  
+**Foundation in NSS:** [NSS 045 — Heaviness and Sudden Fatigue](https://undercurremt.github.io/NSS/#/part-04/lesson_045_heaviness_and_sudden_fatigue), [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
+**Prerequisites:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources  
+**Related lessons:** Lessons 016, 033, 035, 040
 
 ---
 
-> **Водещ въпрос:** Какво струва на тялото и мозъка да държи фокус и защо той се изчерпва?
+> **Guiding question:** What does it cost the body and the brain to hold focus, and why does it run out?
 
-**Къде сме.** Частите IV и V гледаха навън, към другите хора и към сигналите им. Част VI се обръща към самия ум под натоварване: усилието, вниманието, решенията. Започваме с най-основното: защо мисленето изморява. Засегнати са две измерения. **Справянето**, защото усилието е начинът, по който човек покрива разликата между изискванията и ресурсите. И **спирането**, защото умората е оценката, която казва, че е време да се спре, а в много работни среди точно това не е позволено.
+**Where we are.** Parts IV and V looked outward, at other people and their signals. Part VI turns to the mind itself under load: effort, attention, decisions. We start with the most basic question: why thinking is tiring. Two dimensions are involved. **Coping**, because effort is how a person covers the gap between demands and resources. And **stopping**, because fatigue is the evaluation that says it is time to stop, and in many workplaces that is exactly what is not allowed.
 
-## 1. Следобедният преглед
+## 1. The afternoon review
 
-Архитектка на софтуер прави преглед на дизайна на друга команда. Сутринта открива три сериозни проблема за час. Следобед, след четири срещи, прави следващия преглед, също толкова важен. Документът е по-кратък, но тя го чете три пъти и все не може да се съсредоточи. Пропуска проблем, който на сутринта би видяла веднага. Казва си, че е „изчерпана“, и си представя нещо като празна батерия.
+A software architect reviews another team's design. In the morning she finds three serious problems in an hour. In the afternoon, after four meetings, she does the next review, just as important. The document is shorter, but she reads it three times and still cannot concentrate. She misses a problem she would have spotted immediately in the morning. She tells herself she is "drained" and pictures something like an empty battery.
 
-Обичайното обяснение е точно това: умственият ресурс се е изчерпал. Изследванията от последните години показват, че картината е по-сложна и по-интересна.
+The usual explanation is exactly that: the mental resource has run out. Research from recent years shows that the picture is more complicated and more interesting.
 
-## 2. Механизмът: усилието е избор, умората е оценка
+## 2. The mechanism: effort is a choice, fatigue is an evaluation
 
-**Усилието пази резултата, но не безплатно.** През 1997 г. е предложен модел, който описва как хората поддържат работата си под натоварване [1]. Според него, когато изискванията растат или условията се влошават, човекът не се проваля веднага. Той увеличава усилието и запазва резултата в основната задача. Цената обаче се плаща другаде: второстепенните задачи страдат, стратегията се опростява, а след това идват умора и напрежение. Тази цена често не се вижда, докато работата продължава. Тя се появява по-късно.
+**Effort protects performance, but not for free.** In 1997 a model was proposed describing how people maintain their work under load [1]. According to it, when demands grow or conditions worsen, a person does not fail immediately. They increase effort and protect performance on the main task. But the cost is paid elsewhere: secondary tasks suffer, strategy becomes simpler, and then fatigue and strain follow. This cost often goes unseen while the work continues. It shows up later.
 
-**Ресурсът, който се изчерпва, вероятно не съществува във вида, в който си го представяме.** Дълго време популярна теория твърдеше, че самоконтролът и усилието ползват ограничен ресурс, който се изчерпва като батерия. В голямо предварително регистрирано повторение 23 лаборатории с над две хиляди участници проверяват основния ефект на тази теория: дали след една задача, изискваща самоконтрол, следващата се справя по-зле [2]. Обединеният ефект е близо до нула. Това не означава, че умората не съществува. Означава, че обяснението с изчерпващия се ресурс не се потвърждава в този вид.
+**The resource that runs out probably does not exist in the form we imagine.** For a long time a popular theory held that self-control and effort draw on a limited resource that runs down like a battery. In a large preregistered replication, 23 labs with over two thousand participants tested the theory's core effect: whether, after a task requiring self-control, people do worse on the next one [2]. The pooled effect was close to zero. This does not mean fatigue does not exist. It means the depleting-resource explanation is not confirmed in this form.
 
-**Усилието като сметка на цената.** Друг модел предлага различно обяснение [3]. Усещането за усилие е сигнал, който показва колко струва да продължиш тази задача в сравнение с това, което би могъл да правиш вместо нея. Системите, които поддържат съсредоточеното мислене, могат да бъдат използвани за едно нещо в даден момент. Усилието е усещането за цената на този избор. Колкото по-малка е ползата от текущата задача спрямо алтернативите, толкова по-силно е усещането за усилие.
+**Effort as a cost calculation.** Another model proposes a different explanation [3]. The feeling of effort is a signal showing how much it costs to continue this task compared with what one could be doing instead. The systems that support focused thinking can be used for one thing at a time. Effort is the feeling of the cost of that choice. The smaller the benefit of the current task relative to the alternatives, the stronger the feeling of effort.
 
-**Умората като оценка.** Обзор на изследванията на умствената умора стига до сходен извод [4]. Умората се появява, когато предвидените енергийни разходи на продължаването надвишават очакваната полза. Тогава мотивацията за работа спада. Това обяснява защо възнаграждение или нов смисъл могат временно да възстановят съсредоточаването, дори когато човекът е уморен.
+**Fatigue as an evaluation.** A review of research on mental fatigue reaches a similar conclusion [4]. Fatigue appears when the predicted energy costs of continuing exceed the expected benefit. Then motivation to work drops. This explains why a reward or new meaning can temporarily restore concentration, even when a person is tired.
 
-Това са теоретични модели, подкрепени от експерименти, но спорът за точния механизъм продължава.
+These are theoretical models supported by experiments, but the debate about the exact mechanism continues.
 
-## 3. Логиката: умората е част от оценката за безопасност
+## 3. The logic: fatigue is part of the safety evaluation
 
-*Тук тълкуваме.* Ако съберем трите модела, се получава картина, която се вписва в логиката на курса. Нервната система непрекъснато прави сметка: какво струва това, което правя, и какво получавам. Усилието е начинът, по който тя покрива разликата между изисквания и ресурси (Lesson 002). Умората е сигналът, че сметката е станала неблагоприятна: продължаването струва повече, отколкото носи.
+*Here we interpret.* If we put the three models together, we get a picture that fits the logic of the course. The nervous system is constantly doing a calculation: what does what I'm doing cost, and what do I get. Effort is how it covers the gap between demands and resources (Lesson 002). Fatigue is the signal that the calculation has turned unfavorable: continuing costs more than it brings.
 
-От това следват три неща.
+Three things follow from this.
 
-Първо, умората не е повреда. Тя е информация. Нервната система казва, че цената на продължаването е висока. Затова „натискането“ през умората работи за кратко: усилието може да бъде увеличено и резултатът запазен [1]. Но цената не изчезва. Тя се отлага.
+First, fatigue is not a malfunction. It is information. The nervous system is saying that the cost of continuing is high. That is why "pushing through" fatigue works for a while: effort can be increased and performance protected [1]. But the cost does not disappear. It is deferred.
 
-Второ, умората зависи от смисъла. Една и съща задача изморява повече, когато изглежда безсмислена, и по-малко, когато има ясна полза (Lesson 044). Тук се срещат две измерения: **справянето**, т.е. колко струва, и **смисълът**, т.е. какво носи.
+Second, fatigue depends on meaning. The same task is more tiring when it seems pointless and less tiring when it has a clear benefit (Lesson 044). Two dimensions meet here: **coping**, that is, how much it costs, and **meaning**, that is, what it brings.
 
-Трето, умората зависи от това дали човек може да спре. Ако сигналът за висока цена не може да доведе до спиране, мобилизацията продължава. Тялото усеща тежест и внезапна умора (NSS 045), но работата не спира. Тогава цената се натрупва.
+Third, fatigue depends on whether a person can stop. If the signal of high cost cannot lead to stopping, mobilization continues. The body feels heaviness and sudden fatigue (NSS 045), but the work does not stop. Then the cost accumulates.
 
-## 4. Какво решава колко изморява мисленето
+## 4. What decides how tiring thinking is
 
-**Колко дълго без прекъсване.** Колкото по-дълго продължава съсредоточената работа без смяна или почивка, толкова повече расте цената.
+**How long without a break.** The longer focused work continues without a change or a rest, the more the cost grows.
 
-**Каква е ползата.** Задачи с ясна полза и смисъл изморяват по-малко [3, 4].
+**What the benefit is.** Tasks with a clear benefit and meaning are less tiring [3, 4].
 
-**Какви са алтернативите.** Ако наоколо има много неща, които биха могли да се правят (съобщения, други задачи, разговори), цената на текущата задача расте, защото алтернативите са близо [3].
+**What the alternatives are.** If there are many things around that one could be doing (messages, other tasks, conversations), the cost of the current task rises, because the alternatives are close at hand [3].
 
-**Колко контрол има.** Човекът, който сам избира кога да спре и какво да прави след това, може да прекъсне натрупването. Човекът, на когото графикът е наложен, не може (Lesson 005).
+**How much control there is.** A person who chooses when to stop and what to do next can interrupt the accumulation. A person whose schedule is imposed cannot (Lesson 005).
 
-**Какво има между задачите.** Почивка, в която нервната система не получава нови изисквания, позволява оценката да се нулира. „Почивка“, прекарана в съобщения, не позволява.
+**What comes between tasks.** A break in which the nervous system receives no new demands lets the evaluation reset. A "break" spent on messages does not.
 
-**Какво се жертва.** Под натоварване резултатът в основната задача се пази, а другите неща се жертват: внимание към колегите, проверка, обмисляне на алтернативи [1]. Тази цена рядко се забелязва навреме.
+**What gets sacrificed.** Under load, performance on the main task is protected and other things are sacrificed: attention to colleagues, checking, considering alternatives [1]. This cost is rarely noticed in time.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Изчерпан съм“ не е мързел.** То е описание на оценка: продължаването струва повече, отколкото носи. Човекът не лъже за умората си, дори ако тя изчезне, когато се появи нещо интересно.
+**"I'm drained" is not laziness.** It describes an evaluation: continuing costs more than it brings. The person is not lying about their fatigue, even if it disappears when something interesting comes along.
 
-**Интересното не изморява по същия начин.** Програмист, който след осем часа работа прекарва вечерта в личен проект, не противоречи на умората си. Ползата и смисълът са различни, сметката е различна.
+**Interesting work doesn't tire in the same way.** A developer who spends the evening on a side project after eight hours of work is not contradicting his fatigue. The benefit and meaning are different; the calculation is different.
 
-**Важните решения следобед са рискови.** Не защото ресурсът е изчерпан, а защото цената на всяко ново усилие е висока и нервната система опростява: приема първото добро решение, пропуска проверки [1].
+**Important decisions in the afternoon are risky.** Not because the resource has run out, but because the cost of every new effort is high and the nervous system simplifies: it accepts the first good-enough solution and skips checks [1].
 
-**Компенсацията е невидима.** Хора, които „се справят добре“ в натоварен период, често плащат цената там, където никой не гледа: по-малко внимание към детайлите, по-малко търпение, по-малко сън. Когато натоварването свърши, цената се появява.
+**Compensation is invisible.** People who are "doing well" in a heavy period often pay the cost where nobody is looking: less attention to detail, less patience, less sleep. When the load ends, the cost appears.
 
-**Срещите изморяват, дори когато не говориш.** Срещата изисква внимание, а дава малко контрол и често малко полза. Сметката е неблагоприятна.
+**Meetings are tiring even when you don't speak.** A meeting demands attention while giving little control and often little benefit. The calculation is unfavorable.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре умствената умора се усеща като трудност да задържиш мисъл, препрочитане на едно и също, нетърпение, желание да направиш нещо друго, каквото и да е. В тялото като тежест, натиск зад очите, внезапно желание да легнеш (NSS 045).
+From the inside, mental fatigue feels like difficulty holding a thought, rereading the same thing, impatience, wanting to do something else, anything. In the body: heaviness, pressure behind the eyes, a sudden urge to lie down (NSS 045).
 
-Отвън се вижда като по-кратки и по-прости отговори, повече грешки в детайлите, отлагане на сложни решения, преминаване към лесни задачи, по-често проверяване на телефона, раздразнителност в срещите в края на деня.
+From outside it shows as shorter and simpler answers, more errors in details, postponing complex decisions, switching to easy tasks, checking the phone more often, irritability in end-of-day meetings.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Умственият ресурс е като батерия.“** Голямото повторение на основния ефект на тази теория не го потвърждава [2]. Умората е по-скоро оценка на цената, отколкото празен резервоар.
+**"The mental resource is like a battery."** The large replication of the theory's core effect does not confirm it [2]. Fatigue is more an evaluation of cost than an empty tank.
 
-**„Значи умората е само в главата.“** Оценката е реална и последиците ѝ са реални: по-лоши решения, пропуснати грешки, напрежение. Това, че механизмът е оценка, не я прави по-малко истинска.
+**"So fatigue is all in your head."** The evaluation is real and its consequences are real: worse decisions, missed errors, strain. The fact that the mechanism is an evaluation does not make it any less real.
 
-**„Може да се преодолее с воля.“** Усилието може да бъде увеличено за кратко и резултатът запазен, но цената се отлага, не изчезва [1].
+**"It can be overcome with willpower."** Effort can be increased for a while and performance protected, but the cost is deferred, not eliminated [1].
 
-**„Мотивацията решава всичко.“** Ползата и смисълът намаляват умората, но не я премахват. Продължителната работа има цена при всички.
+**"Motivation solves everything."** Benefit and meaning reduce fatigue but do not remove it. Prolonged work has a cost for everyone.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: каква е цената на продължаването; каква е ползата; какви са алтернативите; може ли човек да спре; какво се жертва, за да се запази резултатът.
+For each situation, ask: what is the cost of continuing; what is the benefit; what are the alternatives; can the person stop; what is sacrificed to protect performance.
 
-**Ситуация 1 (решена).** Архитектката от началото на урока. Сутрин открива три проблема за час. Следобед, след четири срещи, пропуска проблем в по-кратък документ.
+**Situation 1 (worked).** The architect from the start of the lesson. In the morning she finds three problems in an hour. In the afternoon, after four meetings, she misses a problem in a shorter document.
 
-*Прочит.* Четирите срещи са изисквали внимание, без да дават много контрол или полза. Цената на всяко ново усилие е нараснала. Нервната ѝ система продължава да прави сметката: прегледът изисква пълно внимание, а очакваната полза е същата като сутринта. Сметката е по-неблагоприятна. Тя компенсира с усилие, препрочита три пъти, но стратегията се опростява и детайлите се изплъзват. Пропуснатият проблем не е знак за некомпетентност. Той е предвидимата цена на компенсацията. Образът с празната батерия е разбираем, но по-точно е да се каже, че цената на продължаването е станала висока, а спирането не е било възможно.
+*Reading.* The four meetings demanded attention without giving much control or benefit. The cost of each new effort has grown. Her nervous system keeps doing the calculation: the review needs full attention, and the expected benefit is the same as in the morning. The calculation is less favorable. She compensates with effort and rereads three times, but her strategy simplifies and details slip through. The missed problem is not a sign of incompetence. It is the predictable cost of compensation. The empty-battery image is understandable, but it is more accurate to say that the cost of continuing had become high and stopping was not possible.
 
-**Ситуация 2.** Екип има правило: никакви срещи във вторник и четвъртък сутрин. Хората съобщават, че тези сутрини са най-продуктивни, но и че вечерите в тези дни са по-малко изтощени, въпреки че работят повече.
+**Situation 2.** A team has a rule: no meetings on Tuesday and Thursday mornings. People report that these mornings are the most productive, and also that the evenings on those days are less exhausted, even though they get more done.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Без срещи хората сами избират кога да съсредоточат вниманието си, т.е. имат контрол. Работата е по задачи с ясна полза, без постоянни алтернативи, които да увеличават цената. Сметката на нервната система е по-благоприятна: повече полза, по-малко прекъсвания, възможност да се спре, когато е нужно. Затова умората е по-малка, въпреки че обемът е по-голям. Умората зависи от сметката, а не само от количеството работа.
+Without meetings people choose for themselves when to focus, so they have control. The work is on tasks with a clear benefit, without constant alternatives that raise the cost. The nervous system's calculation is more favorable: more benefit, fewer interruptions, the ability to stop when needed. That is why fatigue is lower even though the volume is greater. Fatigue depends on the calculation, not only on the amount of work.
 
 </details>
 
-**Ситуация 3.** По време на тримесечен проект с краен срок един инженер работи безупречно. Две седмици след пускането той се разболява, става раздразнителен и прави грешки в прости задачи. Ръководителят не разбира: „Нали най-трудното мина.“
+**Situation 3.** During a three-month project with a hard deadline, an engineer performs flawlessly. Two weeks after the launch he gets sick, becomes irritable and makes mistakes on simple tasks. His manager doesn't understand: "But the hard part is over."
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-По време на проекта инженерът е компенсирал: увеличил е усилието и е запазил резултата в основната задача. Цената е била отложена: сън, възстановяване, внимание към всичко друго. Когато натоварването свършва, компенсацията спира и цената се появява. Това е описано в модела на компенсаторния контрол: резултатът се пази, а цената се плаща по-късно. Трудното не е минало, то просто е станало видимо.
+During the project the engineer compensated: he increased effort and protected performance on the main task. The cost was deferred: sleep, recovery, attention to everything else. When the load ends, compensation stops and the cost appears. This is what the compensatory control model describes: performance is protected and the cost is paid later. The hard part isn't over; it has just become visible.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво описва моделът на компенсаторния контрол?</summary>
+<summary>1. What does the compensatory control model describe?</summary>
 
-Че под натоварване хората увеличават усилието и запазват резултата в основната задача, но цената се плаща другаде: второстепенните задачи страдат, стратегията се опростява, а след това идват умора и напрежение.
-
-</details>
-
-<details>
-<summary>2. Какво показа голямото повторение с 23 лаборатории?</summary>
-
-Че основният ефект на теорията за изчерпващия се ресурс, по-слабото справяне след задача със самоконтрол, е близо до нула. Обяснението с батерия не се потвърждава в този вид.
+That under load people increase effort and protect performance on the main task, but the cost is paid elsewhere: secondary tasks suffer, strategy simplifies, and then fatigue and strain follow.
 
 </details>
 
 <details>
-<summary>3. Как моделът на цената на възможностите обяснява усещането за усилие?</summary>
+<summary>2. What did the large 23-lab replication show?</summary>
 
-Усилието е сигнал за цената на текущата задача спрямо това, което човек би могъл да прави вместо нея. Колкото по-малка е ползата спрямо алтернативите, толкова по-силно е усещането.
-
-</details>
-
-<details>
-<summary>4. Защо интересна задача след дълъг ден често не изморява толкова?</summary>
-
-Защото умората е оценка на цената спрямо ползата. При интересна задача с ясен смисъл ползата е голяма и сметката е по-благоприятна.
+That the core effect of the depleting-resource theory, worse performance after a self-control task, is close to zero. The battery explanation is not confirmed in this form.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Видях, че може да работи с пълна сила три месеца, значи може и занапред.“ Какво пропуска?</summary>
+<summary>3. How does the opportunity cost model explain the feeling of effort?</summary>
 
-Че резултатът е запазен чрез компенсация, а цената е отложена. Тя се натрупва и се появява по-късно, често когато натоварването свърши. Възможността да се работи с пълна сила за кратко не означава, че това може да продължи.
+Effort is a signal of the cost of the current task relative to what one could be doing instead. The smaller the benefit relative to the alternatives, the stronger the feeling.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why is an interesting task after a long day often not as tiring?</summary>
 
-Умственото усилие е начинът, по който човек покрива разликата между изисквания и ресурси. Под натоварване хората запазват резултата в основната задача, като увеличават усилието, но цената се плаща другаде и по-късно. Представата за умствения ресурс като батерия не се потвърждава при голямо повторение. По-добре подкрепено е обяснението, че усилието и умората са оценка: колко струва продължаването в сравнение с ползата и с алтернативите. Затова умората зависи от смисъла, от контрола и от възможността да се спре. Тя е информация, а не повреда, и когато не може да доведе до спиране, цената се натрупва.
+Because fatigue is an evaluation of cost against benefit. With an interesting task that has clear meaning, the benefit is large and the calculation is more favorable.
 
-**Следва:** Lesson 033 — Interruptions and Switching. Какво се случва с вниманието при всяко прекъсване и защо прекъснатата задача не изчезва от ума.
+</details>
+
+<details>
+<summary>5. A manager says: "I saw he can work at full capacity for three months, so he can keep doing it." What is he missing?</summary>
+
+That performance was protected through compensation and the cost was deferred. It accumulates and appears later, often when the load ends. Being able to work at full capacity for a while does not mean it can continue.
+
+</details>
+
+## In brief
+
+Mental effort is how a person covers the gap between demands and resources. Under load people protect performance on the main task by increasing effort, but the cost is paid elsewhere and later. The idea of the mental resource as a battery is not confirmed by a large replication. Better supported is the explanation that effort and fatigue are an evaluation: how much continuing costs compared with the benefit and with the alternatives. That is why fatigue depends on meaning, on control and on being able to stop. It is information, not a malfunction, and when it cannot lead to stopping, the cost accumulates.
+
+**Next:** Lesson 033 — Interruptions and Switching. What happens to attention with every interruption, and why an interrupted task does not leave the mind.
 
 ---
 
-## Източници
+## Sources
 
 1. Hockey GRJ (1997). Compensatory control in the regulation of human performance under stress and high workload: a cognitive-energetical framework. *Biological Psychology*, 45(1–3), 73–93. DOI: [10.1016/S0301-0511(96)05223-4](https://doi.org/10.1016/S0301-0511(96)05223-4)
 2. Hagger MS, Chatzisarantis NLD, et al. (2016). A multilab preregistered replication of the ego-depletion effect. *Perspectives on Psychological Science*, 11(4), 546–573. DOI: [10.1177/1745691616652873](https://doi.org/10.1177/1745691616652873)

@@ -1,166 +1,166 @@
 # Lesson 037 — Thinking Under Pressure
 
-**Основна концепция:** Решения под натиск  
-**Основа от NSS:** [NSS 016 — Sympathetic Mobilization](https://undercurremt.github.io/NSS/#/part-03/lesson_016_sympathetic_mobilization), [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 056 — The Stress Response](https://undercurremt.github.io/NSS/#/part-06/lesson_056_the_stress_response)  
-**Предпоставки:** Lesson 032 — Mental Effort and Fatigue  
-**Свързани уроци:** Lessons 003, 013, 015, 045, 048
+**Core concept:** Decisions under pressure  
+**Foundation in NSS:** [NSS 016 — Sympathetic Mobilization](https://undercurremt.github.io/NSS/#/part-03/lesson_016_sympathetic_mobilization), [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 056 — The Stress Response](https://undercurremt.github.io/NSS/#/part-06/lesson_056_the_stress_response)  
+**Prerequisites:** Lesson 032 — Mental Effort and Fatigue  
+**Related lessons:** Lessons 003, 013, 015, 045, 048
 
 ---
 
-> **Водещ въпрос:** Какво се променя в преценката, паметта и решенията, когато тялото е мобилизирано?
+> **Guiding question:** What changes in judgment, memory and decisions when the body is mobilized?
 
-**Къде сме.** Тази част започна с усилието и умората и мина през прекъсванията, средата, скуката и надзора. Последният урок събира всичко около един момент: решението, взето под натиск. Основното измерение е **справянето**: оценката дали ресурсите стигат за изискванията. Ще видим, че когато оценката е, че не стигат, тя променя самото мислене, с което човек се опитва да ги покрие.
+**Where we are.** This part began with effort and fatigue and went through interruptions, the environment, boredom and supervision. The last lesson brings it all together around one moment: a decision made under pressure. The main dimension is **coping**: the evaluation of whether resources are enough for the demands. We will see that when the evaluation is that they are not, it changes the very thinking with which a person tries to cover them.
 
-## 1. Нощното решение
+## 1. The night-time decision
 
-Голям срив в платежна система, петък вечер. Ръководителят на инцидента има три възможни хипотези за причината. След петнадесет минути той избира първата, която изглежда вероятна, и екипът започва да връща промени. Два часа по-късно се оказва, че причината е във втората хипотеза, която никой не е проверил. На следващия ден, на спокойно, ръководителят казва: „Ако бях погледнал логовете още пет минути, щях да го видя.“
+A major outage in a payment system, Friday evening. The incident commander has three possible hypotheses for the cause. After fifteen minutes he picks the first one that seems likely, and the team starts rolling back changes. Two hours later it turns out the cause was the second hypothesis, which nobody checked. The next day, calmly, the commander says: "If I'd looked at the logs for five more minutes, I'd have seen it."
 
-Обичайното обяснение е „грешка под напрежение“. Въпросът е какво точно прави напрежението с мисленето.
+The usual explanation is "a mistake under pressure". The question is what exactly pressure does to thinking.
 
-## 2. Механизмът: мобилизацията стеснява мисленето
+## 2. The mechanism: mobilization narrows thinking
 
-**Какво се отслабва.** Метаанализ на изследванията на острия стрес и основните изпълнителни функции стига до ясен извод за две от тях [1]. Стресът влошава **работната памет**, т.е. способността да държиш няколко неща в ума едновременно и да работиш с тях. И влошава **гъвкавостта**, т.е. способността да смениш подхода, когато първият не работи. Ефектът върху третата функция, задържането на неуместни реакции, е по-сложен. Срещнахме тези резултати в Lesson 016 по отношение на ученето. Тук те са важни за решенията.
+**What weakens.** A meta-analysis of research on acute stress and core executive functions reaches a clear conclusion for two of them [1]. Stress impairs **working memory**, the ability to hold several things in mind at once and work with them. And it impairs **flexibility**, the ability to change approach when the first one isn't working. The effect on the third function, inhibiting inappropriate responses, is more complicated. We met these results in Lesson 016 in relation to learning. Here they matter for decisions.
 
-**Защо.** Обзор на изследванията на мозъка обяснява, че дори сравнително лек остър стрес, върху който човек няма контрол, бързо отслабва работата на мозъчните мрежи, които поддържат обмисленото мислене, и едновременно засилва по-бързите и по-автоматични реакции (NSS 050) [2]. Това не е повреда. Това е превключване: под заплаха нервната система дава предимство на бързото пред обмисленото.
+**Why.** A review of brain research explains that even relatively mild acute stress over which a person has no control quickly weakens the networks that support deliberate thinking and at the same time strengthens faster, more automatic responses (NSS 050) [2]. This is not a malfunction. It is a switch: under threat the nervous system gives priority to fast over deliberate.
 
-**Какво става с алтернативите.** В класически експеримент хора решават задачи, в които трябва да изберат правилния отговор, като преглеждат възможностите [3]. Една група е изложена на заплаха от токови удари, върху които има контрол, друга на удари без контрол, трета не е изложена на заплаха. Нямат ограничение във времето. И двете групи под заплаха по-често **дават отговор, преди да са прегледали всички възможности**, и **преглеждат възможностите безсистемно**. А начинът, по който преглеждат, е свързан с това дали стигат до верния отговор.
+**What happens to alternatives.** In a classic experiment people solved problems in which they had to choose the right answer by scanning the options [3]. One group was exposed to the threat of electric shocks they could control, another to shocks they could not control, and a third to no threat. There was no time limit. Both groups under threat more often **gave an answer before scanning all the options** and **scanned the options unsystematically**. And the way they scanned was related to whether they reached the right answer.
 
-**Какво става с риска.** Метаанализ на 32 изследвания на решенията в условия на несигурност показва, че под стрес хората вземат решения, които са по-неизгодни, по-насочени към възнаграждението и по-рискови в сравнение с хората без стрес [4].
+**What happens to risk.** A meta-analysis of 32 studies of decisions under uncertainty shows that under stress people make decisions that are more disadvantageous, more reward-focused and riskier than people without stress [4].
 
-## 3. Логиката: бързо и тясно е добро за бягане, не за мислене
+## 3. The logic: fast and narrow is good for running, not for thinking
 
-*Тук тълкуваме.* В NSS 016 видяхме мобилизацията: състоянието, в което тялото се подготвя за действие. В Lesson 003 видяхме, че мобилизацията може да е предизвикателство или заплаха. Когато е заплаха, тя е изградена за определен вид ситуация: опасност, която изисква бърза реакция. В такава ситуация е полезно да не се губи време в обмисляне на всички възможности, а да се действа по първия разумен вариант.
+*Here we interpret.* In NSS 016 we saw mobilization: the state in which the body prepares for action. In Lesson 003 we saw that mobilization can be challenge or threat. When it is threat, it is built for a particular kind of situation: danger that requires a fast response. In such a situation it is useful not to waste time weighing all the options, but to act on the first reasonable one.
 
-Работното решение под натиск е различно. Сривът не е хищник. Той е сложен проблем с няколко възможни причини, за който бързото действие по първата хипотеза може да е по-лошо от пет минути обмисляне. Но нервната система не прави разлика между двата вида заплаха. Тя регистрира високи изисквания, малко време и големи последици и превключва на режима, който е изграден за бягане.
+A work decision under pressure is different. An outage is not a predator. It is a complex problem with several possible causes, for which acting quickly on the first hypothesis may be worse than five minutes of thought. But the nervous system does not distinguish between the two kinds of threat. It registers high demands, little time and big consequences and switches to the mode built for running.
 
-Затова под натиск:
+That is why under pressure:
 
-**Мисленето се стеснява.** По-малко неща могат да се държат в ума едновременно [1]. Втората и третата хипотеза не изчезват, но не се задържат.
+**Thinking narrows.** Fewer things can be held in mind at once [1]. The second and third hypotheses do not disappear, but they are not held.
 
-**Първото решение се приема.** Прегледът на алтернативите спира преди да е завършил [3]. Това не е мързел. Това е нервна система, която оценява, че времето за мислене е опасно.
+**The first solution is accepted.** Scanning the alternatives stops before it is complete [3]. This is not laziness. It is a nervous system evaluating that time spent thinking is dangerous.
 
-**Сменянето на подхода е по-трудно.** Когато първата хипотеза не работи, нужно е да се върнеш и да опиташ друга. Това е гъвкавостта, която стресът отслабва [1]. Затова екипите под натиск често продължават по грешния път по-дълго, отколкото би трябвало.
+**Changing approach is harder.** When the first hypothesis doesn't work, you need to go back and try another. That is the flexibility stress weakens [1]. That is why teams under pressure often stay on the wrong path longer than they should.
 
-**Навикът печели.** Познатите действия, които не изискват обмисляне, остават сравнително запазени. Видяхме това в Lesson 013. Затова под натиск хората правят това, което са правили преди, дори когато ситуацията е нова.
+**Habit wins.** Familiar actions that need no deliberation remain relatively intact. We saw this in Lesson 013. That is why under pressure people do what they have done before, even when the situation is new.
 
-Важно е да се каже и обратното. Не всяка мобилизация влошава решенията. Когато ситуацията е позната, когато човекът има контрол и я оценява като предизвикателство, мобилизацията може да помогне (Lesson 003). Проблемът е в новата, сложна ситуация, оценена като заплаха.
+The reverse is also worth saying. Not all mobilization impairs decisions. When the situation is familiar, when the person has control and evaluates it as a challenge, mobilization can help (Lesson 003). The problem is the new, complex situation evaluated as a threat.
 
-## 4. Какво решава как натискът влияе на решението
+## 4. What decides how pressure affects a decision
 
-**Колко нова е ситуацията.** Познатите ситуации се решават с навик, който понася натиска. Новите изискват обмисляне, което страда.
+**How new the situation is.** Familiar situations are handled with habit, which withstands pressure. New ones require deliberation, which suffers.
 
-**Колко сложно е решението.** Колкото повече неща трябва да се държат в ума едновременно, толкова повече страда решението [1].
+**How complex the decision is.** The more things have to be held in mind at once, the more the decision suffers [1].
 
-**Има ли контрол.** Липсата на контрол е един от факторите, които правят стреса по-силен и по-вреден за обмисленото мислене [2].
+**Whether there is control.** Lack of control is one of the factors that makes stress stronger and more damaging to deliberate thinking [2].
 
-**Какви са последиците и кой гледа.** Големите последици и наблюдението от другите (Lesson 022) усилват заплахата.
+**What the consequences are and who is watching.** Big consequences and being watched by others (Lesson 022) intensify the threat.
 
-**Има ли структура.** Предварително подготвен списък от хипотези или стъпки прехвърля част от обмислянето към момент без натиск. Тогава под натиск остава по-малко за мислене.
+**Whether there is structure.** A prepared list of hypotheses or steps moves part of the deliberation to a moment without pressure. Then less is left to think about under pressure.
 
-**Има ли кой да мисли до теб.** Втори човек, който не е пряко отговорен, може да задържи алтернативите, които първият е изпуснал.
+**Whether someone is thinking alongside you.** A second person who is not directly responsible can hold the alternatives the first has dropped.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Как не видя очевидното?“** На спокойно очевидното е очевидно, защото работната памет и гъвкавостта работят. Под натиск същото нещо не е било очевидно. Ретроспективата, в която се пита „как не видя“, често съди мисленето под натиск по стандартите на спокойното.
+**"How did you miss the obvious?"** In calm conditions the obvious is obvious, because working memory and flexibility are working. Under pressure the same thing was not obvious. A post-mortem that asks "how did you miss it" often judges thinking under pressure by the standards of calm thinking.
 
-**Решителността под натиск се цени, но може да е стесняване.** Ръководителят, който решава бързо в криза, изглежда силен. Понякога това е знак, че нервната система е прекратила прегледа на алтернативите. Бързото решение не е непременно грешно, но не е непременно обмислено.
+**Decisiveness under pressure is valued, but it can be narrowing.** A manager who decides quickly in a crisis looks strong. Sometimes it is a sign that the nervous system has stopped scanning the alternatives. A fast decision is not necessarily wrong, but it is not necessarily considered.
 
-**Важните решения в лоши условия.** Решения, взети в края на натоварен ден, в напрегната среща, под заплаха от последствия, са взети от нервна система в режим, който не е изграден за тях.
+**Important decisions in bad conditions.** Decisions made at the end of a heavy day, in a tense meeting, under threat of consequences, are made by a nervous system in a mode not built for them.
 
-**Хората се връщат към старото.** В криза екипите прилагат решения, които са работили миналия път, дори когато проблемът е различен. Това е навикът, който печели, когато обмислянето е отслабено.
+**People fall back on the old.** In a crisis, teams apply solutions that worked last time, even when the problem is different. That is habit winning when deliberation is weakened.
 
-**По-рисковите решения под стрес.** Хора, които обикновено са внимателни, под натиск понякога поемат риск, който на спокойно не биха поели [4]. Това не е смелост, а промяна в начина, по който се оценяват възможностите.
+**Riskier decisions under stress.** People who are usually careful sometimes take risks under pressure they would not take when calm [4]. This is not courage but a change in how options are evaluated.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре мисленето под натиск се усеща като тясно внимание, трудност да държиш няколко неща наум, усещане, че трябва да се направи нещо сега, нетърпение към предложения за алтернативи, облекчение, когато е избрано някакво решение, каквото и да е.
+From the inside, thinking under pressure feels like narrow attention, difficulty holding several things in mind, a sense that something must be done now, impatience with suggestions of alternatives, relief when some decision, any decision, has been made.
 
-Отвън се вижда като бързи решения без преглед на възможностите, продължаване по избрания път, въпреки знаците, че е грешен, отхвърляне на въпроси като „губене на време“, връщане към познати решения и по-рисковани избори от обичайните.
+From outside it shows as quick decisions without scanning the options, sticking to the chosen path despite signs that it is wrong, dismissing questions as "wasting time", falling back on familiar solutions and riskier choices than usual.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Под натиск хората мислят по-ясно.“** За познати, прости задачи понякога да. За нови и сложни, изискващи работна памет и гъвкавост, данните показват обратното [1].
+**"People think more clearly under pressure."** For familiar, simple tasks, sometimes yes. For new and complex ones that require working memory and flexibility, the data show the opposite [1].
 
-**„Бързото решение е признак на добро лидерство.“** То може да е и признак на прекратен преглед на алтернативите [3].
+**"A quick decision is a sign of good leadership."** It can also be a sign that scanning the alternatives was cut short [3].
 
-**„Ако имаше повече време, щеше да реши по-добре.“** Не непременно. В експеримента с алтернативите няма ограничение във времето, а хората под заплаха пак спират прегледа рано [3]. Проблемът не е само времето, а състоянието.
+**"With more time he would have decided better."** Not necessarily. In the alternatives experiment there was no time limit, and people under threat still stopped scanning early [3]. The problem is not only time but the state.
 
-**„Стресът винаги вреди на решенията.“** Когато ситуацията е позната и оценена като предизвикателство, мобилизацията може да помогне (Lesson 003). Вредата е най-голяма при нови, сложни решения, оценени като заплаха.
+**"Stress always harms decisions."** When the situation is familiar and evaluated as a challenge, mobilization can help (Lesson 003). The harm is greatest for new, complex decisions evaluated as threat.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: каква е оценката, предизвикателство или заплаха; колко нова и сложна е ситуацията; какво се стеснява в мисленето; кой може да задържи алтернативите.
+For each situation, ask: what is the evaluation, challenge or threat; how new and complex is the situation; what narrows in thinking; who can hold the alternatives.
 
-**Ситуация 1 (решена).** Ръководителят на инцидента от началото на урока. Три хипотези, избира първата след петнадесет минути, губи два часа. На спокойно казва, че пет минути още в логовете биха стигнали.
+**Situation 1 (worked).** The incident commander from the start of the lesson. Three hypotheses, picks the first after fifteen minutes, loses two hours. When calm, he says five more minutes in the logs would have been enough.
 
-*Прочит.* Сривът е нов, сложен, с големи последици и наблюдаван от всички, т.е. оценката е заплаха. Нервната система превключва на бързия режим. Работната памет може да задържи по-малко, така че трите хипотези не се държат едновременно. Прегледът на алтернативите спира рано и се избира първата разумна. Когато тя не дава резултат, гъвкавостта, която би позволила връщане към другите, е отслабена, затова екипът продължава по нея два часа. На спокойно всички функции работят и очевидното става очевидно. Ретроспективата трябва да оцени не дали той е „видял“, а дали условията са позволявали да се види.
+*Reading.* The outage is new, complex, high-stakes and watched by everyone, so the evaluation is threat. The nervous system switches to fast mode. Working memory can hold less, so the three hypotheses are not held at once. Scanning the alternatives stops early, and the first reasonable one is chosen. When it yields nothing, the flexibility that would allow going back to the others is weakened, so the team stays on it for two hours. When calm, all the functions work and the obvious becomes obvious. The post-mortem should evaluate not whether he "saw" it, but whether the conditions allowed it to be seen.
 
-**Ситуация 2.** Екип за реакция при инциденти въвежда правило: в първите десет минути на всеки инцидент един човек записва поне три хипотези, преди да се предприеме каквото и да е действие. Друг човек, който не участва пряко, следи дали се проверяват всички.
+**Situation 2.** An incident response team introduces a rule: in the first ten minutes of every incident, one person writes down at least three hypotheses before any action is taken. Another person, not directly involved, tracks whether all of them are checked.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Правилото прехвърля част от обмислянето към структура, която не зависи от работната памет на човека под натиск. Записаните хипотези не изчезват, когато вниманието се стесни. Вторият човек, който не носи пряката отговорност, е по-малко мобилизиран и може да задържи алтернативите и гъвкавостта, които първият губи. Правилото не премахва натиска, а намалява това, което той може да отнеме.
+The rule moves part of the deliberation into a structure that does not depend on the working memory of the person under pressure. Written hypotheses don't disappear when attention narrows. The second person, who does not carry direct responsibility, is less mobilized and can hold the alternatives and the flexibility the first loses. The rule does not remove the pressure; it reduces what the pressure can take away.
 
 </details>
 
-**Ситуация 3.** На тримесечна среща с инвеститори, при лоши резултати, изпълнителен директор обявява неочаквано голяма и рискова промяна в стратегията, която не е била обсъждана с екипа. По-късно казва, че „трябваше да покаже решителност“.
+**Situation 3.** At a quarterly investor meeting, with bad results, a CEO announces an unexpectedly large and risky change in strategy that had not been discussed with the team. Later he says he "had to show decisiveness".
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Ситуацията съчетава лоши резултати, публична оценка от хора, които определят бъдещето му, и малко контрол. Оценката е заплаха. Метаанализът показва, че под стрес решенията стават по-насочени към възнаграждението и по-рискови. Прегледът на алтернативите е прекратен рано, а голямата промяна изглежда като начин да се покаже действие. „Решителността“ може да е била стесняване, а не обмислен избор. Това не означава, че решението е грешно, но означава, че е взето в условия, които не благоприятстват обмислянето.
+The situation combines bad results, public evaluation by people who determine his future, and little control. The evaluation is threat. The meta-analysis shows that under stress decisions become more reward-focused and riskier. Scanning the alternatives was cut short, and the big change looked like a way to show action. "Decisiveness" may have been narrowing rather than a considered choice. This does not mean the decision is wrong, but it means it was made in conditions that do not favor deliberation.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Кои изпълнителни функции се влошават под остър стрес според метаанализа?</summary>
+<summary>1. According to the meta-analysis, which executive functions are impaired under acute stress?</summary>
 
-Работната памет и гъвкавостта. Ефектът върху задържането на неуместни реакции е по-сложен.
-
-</details>
-
-<details>
-<summary>2. Какво показва експериментът с прегледа на алтернативите?</summary>
-
-Че хората под заплаха, със или без контрол над нея, по-често дават отговор, преди да са прегледали всички възможности, и ги преглеждат безсистемно, дори когато нямат ограничение във времето. Начинът на преглед е свързан с това дали стигат до верния отговор.
+Working memory and flexibility. The effect on inhibiting inappropriate responses is more complicated.
 
 </details>
 
 <details>
-<summary>3. Как се променят решенията в условия на несигурност под стрес според метаанализа на 32 изследвания?</summary>
+<summary>2. What does the experiment on scanning alternatives show?</summary>
 
-Стават по-неизгодни, по-насочени към възнаграждението и по-рискови.
-
-</details>
-
-<details>
-<summary>4. Защо бързото и тясно мислене е полезно в едни ситуации и вредно в други?</summary>
-
-Защото е изградено за опасност, която изисква бърза реакция, където обмислянето губи време. В нова, сложна работна ситуация с няколко възможни причини бързото действие по първия вариант може да е по-лошо от кратко обмисляне.
+That people under threat, with or without control over it, more often give an answer before scanning all the options and scan them unsystematically, even with no time limit. The way they scan is related to whether they reach the right answer.
 
 </details>
 
 <details>
-<summary>5. В ретроспектива някой пита: „Как не видяхте очевидното?“ Какво пропуска въпросът?</summary>
+<summary>3. According to the meta-analysis of 32 studies, how do decisions under uncertainty change under stress?</summary>
 
-Че очевидното е очевидно на спокойно, когато работната памет и гъвкавостта работят. Под натиск същото нещо не е било очевидно, защото мисленето е било стеснено. Въпросът съди мисленето под натиск по стандартите на спокойното.
+They become more disadvantageous, more reward-focused and riskier.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why is fast, narrow thinking useful in some situations and harmful in others?</summary>
 
-Когато нервната система оценява ситуацията като заплаха, тя превключва към бърз и тесен режим на мислене. Изследванията показват, че острият стрес влошава работната памет и гъвкавостта, кара хората да спират прегледа на алтернативите преди да е завършил и да ги преглеждат безсистемно, а в условия на несигурност води до по-рискови и по-неизгодни решения. Този режим е полезен за бърза реакция на опасност, но вреди на нови и сложни решения, които изискват обмисляне. Навикът се запазва, а обмисленото мислене отслабва. Затова решенията под натиск зависят от това колко нова и сложна е ситуацията, колко контрол има, дали част от обмислянето е подготвена предварително и дали има кой да задържи алтернативите.
+Because it is built for danger that requires a fast response, where deliberation wastes time. In a new, complex work situation with several possible causes, acting fast on the first option may be worse than brief deliberation.
 
-**Следва:** Lesson 038 — Stress That Lives in Thought. Началото на част VII: какво се случва, когато мобилизацията не приключва със ситуацията, а продължава в мислите.
+</details>
+
+<details>
+<summary>5. In a post-mortem someone asks: "How did you miss the obvious?" What does the question miss?</summary>
+
+That the obvious is obvious when calm, when working memory and flexibility work. Under pressure the same thing was not obvious, because thinking was narrowed. The question judges thinking under pressure by the standards of calm thinking.
+
+</details>
+
+## In brief
+
+When the nervous system evaluates a situation as a threat, it switches to a fast, narrow mode of thinking. Research shows that acute stress impairs working memory and flexibility, makes people stop scanning the alternatives before it is complete and scan them unsystematically, and under uncertainty leads to riskier and more disadvantageous decisions. This mode is useful for responding quickly to danger but harms new and complex decisions that require deliberation. Habit is preserved, while deliberate thinking weakens. So decisions under pressure depend on how new and complex the situation is, how much control there is, whether part of the deliberation was prepared in advance and whether someone is there to hold the alternatives.
+
+**Next:** Lesson 038 — Stress That Lives in Thought. The start of Part VII: what happens when mobilization does not end with the situation but continues in thought.
 
 ---
 
-## Източници
+## Sources
 
 1. Shields GS, Sazma MA, Yonelinas AP (2016). The effects of acute stress on core executive functions: a meta-analysis and comparison with cortisol. *Neuroscience & Biobehavioral Reviews*, 68, 651–668. DOI: [10.1016/j.neubiorev.2016.06.038](https://doi.org/10.1016/j.neubiorev.2016.06.038)
 2. Arnsten AFT (2009). Stress signalling pathways that impair prefrontal cortex structure and function. *Nature Reviews Neuroscience*, 10(6), 410–422. DOI: [10.1038/nrn2648](https://doi.org/10.1038/nrn2648)
