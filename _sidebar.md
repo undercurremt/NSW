@@ -42,3 +42,9 @@
   * [035 Too Little: Underload and Boredom](/part-06/lesson_035_underload_and_boredom.md)
   * [036 Supervising Automation](/part-06/lesson_036_supervising_automation.md)
   * [037 Thinking Under Pressure](/part-06/lesson_037_thinking_under_pressure.md)
+* **Част VII — Стресът, който не спира, и възстановяването**
+  * [038 Stress That Lives in Thought](/part-07/lesson_038_stress_that_lives_in_thought.md)
+  * [039 Vigilance and Being On Call](/part-07/lesson_039_vigilance_and_on_call.md)
+  * [040 Recovery from Work: What Actually Restores](/part-07/lesson_040_recovery_from_work.md)
+  * [041 Sleep: Where Recovery Happens](/part-07/lesson_041_sleep.md)
+  * [042 Burnout: What Is Known](/part-07/lesson_042_burnout.md)

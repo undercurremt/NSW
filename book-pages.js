@@ -147,5 +147,25 @@ window.BOOK_PAGES = [
   {
     "file": "part-06/lesson_037_thinking_under_pressure.md",
     "label": "037 Thinking Under Pressure"
+  },
+  {
+    "file": "part-07/lesson_038_stress_that_lives_in_thought.md",
+    "label": "038 Stress That Lives in Thought"
+  },
+  {
+    "file": "part-07/lesson_039_vigilance_and_on_call.md",
+    "label": "039 Vigilance and Being On Call"
+  },
+  {
+    "file": "part-07/lesson_040_recovery_from_work.md",
+    "label": "040 Recovery from Work: What Actually Restores"
+  },
+  {
+    "file": "part-07/lesson_041_sleep.md",
+    "label": "041 Sleep: Where Recovery Happens"
+  },
+  {
+    "file": "part-07/lesson_042_burnout.md",
+    "label": "042 Burnout: What Is Known"
   }
 ];
