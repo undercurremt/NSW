@@ -1,158 +1,158 @@
 # Lesson 043 — What Drives Engagement: Seeking and Play at Work
 
-**Основна концепция:** Търсене и игра  
-**Основа от NSS:** [NSS 020 — Blended States: Play](https://undercurremt.github.io/NSS/#/part-03/lesson_020_blended_states_play), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
-**Предпоставки:** Lesson 005 — Control: The Same Load With and Without Influence  
-**Свързани уроци:** Lessons 014, 017, 025, 035, 044
+**Core concept:** Seeking and play  
+**Foundation in NSS:** [NSS 020 — Blended States: Play](https://undercurremt.github.io/NSS/#/part-03/lesson_020_blended_states_play), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
+**Prerequisites:** Lesson 005 — Control: The Same Load With and Without Influence  
+**Related lessons:** Lessons 014, 017, 025, 035, 044
 
 ---
 
-> **Водещ въпрос:** Какво задвижва любопитството и ангажираността и при какви условия изчезва?
+> **Guiding question:** What drives curiosity and engagement, and under what conditions do they disappear?
 
-**Къде сме.** Досега курсът разглеждаше главно какво натоварва нервната система: несигурност, оценка, прекъсвания, липса на спиране. Част VIII се обръща към другата посока: какво я кара да се стреми, да търси, да се ангажира. Основното измерение е **смисълът**, т.е. оценката дали усилието води до нещо ценно. Ще видим, че ангажираността не е нещо, което може да се „добави“ към работата отвън, а състояние, което нервната система влиза сама, когато условията го позволяват.
+**Where we are.** So far the course has mainly looked at what weighs on the nervous system: uncertainty, evaluation, interruptions, the inability to stop. Part VIII turns the other way: what makes it strive, seek, engage. The main dimension is **meaning**, that is, the evaluation of whether effort leads to something of value. We will see that engagement is not something that can be "added" to work from outside, but a state the nervous system enters on its own when conditions allow.
 
-## 1. Хакатонът
+## 1. The hackathon
 
-Екип от банка работи по поддръжка на стари системи. Работата е рутинна, срещите са дълги, ангажираността в анкетите е ниска. Веднъж годишно компанията организира двудневен хакатон. Същите хора, които през годината изглеждат уморени, работят до късно, спорят, смеят се, правят прототипи, които после никой не внедрява. В понеделник след хакатона всичко е както преди.
+A team at a bank works on maintaining legacy systems. The work is routine, the meetings are long, and engagement in the surveys is low. Once a year the company runs a two-day hackathon. The same people who look tired all year work late, argue, laugh and build prototypes that nobody ever deploys. On the Monday after the hackathon everything is back to how it was.
 
-Хората са същите. Технологиите са подобни. Нещо в условията на тези два дни отключва нещо, което през останалата година не се вижда.
+The people are the same. The technologies are similar. Something in the conditions of those two days unlocks something that is not seen the rest of the year.
 
-## 2. Механизмът: системата на търсенето
+## 2. The mechanism: the seeking system
 
-**Търсенето като основна емоционална система.** Изследванията на емоциите при бозайниците описват система, която авторите наричат **система на търсенето** [1]. Тя е в основата на стремежа: любопитството, изследването, очакването, желанието да откриеш какво има там. Важно е, че тази система не е свързана с удоволствието от получаването, а с подготовката и движението към него. Тя дава енергия за търсене и прави самото търсене приятно. Според авторите нарушенията в нея могат да водят от една страна към натрапливи стремежи, а от друга към отчаяние, когато търсенето угасне.
+**Seeking as a core emotional system.** Research on emotion in mammals describes a system the authors call the **SEEKING system** [1]. It underlies striving: curiosity, exploration, anticipation, the desire to find out what is out there. Importantly, this system is linked not to the pleasure of getting but to preparing for and moving toward it. It provides energy for seeking and makes seeking itself enjoyable. According to the authors, disturbances in it can lead on one side to compulsive strivings and on the other to despair, when seeking dies down.
 
-**Любопитството отваря паметта.** В изследване хората четат въпроси за любопитни факти и оценяват колко им е интересно да научат отговора [2]. Преди да видят отговора, им се показва неутрално лице, което няма нищо общо с въпроса. И при непосредствения тест, и ден по-късно хората помнят по-добре отговорите, които са ги интересували, но и **лицата, показани в моменти на силно любопитство**. Любопитството поставя мозъка в състояние, което подобрява запомнянето не само на това, което го интересува, а и на всичко около него. Активността в системата на възнаграждението и връзката ѝ с паметта обясняват част от ефекта.
+**Curiosity opens memory.** In one study people read trivia questions and rated how curious they were to learn the answer [2]. Before seeing the answer, they were shown a neutral face unrelated to the question. Both on an immediate test and a day later, people remembered better the answers they had been curious about, but also **the faces shown in moments of strong curiosity**. Curiosity puts the brain in a state that improves memory not only for what interests it but for everything around it. Activity in the reward system and its link to memory explain part of the effect.
 
-**Наградата може да измести интереса.** Метаанализ на 128 експеримента показва, че очакваните материални награди за дейност, която е интересна сама по себе си, намаляват по-късното доброволно занимаване с нея [3]. Положителната обратна връзка, напротив, увеличава интереса. Този резултат е оспорван: друг метаанализ стига до извода, че наградите като цяло не вредят и че негативен ефект има главно при интересни задачи, когато наградата е материална, очаквана и слабо свързана с качеството на изпълнението [4]. Двете страни са съгласни в едно: при интересна дейност очакваната материална награда, която не зависи от качеството, може да намали интереса.
+**Reward can displace interest.** A meta-analysis of 128 experiments shows that expected material rewards for an activity that is interesting in itself reduce later voluntary engagement with it [3]. Positive feedback, by contrast, increases interest. This result is disputed: another meta-analysis concludes that rewards overall do no harm and that a negative effect appears mainly for interesting tasks when the reward is material, expected and loosely tied to the quality of performance [4]. Both sides agree on one point: for an interesting activity, an expected material reward that does not depend on quality can reduce interest.
 
-**Вътрешният интерес и качеството.** Метаанализ на 40 години изследвания в училище, работа и спорт, със 183 извадки и над 212 хиляди души, установява, че вътрешната мотивация е средно до силно свързана с представянето, независимо дали има материални стимули [5]. Вътрешната мотивация предсказва по-добре **качеството**, а стимулите по-добре **количеството** на работата.
+**Intrinsic interest and quality.** A meta-analysis of 40 years of research in school, work and sport, with 183 samples and over 212,000 people, finds that intrinsic motivation is moderately to strongly associated with performance, whether or not there are material incentives [5]. Intrinsic motivation better predicts the **quality** of work, and incentives better predict its **quantity**.
 
-## 3. Логиката: търсенето изисква безопасност отдолу
+## 3. The logic: seeking needs safety underneath
 
-*Тук тълкуваме.* В NSS 063 видяхме системите на подхода и избягването. Търсенето е подход в най-чиста форма: движение към нещо, което още не е известно. В NSS 020 видяхме играта като смесено състояние: мобилизация, съчетана с безопасност. Тялото е активно, но не е в защита.
+*Here we interpret.* In NSS 063 we saw the approach and avoidance systems. Seeking is approach in its purest form: moving toward something not yet known. In NSS 020 we saw play as a blended state: mobilization combined with safety. The body is active but not in defense.
 
-Ако сложим двете заедно, получаваме условието за ангажираност. Нервната система влиза в търсене, когато оценява средата като **достатъчно безопасна**, за да рискува с неизвестното. В Lesson 014 видяхме, че под заплаха тя преминава от изследване към използване на познатото. В Lesson 017 видяхме, че сигурната основа позволява изследването. Търсенето не е противоположност на безопасността. То е това, което безопасността прави възможно.
+Put the two together and we get the condition for engagement. The nervous system enters seeking when it evaluates the environment as **safe enough** to risk the unknown. In Lesson 014 we saw that under threat it shifts from exploring to exploiting the familiar. In Lesson 017 we saw that a secure base makes exploration possible. Seeking is not the opposite of safety. It is what safety makes possible.
 
-От тази гледна точка хакатонът от примера има условия, които през годината липсват. Няма оценка: прототипите не се внедряват, грешката не струва нищо (Lesson 022). Има влияние: хората сами избират какво да правят (Lesson 005). Има предизвикателство и неизвестност: проблемът е нов. Има край: два дни, после свършва. Нервната система оценява, че е безопасно да търси, и търсенето се появява. В понеделник условията се връщат и търсенето изчезва.
+From this point of view, the hackathon in the example has conditions that are missing the rest of the year. There is no evaluation: prototypes aren't deployed, mistakes cost nothing (Lesson 022). There is influence: people choose what to do (Lesson 005). There is challenge and the unknown: the problem is new. There is an end: two days, then it's over. The nervous system evaluates that it is safe to seek, and seeking appears. On Monday the conditions return and seeking disappears.
 
-Това обяснява и резултата с наградите. Очакваната награда, която не зависи от качеството, превръща дейността от търсене в изпълнение: целта вече не е да откриеш, а да получиш наградата. Вниманието се премества от самата дейност към това, което ще дойде след нея. При рутинни задачи това не пречи, защото там няма търсене, което да бъде изместено. При интересни задачи пречи.
+This also explains the result on rewards. An expected reward that does not depend on quality turns the activity from seeking into performing: the goal is no longer to discover but to get the reward. Attention moves from the activity itself to what comes after it. With routine tasks this does not get in the way, because there is no seeking to be displaced. With interesting tasks it does.
 
-## 4. Какво решава дали търсенето се появява
+## 4. What decides whether seeking appears
 
-**Колко е безопасно да се греши.** Среда, в която грешката се наказва, не позволява изследване (Lesson 018).
+**How safe it is to be wrong.** An environment in which mistakes are punished does not allow exploration (Lesson 018).
 
-**Колко влияние има.** Търсенето изисква човек сам да избира посоката поне отчасти (Lesson 005).
+**How much influence there is.** Seeking requires a person to choose the direction, at least in part (Lesson 005).
 
-**Колко е предвидимо.** Твърде предвидимото не събужда любопитство (Lesson 035). Твърде непредвидимото събужда защита (Lesson 006). Търсенето е между двете.
+**How predictable it is.** What is too predictable does not awaken curiosity (Lesson 035). What is too unpredictable awakens defense (Lesson 006). Seeking lies between the two.
 
-**Колко е видимо.** Постоянното наблюдение и оценка изместват търсенето към показване (Lesson 022).
+**How visible it is.** Constant observation and evaluation shift seeking toward performing for an audience (Lesson 022).
 
-**Какви са наградите.** Наградите, свързани с качеството, и обратната връзка, която показва напредък, подкрепят интереса. Очакваните награди, които не зависят от качеството, при интересни задачи могат да го изместят [3, 4].
+**What the rewards are.** Rewards linked to quality, and feedback that shows progress, support interest. Expected rewards that do not depend on quality can, with interesting tasks, displace it [3, 4].
 
-**Колко капацитет има.** Изтощената нервна система не търси (Lesson 032, Lesson 040).
+**How much capacity there is.** An exhausted nervous system does not seek (Lesson 032, Lesson 040).
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Липсата на ангажираност“ често е липса на условия.** Хора, които изглеждат незаинтересовани в работата си, често са любопитни и енергични на други места. Не им липсва способност за търсене. Липсват им условия, в които нервната им система да го позволи.
+**"Lack of engagement" is often a lack of conditions.** People who seem uninterested in their work are often curious and energetic elsewhere. They do not lack the capacity for seeking. They lack conditions in which their nervous system will allow it.
 
-**Хакатоните показват какво е възможно, но не го задържат.** Те временно създават условия за търсене. Ако условията на редовната работа не се променят, ефектът изчезва.
+**Hackathons show what is possible but don't keep it.** They temporarily create conditions for seeking. If the conditions of regular work don't change, the effect disappears.
 
-**Бонусите за креативност могат да пречат.** Очакваната награда, която не зависи от качеството, може да превърне търсенето в изпълнение.
+**Creativity bonuses can get in the way.** An expected reward that doesn't depend on quality can turn seeking into performing.
 
-**Любопитните хора учат повече от това, което им се преподава.** Когато са в състояние на любопитство, те запомнят и това, което е около темата [2]. Затова обучението, което започва с интересен въпрос, работи по-добре от това, което започва с отговори.
+**Curious people learn more than they are taught.** When they are in a state of curiosity, they also remember what surrounds the topic [2]. That is why training that starts with an interesting question works better than training that starts with answers.
 
-**Играта на работа не е загуба на време.** Шегите, експериментите, „безполезните“ прототипи са знаци, че нервната система е в състояние, в което може да изследва.
+**Play at work is not a waste of time.** Jokes, experiments and "useless" prototypes are signs that the nervous system is in a state in which it can explore.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре търсенето се усеща като любопитство, нетърпение да опиташ, загуба на усещането за време, енергия, която не изморява по същия начин като усилието под заплаха, желание да продължиш, дори когато никой не те кара.
+From the inside, seeking feels like curiosity, eagerness to try, losing track of time, energy that doesn't tire in the same way as effort under threat, wanting to keep going even when nobody is making you.
 
-Отвън се вижда като въпроси, които никой не е поставил, експерименти, оставане до късно без натиск, спорове, които са оживени, но не враждебни, смях по време на работа, предложения, които излизат извън задачата.
+From outside it shows as questions nobody asked, experiments, staying late without pressure, arguments that are lively but not hostile, laughter during work, proposals that go beyond the task.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Ангажираността се създава с мотивационни програми.“** Тя е състояние, което нервната система влиза сама, когато условията го позволяват.
+**"Engagement is created with motivation programs."** It is a state the nervous system enters on its own when conditions allow.
 
-**„Наградите винаги убиват мотивацията.“** Данните са спорни. Негативният ефект е най-ясен при интересни задачи с очаквани материални награди, несвързани с качеството [3, 4].
+**"Rewards always kill motivation."** The data are disputed. The negative effect is clearest for interesting tasks with expected material rewards unrelated to quality [3, 4].
 
-**„Търсенето е за творческите професии.“** Системата е обща за всички бозайници [1]. Всяка работа може да има повече или по-малко условия за нея.
+**"Seeking is for creative professions."** The system is shared by all mammals [1]. Any job can offer more or fewer conditions for it.
 
-**„Ангажираността е безкрайна.“** Търсенето изисква капацитет. Изтощеният човек не търси, колкото и интересна да е задачата.
+**"Engagement is limitless."** Seeking requires capacity. An exhausted person does not seek, however interesting the task.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: безопасно ли е да се греши; колко влияние има; колко е предвидимо; какво става с търсенето.
+For each situation, ask: is it safe to be wrong; how much influence is there; how predictable is it; what happens to seeking.
 
-**Ситуация 1 (решена).** Екипът от хакатона. През годината ниска ангажираност, на хакатона енергия, смях и прототипи, в понеделник всичко е както преди.
+**Situation 1 (worked).** The hackathon team. Low engagement all year, energy, laughter and prototypes at the hackathon, everything back to normal on Monday.
 
-*Прочит.* Хакатонът създава условия, които редовната работа няма. Грешката не струва нищо, защото прототипите не се внедряват. Хората сами избират какво да правят, т.е. имат влияние. Проблемът е нов, т.е. има неизвестност, но не заплаха. Има ясен край. Нервната система оценява, че е безопасно да търси, и системата на търсенето се включва. В понеделник условията се връщат: оценка, малко влияние, рутина. Търсенето изчезва. Това показва, че хората не са загубили способността да се ангажират, а че редовните условия не я позволяват.
+*Reading.* The hackathon creates conditions regular work lacks. Mistakes cost nothing because prototypes aren't deployed. People choose what to do, so they have influence. The problem is new, so there is the unknown, but no threat. There is a clear end. The nervous system evaluates that it is safe to seek, and the seeking system switches on. On Monday the conditions return: evaluation, little influence, routine. Seeking disappears. This shows that people have not lost the ability to engage, but that regular conditions do not allow it.
 
-**Ситуация 2.** Компания въвежда бонус за всяко подадено предложение за подобрение, независимо от качеството. Броят на предложенията се утроява, но повечето са дребни и повтарящи се. Хората, които преди са давали най-добрите идеи, дават по-малко.
+**Situation 2.** A company introduces a bonus for every improvement suggestion submitted, regardless of quality. The number of suggestions triples, but most are minor and repetitive. The people who used to give the best ideas give fewer.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Бонусът е очаквана материална награда, която не зависи от качеството. Той превръща подаването на предложения от търсене в изпълнение: целта става бонусът, а не решаването на проблем. Количеството расте, защото наградата е за количество. Качеството пада, защото вътрешният интерес, който предсказва качеството, е изместен. Хората, които преди са търсили от интерес, сега виждат дейността като събиране на бонуси и губят интерес към нея.
+The bonus is an expected material reward that doesn't depend on quality. It turns submitting suggestions from seeking into performing: the goal becomes the bonus, not solving a problem. Quantity rises because the reward is for quantity. Quality falls because intrinsic interest, which predicts quality, has been displaced. The people who used to seek out of interest now see the activity as collecting bonuses and lose interest in it.
 
 </details>
 
-**Ситуация 3.** Нов ръководител на екип започва всяка седмица с един открит въпрос за системата, на който никой не знае отговора, и дава час за проучване. Нищо не се оценява. След два месеца хората сами носят въпроси и откриват проблеми, които преди не са били забелязани.
+**Situation 3.** A new team lead starts each week with one open question about the system that nobody knows the answer to, and gives an hour to investigate it. Nothing is evaluated. Two months later people bring questions themselves and find problems that had gone unnoticed before.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Откритият въпрос събужда любопитство, а часът без оценка прави грешката безплатна. Нервната система получава редовен сигнал, че е безопасно да се търси. Любопитството подобрява и запомнянето на всичко около темата, затова хората научават повече за системата, отколкото са търсили. С времето търсенето става навик и хората започват сами да носят въпроси.
+The open question awakens curiosity, and the unevaluated hour makes mistakes free. The nervous system gets a regular signal that it is safe to seek. Curiosity also improves memory for everything around the topic, so people learn more about the system than they set out to. Over time seeking becomes a habit, and people start bringing questions themselves.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. С какво е свързана системата на търсенето: с удоволствието от получаването или с нещо друго?</summary>
+<summary>1. What is the seeking system linked to: the pleasure of getting, or something else?</summary>
 
-С подготовката и движението към нещо: любопитството, изследването, очакването. Тя дава енергия за търсене и прави самото търсене приятно.
-
-</details>
-
-<details>
-<summary>2. Какво показва изследването с любопитните въпроси и неутралните лица?</summary>
-
-Че в моменти на силно любопитство хората запомнят по-добре не само отговорите, които ги интересуват, но и неутралните лица, показани в тези моменти. Любопитството подобрява запомнянето на всичко около темата.
+To preparing for and moving toward something: curiosity, exploration, anticipation. It provides energy for seeking and makes seeking itself enjoyable.
 
 </details>
 
 <details>
-<summary>3. Кога наградите най-ясно намаляват интереса и защо въпросът е спорен?</summary>
+<summary>2. What does the study with trivia questions and neutral faces show?</summary>
 
-Най-ясно при интересни задачи, когато наградата е материална, очаквана и не зависи от качеството. Въпросът е спорен, защото един метаанализ намира широк негативен ефект, а друг намира, че като цяло наградите не вредят, освен при тези условия.
-
-</details>
-
-<details>
-<summary>4. Какво предсказва по-добре вътрешната мотивация и какво стимулите?</summary>
-
-Вътрешната мотивация предсказва по-добре качеството на работата, а стимулите по-добре количеството.
+That in moments of strong curiosity people remember better not only the answers they are curious about but also the neutral faces shown in those moments. Curiosity improves memory for everything around the topic.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Хората ми не са ангажирани, ще организирам тиймбилдинг.“ Какво пропуска?</summary>
+<summary>3. When do rewards most clearly reduce interest, and why is the question disputed?</summary>
 
-Че ангажираността е състояние, в което нервната система влиза, когато редовните условия са достатъчно безопасни за търсене: грешката не се наказва, има влияние, има предизвикателство без заплаха. Еднократно събитие може временно да създаде тези условия, но ако редовната работа не се промени, ефектът изчезва.
+Most clearly for interesting tasks when the reward is material, expected and does not depend on quality. The question is disputed because one meta-analysis finds a broad negative effect, while another finds that rewards overall do no harm, except under these conditions.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. What does intrinsic motivation predict better, and what do incentives predict better?</summary>
 
-Ангажираността идва от системата на търсенето: основна система при бозайниците, свързана с любопитството, изследването и движението към неизвестното, а не с удоволствието от получаването. Любопитството подобрява запомнянето не само на това, което интересува човека, а и на всичко около него. Вътрешната мотивация предсказва качеството на работата по-добре от външните стимули, а очакваните материални награди, несвързани с качеството, могат при интересни задачи да изместят интереса, макар този въпрос да остава спорен. Търсенето изисква безопасност отдолу: нервната система изследва, когато грешката не се наказва, когато има влияние и когато неизвестното е предизвикателство, а не заплаха.
+Intrinsic motivation better predicts the quality of work, and incentives better predict its quantity.
 
-**Следва:** Lesson 044 — When Effort Seems Pointless: Futility at Work. Какво става, когато нервната система регистрира, че усилието не променя нищо.
+</details>
+
+<details>
+<summary>5. A manager says: "My people aren't engaged; I'll organize a team-building event." What is he missing?</summary>
+
+That engagement is a state the nervous system enters when regular conditions are safe enough for seeking: mistakes aren't punished, there is influence, there is challenge without threat. A one-off event can temporarily create these conditions, but if regular work doesn't change, the effect disappears.
+
+</details>
+
+## In brief
+
+Engagement comes from the seeking system: a core system in mammals linked to curiosity, exploration and moving toward the unknown, not to the pleasure of getting. Curiosity improves memory not only for what interests a person but for everything around it. Intrinsic motivation predicts the quality of work better than external incentives, and expected material rewards unrelated to quality can displace interest in interesting tasks, although this question remains disputed. Seeking needs safety underneath: the nervous system explores when mistakes aren't punished, when there is influence and when the unknown is a challenge rather than a threat.
+
+**Next:** Lesson 044 — When Effort Seems Pointless: Futility at Work. What happens when the nervous system registers that effort changes nothing.
 
 ---
 
-## Източници
+## Sources
 
 1. Wright JS, Panksepp J (2012). An evolutionary framework to understand foraging, wanting, and desire: the neuropsychology of the SEEKING system. *Neuropsychoanalysis*, 14(1), 5–39.
 2. Gruber MJ, Gelman BD, Ranganath C (2014). States of curiosity modulate hippocampus-dependent learning via the dopaminergic circuit. *Neuron*, 84(2), 486–496. DOI: [10.1016/j.neuron.2014.08.060](https://doi.org/10.1016/j.neuron.2014.08.060)

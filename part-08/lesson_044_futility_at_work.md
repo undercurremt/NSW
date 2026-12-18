@@ -1,160 +1,160 @@
 # Lesson 044 — When Effort Seems Pointless: Futility at Work
 
-**Основна концепция:** Безсмислие на усилието  
-**Основа от NSS:** [NSS 069 — When Effort Fails](https://undercurremt.github.io/NSS/#/part-08/lesson_069_when_effort_fails), [NSS 017 — The Dorsal Vagal State](https://undercurremt.github.io/NSS/#/part-03/lesson_017_the_dorsal_vagal_state)  
-**Предпоставки:** Lesson 005 — Control: The Same Load With and Without Influence; Lesson 043 — What Drives Engagement: Seeking and Play at Work  
-**Свързани уроци:** Lessons 024, 025, 035, 042
+**Core concept:** The futility of effort  
+**Foundation in NSS:** [NSS 069 — When Effort Fails](https://undercurremt.github.io/NSS/#/part-08/lesson_069_when_effort_fails), [NSS 017 — The Dorsal Vagal State](https://undercurremt.github.io/NSS/#/part-03/lesson_017_the_dorsal_vagal_state)  
+**Prerequisites:** Lesson 005 — Control: The Same Load With and Without Influence; Lesson 043 — What Drives Engagement: Seeking and Play at Work  
+**Related lessons:** Lessons 024, 025, 035, 042
 
 ---
 
-> **Водещ въпрос:** Какво се случва, когато нервната система регистрира, че усилието не променя нищо?
+> **Guiding question:** What happens when the nervous system registers that effort changes nothing?
 
-**Къде сме.** В Lesson 043 видяхме какво задвижва търсенето и ангажираността. Този урок разглежда обратното: какво става, когато усилието не води до нищо. Засегнати са две измерения. **Смисълът**, защото усилието без резултат губи стойността си. И **влиянието**, защото безсмислието е преди всичко оценка, че действията на човека не променят изхода. Тук се връщаме към Lesson 005 и я довършваме.
+**Where we are.** In Lesson 043 we saw what drives seeking and engagement. This lesson looks at the opposite: what happens when effort leads nowhere. Two dimensions are involved. **Meaning**, because effort without result loses its value. And **influence**, because futility is above all the evaluation that a person's actions do not change the outcome. Here we return to Lesson 005 and complete it.
 
-## 1. Третата реорганизация
+## 1. The third reorg
 
-Продуктов екип прекарва шест месеца в разработка на нова функционалност. Седмица преди пускането ръководството решава, че стратегията се променя, и проектът е спрян. Година по-късно същото се случва с втори проект. След третия път членовете на екипа започват да работят по друг начин: правят минимално необходимото, не предлагат идеи, не остават до късно, гледат на новите инициативи с усмивка. Ново ръководство пита защо екипът е „пасивен“.
+A product team spends six months developing a new feature. A week before launch, leadership decides the strategy is changing, and the project is shelved. A year later the same thing happens to a second project. After the third time, team members start working differently: they do the minimum, offer no ideas, don't stay late, and greet new initiatives with a knowing smile. New leadership asks why the team is so "passive".
 
-Хората не са станали по-слаби или по-мързеливи. Те са научили нещо.
+The people have not become weaker or lazier. They have learned something.
 
-## 2. Механизмът: когато усилието не стига до никъде
+## 2. The mechanism: when effort goes nowhere
 
-**Пасивността като изходна реакция.** В Lesson 005 видяхме преразглеждането на теорията за заучената безпомощност [1]. Пасивността при продължителна неприятна ситуация, върху която нямаш контрол, не е научена. Тя е изходната реакция на нервната система. Това, което се научава, е контролът: когато нервната система открие, че действията ѝ променят изхода, тя задържа изходната пасивност. Обратно, когато това откритие не се случва, пасивността остава.
+**Passivity as the default response.** In Lesson 005 we saw the revision of the theory of learned helplessness [1]. Passivity in a prolonged unpleasant situation one cannot control is not learned. It is the nervous system's default response. What is learned is control: when the nervous system discovers that its actions change the outcome, it holds back the default passivity. Conversely, when that discovery does not happen, passivity remains.
 
-**Усилие, което бива разрушено.** В икономически експеримент хората сглобяват фигури от конструктор срещу намаляващо заплащане за всяка следваща [2]. В едното условие готовите фигури се събират. В другото, което авторите наричат условие на Сизиф, експериментаторът разглобява всяка фигура пред човека, докато той сглобява следващата. Задачата и заплащането са еднакви. В условието на Сизиф хората спират по-рано. В друг експеримент от същото изследване хората търсят букви в листове. Ако листът се разглежда и се приема, те работят повече. Ако се оставя настрана, без да бъде погледнат, те се отказват почти толкова рано, колкото ако листът се унищожава веднага. Липсата на признание действа почти като разрушението.
+**Effort that gets destroyed.** In an economic experiment, people built figures from a construction toy for decreasing pay per additional figure [2]. In one condition the finished figures were kept. In the other, which the authors call the Sisyphus condition, the experimenter took apart each figure in front of the person while they built the next one. The task and pay were the same. In the Sisyphus condition people stopped earlier. In another experiment in the same study, people searched for letters on sheets of paper. If the sheet was looked at and acknowledged, they worked more. If it was set aside without being looked at, they gave up almost as early as when the sheet was shredded immediately. Lack of acknowledgment acted almost like destruction.
 
-**Да видиш за кого работиш.** В полеви експеримент служители в кол център, които набират дарения за стипендии, се срещат за кратко със студент, получил стипендия от събраните пари [3]. Месец по-късно те прекарват със 142% повече време на телефона и събират със 171% повече пари. Контролните групи, които не са се срещали със студента, не се променят. Следващите експерименти показват, че ефектът минава през усещането, че работата има въздействие.
+**Seeing whom you work for.** In a field experiment, call center employees raising donations for scholarships briefly met a student who had received a scholarship from the money raised [3]. A month later they spent 142% more time on the phone and raised 171% more money. Control groups who had not met the student did not change. Follow-up experiments showed that the effect runs through the sense that the work has an impact.
 
-**Отказът може да е полезен.** Изследвания на това как хората реагират на недостижими цели показват, че способността да се откажеш от недостижима цел и способността да се ангажираш с нова са свързани с по-добро благополучие [4]. Отказът сам не е проблем. Проблем е, когато човек не може нито да се откаже, нито да намери друго, към което да се насочи.
+**Giving up can be useful.** Research on how people respond to unattainable goals shows that the ability to disengage from an unattainable goal and the ability to commit to a new one are associated with better well-being [4]. Giving up is not a problem in itself. The problem is when a person can neither give up nor find something else to turn to.
 
-## 3. Логиката: безсмислието е оценка за влиянието
+## 3. The logic: futility is an evaluation of influence
 
-*Тук тълкуваме.* В NSS 069 видяхме какво става, когато усилието не дава резултат: нервната система постепенно намалява усилието. Това е разумно. Да продължаваш да хабиш енергия за нещо, което не води до нищо, е неефективно. Оттеглянето пести ресурса.
+*Here we interpret.* In NSS 069 we saw what happens when effort produces no result: the nervous system gradually reduces effort. This is sensible. Continuing to spend energy on something that leads nowhere is inefficient. Withdrawal conserves the resource.
 
-Безсмислието в работата е тази оценка, приложена към работата. Нервната система регистрира, че усилието не променя изхода: проектите се спират, предложенията се игнорират, работата не се вижда. Тя прави логичния извод и намалява ангажираността. В най-крайната форма това е състояние на оттегляне и изключване (NSS 017): по-малко енергия, по-малко инициатива, по-малко надежда.
+Futility at work is this evaluation applied to work. The nervous system registers that effort does not change the outcome: projects are shelved, suggestions are ignored, work goes unseen. It draws the logical conclusion and reduces engagement. In its most extreme form this is a state of withdrawal and shutdown (NSS 017): less energy, less initiative, less hope.
 
-Експериментът с конструктора показва нещо важно: хората не реагират само на това дали работата им е полезна в абсолютен смисъл. Те реагират на това дали тя **се вижда и се приема**. Неразгледаният лист е полезен колкото разгледания. Но нервната система не получава сигнал, че усилието е стигнало някъде. Затова липсата на признание действа почти като унищожаването.
+The construction-toy experiment shows something important: people do not react only to whether their work is useful in an absolute sense. They react to whether it **is seen and acknowledged**. The unexamined sheet is as useful as the examined one. But the nervous system receives no signal that the effort has gone anywhere. That is why lack of acknowledgment acts almost like destruction.
 
-Изследването с кол центъра показва обратното: кратък, конкретен сигнал, че работата стига до някого, е достатъчен, за да промени оценката. Нервната система вижда, че усилието променя нещо.
+The call center study shows the reverse: a brief, concrete signal that the work reaches someone is enough to change the evaluation. The nervous system sees that effort changes something.
 
-А изследванията на недостижимите цели показват кога безсмислието става трайно. Ако човек може да се откаже от безсмислената цел и да се насочи към нова, оттеглянето е временно. Ако не може, защото работата изисква да продължи, а тя не води до нищо, оттеглянето става постоянно. Това е мястото, където безсмислието се среща с цинизма от Lesson 042.
+And research on unattainable goals shows when futility becomes lasting. If a person can drop the pointless goal and turn to a new one, withdrawal is temporary. If they cannot, because the job requires them to keep going while it leads nowhere, withdrawal becomes permanent. This is where futility meets the cynicism of Lesson 042.
 
-## 4. Какво решава дали усилието ще изглежда безсмислено
+## 4. What decides whether effort will seem pointless
 
-**Вижда ли се резултатът.** Работа, чийто резултат никой не вижда или не приема, се оценява като безсмислена, дори да е полезна [2].
+**Whether the result is seen.** Work whose result nobody sees or acknowledges is evaluated as pointless, even if it is useful [2].
 
-**Колко често се разрушава.** Всеки спрян проект, всяко отменено решение е урок за нервната система, че усилието може да бъде изтрито. Повторението го прави правило.
+**How often it is destroyed.** Every shelved project, every reversed decision is a lesson for the nervous system that effort can be erased. Repetition makes it a rule.
 
-**Има ли връзка с хората, за които се работи.** Конкретен контакт с тези, които имат полза от работата, променя оценката за въздействието [3].
+**Whether there is a connection with the people the work is for.** Concrete contact with those who benefit from the work changes the evaluation of impact [3].
 
-**Има ли влияние върху решенията.** Ако хората участват в решението да се спре проект, това е по-малко безсмислено от решение, взето над тях (Lesson 005).
+**Whether there is influence over decisions.** If people take part in the decision to shelve a project, it is less pointless than a decision made over their heads (Lesson 005).
 
-**Може ли да се насочи другаде.** Когато човек може да намери друга цел, отказът от безсмислената е полезен. Когато не може, безсмислието се задържа [4].
+**Whether one can turn elsewhere.** When a person can find another goal, giving up the pointless one is useful. When they cannot, futility persists [4].
 
-**Какво казва историята.** Екип, преживял няколко спрени проекта, носи този опит в оценката на всеки нов (Lesson 012).
+**What history says.** A team that has been through several shelved projects carries that experience into its evaluation of every new one (Lesson 012).
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Пасивният екип“ често е научил нещо вярно.** Ако усилието многократно е било изтривано, намаляването на усилието е правилен извод от опита, не дефект.
+**A "passive team" has often learned something true.** If effort has repeatedly been erased, reducing effort is a correct conclusion from experience, not a defect.
 
-**Отчетите, които никой не чете, струват повече от времето за писането им.** Те учат хората, че работата им не стига доникъде.
+**Reports nobody reads cost more than the time to write them.** They teach people that their work goes nowhere.
 
-**Предложенията без отговор убиват следващите.** Изказване, след което нищо не се случва, учи, че няма смисъл (Lesson 024). Това е по-тихо от наказанието, но действа сходно.
+**Suggestions with no response kill the next ones.** Speaking up after which nothing happens teaches that there is no point (Lesson 024). This is quieter than punishment but works in a similar way.
 
-**Пет минути с потребителя могат да променят повече от мотивационна реч.** Конкретният сигнал, че работата стига до някого, променя оценката за въздействието [3].
+**Five minutes with a user can change more than a motivational speech.** A concrete signal that the work reaches someone changes the evaluation of impact [3].
 
-**Отказът не е провал.** Способността да оставиш безсмислена цел и да се насочиш към нова е свързана с благополучие [4]. Проблем е не отказът, а невъзможността да се насочиш другаде.
+**Giving up is not failure.** The ability to let go of a pointless goal and turn to a new one is associated with well-being [4]. The problem is not giving up but being unable to turn elsewhere.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре безсмислието се усеща като мисълта „какъв е смисълът“, като тежест при започването на задача, като липса на енергия за нещо ново, като ирония към новите инициативи, като усещане, че каквото и да правиш, няма значение.
+From the inside, futility feels like the thought "what's the point", heaviness when starting a task, lack of energy for anything new, irony toward new initiatives, a sense that whatever you do doesn't matter.
 
-Отвън се вижда като минимално необходимото, отказ от доброволни задачи, мълчание на срещите, цинизъм към новите стратегии („пак ще го спрат“), бавно отдалечаване от работата.
+From outside it shows as doing the minimum, refusing voluntary tasks, silence in meetings, cynicism toward new strategies ("they'll shelve it again"), slowly drifting away from the work.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Пасивността е черта на характера.“** Пасивността е изходната реакция, когато контролът не е открит [1]. Тя зависи от опита, не само от човека.
+**"Passivity is a character trait."** Passivity is the default response when control has not been discovered [1]. It depends on experience, not only on the person.
 
-**„Ако работата е полезна, хората ще са мотивирани.“** Значение има дали резултатът се вижда и се приема [2].
+**"If the work is useful, people will be motivated."** What matters is whether the result is seen and acknowledged [2].
 
-**„Отказът е слабост.“** Отказът от недостижима цел, последван от ангажиране с нова, е свързан с по-добро благополучие [4].
+**"Giving up is weakness."** Disengaging from an unattainable goal, followed by committing to a new one, is associated with better well-being [4].
 
-**„Безсмислието е същото като скуката.“** Скуката идва от липса на ангажиране с това, което е пред теб (Lesson 035). Безсмислието идва от оценката, че усилието не води до нищо. Може да се появят заедно, но са различни.
+**"Futility is the same as boredom."** Boredom comes from failing to engage with what is in front of you (Lesson 035). Futility comes from the evaluation that effort leads nowhere. They can appear together, but they are different.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: вижда ли се резултатът от усилието; колко често е било изтривано; има ли влияние; може ли човекът да се насочи другаде.
+For each situation, ask: is the result of the effort seen; how often has it been erased; is there influence; can the person turn elsewhere.
 
-**Ситуация 1 (решена).** Продуктовият екип от началото на урока. Три спрени проекта и екип, който вече прави минимално необходимото.
+**Situation 1 (worked).** The product team from the start of the lesson. Three shelved projects and a team that now does the minimum.
 
-*Прочит.* Всеки спрян проект е урок, че усилието може да бъде изтрито независимо от качеството му. Решенията са взети над екипа, т.е. той няма влияние върху изхода. След третия път нервните системи на хората са направили правилния извод от опита: голямото усилие не води до резултат. Намаляването на ангажираността пести ресурс. Цинизмът към новите инициативи е предвиждане въз основа на историята. Новото ръководство вижда пасивност. Всъщност вижда резултата от урок, който организацията е преподала три пъти.
+*Reading.* Every shelved project is a lesson that effort can be erased regardless of its quality. The decisions were made over the team's heads, so it has no influence over the outcome. After the third time, people's nervous systems drew the correct conclusion from experience: great effort does not lead to results. Reducing engagement conserves resources. The cynicism toward new initiatives is a prediction based on history. New leadership sees passivity. What it is actually seeing is the result of a lesson the organization taught three times.
 
-**Ситуация 2.** Аналитичка изпраща всяка седмица подробен отчет до ръководството. След шест месеца разбира, че никой не го отваря. Следващата седмица отчетът е два пъти по-кратък, а след месец тя започва да търси друга работа.
+**Situation 2.** An analyst sends a detailed report to leadership every week. After six months she finds out that nobody opens it. The next week the report is half as long, and a month later she starts looking for another job.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Отчетът е полезен по съдържание, но никой не го вижда. Това е условието с неразгледания лист: работата не се унищожава, но нервната система не получава сигнал, че е стигнала някъде. Ефектът е почти като разрушението. Съкращаването на отчета е намаляване на усилието до нивото на въздействието. Търсенето на друга работа е опит да се насочи към цел, в която усилието има ефект, т.е. отказ от безсмислената цел и търсене на нова.
+The report is useful in content, but nobody sees it. This is the unexamined-sheet condition: the work isn't destroyed, but the nervous system receives no signal that it has gone anywhere. The effect is almost like destruction. Shortening the report reduces effort to the level of impact. Looking for another job is an attempt to turn to a goal in which effort has an effect, that is, giving up the pointless goal and seeking a new one.
 
 </details>
 
-**Ситуация 3.** Екип, който поддържа вътрешна система, има ниска ангажираност. Ръководителят кани веднъж месечно по един колега от отдел, който използва системата, да разкаже за десет минути как тя му помага в работата. След три месеца екипът започва сам да предлага подобрения.
+**Situation 3.** A team that maintains an internal system has low engagement. Once a month the manager invites a colleague from a department that uses the system to spend ten minutes describing how it helps their work. Three months later the team starts proposing improvements on its own.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Поддръжката на вътрешна система обикновено е невидима: когато работи, никой не мисли за нея. Срещите с потребителите дават конкретен сигнал, че работата стига до някого и променя нещо. Това променя оценката на нервната система за въздействието на усилието. Когато усилието изглежда смислено, системата на търсенето (Lesson 043) може да се включи отново, и хората започват сами да търсят подобрения.
+Maintaining an internal system is usually invisible: when it works, nobody thinks about it. The meetings with users give a concrete signal that the work reaches someone and changes something. This changes the nervous system's evaluation of the impact of effort. When effort seems meaningful, the seeking system (Lesson 043) can switch on again, and people start looking for improvements themselves.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво е изходната реакция при продължителна неприятна ситуация без контрол и какво се научава?</summary>
+<summary>1. What is the default response to a prolonged unpleasant situation without control, and what is learned?</summary>
 
-Изходната реакция е пасивността. Научава се контролът: когато нервната система открие, че действията ѝ променят изхода, тя задържа пасивността.
-
-</details>
-
-<details>
-<summary>2. Какво показва експериментът с неразгледаните листове?</summary>
-
-Че когато работата се оставя настрана, без да бъде погледната, хората се отказват почти толкова рано, колкото когато тя се унищожава. Липсата на признание действа почти като разрушението.
+The default response is passivity. What is learned is control: when the nervous system discovers that its actions change the outcome, it holds back passivity.
 
 </details>
 
 <details>
-<summary>3. Какво показва полевият експеримент с кол центъра?</summary>
+<summary>2. What does the experiment with unexamined sheets show?</summary>
 
-Че кратка среща с човек, който има полза от работата, води месец по-късно до значително повече време на телефона и повече събрани пари, а ефектът минава през усещането за въздействие.
-
-</details>
-
-<details>
-<summary>4. Кога отказът от цел е полезен и кога безсмислието става трайно?</summary>
-
-Отказът е полезен, когато човек може да се откаже от недостижимата цел и да се насочи към нова. Безсмислието става трайно, когато не може нито да се откаже, нито да намери друго, към което да се насочи.
+That when work is set aside without being looked at, people give up almost as early as when it is destroyed. Lack of acknowledgment acts almost like destruction.
 
 </details>
 
 <details>
-<summary>5. Ново ръководство казва: „Екипът е пасивен, трябва ни по-мотивиран екип.“ Какво пропуска?</summary>
+<summary>3. What does the call center field experiment show?</summary>
 
-Че пасивността може да е правилен извод от опита: ако усилието на екипа многократно е било изтривано без негово участие, намаляването на усилието пести ресурс. Промяната изисква нов опит, в който усилието води до видим резултат, а не нови хора.
+That a brief meeting with someone who benefits from the work leads a month later to substantially more time on the phone and more money raised, and that the effect runs through the sense of impact.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. When is giving up a goal useful, and when does futility become lasting?</summary>
 
-Когато усилието многократно не променя нищо, нервната система намалява ангажираността, за да пести ресурс. Пасивността е изходната реакция, а контролът е това, което се научава. В експерименти хората се отказват по-рано, когато работата им се разрушава, и почти толкова рано, когато тя просто не се вижда. Кратък конкретен контакт с хората, за които се работи, увеличава значително усилието, защото показва въздействие. Отказът от недостижима цел е полезен, ако човек може да се насочи към нова. Безсмислието става трайно, когато той не може нито да се откаже, нито да намери друго, и тогава се среща с цинизма на прегарянето.
+Giving up is useful when a person can drop the unattainable goal and turn to a new one. Futility becomes lasting when they can neither give up nor find something else to turn to.
 
-**Следва:** Lesson 045 — Contagion of States in a Team. Началото на част IX, „Групата като система“: как състоянията на хората се предават помежду им.
+</details>
+
+<details>
+<summary>5. New leadership says: "The team is passive; we need a more motivated team." What are they missing?</summary>
+
+That passivity may be a correct conclusion from experience: if the team's effort has repeatedly been erased without its involvement, reducing effort conserves resources. Change requires new experience in which effort leads to visible results, not new people.
+
+</details>
+
+## In brief
+
+When effort repeatedly changes nothing, the nervous system reduces engagement to conserve resources. Passivity is the default response, and control is what is learned. In experiments people give up earlier when their work is destroyed, and almost as early when it simply goes unseen. Brief, concrete contact with the people the work is for substantially increases effort, because it shows impact. Giving up an unattainable goal is useful if a person can turn to a new one. Futility becomes lasting when they can neither give up nor find something else, and then it meets the cynicism of burnout.
+
+**Next:** Lesson 045 — Contagion of States in a Team. The start of Part IX, "The Group as a System": how people's states pass between them.
 
 ---
 
-## Източници
+## Sources
 
 1. Maier SF, Seligman MEP (2016). Learned helplessness at fifty: insights from neuroscience. *Psychological Review*, 123(4), 349–367. DOI: [10.1037/rev0000033](https://doi.org/10.1037/rev0000033)
 2. Ariely D, Kamenica E, Prelec D (2008). Man's search for meaning: the case of Legos. *Journal of Economic Behavior & Organization*, 67(3–4), 671–677. DOI: [10.1016/j.jebo.2008.01.004](https://doi.org/10.1016/j.jebo.2008.01.004)
