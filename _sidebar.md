@@ -60,3 +60,11 @@
   * [049 Brain Myths in Corporate Training](/part-10/lesson_049_brain_myths.md)
 * **Част XI — Какво помага: интервенции и доказателства**
   * [050 How to Read the Evidence on Interventions](/part-11/lesson_050_reading_intervention_evidence.md)
+  * [051 Giving Back Influence: Job Redesign and Participation](/part-11/lesson_051_giving_back_influence.md)
+  * [052 Rebalancing Demands and Resources](/part-11/lesson_052_rebalancing_demands_and_resources.md)
+  * [053 Predictability During Change](/part-11/lesson_053_predictability_during_change.md)
+  * [054 Building Safety Among People](/part-11/lesson_054_building_safety_among_people.md)
+  * [055 Making Effort Visible: Meaning and Impact](/part-11/lesson_055_making_effort_visible.md)
+  * [056 Being Able to Stop: Availability and Recovery](/part-11/lesson_056_being_able_to_stop.md)
+  * [057 What Does Not Work, or Works Weakly](/part-11/lesson_057_what_does_not_work.md)
+  * [058 Reading an Organization: From Observation to Mechanism](/part-11/lesson_058_reading_an_organization.md)

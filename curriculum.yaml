@@ -990,7 +990,8 @@ parts:
     - '050'
     related:
     - '044'
-    nss: []
+    nss:
+    - '063'
     lenses: []
   - id: '052'
     title: 'Rebalancing Demands and Resources'
@@ -1004,7 +1005,8 @@ parts:
     related:
     - '016'
     - '033'
-    nss: []
+    nss:
+    - '016'
     lenses: []
   - id: '053'
     title: 'Predictability During Change'
@@ -1018,7 +1020,8 @@ parts:
     related:
     - '010'
     - '046'
-    nss: []
+    nss:
+    - '054'
     lenses: []
   - id: '054'
     title: 'Building Safety Among People'
@@ -1033,7 +1036,9 @@ parts:
     - '045'
     - '047'
     - '048'
-    nss: []
+    nss:
+    - '086'
+    - '087'
     lenses: []
   - id: '055'
     title: 'Making Effort Visible: Meaning and Impact'
@@ -1046,7 +1051,8 @@ parts:
     - '050'
     related:
     - '043'
-    nss: []
+    nss:
+    - '063'
     lenses: []
   - id: '056'
     title: 'Being Able to Stop: Availability and Recovery'
@@ -1060,7 +1066,8 @@ parts:
     related:
     - '039'
     - '041'
-    nss: []
+    nss:
+    - '022'
     lenses: []
   - id: '057'
     title: 'What Does Not Work, or Works Weakly'
@@ -1087,7 +1094,8 @@ parts:
     prerequisites:
     - '050'
     related: []
-    nss: []
+    nss:
+    - '014'
     lenses: []
 - number: 12
   roman: XII

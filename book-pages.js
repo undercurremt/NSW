@@ -199,5 +199,37 @@ window.BOOK_PAGES = [
   {
     "file": "part-11/lesson_050_reading_intervention_evidence.md",
     "label": "050 How to Read the Evidence on Interventions"
+  },
+  {
+    "file": "part-11/lesson_051_giving_back_influence.md",
+    "label": "051 Giving Back Influence: Job Redesign and Participation"
+  },
+  {
+    "file": "part-11/lesson_052_rebalancing_demands_and_resources.md",
+    "label": "052 Rebalancing Demands and Resources"
+  },
+  {
+    "file": "part-11/lesson_053_predictability_during_change.md",
+    "label": "053 Predictability During Change"
+  },
+  {
+    "file": "part-11/lesson_054_building_safety_among_people.md",
+    "label": "054 Building Safety Among People"
+  },
+  {
+    "file": "part-11/lesson_055_making_effort_visible.md",
+    "label": "055 Making Effort Visible: Meaning and Impact"
+  },
+  {
+    "file": "part-11/lesson_056_being_able_to_stop.md",
+    "label": "056 Being Able to Stop: Availability and Recovery"
+  },
+  {
+    "file": "part-11/lesson_057_what_does_not_work.md",
+    "label": "057 What Does Not Work, or Works Weakly"
+  },
+  {
+    "file": "part-11/lesson_058_reading_an_organization.md",
+    "label": "058 Reading an Organization: From Observation to Mechanism"
   }
 ];
