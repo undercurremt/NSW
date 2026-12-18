@@ -48,3 +48,6 @@
   * [040 Recovery from Work: What Actually Restores](/part-07/lesson_040_recovery_from_work.md)
   * [041 Sleep: Where Recovery Happens](/part-07/lesson_041_sleep.md)
   * [042 Burnout: What Is Known](/part-07/lesson_042_burnout.md)
+* **Част VIII — Мотивация и смисъл**
+  * [043 What Drives Engagement: Seeking and Play at Work](/part-08/lesson_043_seeking_and_play_at_work.md)
+  * [044 When Effort Seems Pointless: Futility at Work](/part-08/lesson_044_futility_at_work.md)

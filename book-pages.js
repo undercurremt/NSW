@@ -167,5 +167,13 @@ window.BOOK_PAGES = [
   {
     "file": "part-07/lesson_042_burnout.md",
     "label": "042 Burnout: What Is Known"
+  },
+  {
+    "file": "part-08/lesson_043_seeking_and_play_at_work.md",
+    "label": "043 What Drives Engagement: Seeking and Play at Work"
+  },
+  {
+    "file": "part-08/lesson_044_futility_at_work.md",
+    "label": "044 When Effort Seems Pointless: Futility at Work"
   }
 ];
