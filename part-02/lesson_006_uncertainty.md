@@ -1,152 +1,152 @@
 # Lesson 006 — Uncertainty: Not Knowing as a Load
 
-**Основна концепция:** Несигурност  
-**Основа от NSS:** [NSS 003 — Anticipation and Allostasis](https://undercurremt.github.io/NSS/#/part-01/lesson_003_anticipation_and_allostasis), [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
-**Предпоставки:** Lesson 001 — Work as an Environment the Nervous System Reads  
-**Свързани уроци:** Lessons 007, 008, 009, 039
+**Core concept:** Uncertainty  
+**Foundation in NSS:** [NSS 003 — Anticipation and Allostasis](https://undercurremt.github.io/NSS/#/part-01/lesson_003_anticipation_and_allostasis), [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
+**Prerequisites:** Lesson 001 — Work as an Environment the Nervous System Reads  
+**Related lessons:** Lessons 007, 008, 009, 039
 
 ---
 
-> **Водещ въпрос:** Защо неизвестното натоварва нервната система повече от лоша новина, която вече е известна?
+> **Guiding question:** Why does the unknown weigh on the nervous system more than bad news that is already known?
 
-**Къде сме.** Това е третото измерение, **предвидимостта**: оценката доколко може да се предвиди какво ще се случи и кога. На него са посветени повечето уроци от част II, защото несигурността е най-характерното условие на съвременната работна среда: реорганизации, нови технологии, пазари, които се променят. Този урок показва основния механизъм. Следващите уроци показват неговите разновидности.
+**Where we are.** This is the third dimension, **predictability**: the evaluation of how far one can foresee what will happen and when. Most of the lessons in Part II are devoted to it, because uncertainty is the defining condition of today's workplace: reorganizations, new technologies, shifting markets. This lesson shows the basic mechanism. The following lessons show its variations.
 
-## 1. Два екипа, две новини
+## 1. Two teams, two pieces of news
 
-Два екипа в една компания получават новини за проектите си в един и същ ден. На първия казват: „Проектът ви се спира. След месец преминавате към друг продукт.“ На втория казват: „Оценяваме бъдещето на проекта ви. Решението ще бъде взето през второто тримесечие.“
+Two teams at one company get news about their projects on the same day. The first is told: "Your project is being stopped. In a month you'll move to another product." The second is told: "We are evaluating the future of your project. A decision will be made in Q2."
 
-Първият екип е разочарован. Седмица по-късно обаче хората вече планират прехода и работят. Вторият екип няма лоша новина, проектът му може и да продължи. Въпреки това месеци наред хората спят по-лошо, обсъждат какво може да значи всяко съобщение на ръководството и работата им видимо се забавя.
+The first team is disappointed. But a week later people are already planning the transition and working. The second team has no bad news; its project may well continue. Yet for months people sleep worse, discuss what every message from management might mean, and their work visibly slows down.
 
-Обичайното обяснение е, че вторият екип „драматизира“, защото на него все пак нищо не му се е случило. Механизмът показва обратното: на втория екип се случва нещо, което натоварва нервната система повече от лошата новина.
+The usual explanation is that the second team is "being dramatic", since after all nothing has happened to it. The mechanism shows the opposite: something is happening to the second team that weighs on the nervous system more than the bad news.
 
-## 2. Механизмът: напрежението следва неизвестното, а не опасността
+## 2. The mechanism: tension follows the unknown, not the danger
 
-В едно изследване хора учат кои знаци на екрана предвещават неприятен удар с ток и кои не [1]. Връзките между знаците и ударите се променят с времето, затова хората трябва да ги учат отново и отново. Изследователите измерват напрежението по няколко начина: по разширението на зениците, по изпотяването на кожата и по това, което хората казват. Всички показатели следват не вероятността от удар, а **несигурността**: напрежението е най-високо, когато е най-трудно да се предвиди дали ударът ще дойде. Когато ударът е почти сигурен, напрежението е по-ниско.
+In one study, people learn which symbols on a screen predict an unpleasant electric shock and which do not [1]. The links between symbols and shocks change over time, so people have to relearn them again and again. The researchers measure tension in several ways: pupil dilation, skin sweating and what people say. All the measures track not the probability of a shock but the **uncertainty**: tension is highest when it is hardest to predict whether the shock will come. When the shock is almost certain, tension is lower.
 
-Това обяснява двата екипа. Първият знае какво предстои, макар и неприятно. Вторият не знае, и всеки ден носи тази несигурност.
+This explains the two teams. The first knows what is coming, even if it is unpleasant. The second does not, and carries that uncertainty every day.
 
-Състоянието при несигурност е особено. То не е кратка мобилизация в отговор на определена опасност, а продължителна готовност: нервната система поддържа подготовката, защото не знае за какво точно да се подготви и кога ще е нужна. Изследователите на тревожността описват несигурността като условие, което пречи на основната работа на мозъка: да предвижда и да се подготвя [2].
+The state under uncertainty is a particular one. It is not a brief mobilization in response to a specific danger but prolonged readiness: the nervous system keeps preparing because it does not know exactly what to prepare for or when it will be needed. Anxiety researchers describe uncertainty as a condition that interferes with the brain's core job: to predict and prepare [2].
 
-## 3. Логиката: подготовка за всичко
+## 3. The logic: preparing for everything
 
-От NSS 003 и 054 знаем, че мозъкът непрекъснато предвижда и подготвя тялото за това, което предстои. Когато предвиждането е ясно, подготовката е насочена. Тя може да е неприятна, но има граници: човек знае какво да прави и кога това ще свърши.
+From NSS 003 and 054 we know that the brain constantly predicts and prepares the body for what is coming. When the prediction is clear, the preparation is targeted. It may be unpleasant, but it has limits: a person knows what to do and when it will be over.
 
-*Тук тълкуваме.* Когато предвиждането е невъзможно, нервната система няма към какво да насочи подготовката. Тя не може да се подготви за едно нещо, затова поддържа готовност за много. Тази готовност струва капацитет, който иначе би отишъл за работата. Освен това тя не може да приключи, защото няма момент, в който да стане ясно, че опасността е минала.
+*Here we interpret.* When prediction is impossible, the nervous system has nothing to aim its preparation at. It cannot prepare for one thing, so it stays ready for many. This readiness costs capacity that would otherwise go to the work. And it cannot end, because there is no moment when it becomes clear that the danger has passed.
 
-Затова несигурността засяга не само третото измерение. Тя намалява **влиянието** (Lesson 005), защото човек не знае върху какво да действа. И пречи на **спирането**, защото мобилизацията няма край. Известната лоша новина, колкото и да е неприятна, връща и трите: човек знае какво предстои, може да планира и мобилизацията може да приключи.
+That is why uncertainty affects more than the third dimension. It reduces **influence** (Lesson 005), because a person does not know what to act on. And it gets in the way of **stopping**, because mobilization has no end. Known bad news, however unpleasant, restores all three: a person knows what is coming, can plan, and mobilization can end.
 
-## 4. Какво решава колко натоварва несигурността
+## 4. What decides how much uncertainty weighs
 
-**Колко е заложено.** Несигурност за цвета на новия офис не натоварва. Несигурност за работното място, за ролята или за ръководителя натоварва силно.
+**How much is at stake.** Uncertainty about the color of the new office does not weigh. Uncertainty about one's job, role or manager weighs heavily.
 
-**Колко дълго трае.** Кратката несигурност е нормална част от работата. Продължителната несигурност е отделен проблем, защото поддържа мобилизацията седмици и месеци (Lesson 009, NSS 058).
+**How long it lasts.** Short uncertainty is a normal part of work. Prolonged uncertainty is a separate problem, because it keeps mobilization going for weeks and months (Lesson 009, NSS 058).
 
-**Може ли човек да направи нещо.** Изследване на служители по време на организационна промяна разделя несигурността на три вида: за стратегията на организацията, за структурата ѝ и за собствената работа на човека [3]. Несигурността за собствената работа влияе на напрежението главно като намалява усещането за контрол. Комуникацията от ръководството намалява несигурността за стратегията. Участието в решенията намалява несигурността за структурата и за собствената работа и увеличава контрола. Това е анкетно изследване, но то съвпада с механизма: несигурността и контролът са свързани.
+**Whether a person can do anything.** A study of employees during organizational change divides uncertainty into three kinds: about the organization's strategy, about its structure and about the person's own job [3]. Uncertainty about one's own job affects strain mainly by reducing the sense of control. Communication from management reduces uncertainty about strategy. Participation in decisions reduces uncertainty about structure and about one's own job, and increases control. This is a survey study, but it matches the mechanism: uncertainty and control are linked.
 
-**Кой е несигурен.** Хората се различават по това колко им тежи несигурността сама по себе си, и при някои тя предизвиква много по-силна реакция (Lesson 004) [2].
+**Who is uncertain.** People differ in how much uncertainty itself weighs on them, and in some it provokes a much stronger reaction (Lesson 004) [2].
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Ще ви кажем, когато знаем“ не е неутрално.** Изречението е честно и често няма друга възможност. Но за нервната система то означава продължаване на несигурността без срок. Разликата между „ще ви кажем, когато знаем“ и „ще знаем до 15 март и тогава ще ви кажем“ е разлика между несигурност без край и несигурност с граница.
+**"We'll tell you when we know" is not neutral.** The sentence is honest, and often there is no alternative. But for the nervous system it means uncertainty continuing with no end date. The difference between "we'll tell you when we know" and "we'll know by March 15 and we'll tell you then" is the difference between uncertainty with no end and uncertainty with a boundary.
 
-**Хората предпочитат лошата новина пред никаква.** Това не е песимизъм. Известната лоша новина позволява на нервната система да насочи подготовката и да я приключи.
+**People prefer bad news to no news.** This is not pessimism. Known bad news lets the nervous system aim its preparation and finish it.
 
-**Слуховете са опит за предвидимост.** Когато официалната информация липсва, хората създават своя. Слуховете не са непременно знак за лоша култура. Те са начинът, по който група нервни системи се опитва да запълни празнината в третото измерение.
+**Rumors are an attempt at predictability.** When official information is missing, people create their own. Rumors are not necessarily a sign of a bad culture. They are how a group of nervous systems tries to fill the gap in the third dimension.
 
-**Постоянното проверяване не е любопитство.** Човекът, който чете всяко съобщение на ръководството по няколко пъти, търси знаци, които да намалят несигурността. Вниманието му е заето с това, и затова за работата остава по-малко.
+**Constant checking is not curiosity.** Someone who rereads every message from management looks for signs that would reduce the uncertainty. Their attention is taken up by this, and so less is left for the work.
 
-**Качеството на работата пада, без обемът да се промени.** Капацитетът, който иначе би отишъл за задачите, отива за поддържане на готовността.
+**Quality drops without the volume changing.** Capacity that would otherwise go to the tasks goes to maintaining readiness.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре несигурността се усеща като напрежение без ясен предмет: човек не може да каже от какво точно се притеснява, но не може да се отпусне. Мислите се връщат към възможните сценарии. Трудно е да се съсредоточиш върху дълги задачи, а сънят е по-лек или по-кратък.
+From the inside, uncertainty feels like tension without a clear object: a person cannot say exactly what they are worried about, but cannot relax. Thoughts return to possible scenarios. It is hard to concentrate on long tasks, and sleep is lighter or shorter.
 
-Отвън тя се вижда като много въпроси към ръководството, разчитане на дребни знаци („защо не беше на срещата?“), разговори в коридора, по-кратко планиране („няма смисъл да планираме след март“), отлагане на решения и по-малко инициатива.
+From outside it shows as many questions to management, reading small signs ("why wasn't she at the meeting?"), hallway conversations, shorter planning horizons ("no point planning past March"), postponed decisions and less initiative.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Щом нищо лошо не се е случило, няма причина за напрежение.“** Несигурността сама по себе си натоварва, независимо дали в крайна сметка новината ще е лоша.
+**"If nothing bad has happened, there is no reason to be tense."** Uncertainty in itself is a load, regardless of whether the news turns out to be bad in the end.
 
-**„Успокояването помага.“** Успокояване без информация не намалява несигурността. „Не се притеснявайте“ не казва на нервната система нищо ново за това, което предстои.
+**"Reassurance helps."** Reassurance without information does not reduce uncertainty. "Don't worry" tells the nervous system nothing new about what is coming.
 
-**„Несигурността е едно и също нещо.“** Не е. Да знаеш шансовете е различно от това да не ги знаеш, а и двете се различават от това да не знаеш дори какво може да се случи. За това е Lesson 007.
+**"Uncertainty is all the same."** It is not. Knowing the odds is different from not knowing them, and both differ from not even knowing what might happen. Lesson 007 is about this.
 
-**„Хората трябва да свикнат с несигурността.“** Нервната система може да свикне с повтарящ се сигнал, но не и с липсата на информация, защото при нея няма какво да се повтаря.
+**"People need to get used to uncertainty."** The nervous system can get used to a repeated signal, but not to missing information, because with missing information there is nothing to repeat.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: какво точно е неизвестно, колко е заложено, колко дълго трае несигурността, може ли човек да направи нещо и какво състояние следва.
+For each situation, ask: what exactly is unknown, how much is at stake, how long the uncertainty lasts, whether the person can do anything, and what state follows.
 
-**Ситуация 1 (решена).** Двата екипа от началото на урока. Три седмици след новината вторият екип пита ръководителя си какво се случва. Той отговаря: „Нищо ново, всичко е отворено. Не се притеснявайте.“
+**Situation 1 (worked).** The two teams from the start of the lesson. Three weeks after the news, the second team asks its manager what is happening. He answers: "Nothing new, everything is still open. Don't worry."
 
-*Прочит.* Неизвестно е бъдещето на проекта, а с него и ролята на всеки. Залогът е голям. Несигурността трае месеци и няма точна граница, защото „второто тримесечие“ е широко. Хората не могат да направят нищо, което да промени решението, затова несигурността намалява и влиянието. Отговорът на ръководителя е честен, но не добавя информация, и затова не намалява несигурността. Състоянието е продължителна готовност, която изразходва капацитет и не приключва. Първият екип, който е получил лошата новина, вече е излязъл от това състояние.
+*Reading.* What is unknown is the future of the project, and with it everyone's role. The stakes are high. The uncertainty lasts months and has no precise boundary, because "Q2" is wide. People cannot do anything that would change the decision, so the uncertainty also reduces influence. The manager's answer is honest but adds no information, so it does not reduce the uncertainty. The state is prolonged readiness, which uses up capacity and does not end. The first team, which got the bad news, has already left that state.
 
-**Ситуация 2.** Компанията обявява, че въвежда инструменти с изкуствен интелект, които „ще променят ролите в инженерните екипи“. Подробности ще има „в следващите месеци“. Скоро след това разработчиците започват да документират работата си много по-подробно отпреди и да подчертават на срещите какво точно са направили.
+**Situation 2.** The company announces it is introducing AI tools that "will change roles in the engineering teams". Details will come "in the coming months". Soon afterwards developers start documenting their work in much more detail than before and emphasizing in meetings exactly what they have done.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Неизвестно е как ще се променят ролите и дали всяка роля ще остане. Залогът е голям, несигурността е без срок. Подробното документиране и подчертаването на приноса са опит хората да си върнат влияние: да направят видимо това, което може да е важно, когато се решава. Това е защитна мобилизация, предизвикана от несигурността. Изследванията за изкуствения интелект на работното място са нови, но механизмът тук е общият механизъм на несигурността.
+What is unknown is how roles will change and whether every role will remain. The stakes are high and the uncertainty has no end date. The detailed documentation and emphasis on contributions are people's attempt to regain influence: to make visible what may matter when decisions are made. This is defensive mobilization triggered by uncertainty. Research on AI in the workplace is new, but the mechanism here is the general mechanism of uncertainty.
 
 </details>
 
-**Ситуация 3.** Ръководител често мести срещи в последния момент и понякога ги отменя без обяснение. Екипът му има навика да не планира нищо сериозно за следобедите и постоянно проверява календара си.
+**Situation 3.** A manager often moves meetings at the last minute and sometimes cancels them without explanation. His team has a habit of not planning anything serious for the afternoons and constantly checks their calendars.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Залогът при всяка отделна среща е малък, но несигурността е постоянна и засяга времето на всички. Хората не знаят кога ще им трябва време и затова поддържат готовност: не започват дълги задачи и проверяват календара. Капацитетът, който отива за тази готовност, не е голям всеки ден, но е постоянен. Това е несигурност с малък залог и голяма продължителност.
+The stakes of each individual meeting are small, but the uncertainty is constant and affects everyone's time. People do not know when their time will be needed, so they stay ready: they do not start long tasks and they check their calendars. The capacity spent on this readiness is not large on any single day, but it is constant. This is uncertainty with low stakes and long duration.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво показва изследването с ударите за връзката между напрежението и вероятността от опасност?</summary>
+<summary>1. What does the shock study show about the link between tension and the probability of danger?</summary>
 
-Че напрежението следва несигурността, а не вероятността. То е най-високо, когато е най-трудно да се предвиди дали ударът ще дойде, а не когато ударът е най-вероятен.
-
-</details>
-
-<details>
-<summary>2. Защо известната лоша новина често натоварва по-малко от несигурността?</summary>
-
-Защото позволява на нервната система да насочи подготовката към нещо определено, връща влиянието (човек знае какво да прави) и позволява мобилизацията да приключи. Несигурността засяга и трите измерения: предвидимост, влияние и спиране.
+That tension follows uncertainty, not probability. It is highest when it is hardest to predict whether the shock will come, not when the shock is most likely.
 
 </details>
 
 <details>
-<summary>3. Защо „Не се притеснявайте“ рядко намалява напрежението при несигурност?</summary>
+<summary>2. Why does known bad news often weigh less than uncertainty?</summary>
 
-Защото не добавя информация за това, което предстои. Несигурността намалява, когато се добави информация, срок или възможност за действие, а не когато се изрази успокоение.
-
-</details>
-
-<details>
-<summary>4. Според изследването на служители по време на промяна, кой вид несигурност е свързан главно с контрола и какво я намалява?</summary>
-
-Несигурността за собствената работа. Тя влияе на напрежението главно като намалява усещането за контрол. Участието в решенията я намалява и увеличава контрола.
+Because it lets the nervous system aim its preparation at something specific, restores influence (a person knows what to do) and lets mobilization end. Uncertainty affects all three dimensions: predictability, influence and stopping.
 
 </details>
 
 <details>
-<summary>5. Защо слуховете при организационна промяна не са непременно знак за лоша култура?</summary>
+<summary>3. Why does "don't worry" rarely reduce tension under uncertainty?</summary>
 
-Защото са опит хората да запълнят липсващата информация и да си върнат предвидимостта. Те показват, че в третото измерение има празнина.
+Because it adds no information about what is coming. Uncertainty decreases when information, a deadline or a possibility for action is added, not when reassurance is expressed.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. In the study of employees during change, which kind of uncertainty is linked mainly to control, and what reduces it?</summary>
 
-Нервната система натоварва не опасността сама по себе си, а неизвестното: напрежението е най-високо, когато е най-трудно да се предвиди какво ще се случи. При несигурност тя поддържа продължителна готовност, която изразходва капацитет и не може да приключи. Несигурността засяга едновременно предвидимостта, влиянието и спирането, и затова известната лоша новина често натоварва по-малко от липсата на новина. Колко тежи несигурността зависи от залога, от продължителността ѝ и от това дали човек може да направи нещо.
+Uncertainty about one's own job. It affects strain mainly by reducing the sense of control. Participation in decisions reduces it and increases control.
 
-**Следва:** Lesson 007 — Not All Uncertainty Is the Same: Risk, Ambiguity and the Unknown. Защо мозъкът реагира различно, когато знае шансовете, когато не ги знае и когато не знае дори какво може да се случи.
+</details>
+
+<details>
+<summary>5. Why are rumors during organizational change not necessarily a sign of a bad culture?</summary>
+
+Because they are people's attempt to fill in missing information and restore predictability. They show that there is a gap in the third dimension.
+
+</details>
+
+## In brief
+
+What weighs on the nervous system is not the danger itself but the unknown: tension is highest when it is hardest to predict what will happen. Under uncertainty the nervous system maintains prolonged readiness, which uses up capacity and cannot end. Uncertainty affects predictability, influence and stopping at the same time, which is why known bad news often weighs less than no news. How much uncertainty weighs depends on what is at stake, how long it lasts and whether a person can do anything.
+
+**Next:** Lesson 007 — Not All Uncertainty Is the Same: Risk, Ambiguity and the Unknown. Why the brain reacts differently when it knows the odds, when it does not know them, and when it does not even know what might happen.
 
 ---
 
-## Източници
+## Sources
 
 1. de Berker AO, Rutledge RB, Mathys C, Marshall L, Cross GF, Dolan RJ, Bestmann S (2016). Computations of uncertainty mediate acute stress responses in humans. *Nature Communications*, 7, 10996. DOI: [10.1038/ncomms10996](https://doi.org/10.1038/ncomms10996)
 2. Grupe DW, Nitschke JB (2013). Uncertainty and anticipation in anxiety: an integrated neurobiological and psychological perspective. *Nature Reviews Neuroscience*, 14(7), 488–501. DOI: [10.1038/nrn3524](https://doi.org/10.1038/nrn3524)

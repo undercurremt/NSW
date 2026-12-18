@@ -1,152 +1,152 @@
 # Lesson 010 — Change: When the Predictions Stop Working
 
-**Основна концепция:** Разпадане на предвиждането  
-**Основа от NSS:** [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 065 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-08/lesson_065_habituation_and_sensitization), [NSS 069 — When Effort Fails](https://undercurremt.github.io/NSS/#/part-08/lesson_069_when_effort_fails)  
-**Предпоставки:** Lessons 005 — Control: The Same Load With and Without Influence, 006 — Uncertainty: Not Knowing as a Load  
-**Свързани уроци:** Lessons 011, 012, 013, 046
+**Core concept:** The breakdown of prediction  
+**Foundation in NSS:** [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 065 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-08/lesson_065_habituation_and_sensitization), [NSS 069 — When Effort Fails](https://undercurremt.github.io/NSS/#/part-08/lesson_069_when_effort_fails)  
+**Prerequisites:** Lessons 005 — Control: The Same Load With and Without Influence, 006 — Uncertainty: Not Knowing as a Load  
+**Related lessons:** Lessons 011, 012, 013, 046
 
 ---
 
-> **Водещ въпрос:** Какво се случва, когато правилата, на които разчитат нервната система и мозъкът, се сменят наведнъж?
+> **Guiding question:** What happens when the rules the nervous system and the brain rely on change all at once?
 
-**Къде сме.** Досега в част II говорихме за несигурността: за това, което не се знае. Промяната е нещо различно. При нея човек често знае какво се случва: нова структура, нов ръководител, нови процеси. Проблемът не е в липсата на информация за бъдещето, а в това, че наученото за настоящето спира да важи. Този урок разглежда промяната през третото измерение, **предвидимостта**, и второто, **влиянието**.
+**Where we are.** So far in Part II we have talked about uncertainty: about what is not known. Change is something different. In change a person often knows what is happening: a new structure, a new manager, new processes. The problem is not missing information about the future but the fact that what was learned about the present stops being valid. This lesson looks at change through the third dimension, **predictability**, and the second, **influence**.
 
-## 1. Същите хора, друг свят
+## 1. Same people, different world
 
-Екип от опитни инженери е преместен в нова продуктова организация. Хората са същите, работата е от същия вид. Сменени са ръководителят, процесът на планиране, начинът на одобряване на промени и инструментите. След три месеца най-опитният в екипа казва: „Чувствам се като нов. Не знам кого да питам, не знам кое ще мине и кое не, всичко отнема двойно повече време.“ Умората в екипа е по-голяма, отколкото при най-тежките периоди на старото място.
+A team of experienced engineers is moved into a new product organization. The people are the same, and the work is the same kind. What has changed is the manager, the planning process, the way changes get approved, and the tools. After three months the most experienced person on the team says: "I feel like a new hire. I don't know who to ask, I don't know what will get through and what won't, everything takes twice as long." The team is more tired than in the hardest periods at the old place.
 
-Обичайното обяснение е „съпротива срещу промяната“: хората не харесват новото и затова им е трудно. Механизмът показва нещо друго. Екипът не е загубил желание. Той е загубил модела, по който е работил.
+The usual explanation is "resistance to change": people don't like the new thing, so it's hard for them. The mechanism shows something else. The team has not lost its will. It has lost the model it worked by.
 
-## 2. Механизмът: моделът спира да предвижда
+## 2. The mechanism: the model stops predicting
 
-От NSS 054 знаем, че мозъкът непрекъснато предвижда какво ще се случи и сравнява предвиждането с това, което се случва. Когато предвиждането е вярно, нищо не изисква внимание. Когато не е, разликата привлича внимание и изисква усилие.
+From NSS 054 we know that the brain constantly predicts what will happen and compares the prediction with what does happen. When the prediction is right, nothing needs attention. When it is not, the difference draws attention and requires effort.
 
-С времето на едно място мозъкът изгражда подробен модел на средата: кой какво решава, колко време отнема едно одобрение, какъв тон е приемлив, кое е спешно и кое не. Голяма част от работата се върши автоматично, защото моделът предвижда точно. Сигналите, които се повтарят без последствия, спират да привличат внимание (NSS 065). Това освобождава капацитет.
+Over time in one place, the brain builds a detailed model of the environment: who decides what, how long an approval takes, what tone is acceptable, what is urgent and what is not. Much of the work gets done automatically, because the model predicts accurately. Signals that repeat without consequence stop drawing attention (NSS 065). This frees up capacity.
 
-Голямата промяна обезсилва модела наведнъж. Изведнъж почти всяко действие води до неочакван резултат. Всяко неочакване изисква внимание и обработка. Нещата, които са ставали автоматично, сега изискват съзнателно усилие. Това е натоварването на промяната: не самата нова задача, а непрекъснатото несъвпадение между предвиденото и случилото се.
+A big change invalidates the model all at once. Suddenly almost every action leads to an unexpected result. Every surprise requires attention and processing. Things that used to happen automatically now require conscious effort. This is the load of change: not the new task itself, but the constant mismatch between what was predicted and what happened.
 
-Изследванията на организационната промяна потвърждават, че тя натоварва. Преглед на 39 дългосрочни изследвания показва, че преструктурирането има главно отрицателен ефект върху благосъстоянието на служителите, независимо дали включва съкращения или не [1]. Между преструктурирането и ефекта стоят фактори като контрола върху работата и комуникацията. По-ранен преглед не намира достатъчно доказателства, че промяната води до психични заболявания, защото повечето изследвания са анкети в един момент [2]. Ефектът върху благосъстоянието е добре установен, а ефектът върху клиничното здраве е по-малко сигурен.
+Research on organizational change confirms that it is a load. A review of 39 longitudinal studies shows that restructuring has a mainly negative effect on employee well-being, whether or not it involves layoffs [1]. Between the restructuring and the effect lie factors such as job control and communication. An earlier review does not find enough evidence that change leads to mental illness, because most studies are one-time surveys [2]. The effect on well-being is well established; the effect on clinical health is less certain.
 
-## 3. Логиката: защо промяната засяга влиянието
+## 3. The logic: why change affects influence
 
-*Тук тълкуваме.* Моделът на средата не е само знание. Той е това, което позволява на човек да действа ефективно. Опитният инженер е ефективен не само защото знае технологията, а защото знае как да прокара решение, кого да попита и какво ще се случи, ако направи едно или друго. Това е неговото влияние в организацията.
+*Here we interpret.* The model of the environment is not just knowledge. It is what allows a person to act effectively. The experienced engineer is effective not only because he knows the technology but because he knows how to get a decision through, who to ask and what will happen if he does one thing or another. That is his influence in the organization.
 
-Когато моделът спре да предвижда, влиянието изчезва заедно с него. Човек знае какво иска да направи, но не знае как да го постигне в новата среда. Затова промяната засяга едновременно предвидимостта и влиянието. И затова тя засяга най-силно хората, които са били най-ефективни в старата среда: те са имали най-подробния модел и най-много са разчитали на него.
+When the model stops predicting, influence disappears with it. A person knows what they want to do but not how to achieve it in the new environment. That is why change affects predictability and influence at the same time. And that is why it hits hardest the people who were most effective in the old environment: they had the most detailed model and relied on it the most.
 
-Новият модел се изгражда с опит, и това отнема време. Докато се изгражда, човек работи с непрекъснато усилие, което по-рано не е било нужно.
+The new model is built through experience, and that takes time. While it is being built, a person works with constant effort that was not needed before.
 
-## 4. Какво решава колко натоварва промяната
+## 4. What decides how heavy change is
 
-**Колко от модела се обезсилва.** Промяна в едно нещо при запазване на останалото натоварва малко. Едновременна промяна на ръководител, процеси, инструменти и екип обезсилва почти целия модел.
+**How much of the model is invalidated.** A change in one thing while the rest stays weighs little. Changing the manager, processes, tools and team at the same time invalidates almost the whole model.
 
-**Колко бързо може да се изгради новият.** Ясни правила, достъпни хора, които познават новата среда, и време за учене ускоряват изграждането на новия модел.
+**How fast the new one can be built.** Clear rules, accessible people who know the new environment and time to learn speed up building the new model.
 
-**Има ли контрол в процеса.** Прегледът на дългосрочните изследвания посочва контрола върху работата и комуникацията като фактори, които стоят между преструктурирането и ефекта му [1]. От Lesson 006 знаем, че участието в решенията намалява несигурността и увеличава контрола.
+**Whether there is control in the process.** The review of longitudinal studies names job control and communication as factors that lie between restructuring and its effect [1]. From Lesson 006 we know that participation in decisions reduces uncertainty and increases control.
 
-**Кой е засегнат.** В същия преглед някои групи реагират по-малко отрицателно, например хората с по-висок статус преди промяната [1]. Те имат повече ресурси и повече влияние в новата среда (Lessons 002, 004).
+**Who is affected.** In the same review, some groups react less negatively, for example people with higher status before the change [1]. They have more resources and more influence in the new environment (Lessons 002, 004).
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Съпротивата срещу промяната“ често е загуба на модел.** Хората, които изглеждат против промяната, често не са против новото. Те усещат загубата на способността си да действат ефективно и реагират на нея.
+**"Resistance to change" is often the loss of a model.** People who seem to oppose change are often not against the new thing. They feel the loss of their ability to act effectively and react to that.
 
-**Най-опитните могат да страдат най-много.** Опитният служител губи повече от новия, защото е имал повече за губене: подробен модел и влияние, изградено с години. Затова е естествено той да е най-раздразнен в първите месеци.
+**The most experienced can suffer the most.** An experienced employee loses more than a new one, because they had more to lose: a detailed model and influence built up over years. So it is natural for them to be the most irritated in the first months.
 
-**„Всичко отнема двойно повече време“ е точно описание.** Не защото хората са станали по-бавни, а защото всичко, което е ставало автоматично, сега изисква внимание.
+**"Everything takes twice as long" is an accurate description.** Not because people have become slower, but because everything that used to be automatic now requires attention.
 
-**Промяната изглежда завършена много преди да е завършена.** За организацията промяната е завършена, когато новата структура е обявена. За нервната система на хората тя е завършена, когато новият модел предвижда толкова точно, колкото стария. Между двете може да минат месеци.
+**Change looks finished long before it is.** For the organization, the change is finished when the new structure is announced. For people's nervous systems it is finished when the new model predicts as accurately as the old one. Months may pass between the two.
 
-**Слуховете и неписаните правила са опит за нов модел.** Хората питат колегите „как става тук“, сравняват опит, разказват си случаи. Това не е клюкарстване, а изграждане на модел на новата среда.
+**Rumors and unwritten rules are an attempt at a new model.** People ask colleagues "how do things work here", compare experiences, tell each other stories. This is not gossip but building a model of the new environment.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре загубата на модела се усеща като постоянно усилие за неща, които по-рано са били лесни, като объркване, като усещане за некомпетентност, което не съответства на реалните умения, и като умора в края на деня, несъразмерна на свършената работа.
+From the inside, losing the model feels like constant effort for things that used to be easy, like confusion, like a sense of incompetence out of line with one's real skills, and like tiredness at the end of the day out of proportion to the work done.
 
-Отвън тя се вижда като много въпроси за „как се прави тук“, като връщане към старите начини, когато е възможно (Lesson 013), като бавене на решения, като раздразнение у опитните хора и като носталгия по старата организация, която често не е била толкова добра, колкото изглежда сега.
+From outside it shows as many questions about "how things are done here", falling back on old ways when possible (Lesson 013), slower decisions, irritation among experienced people, and nostalgia for the old organization, which often was not as good as it now seems.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Хората просто не харесват промяната.“** Натоварването идва от загубата на модела, а не от неприязън към новото. Хора, които са харесали промяната, също минават през него.
+**"People just don't like change."** The load comes from losing the model, not from dislike of the new. People who welcomed the change go through it too.
 
-**„Щом знаят какво се случва, не би трябвало да са несигурни.“** Знанието какво се случва не е същото като модел на новата среда. Човек може да знае новата структура и все пак да не може да предвиди нищо в нея.
+**"If they know what's happening, they shouldn't feel uncertain."** Knowing what is happening is not the same as having a model of the new environment. A person can know the new structure and still be unable to predict anything in it.
 
-**„Опитните ще се справят най-лесно.“** Опитът в старата среда дава общи умения, но и подробен модел, който сега не важи.
+**"The experienced will cope most easily."** Experience in the old environment gives general skills, but also a detailed model that no longer applies.
 
-**„Промяната приключи, когато я обявихме.“** Тя приключва, когато новият модел започне да предвижда.
+**"The change was done when we announced it."** It is done when the new model starts to predict.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: каква част от модела е обезсилена, как това засяга предвидимостта и влиянието, кой е засегнат най-силно и какво състояние следва.
+For each situation, ask: how much of the model is invalidated, how does this affect predictability and influence, who is hit hardest, and what state follows.
 
-**Ситуация 1 (решена).** Екипът от началото на урока. На шестия месец ръководителят забелязва, че най-опитният инженер, който някога е бил „човекът, при когото всичко става“, сега рядко предлага нещо и често казва „не знам как се прави това тук“.
+**Situation 1 (worked).** The team from the start of the lesson. In the sixth month the manager notices that the most experienced engineer, who used to be "the person who gets things done", now rarely proposes anything and often says "I don't know how this is done here".
 
-*Прочит.* Почти целият модел е обезсилен наведнъж: ръководител, процеси, одобрения, инструменти. Предвидимостта е паднала, защото почти всяко действие води до неочакван резултат. Влиянието е паднало с нея, защото инженерът вече не знае как да прокара решение. Най-силно е засегнат точно той, защото е имал най-подробния модел и е разчитал на него най-много. Отказът да предлага не е загуба на мотивация, а последица от загубата на влияние: без модел на новата среда предложението е действие без предвидим резултат. Ако това продължи дълго, рискът е от оттегляне (Lesson 044).
+*Reading.* Almost the whole model was invalidated at once: manager, processes, approvals, tools. Predictability has dropped, because almost every action leads to an unexpected result. Influence has dropped with it, because the engineer no longer knows how to get a decision through. He is hit hardest precisely because he had the most detailed model and relied on it most. Not proposing anything is not a loss of motivation but a consequence of losing influence: without a model of the new environment, a proposal is an action with no predictable result. If this goes on for long, the risk is withdrawal (Lesson 044).
 
-**Ситуация 2.** Компанията въвежда нов процес за заявки и одобрение на промени, с нов инструмент. Процесът е по-добре документиран от стария. Въпреки това екипите казват, че „всичко отнема двойно повече време“, и в първия месец броят на промените пада наполовина.
+**Situation 2.** The company introduces a new process for requesting and approving changes, with a new tool. The process is better documented than the old one. Yet the teams say that "everything takes twice as long", and in the first month the number of changes drops by half.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Новият процес може да е по-добър, но старият модел вече не важи, а новият още не е изграден. Всяка заявка, която преди е минавала автоматично, сега изисква внимание: кое поле е задължително, кой одобрява, колко време отнема. „Двойно повече време“ е точно описание на усилието, което идва от непрекъснатото несъвпадение между предвиденото и случилото се. Това би трябвало да намалее, когато новият модел се изгради, и тогава ще се види дали новият процес наистина е по-добър.
+The new process may be better, but the old model no longer applies and the new one has not yet been built. Every request that used to go through automatically now requires attention: which field is mandatory, who approves, how long it takes. "Twice as long" is an accurate description of the effort that comes from the constant mismatch between what was predicted and what happened. This should decrease once the new model is built, and only then will it be clear whether the new process really is better.
 
 </details>
 
-**Ситуация 3.** В инженерния отдел се въвеждат инструменти с изкуствен интелект за писане на код. Правилата за преглед на кода се променят: вече не е ясно какво се очаква от автора и какво от рецензента. Най-опитните разработчици са най-раздразнени.
+**Situation 3.** The engineering department introduces AI coding tools. The code review rules change: it is no longer clear what is expected of the author and what of the reviewer. The most experienced developers are the most irritated.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Обезсилен е модел, който опитните разработчици са изграждали с години: какво е добър код, какво се проверява при преглед, коя е отговорността на автора. Предвидимостта пада, защото не е ясно какво ще се приеме. Влиянието пада, защото опитът им в старите правила вече не им дава предимство. Раздразнението им не е непременно съпротива срещу изкуствения интелект. То е реакция на загубата на модел, в който са били най-ефективни. Изследванията за изкуствения интелект на работното място са нови, но механизмът тук е общият механизъм на промяната. За загубата на стойност на уменията е следващият урок.
+What has been invalidated is a model the experienced developers built over years: what good code is, what gets checked in review, what the author is responsible for. Predictability drops because it is not clear what will be accepted. Influence drops because their experience with the old rules no longer gives them an advantage. Their irritation is not necessarily resistance to AI. It is a reaction to losing a model in which they were most effective. Research on AI in the workplace is new, but the mechanism here is the general mechanism of change. Skills losing their value is the subject of the next lesson.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. По какво промяната се различава от несигурността?</summary>
+<summary>1. How does change differ from uncertainty?</summary>
 
-При несигурността не се знае какво ще се случи. При промяната често се знае какво се случва, но наученото за средата спира да важи и мозъкът не може да предвижда в новата среда.
-
-</details>
-
-<details>
-<summary>2. Защо голямата промяна натоварва дори когато новите задачи не са по-трудни?</summary>
-
-Защото обезсилва модела, по който голяма част от работата е ставала автоматично. Почти всяко действие води до неочакван резултат, който изисква внимание и усилие. Натоварването идва от непрекъснатото несъвпадение между предвиденото и случилото се.
+With uncertainty, it is not known what will happen. With change, it is often known what is happening, but what was learned about the environment stops being valid and the brain cannot predict in the new environment.
 
 </details>
 
 <details>
-<summary>3. Защо промяната засяга и влиянието, а не само предвидимостта?</summary>
+<summary>2. Why does a big change weigh heavily even when the new tasks are not harder?</summary>
 
-Защото моделът на средата е това, което позволява на човек да действа ефективно: да знае как да прокара решение и какво ще стане, ако направи нещо. Без модел човек знае какво иска, но не знае как да го постигне.
-
-</details>
-
-<details>
-<summary>4. Какво показва прегледът на 39 дългосрочни изследвания на преструктурирането?</summary>
-
-Че преструктурирането има главно отрицателен ефект върху благосъстоянието на служителите, независимо дали включва съкращения. Контролът върху работата и комуникацията са сред факторите, които стоят между преструктурирането и ефекта му.
+Because it invalidates the model by which much of the work happened automatically. Almost every action leads to an unexpected result that requires attention and effort. The load comes from the constant mismatch between what was predicted and what happened.
 
 </details>
 
 <details>
-<summary>5. Кога промяната е завършена за нервната система на хората?</summary>
+<summary>3. Why does change affect influence and not only predictability?</summary>
 
-Когато новият модел на средата предвижда толкова точно, колкото стария. Това става много след като организацията е обявила, че промяната е завършена.
+Because the model of the environment is what lets a person act effectively: know how to get a decision through and what will happen if they do something. Without the model, a person knows what they want but not how to achieve it.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. What does the review of 39 longitudinal studies of restructuring show?</summary>
 
-Промяната натоварва не защото новото е трудно, а защото обезсилва модела, по който мозъкът е предвиждал средата и по който голяма част от работата е ставала автоматично. Всяко неочаквано събитие изисква внимание и усилие, а без модел изчезва и влиянието, защото човек не знае как да постигне това, което иска. Затова промяната засяга едновременно предвидимостта и влиянието и най-силно засяга най-опитните. За нервната система тя приключва, когато новият модел започне да предвижда.
+That restructuring has a mainly negative effect on employee well-being, whether or not it involves layoffs. Job control and communication are among the factors that lie between the restructuring and its effect.
 
-**Следва:** Lesson 011 — When Competence Loses Its Value. Какво се случва, когато уменията, върху които човек е стъпил, изведнъж губят стойност.
+</details>
+
+<details>
+<summary>5. When is change finished for people's nervous systems?</summary>
+
+When the new model of the environment predicts as accurately as the old one. That happens long after the organization has announced that the change is complete.
+
+</details>
+
+## In brief
+
+Change weighs not because the new is hard but because it invalidates the model by which the brain predicted the environment and by which much of the work happened automatically. Every unexpected event requires attention and effort, and without the model influence also disappears, because a person does not know how to achieve what they want. That is why change affects predictability and influence at the same time and hits the most experienced hardest. For the nervous system, it ends when the new model starts to predict.
+
+**Next:** Lesson 011 — When Competence Loses Its Value. What happens when the skills a person has built on suddenly lose their value.
 
 ---
 
-## Източници
+## Sources
 
 1. de Jong T, Wiezer N, de Weerd M, Nielsen K, Mattila-Holappa P, Mockałło Z (2016). The impact of restructuring on employee well-being: a systematic review of longitudinal studies. *Work & Stress*, 30(1), 91–114. DOI: [10.1080/02678373.2015.1136710](https://doi.org/10.1080/02678373.2015.1136710)
 2. Bamberger SG, Vinding AL, Larsen A, Nielsen P, Fonager K, Nielsen RN, Ryom P, Omland Ø (2012). Impact of organisational change on mental health: a systematic review. *Occupational and Environmental Medicine*, 69(8), 592–598. DOI: [10.1136/oemed-2011-100381](https://doi.org/10.1136/oemed-2011-100381)

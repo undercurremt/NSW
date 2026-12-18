@@ -1,150 +1,150 @@
 # Lesson 008 — The Safety Signal: Why Knowing When Matters
 
-**Основна концепция:** Предвидимост и сигнал за безопасност  
-**Основа от NSS:** [NSS 014 — Neuroception](https://undercurremt.github.io/NSS/#/part-03/lesson_014_neuroception), [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 068 — Extinction and Learning Safety](https://undercurremt.github.io/NSS/#/part-08/lesson_068_extinction_and_learning_safety)  
-**Предпоставки:** Lesson 006 — Uncertainty: Not Knowing as a Load  
-**Свързани уроци:** Lessons 010, 039, 047
+**Core concept:** Predictability and the safety signal  
+**Foundation in NSS:** [NSS 014 — Neuroception](https://undercurremt.github.io/NSS/#/part-03/lesson_014_neuroception), [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 068 — Extinction and Learning Safety](https://undercurremt.github.io/NSS/#/part-08/lesson_068_extinction_and_learning_safety)  
+**Prerequisites:** Lesson 006 — Uncertainty: Not Knowing as a Load  
+**Related lessons:** Lessons 010, 039, 047
 
 ---
 
-> **Водещ въпрос:** Защо предвидимата лоша новина натоварва по-малко от непредвидимата и какво прави един сигнал успокояващ?
+> **Guiding question:** Why does predictable bad news weigh less than unpredictable bad news, and what makes a signal reassuring?
 
-**Къде сме.** В Lessons 006 и 007 видяхме, че несигурността натоварва и че видът ѝ има значение. Този урок разглежда една определена страна на предвидимостта: не какво ще се случи, а **кога**. Ще видим, че тя свързва третото измерение, **предвидимостта**, с шестото, **спирането**, защото само когато е известно кога има опасност, е известно и кога няма.
+**Where we are.** In Lessons 006 and 007 we saw that uncertainty is a load and that its kind matters. This lesson looks at one particular side of predictability: not what will happen, but **when**. We will see that it links the third dimension, **predictability**, with the sixth, **stopping**, because only when it is known when danger comes is it also known when it does not.
 
-## 1. Две схеми на дежурство
+## 1. Two on-call setups
 
-Два екипа поддържат подобни системи с подобен брой инциденти. В първия всеки дежури една седмица от четири, с ясно предаване на дежурството в понеделник сутрин. Във втория няма дежурства: „всички държат едно око“, и всеки може да бъде потърсен по всяко време, когато нещо се случи.
+Two teams maintain similar systems with a similar number of incidents. In the first, each person is on call one week in four, with a clear handover on Monday morning. The second has no rotation: "everyone keeps an eye on things", and anyone can be pinged at any time when something happens.
 
-Във втория екип инцидентите на човек са дори по-малко, защото се разпределят между повече хора. Въпреки това хората там са по-изтощени. Казват, че никога не могат да се изключат напълно.
+In the second team there are even fewer incidents per person, because they are spread over more people. Yet people there are more exhausted. They say they can never fully switch off.
 
-Обичайното обяснение е, че във втория екип хората „не умеят да поставят граници“. Механизмът показва, че разликата не е в хората, а в сигналите, които схемата им дава.
+The usual explanation is that people in the second team "don't know how to set boundaries". The mechanism shows that the difference is not in the people but in the signals the setup gives them.
 
-## 2. Механизмът: предвидима и непредвидима опасност
+## 2. The mechanism: predictable and unpredictable danger
 
-В едно лабораторно изследване хора очакват неприятни удари с ток в три условия [1]. В първото ударите са предвидими: идват само когато на екрана се появи определен знак. Във второто са непредвидими: могат да дойдат по всяко време. В третото удари няма. Изследователите измерват колко силно хората се стряскат от внезапен звук. Силата на този рефлекс е надежден показател за защитната готовност на нервната система.
+In a lab study, people wait for unpleasant electric shocks under three conditions [1]. In the first, the shocks are predictable: they come only when a particular symbol appears on the screen. In the second, they are unpredictable: they can come at any time. In the third, there are no shocks. The researchers measure how strongly people startle at a sudden sound. The strength of this reflex is a reliable indicator of the nervous system's defensive readiness.
 
-При предвидимите удари готовността се покачва, когато се появи знакът, и спада, когато знакът изчезне. При непредвидимите удари тя остава повишена през цялото време, в цялата ситуация. Изследователите разграничават двете като страх, свързан с определен сигнал, и тревожност, свързана с цялата среда.
+With predictable shocks, readiness rises when the symbol appears and falls when it disappears. With unpredictable shocks, it stays raised the whole time, throughout the situation. The researchers distinguish the two as fear, tied to a specific signal, and anxiety, tied to the whole environment.
 
-Класическите опити с животни показват същото: когато моментът на неприятното събитие може да бъде предвиден, стресовата реакция е по-слаба [2]. Изследователите на тревожността обясняват тази разлика с ролята на предвиждането: когато опасността е свързана с определен сигнал, отсъствието на сигнала означава безопасност [1, 3].
+The classic animal experiments show the same thing: when the moment of an unpleasant event can be predicted, the stress response is weaker [2]. Anxiety researchers explain this difference by the role of prediction: when danger is tied to a specific signal, the absence of that signal means safety [1, 3].
 
-## 3. Логиката: безопасността е информация
+## 3. The logic: safety is information
 
-Тук е най-важният извод в урока. **Когато е известно кога идва опасността, е известно и кога не идва.** Предвидимостта не прави опасността по-малка. Тя създава периоди, в които нервната система знае, че е в безопасност, и може да спре мобилизацията.
+This is the most important conclusion in the lesson. **When it is known when danger comes, it is also known when it does not.** Predictability does not make the danger smaller. It creates periods in which the nervous system knows it is safe and can stop mobilizing.
 
-*Тук тълкуваме.* Безопасността за нервната система не е просто отсъствие на опасност. Тя е информация, че опасност няма. Ако такава информация липсва, нервната система не може да заключи, че е в безопасност, дори когато в момента нищо не се случва. Затова ученето на безопасност е активен процес (NSS 068), и затова в Lesson 001 видяхме, че липсата на лошо събитие не е същото като наличието на сигнал за безопасност.
+*Here we interpret.* For the nervous system, safety is not simply the absence of danger. It is information that there is no danger. If that information is missing, the nervous system cannot conclude that it is safe, even when nothing is happening at the moment. That is why learning safety is an active process (NSS 068), and why in Lesson 001 we saw that the absence of a bad event is not the same as the presence of a safety signal.
 
-Това свързва двете измерения. Предвидимостта на **момента** е условието, при което **спирането** е възможно. В първия екип седмицата без дежурство е сигнал за безопасност: през нея нищо не може да дойде. Във втория екип такъв сигнал няма, защото всеки момент може да бъде моментът.
+This links the two dimensions. Predictability of the **moment** is the condition under which **stopping** is possible. In the first team, the week off-call is a safety signal: nothing can come during it. In the second team there is no such signal, because any moment could be the moment.
 
-## 4. Какво решава дали един сигнал успокоява
+## 4. What decides whether a signal reassures
 
-**Надеждност.** Сигналът за безопасност действа само ако е надежден. Ако в седмицата без дежурство хората все пак биват търсени „само този път“, сигналът губи значение и нервната система се връща към готовност през цялото време. *Тук тълкуваме.* Едно нарушение може да струва повече от едно обаждане, защото прави ненадежден целия сигнал.
+**Reliability.** A safety signal works only if it is reliable. If people still get pinged "just this once" during their week off, the signal loses its meaning and the nervous system goes back to being ready all the time. *Here we interpret.* One breach can cost more than one call, because it makes the whole signal unreliable.
 
-**Ясни начало и край.** Сигналът трябва да казва не само кога започва опасността, но и кога свършва. Дежурство без ясен край е дежурство за постоянно.
+**A clear start and end.** The signal must say not only when danger begins but also when it ends. On-call with no clear end is permanent on-call.
 
-**Съотношение между времето с опасност и времето без.** Колкото по-голяма част от времето е без сигнал за безопасност, толкова по-малко възможности има мобилизацията да приключи.
+**The ratio of time with danger to time without.** The larger the share of time without a safety signal, the fewer opportunities mobilization has to end.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Винаги на линия“ не е неутрално, дори когато никой не пише.** Възможността всеки момент да дойде съобщение е непредвидимост на момента. Тя премахва сигнала за безопасност и поддържа готовността, без да се случва нищо.
+**"Always online" is not neutral, even when nobody writes.** The possibility that a message could come at any moment is unpredictability of the moment. It removes the safety signal and keeps readiness going without anything happening.
 
-**Злоупотребата с „спешно“ разрушава сигнала.** Ако всичко е отбелязано като спешно, етикетът вече не казва нищо. Нервната система трябва да реагира на всяко съобщение с готовност, защото не може да отличи важното.
+**Overusing "urgent" destroys the signal.** If everything is marked urgent, the label no longer says anything. The nervous system has to meet every message with readiness, because it cannot tell what matters.
 
-**Предвидимият строг ръководител натоварва по-малко от непредвидимия.** Ръководител, който винаги е взискателен, е неприятен, но предвидим: хората знаят какво да очакват. Ръководител, който обикновено е спокоен, но понякога избухва без видима причина, премахва сигнала за безопасност от всяко взаимодействие с него.
+**A predictably strict manager weighs less than an unpredictable one.** A manager who is always demanding is unpleasant but predictable: people know what to expect. A manager who is usually calm but sometimes explodes for no visible reason removes the safety signal from every interaction with them.
 
-**Почивка с лаптоп не е почивка.** Отпуската, през която човек може да бъде потърсен, няма сигнал за безопасност. Нервната система остава в готовност, и затова хората се връщат от такава отпуска без да са възстановени (Lesson 040).
+**Vacation with a laptop is not vacation.** Time off during which a person can be contacted has no safety signal. The nervous system stays ready, which is why people come back from such time off without having recovered (Lesson 040).
 
-**Редовните ритми успокояват.** Седмичната среща в един и същ час, предвидимият цикъл на планиране, ясните часове, в които може да се очаква отговор, не са бюрокрация. Те са сигнали, които казват на нервната система кога може да спре.
+**Regular rhythms reassure.** The weekly meeting at the same time, a predictable planning cycle, clear hours when a reply can be expected are not bureaucracy. They are signals that tell the nervous system when it can stop.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре липсата на сигнал за безопасност се усеща като постоянна лека готовност: човек не е силно напрегнат, но и не може да се отпусне напълно. Той се стряска при звука на известие, проверява телефона, без да има причина, и трудно се успокоява дори в тихи периоди.
+From the inside, the absence of a safety signal feels like constant mild readiness: a person is not very tense, but cannot fully relax either. They jump at a notification sound, check their phone for no reason, and find it hard to settle even in quiet periods.
 
-Отвън тя се вижда като отговори на съобщения вечер и през почивните дни, като неспособност да се съсредоточи върху дълга задача (защото всеки момент може да дойде нещо), като раздразнителност към прекъсванията.
+From outside it shows as answering messages in the evenings and at weekends, being unable to focus on a long task (because something could come at any moment), and irritability at interruptions.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Предвидимото е приятно.“** Предвидимата опасност е все така опасност. Предвидимостта не я прави по-малка, а създава време без нея.
+**"Predictable means pleasant."** Predictable danger is still danger. Predictability does not make it smaller; it creates time without it.
 
-**„По-малко инциденти значи по-малко натоварване.“** Във втория екип инцидентите на човек са по-малко, но готовността е постоянна.
+**"Fewer incidents means less load."** In the second team there are fewer incidents per person, but readiness is constant.
 
-**„Ако никой не те търси, няма проблем.“** Натоварването идва от възможността да бъдеш потърсен, а не от самото търсене.
+**"If nobody contacts you, there's no problem."** The load comes from the possibility of being contacted, not from the contact itself.
 
-**„Едно изключение не е проблем.“** За сигнала за безопасност едно изключение може да е проблем, защото прави сигнала ненадежден.
+**"One exception is no problem."** For a safety signal, one exception can be a problem, because it makes the signal unreliable.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: има ли сигнал за безопасност, надежден ли е той, има ли ясни начало и край и какво състояние следва.
+For each situation, ask: is there a safety signal, is it reliable, does it have a clear start and end, and what state follows.
 
-**Ситуация 1 (решена).** Двата екипа от началото на урока. След година ръководството на втория екип въвежда дежурства, но в първите два месеца хората, които не са дежурни, продължават да бъдат търсени, „защото те познават системата най-добре“.
+**Situation 1 (worked).** The two teams from the start of the lesson. After a year, leadership introduces an on-call rotation for the second team, but for the first two months people who are not on call keep getting pinged "because they know the system best".
 
-*Прочит.* В първоначалната схема на втория екип няма сигнал за безопасност: всеки момент може да е моментът. Затова готовността е постоянна и мобилизацията не приключва, въпреки по-малкото инциденти. Въвеждането на дежурства създава сигнал: „когато не си дежурен, няма да те търсят“. Но в първите два месеца този сигнал не е надежден. Нервната система регистрира, че и извън дежурството може да бъдеш потърсен, и не започва да използва новия сигнал. Промяната изглежда направена, но за нервната система още не е.
+*Reading.* In the second team's original setup there is no safety signal: any moment could be the moment. That is why readiness is constant and mobilization does not end, despite fewer incidents. Introducing a rotation creates a signal: "when you're not on call, nobody will contact you". But for the first two months this signal is not reliable. The nervous system registers that you can be contacted even off-call and does not start using the new signal. The change looks done, but for the nervous system it is not yet.
 
-**Ситуация 2.** Ръководител понякога отговаря на съобщения за минута, а понякога след няколко дни, без видима закономерност. Екипът му започва да пише по няколко пъти по един и същ въпрос и да търси отговор от други хора.
+**Situation 2.** A manager sometimes replies to messages within a minute and sometimes after several days, with no visible pattern. His team starts sending the same question several times and seeking answers from other people.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Моментът на отговора е непредвидим. Хората не знаят дали ще получат отговор след минута или след дни, затова не могат да планират и поддържат готовност да проверяват. Повтарящите се съобщения и търсенето на отговор другаде са опит да се намали непредвидимостта. Ако ръководителят отговаря винаги в рамките на един ден, дори и по-бавно от най-бързите си отговори, ще създаде сигнал, на който хората могат да разчитат.
+The timing of the reply is unpredictable. People do not know whether they will get an answer in a minute or in days, so they cannot plan and stay ready to check. The repeated messages and looking for answers elsewhere are attempts to reduce the unpredictability. If the manager always replied within one day, even more slowly than his fastest replies, he would create a signal people could rely on.
 
 </details>
 
-**Ситуация 3.** Екип въвежда правило: „в петък няма срещи“. Правилото често се нарушава „по изключение“. След няколко месеца хората казват, че петъкът не се различава от другите дни, въпреки че срещите в петък са по-малко.
+**Situation 3.** A team introduces a rule: "no meetings on Fridays". The rule is often broken "as an exception". After a few months people say Friday is no different from other days, even though there are fewer meetings on Fridays.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Правилото е опит да се създаде сигнал за безопасност: петък е ден, в който няма да бъдеш прекъснат. Изключенията го правят ненадежден. Нервната система не оценява колко срещи има, а дали може да разчита, че няма да има. Срещите са по-малко, но сигналът е изгубен, затова петъкът се усеща като всеки друг ден.
+The rule is an attempt to create a safety signal: Friday is a day when you won't be interrupted. The exceptions make it unreliable. The nervous system evaluates not how many meetings there are but whether it can count on there being none. There are fewer meetings, but the signal is lost, so Friday feels like any other day.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво показва лабораторното изследване с предвидими и непредвидими удари?</summary>
+<summary>1. What does the lab study with predictable and unpredictable shocks show?</summary>
 
-Че при предвидимите удари защитната готовност се покачва при появата на сигнала и спада, когато той изчезне. При непредвидимите тя остава повишена през цялото време, в цялата ситуация.
-
-</details>
-
-<details>
-<summary>2. Защо предвидимостта на момента е свързана с измерението „спиране“?</summary>
-
-Защото когато е известно кога идва опасността, е известно и кога не идва. Това създава периоди, в които нервната система знае, че е в безопасност, и може да спре мобилизацията.
+That with predictable shocks, defensive readiness rises when the signal appears and falls when it disappears. With unpredictable shocks it stays raised the whole time, throughout the situation.
 
 </details>
 
 <details>
-<summary>3. Защо в екипа без дежурства хората са по-изтощени, въпреки че инцидентите на човек са по-малко?</summary>
+<summary>2. Why is predictability of the moment linked to the dimension "stopping"?</summary>
 
-Защото няма сигнал за безопасност. Всеки момент може да бъде моментът, затова готовността е постоянна и мобилизацията не приключва.
-
-</details>
-
-<details>
-<summary>4. Защо едно нарушение на сигнала за безопасност може да натовари повече от самото събитие?</summary>
-
-Защото прави ненадежден целия сигнал. Нервната система спира да го използва и се връща към готовност през цялото време.
+Because when it is known when danger comes, it is also known when it does not. This creates periods in which the nervous system knows it is safe and can stop mobilizing.
 
 </details>
 
 <details>
-<summary>5. Защо ръководител, който понякога избухва без причина, натоварва повече от ръководител, който винаги е строг?</summary>
+<summary>3. Why are people in the team without a rotation more exhausted, even though there are fewer incidents per person?</summary>
 
-Защото строгостта е предвидима: хората знаят какво да очакват. Непредвидимите избухвания премахват сигнала за безопасност от всяко взаимодействие с ръководителя.
+Because there is no safety signal. Any moment could be the moment, so readiness is constant and mobilization does not end.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why can one breach of a safety signal weigh more than the event itself?</summary>
 
-Когато е известно кога идва опасността, е известно и кога не идва. Предвидимостта не прави опасността по-малка, а създава периоди, в които нервната система знае, че е в безопасност, и може да спре мобилизацията. Непредвидимата опасност поддържа готовността през цялото време, дори когато нищо не се случва. Безопасността за нервната система е информация, а не отсъствие на опасност, и сигналът за безопасност действа само ако е надежден и има ясни начало и край.
+Because it makes the whole signal unreliable. The nervous system stops using it and goes back to being ready all the time.
 
-**Следва:** Lesson 009 — Uncertainty That Does Not End: Job Insecurity. Какво се случва, когато несигурността не се разрешава седмици и месеци наред.
+</details>
+
+<details>
+<summary>5. Why does a manager who sometimes explodes for no reason weigh more than one who is always strict?</summary>
+
+Because strictness is predictable: people know what to expect. Unpredictable outbursts remove the safety signal from every interaction with the manager.
+
+</details>
+
+## In brief
+
+When it is known when danger comes, it is also known when it does not. Predictability does not make danger smaller; it creates periods in which the nervous system knows it is safe and can stop mobilizing. Unpredictable danger keeps readiness going the whole time, even when nothing is happening. For the nervous system safety is information, not the absence of danger, and a safety signal works only if it is reliable and has a clear start and end.
+
+**Next:** Lesson 009 — Uncertainty That Does Not End: Job Insecurity. What happens when uncertainty goes unresolved for weeks and months.
 
 ---
 
-## Източници
+## Sources
 
 1. Grillon C, Baas JP, Lissek S, Smith K, Milstein J (2004). Anxious responses to predictable and unpredictable aversive events. *Behavioral Neuroscience*, 118(5), 916–924. DOI: [10.1037/0735-7044.118.5.916](https://doi.org/10.1037/0735-7044.118.5.916)
 2. de Berker AO, Rutledge RB, Mathys C, Marshall L, Cross GF, Dolan RJ, Bestmann S (2016). Computations of uncertainty mediate acute stress responses in humans. *Nature Communications*, 7, 10996. DOI: [10.1038/ncomms10996](https://doi.org/10.1038/ncomms10996)

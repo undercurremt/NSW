@@ -1,158 +1,158 @@
 # Lesson 007 — Not All Uncertainty Is the Same: Risk, Ambiguity and the Unknown
 
-**Основна концепция:** Видове несигурност  
-**Основа от NSS:** [NSS 049 — The Amygdala](https://undercurremt.github.io/NSS/#/part-05/lesson_049_the_amygdala), [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain)  
-**Предпоставки:** Lesson 006 — Uncertainty: Not Knowing as a Load  
-**Свързани уроци:** Lessons 004, 008, 047
+**Core concept:** Kinds of uncertainty  
+**Foundation in NSS:** [NSS 049 — The Amygdala](https://undercurremt.github.io/NSS/#/part-05/lesson_049_the_amygdala), [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain)  
+**Prerequisites:** Lesson 006 — Uncertainty: Not Knowing as a Load  
+**Related lessons:** Lessons 004, 008, 047
 
 ---
 
-> **Водещ въпрос:** Защо мозъкът реагира различно, когато знае шансовете, когато не ги знае и когато не знае дори какво може да се случи?
+> **Guiding question:** Why does the brain react differently when it knows the odds, when it does not know them, and when it does not even know what might happen?
 
-**Къде сме.** В Lesson 006 видяхме, че неизвестното натоварва нервната система, защото тя не може да насочи подготовката си. Този урок остава в третото измерение, **предвидимостта**, и показва, че „неизвестно“ не е едно нещо. Има три вида несигурност, и нервната система ги оценява различно.
+**Where we are.** In Lesson 006 we saw that the unknown weighs on the nervous system because it cannot aim its preparation. This lesson stays in the third dimension, **predictability**, and shows that "unknown" is not one thing. There are three kinds of uncertainty, and the nervous system evaluates them differently.
 
-## 1. Три съобщения
+## 1. Three announcements
 
-Три компании съобщават на служителите си за предстоящи съкращения. Първата казва: „Двадесет процента от позициите в инженерния отдел ще бъдат съкратени. Решенията ще бъдат известни до края на месеца.“ Втората казва: „Някои позиции може да бъдат засегнати.“ Третата не казва нищо, но всички усещат, че нещо голямо се променя: срещите на ръководството са зачестили, двама вицепрезиденти са напуснали, а стратегическата презентация е отложена.
+Three companies tell their employees about upcoming layoffs. The first says: "Twenty percent of positions in engineering will be cut. Decisions will be known by the end of the month." The second says: "Some positions may be affected." The third says nothing, but everyone can feel that something big is changing: leadership meetings have become more frequent, two VPs have left, and the strategy presentation has been postponed.
 
-На пръв поглед първото съобщение е най-лошото: то съдържа конкретно число и казва, че съкращенията са сигурни. На практика обаче в първата компания хората се успокояват най-бързо, а в третата напрежението е най-голямо и трае най-дълго.
+At first glance the first announcement is the worst: it contains a specific number and says the cuts are certain. In practice, though, people at the first company settle down fastest, and at the third the tension is greatest and lasts longest.
 
-## 2. Механизмът: три вида несигурност
+## 2. The mechanism: three kinds of uncertainty
 
-**Риск** е ситуация, в която изходът не е известен, но шансовете са. „Двадесет процента от позициите“ е риск: човек не знае дали ще бъде засегнат, но може да прецени шанса си.
+**Risk** is a situation in which the outcome is unknown but the odds are known. "Twenty percent of positions" is risk: a person does not know whether they will be affected, but they can estimate their chances.
 
-**Неяснота** (ambiguity) е ситуация, в която не са известни и шансовете. „Някои позиции може да бъдат засегнати“ е неяснота: може да са две позиции, може да са двеста.
+**Ambiguity** is a situation in which even the odds are unknown. "Some positions may be affected" is ambiguity: it could be two positions or two hundred.
 
-**Неизвестното** е ситуация, в която не е ясно дори какви изходи са възможни. В третата компания хората не знаят дали ще има съкращения, сливане, продажба или нещо друго.
+**The unknown** is a situation in which it is not even clear which outcomes are possible. At the third company, people do not know whether there will be layoffs, a merger, a sale or something else.
 
-Още през 1961 г. икономистът Даниел Елсбърг описва, че хората систематично предпочитат залози с известни шансове пред залози с неизвестни шансове, дори когато според теорията на решенията това няма значение [1]. По-късните експерименти потвърждават това предпочитание многократно, и то е известно като „парадоксът на Елсбърг“. По-късно изследване с мозъчно сканиране показва, че неяснотата задейства по-силно системите, които оценяват заплаха и значимост (NSS 049), отколкото рискът със същите възможни печалби [2]. Мозъкът не третира неясното просто като риск с неизвестни числа. Той го третира като по-заплашително.
+As early as 1961, the economist Daniel Ellsberg described how people systematically prefer bets with known odds to bets with unknown odds, even when, according to decision theory, this should make no difference [1]. Later experiments have confirmed this preference many times, and it is known as the "Ellsberg paradox". A later brain imaging study shows that ambiguity activates the systems that evaluate threat and significance (NSS 049) more strongly than risk with the same possible gains [2]. The brain does not treat the ambiguous simply as risk with unknown numbers. It treats it as more threatening.
 
-За третия вид, неизвестното, лабораторните изследвания са по-малко, защото е трудно да се създаде в експеримент. Логиката обаче води в същата посока, и тя е разгледана по-долу.
+For the third kind, the unknown, there are fewer lab studies, because it is hard to create in an experiment. But the logic points in the same direction, and it is discussed below.
 
-## 3. Логиката: какво може да се подготви
+## 3. The logic: what can be prepared for
 
-*Тук тълкуваме.* Разликата между трите вида е в това доколко нервната система може да насочи подготовката си.
+*Here we interpret.* The difference between the three kinds lies in how far the nervous system can aim its preparation.
 
-При **риск** подготовката може да бъде насочена: изходите са известни и може да се прецени колко вероятен е всеки. Човек може да планира за двата случая и да приключи с планирането.
+With **risk**, preparation can be aimed: the outcomes are known, and one can estimate how likely each is. A person can plan for both cases and be done with planning.
 
-При **неяснота** изходите са известни, но не и тежестта им. Нервната система не може да прецени колко внимание да отдели на лошия изход, и при липса на информация дава повече тежест на възможната вреда. Затова неяснотата се оценява като по-заплашителна от риска.
+With **ambiguity**, the outcomes are known but not their weight. The nervous system cannot judge how much attention to give the bad outcome, and in the absence of information it gives more weight to possible harm. That is why ambiguity is evaluated as more threatening than risk.
 
-При **неизвестното** няма дори изходи, към които да се насочи подготовката. Остава само обща готовност без предмет, която не може да бъде нито насочена, нито приключена.
+With **the unknown**, there are not even outcomes to aim preparation at. What remains is general readiness without an object, which can be neither aimed nor finished.
 
-Затова превръщането на неизвестното в неяснота и на неяснотата в риск намалява натоварването, дори когато новината не става по-добра. Числото „двадесет процента“ е лошо, но позволява на нервната система да направи това, което прави най-добре: да предвиди и да се подготви.
+That is why turning the unknown into ambiguity, and ambiguity into risk, reduces the load even when the news does not get better. The number "twenty percent" is bad, but it lets the nervous system do what it does best: predict and prepare.
 
-## 4. Какво решава как ще се оцени несигурността
+## 4. What decides how uncertainty is evaluated
 
-**Колко информация има.** Колкото по-малко е известно за шансовете и за възможните изходи, толкова по-заплашително се оценява ситуацията.
+**How much information there is.** The less is known about the odds and the possible outcomes, the more threatening the situation is evaluated to be.
 
-**Доколко се вярва на източника.** *Тук тълкуваме.* Число от източник, на който хората не вярват, не превръща неяснотата в риск. Хората продължават да оценяват ситуацията като неясна, защото не знаят дали числото е вярно. За доверието е Lesson 047.
+**How far the source is trusted.** *Here we interpret.* A number from a source people do not trust does not turn ambiguity into risk. People keep evaluating the situation as ambiguous, because they do not know whether the number is true. Lesson 047 is about trust.
 
-**Кой оценява.** Хората се различават по това колко им тежи неяснотата, и при някои тя предизвиква много по-силна реакция [3]. Това е един от източниците на различия от Lesson 004.
+**Who is evaluating.** People differ in how much ambiguity weighs on them, and in some it provokes a much stronger reaction [3]. This is one of the sources of difference from Lesson 004.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Някои позиции може да бъдат засегнати“ е най-натоварващата формулировка.** Тя създава неяснота за всички. Всеки човек в организацията се оказва в ситуация, в която може да е засегнат, без да може да прецени колко вероятно е това.
+**"Some positions may be affected" is the most stressful wording.** It creates ambiguity for everyone. Every person in the organization ends up in a situation where they may be affected, without being able to judge how likely it is.
 
-**Числото, дори лошо, облекчава.** Не защото е добра новина, а защото превръща неяснотата в риск.
+**A number, even a bad one, brings relief.** Not because it is good news, but because it turns ambiguity into risk.
 
-**Инженерите питат „колко точно?“ не от педантичност.** Въпросът „колко точно“ е опит неяснотата да се превърне в риск. Хора, които по професия работят с оценки на вероятности, усещат особено силно разликата между двете.
+**Engineers ask "how many exactly?" not out of pedantry.** "How many exactly?" is an attempt to turn ambiguity into risk. People who work with probability estimates for a living feel the difference between the two especially strongly.
 
-**Мълчанието при видими промени създава неизвестното.** Когато хората виждат, че нещо се случва, но никой не казва какво, те са в най-тежкия от трите вида несигурност. Затова мълчанието на ръководството в такива моменти натоварва повече от всяко конкретно съобщение.
+**Silence during visible change creates the unknown.** When people see that something is happening but nobody says what, they are in the heaviest of the three kinds of uncertainty. That is why leadership silence at such moments weighs more than any specific announcement.
 
-**„Още не знаем“ се чува като „знаем, но не казваме“.** Когато ръководството наистина не знае, честният отговор все пак оставя хората в неяснота, и те често го тълкуват като скрит риск. Отговорът натоварва по-малко, когато казва какво е известно, какво не е и кога ще бъде известно.
+**"We don't know yet" is heard as "we know but we're not saying".** When leadership genuinely does not know, the honest answer still leaves people in ambiguity, and they often interpret it as hidden risk. The answer weighs less when it says what is known, what is not, and when it will be known.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-При **риск** хората обсъждат конкретни възможности и шансове: „ако съкратят двадесет процента, нашият екип е малък и…“. Планирането е насочено, а напрежението има граници.
+With **risk**, people discuss specific possibilities and odds: "if they cut twenty percent, our team is small and…". Planning is targeted, and the tension has limits.
 
-При **неяснота** хората питат за числа, сравняват с други компании и правят сценарии от най-добрия до най-лошия. Вниманието се задържа на най-лошия.
+With **ambiguity**, people ask for numbers, compare with other companies and build scenarios from best to worst. Attention lingers on the worst.
 
-При **неизвестното** разговорите са неопределени: „нещо се готви“, „нещо не е наред“. Напрежението няма предмет, а вниманието е разпиляно.
+With **the unknown**, conversations are vague: "something's brewing", "something's off". The tension has no object, and attention is scattered.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Конкретната лоша новина е по-лоша от неясната.“** За нервната система често е обратното, защото конкретната новина позволява подготовка.
+**"Specific bad news is worse than vague news."** For the nervous system it is often the opposite, because specific news allows preparation.
 
-**„Неприязънта към неясното е ирационална.“** Тя противоречи на една теория за рационалния избор, но е последователна и има логика: при липса на информация нервната система дава повече тежест на възможната вреда.
+**"Aversion to ambiguity is irrational."** It contradicts one theory of rational choice, but it is consistent and has a logic: in the absence of information, the nervous system gives more weight to possible harm.
 
-**„Точно значи сигурно.“** Числото „двадесет процента“ не прави изхода сигурен. То прави шансовете известни. Това е разликата между риск и сигурност.
+**"Precise means certain."** The number "twenty percent" does not make the outcome certain. It makes the odds known. That is the difference between risk and certainty.
 
-**„Като нищо не казваме, не тревожим хората.“** Мълчанието при видими промени създава най-тежкия вид несигурност.
+**"If we say nothing, we won't worry people."** Silence during visible change creates the heaviest kind of uncertainty.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: кой от трите вида несигурност е налице, какво би го превърнало в по-лек вид и какво състояние следва.
+For each situation, ask: which of the three kinds of uncertainty is present, what would turn it into a lighter kind, and what state follows.
 
-**Ситуация 1 (решена).** Трите компании от началото на урока.
+**Situation 1 (worked).** The three companies from the start of the lesson.
 
-*Прочит.* В първата компания има риск: изходите и шансовете са известни, а има и срок. Нервната система може да насочи подготовката, да планира за двата случая и да приключи, когато решенията станат известни. Напрежението е силно, но има граници. Във втората има неяснота: изходите са известни (засегнат или не), но шансовете не са. Всеки оценява себе си като възможно засегнат, и при липса на информация тежестта отива към лошия изход. В третата има неизвестното: хората не знаят дори какво се променя. Готовността е обща, без предмет и без край. Затова напрежението е най-силно там, където изглежда, че няма никаква новина.
+*Reading.* At the first company there is risk: the outcomes and odds are known, and there is a deadline. The nervous system can aim its preparation, plan for both cases and finish once decisions are known. The tension is strong but bounded. At the second there is ambiguity: the outcomes are known (affected or not), but the odds are not. Everyone evaluates themselves as possibly affected, and in the absence of information the weight goes to the bad outcome. At the third there is the unknown: people do not even know what is changing. Readiness is general, without an object and without an end. That is why the tension is strongest where there seems to be no news at all.
 
-**Ситуация 2.** Ръководството обявява, че с въвеждането на изкуствен интелект „очакванията за продуктивност ще се повишат“. Не се казва колко, от кога и как ще се измерва.
+**Situation 2.** Leadership announces that with the introduction of AI, "productivity expectations will rise". It does not say by how much, from when, or how it will be measured.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Това е неяснота: изходът е известен (очакванията ще се повишат), но не е известно колко, от кога и по какъв критерий. Всеки трябва да прецени сам дали ще отговаря на новите очаквания, без да знае какви са те. При липса на информация нервната система дава тежест на лошия изход. Конкретно число и начин на измерване, дори високи, биха превърнали неяснотата в риск.
+This is ambiguity: the outcome is known (expectations will rise), but not by how much, from when, or by what criterion. Everyone has to judge for themselves whether they will meet the new expectations without knowing what they are. In the absence of information, the nervous system gives weight to the bad outcome. A specific number and a method of measurement, even high ones, would turn the ambiguity into risk.
 
 </details>
 
-**Ситуация 3.** Два проекта в един отдел са под въпрос. За първия ръководството казва: „Има около четиридесет процента шанс проектът да бъде спрян. Ще решим до юни.“ За втория казва: „Проектът се преразглежда.“ Хората от втория проект са видимо по-напрегнати, въпреки че вторият проект може да е по-малко застрашен.
+**Situation 3.** Two projects in one department are in question. About the first, leadership says: "There is about a forty percent chance the project will be stopped. We'll decide by June." About the second it says: "The project is under review." People on the second project are visibly more tense, even though the second project may be less at risk.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-При първия проект има риск със срок: шансът е известен, а и решението има дата. При втория има неяснота без срок: „преразглежда се“ не казва нито колко е вероятно спирането, нито кога ще бъде решено. Действителният шанс за втория проект може да е по-малък, но нервната система оценява не действителния шанс, а това, което знае. Липсата на информация прави втория проект по-заплашителен.
+The first project has risk with a deadline: the odds are known, and the decision has a date. The second has ambiguity with no deadline: "under review" says neither how likely a stop is nor when it will be decided. The actual chance for the second project may be lower, but the nervous system evaluates not the actual chance but what it knows. The lack of information makes the second project more threatening.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. По какво се различават рискът, неяснотата и неизвестното?</summary>
+<summary>1. How do risk, ambiguity and the unknown differ?</summary>
 
-При риска изходите и шансовете са известни. При неяснотата изходите са известни, но шансовете не. При неизвестното не е ясно дори какви изходи са възможни.
-
-</details>
-
-<details>
-<summary>2. Защо „двадесет процента от позициите ще бъдат съкратени“ може да натоварва по-малко от „някои позиции може да бъдат засегнати“?</summary>
-
-Защото първото е риск, а второто е неяснота. При риска нервната система може да насочи подготовката, а при неяснотата, без информация за шансовете, тя дава повече тежест на възможния лош изход.
+With risk, the outcomes and the odds are known. With ambiguity, the outcomes are known but the odds are not. With the unknown, it is not even clear which outcomes are possible.
 
 </details>
 
 <details>
-<summary>3. Какво показва изследването с мозъчно сканиране за неяснотата?</summary>
+<summary>2. Why can "twenty percent of positions will be cut" weigh less than "some positions may be affected"?</summary>
 
-Че неяснотата задейства по-силно системите, които оценяват заплаха и значимост, отколкото рискът със същите възможни печалби. Мозъкът третира неясното като по-заплашително, а не просто като риск с неизвестни числа.
-
-</details>
-
-<details>
-<summary>4. Защо мълчанието на ръководството при видими промени натоварва особено силно?</summary>
-
-Защото създава неизвестното: хората виждат, че нещо се случва, но не знаят какво. Няма изходи, към които да се насочи подготовката, затова остава обща готовност без предмет и без край.
+Because the first is risk and the second is ambiguity. With risk, the nervous system can aim its preparation; with ambiguity, lacking information about the odds, it gives more weight to the possible bad outcome.
 
 </details>
 
 <details>
-<summary>5. Защо конкретно число от източник, на който хората не вярват, не намалява неяснотата?</summary>
+<summary>3. What does the brain imaging study show about ambiguity?</summary>
 
-Защото хората не знаят дали числото е вярно, и шансовете остават неизвестни за тях. Неяснотата се превръща в риск само когато информацията се приема за достоверна.
+That ambiguity activates the systems that evaluate threat and significance more strongly than risk with the same possible gains. The brain treats the ambiguous as more threatening, not simply as risk with unknown numbers.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why does leadership silence during visible change weigh especially heavily?</summary>
 
-Несигурността има три вида: риск, при който шансовете са известни, неяснота, при която не са, и неизвестното, при което не е ясно дори какво може да се случи. Хората систематично предпочитат известните шансове, а неяснотата задейства по-силно системите, които оценяват заплаха. Причината е в това доколко нервната система може да насочи подготовката си. Затова превръщането на неизвестното в неяснота и на неяснотата в риск намалява натоварването, дори когато новината не става по-добра.
+Because it creates the unknown: people see that something is happening but do not know what. There are no outcomes to aim preparation at, so what remains is general readiness without an object and without an end.
 
-**Следва:** Lesson 008 — The Safety Signal: Why Knowing When Matters. Защо предвидимата опасност натоварва по-малко от непредвидимата и какво прави един сигнал успокояващ.
+</details>
+
+<details>
+<summary>5. Why does a specific number from a source people do not trust fail to reduce ambiguity?</summary>
+
+Because people do not know whether the number is true, and the odds remain unknown to them. Ambiguity turns into risk only when the information is accepted as credible.
+
+</details>
+
+## In brief
+
+Uncertainty comes in three kinds: risk, in which the odds are known; ambiguity, in which they are not; and the unknown, in which it is not even clear what might happen. People systematically prefer known odds, and ambiguity activates the threat-evaluating systems more strongly. The reason lies in how far the nervous system can aim its preparation. That is why turning the unknown into ambiguity, and ambiguity into risk, reduces the load even when the news does not get better.
+
+**Next:** Lesson 008 — The Safety Signal: Why Knowing When Matters. Why predictable danger weighs less than unpredictable danger, and what makes a signal reassuring.
 
 ---
 
-## Източници
+## Sources
 
 1. Ellsberg D (1961). Risk, ambiguity, and the Savage axioms. *The Quarterly Journal of Economics*, 75(4), 643–669. DOI: [10.2307/1884324](https://doi.org/10.2307/1884324)
 2. Hsu M, Bhatt M, Adolphs R, Tranel D, Camerer CF (2005). Neural systems responding to degrees of uncertainty in human decision-making. *Science*, 310(5754), 1680–1683. DOI: [10.1126/science.1115327](https://doi.org/10.1126/science.1115327)

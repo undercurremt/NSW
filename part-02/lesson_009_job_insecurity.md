@@ -1,148 +1,148 @@
 # Lesson 009 — Uncertainty That Does Not End: Job Insecurity
 
-**Основна концепция:** Продължителна несигурност  
-**Основа от NSS:** [NSS 057 — The Slow Axis: Cortisol](https://undercurremt.github.io/NSS/#/part-06/lesson_057_the_slow_axis_cortisol), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
-**Предпоставки:** Lesson 006 — Uncertainty: Not Knowing as a Load  
-**Свързани уроци:** Lessons 012, 038
+**Core concept:** Prolonged uncertainty  
+**Foundation in NSS:** [NSS 057 — The Slow Axis: Cortisol](https://undercurremt.github.io/NSS/#/part-06/lesson_057_the_slow_axis_cortisol), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
+**Prerequisites:** Lesson 006 — Uncertainty: Not Knowing as a Load  
+**Related lessons:** Lessons 012, 038
 
 ---
 
-> **Водещ въпрос:** Какво се случва с човека, когато несигурността за работното му място не се разрешава седмици и месеци наред?
+> **Guiding question:** What happens to a person when uncertainty about their job goes unresolved for weeks and months?
 
-**Къде сме.** В Lesson 006 видяхме, че несигурността поддържа готовност, която не може да приключи. В Lesson 008 видяхме, че без сигнал кога опасността е минала, мобилизацията не спира. Този урок съчетава двете в най-тежката им работна форма: продължителната несигурност за самата работа. Тя засяга третото измерение, **предвидимостта**, и шестото, **спирането**, по най-директния начин.
+**Where we are.** In Lesson 006 we saw that uncertainty sustains readiness that cannot end. In Lesson 008 we saw that without a signal that danger has passed, mobilization does not stop. This lesson combines the two in their heaviest workplace form: prolonged uncertainty about the job itself. It affects the third dimension, **predictability**, and the sixth, **stopping**, in the most direct way.
 
-## 1. Година на очакване
+## 1. A year of waiting
 
-Държавна агенция трябва да бъде приватизирана. От обявяването до самата приватизация минават няколко години. Никой не знае кой ще остане, кой ще бъде преназначен и кой ще бъде освободен. През цялото това време хората ходят на работа, вършат задачите си и на пръв поглед нищо не се е случило.
+A government agency is to be privatized. Several years pass between the announcement and the privatization itself. Nobody knows who will stay, who will be reassigned and who will be let go. Throughout this time people come to work, do their tasks, and on the surface nothing has happened.
 
-Обичайното мнение е, че истинската вреда идва в момента, в който човек загуби работата си. Дотогава той все още има работа, заплата и всичко останало. Изследванията показват друго: вредата започва много по-рано.
+The common view is that the real harm comes at the moment a person loses their job. Until then they still have a job, a salary and everything else. The research shows otherwise: the harm begins much earlier.
 
-## 2. Механизмът: вредата започва с очакването
+## 2. The mechanism: the harm begins with the waiting
 
-Голямото британско изследване на държавни служители „Уайтхол II“ следи хиляди хора в продължение на години. В един от отделите, който се подготвя за приватизация, изследователите имат рядката възможност да сравнят здравето на едни и същи хора преди и по време на периода на очакване. Резултатът е, че самото очакване на промяна или загуба на работата влошава здравето им, още преди нещо да се е случило [1].
+The large British study of civil servants, "Whitehall II", follows thousands of people over years. In one department preparing for privatization, the researchers had the rare opportunity to compare the health of the same people before and during the period of waiting. The result is that the anticipation of job change or job loss itself worsened their health, before anything had happened [1].
 
-Следващо изследване от същата група разглежда четири групи хора: такива, които през годините остават сигурни в работата си; такива, които губят тази сигурност; такива, които я възвръщат; и такива, които са несигурни продължително [2]. Най-лошо е състоянието на хората с продължителна несигурност. Загубата на сигурност влошава самооценката на здравето и психичното състояние. А при хората, които си възвръщат сигурността, част от вредата остава, особено в психичната сфера. С други думи, ефектът не изчезва напълно, когато заплахата отмине.
+A follow-up study from the same group looks at four groups of people: those who stay secure in their jobs over the years; those who lose that security; those who regain it; and those who are insecure for a long time [2]. The chronically insecure are in the worst state. Losing security worsens self-rated health and mental well-being. And among those who regain security, some of the harm remains, especially in mental health. In other words, the effect does not fully disappear when the threat passes.
 
-Обобщение на 20 дългосрочни изследвания сравнява несигурността за работата със самата безработица [3]. И двете са свързани с повече симптоми на депресия през следващите години. Рискът при несигурността е сравним с риска при безработицата, а в това обобщение дори малко по-висок. Това е наблюдение, а не експеримент, но то съвпада с всичко, което знаем за несигурността.
+A synthesis of 20 long-term studies compares job insecurity with unemployment itself [3]. Both are associated with more depressive symptoms in the following years. The risk with insecurity is comparable to the risk with unemployment, and in this synthesis even slightly higher. This is observation, not experiment, but it matches everything we know about uncertainty.
 
-## 3. Логиката: защо очакването вреди толкова
+## 3. The logic: why waiting does so much harm
 
-*Тук тълкуваме.* Загубата на работа е тежко събитие, но е събитие: тя има момент, след който човек знае къде е и може да започне да се приспособява. Нервната система може да насочи подготовката си, а мобилизацията, макар и тежка, може в даден момент да приключи.
+*Here we interpret.* Losing a job is a hard event, but it is an event: it has a moment after which a person knows where they stand and can start adjusting. The nervous system can aim its preparation, and mobilization, however hard, can at some point end.
 
-Продължителната несигурност няма такъв момент. Тя засяга едновременно три измерения: предвидимостта, защото не се знае какво ще стане; влиянието, защото решението не зависи от човека; и спирането, защото няма сигнал, че опасността е минала. Мобилизацията се поддържа месеци наред, а продължителната мобилизация е това, което износва тялото (NSS 058).
+Prolonged insecurity has no such moment. It affects three dimensions at once: predictability, because nobody knows what will happen; influence, because the decision does not depend on the person; and stopping, because there is no signal that the danger has passed. Mobilization is sustained for months, and prolonged mobilization is what wears the body down (NSS 058).
 
-Остатъчният ефект след възвръщането на сигурността също има логика. От Lesson 004 знаем, че нервната система учи от опита си. Период, в който работата се е оказала несигурна, е опит, който казва: „това може да се случи отново“. Нервната система не забравя този опит само защото опасността е отминала този път.
+The lingering effect after security returns also has a logic. From Lesson 004 we know that the nervous system learns from experience. A period in which the job turned out to be insecure is experience that says: "this can happen again". The nervous system does not forget that experience just because the danger passed this time.
 
-## 4. Какво решава колко тежи продължителната несигурност
+## 4. What decides how much prolonged uncertainty weighs
 
-**Продължителността.** Колкото по-дълго трае несигурността, толкова по-тежък е ефектът. Хората с продължителна несигурност са в най-лошо състояние от всички групи [2].
+**Duration.** The longer the uncertainty lasts, the heavier the effect. The chronically insecure are worse off than every other group [2].
 
-**Какво е заложено.** Колкото по-голяма е зависимостта на човека от тази работа (финансово, професионално, като част от идентичността му), толкова по-тежък е залогът (Lesson 011).
+**What is at stake.** The more a person depends on this job (financially, professionally, as part of their identity), the higher the stakes (Lesson 011).
 
-**Може ли човек да направи нещо.** Подготовка за други възможности, нови умения, контакти: всичко, което връща част от влиянието, намалява тежестта на несигурността (Lesson 005).
+**Whether a person can do anything.** Preparing for other options, new skills, contacts: anything that restores part of one's influence reduces the weight of the uncertainty (Lesson 005).
 
-**Има ли срок.** Несигурност с ясна дата на решение е по-поносима от несигурност без край (Lesson 008).
+**Whether there is a deadline.** Uncertainty with a clear decision date is more bearable than uncertainty with no end (Lesson 008).
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Останалите“ също са засегнати.** При съкращения вниманието обикновено е върху хората, които си тръгват. Хората, които остават, често са прекарали месеци в същата несигурност. Те не са „късметлии“, а хора, които са платили цената на очакването, без да получат яснота за бъдещето.
+**"Those who stay" are affected too.** In layoffs, attention usually goes to the people leaving. The people who stay have often spent months in the same uncertainty. They are not "the lucky ones" but people who paid the price of waiting without getting clarity about the future.
 
-**Дългите процеси на преструктуриране вредят сами по себе си.** Месеците между обявяването и решението не са неутрално време. Те са период на продължителна мобилизация за всички засегнати.
+**Long restructuring processes do harm in themselves.** The months between the announcement and the decision are not neutral time. They are a period of prolonged mobilization for everyone affected.
 
-**Облекчението не изтрива всичко.** Когато несигурността приключи добре, хората не се връщат веднага в предишното си състояние. Част от наученото остава: по-голяма предпазливост, по-малко доверие, готовност да се търси работа другаде.
+**Relief does not erase everything.** When uncertainty ends well, people do not immediately return to their previous state. Part of what was learned remains: more caution, less trust, readiness to look for work elsewhere.
 
-**Продуктивността пада по-рано, отколкото се очаква.** Ако ръководството смята, че хората ще работят нормално, докато не научат решението, то пропуска, че капацитетът им вече се изразходва за поддържане на готовността.
+**Productivity drops earlier than expected.** If leadership assumes people will work normally until they learn the decision, it misses that their capacity is already being spent on maintaining readiness.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре продължителната несигурност се усеща като фоново напрежение, което не изчезва: човек може да се смее, да работи, да прекарва добре почивните дни, но под всичко това остава готовността. Сънят е по-лош, а умората се натрупва, без ясна причина.
+From the inside, prolonged insecurity feels like background tension that does not go away: a person can laugh, work and enjoy their weekends, but underneath it all the readiness remains. Sleep is worse, and tiredness builds up for no clear reason.
 
-Отвън тя се вижда като по-малко инвестиции в бъдещето: хората не започват дълги проекти, не предлагат промени, не учат нещо ново за тази работа, а понякога започват да търсят друга. Вижда се и като повишена бдителност към всеки знак за решението.
+From outside it shows as less investment in the future: people do not start long projects, do not propose changes, do not learn anything new for this job, and sometimes start looking for another one. It also shows as heightened vigilance to every sign of the decision.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Вредата идва със загубата на работата.“** Тя започва с очакването и може да е сравнима с вредата от безработицата.
+**"The harm comes with losing the job."** It begins with the waiting and can be comparable to the harm of unemployment.
 
-**„Щом са запазили работата си, всичко е наред.“** Част от ефекта остава и след възвръщането на сигурността.
+**"They kept their jobs, so everything's fine."** Part of the effect remains even after security returns.
 
-**„Те просто се тревожат излишно.“** Продължителната несигурност е реално условие, което нервната система оценява логично: опасността е възможна, решението не зависи от тях, и няма сигнал, че е минала.
+**"They're just worrying for nothing."** Prolonged insecurity is a real condition that the nervous system evaluates logically: the danger is possible, the decision does not depend on them, and there is no signal that it has passed.
 
-**„Ще ги уведомим, когато има решение, за да не ги тревожим.“** Мълчанието не намалява несигурността. То я удължава.
+**"We'll tell them when there's a decision, so as not to worry them."** Silence does not reduce uncertainty. It prolongs it.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: колко продължава несигурността, кои измерения засяга, има ли срок и какво състояние следва.
+For each situation, ask: how long does the uncertainty last, which dimensions does it affect, is there a deadline, and what state follows.
 
-**Ситуация 1 (решена).** Компания обявява през януари, че ще намали персонала в някои отдели „през годината“. До октомври няма решение. В един отдел никой не е съкратен. Ръководителят обявява добрата новина и очаква екипът да се върне към нормалния си ритъм. Месец по-късно двама от най-добрите инженери напускат, а останалите продължават да работят предпазливо.
+**Situation 1 (worked).** In January a company announces that it will reduce headcount in some departments "during the year". By October there is no decision. In one department nobody is laid off. The manager announces the good news and expects the team to return to its normal rhythm. A month later two of the best engineers resign, and the rest keep working cautiously.
 
-*Прочит.* Десет месеца несигурност без срок засягат предвидимостта, влиянието и спирането едновременно. Мобилизацията е поддържана през цялото време. Добрата новина приключва конкретната заплаха, но не изтрива наученото: нервните системи в екипа са регистрирали, че работата тук може да се окаже несигурна. Напускането на най-добрите не е неблагодарност. Те имат най-много възможности навън, и за тях е най-лесно да си върнат влиянието, като сами вземат решението. Предпазливостта на останалите е остатъчният ефект.
+*Reading.* Ten months of uncertainty with no deadline affect predictability, influence and stopping at the same time. Mobilization was sustained throughout. The good news ends the specific threat but does not erase what was learned: the nervous systems in the team have registered that the job here can turn out to be insecure. The best people leaving is not ingratitude. They have the most options outside, and it is easiest for them to regain influence by making the decision themselves. The caution of those who remain is the lingering effect.
 
-**Ситуация 2.** Договорите на един екип изтичат в края на всяко тримесечие и се подновяват в последния момент, обикновено седмица преди края. Това продължава вече две години. Ръководството посочва, че „досега винаги са подновявани“.
+**Situation 2.** A team's contracts expire at the end of every quarter and are renewed at the last moment, usually a week before the end. This has been going on for two years. Leadership points out that "they've always been renewed so far".
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Несигурността се повтаря на всеки три месеца и няма надежден сигнал за безопасност: подновяването идва в последния момент и не носи информация за следващия път. „Досега винаги са подновявани“ е довод за ръководството, но не е сигнал за нервната система на хората, защото те нямат влияние върху решението и не знаят кога може да спре. Това е продължителна несигурност, разделена на цикли, и ефектът ѝ се натрупва.
+The uncertainty repeats every three months and there is no reliable safety signal: the renewal comes at the last moment and carries no information about next time. "They've always been renewed so far" is an argument for leadership, but it is not a signal for people's nervous systems, because they have no influence over the decision and do not know when it might stop. This is prolonged uncertainty split into cycles, and its effect accumulates.
 
 </details>
 
-**Ситуация 3.** След сливане на две компании хората от по-малката знаят, че ще има „оптимизация на дублиращите се роли“. Процесът е обявен за „до една година“. Ръководител предлага на хората от екипа си да участват в проектирането на новата структура на отдела.
+**Situation 3.** After a merger, people from the smaller company know there will be an "optimization of duplicate roles". The process has been announced as taking "up to a year". A manager invites the people on his team to take part in designing the department's new structure.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Несигурността е продължителна и залогът е голям. Участието в проектирането на новата структура не премахва несигурността, но връща част от влиянието: хората могат да действат, вместо само да чакат. Освен това им дава повече информация, а това намалява и неяснотата. Затова тежестта на несигурността вероятно ще е по-малка в този екип, отколкото в екипи, които само чакат решението.
+The uncertainty is prolonged and the stakes are high. Taking part in designing the new structure does not remove the uncertainty, but it restores part of the influence: people can act instead of only waiting. It also gives them more information, which reduces the ambiguity as well. So the weight of the uncertainty will probably be lower in this team than in teams that are only waiting for the decision.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво показват изследванията на британските държавни служители за момента, в който започва вредата от загубата на работа?</summary>
+<summary>1. What do the studies of British civil servants show about when the harm of job loss begins?</summary>
 
-Че вредата започва още с очакването: самото очакване на промяна или загуба на работа влошава здравето, преди нещо да се е случило.
-
-</details>
-
-<details>
-<summary>2. Какво става с хората, които си възвръщат сигурността в работата?</summary>
-
-Част от вредата остава, особено в психичната сфера. Ефектът не изчезва напълно, когато заплахата отмине.
+That the harm begins with the anticipation: waiting for job change or job loss in itself worsens health before anything has happened.
 
 </details>
 
 <details>
-<summary>3. Защо продължителната несигурност може да е толкова тежка, колкото безработицата?</summary>
+<summary>2. What happens to people who regain job security?</summary>
 
-Защото засяга едновременно предвидимостта, влиянието и спирането и поддържа мобилизацията месеци наред, без момент, в който тя да може да приключи. Безработицата е тежко събитие, но е събитие, след което започва приспособяването.
-
-</details>
-
-<details>
-<summary>4. Защо остатъчният ефект след възвръщането на сигурността е логичен?</summary>
-
-Защото нервната система учи от опита си. Периодът на несигурност ѝ е показал, че работата може да се окаже несигурна, и тя не забравя това само защото опасността е отминала този път.
+Part of the harm remains, especially in mental health. The effect does not disappear completely when the threat passes.
 
 </details>
 
 <details>
-<summary>5. Защо „ще ги уведомим, когато има решение, за да не ги тревожим“ не намалява натоварването?</summary>
+<summary>3. Why can prolonged insecurity be as heavy as unemployment?</summary>
 
-Защото хората вече знаят, че има несигурност, и мълчанието не я премахва, а я удължава. Срок, информация или възможност за действие намаляват тежестта ѝ.
+Because it affects predictability, influence and stopping at the same time and sustains mobilization for months, with no moment when it can end. Unemployment is a hard event, but it is an event, after which adjustment begins.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why is the lingering effect after security returns logical?</summary>
 
-Вредата от несигурността за работата започва с очакването, а не със загубата. Продължителната несигурност засяга едновременно предвидимостта, влиянието и спирането и поддържа мобилизацията месеци наред. Затова тя е свързана с риск за психичното здраве, сравним с риска при безработицата. Най-тежко засегнати са хората с продължителна несигурност, а при тези, които си възвръщат сигурността, част от ефекта остава, защото нервната система е научила, че това може да се случи отново.
+Because the nervous system learns from experience. The period of insecurity has shown it that the job can turn out to be insecure, and it does not forget that just because the danger passed this time.
 
-**Следва:** Lesson 010 — Change: When the Predictions Stop Working. Какво се случва, когато правилата, на които разчитат хората, се сменят наведнъж.
+</details>
+
+<details>
+<summary>5. Why does "we'll tell them when there's a decision, so as not to worry them" not reduce the load?</summary>
+
+Because people already know there is uncertainty, and silence does not remove it but prolongs it. A deadline, information or a possibility for action reduces its weight.
+
+</details>
+
+## In brief
+
+The harm of job insecurity begins with the waiting, not with the loss. Prolonged insecurity affects predictability, influence and stopping at the same time and sustains mobilization for months. That is why it is associated with a mental health risk comparable to that of unemployment. Those with prolonged insecurity are hit hardest, and among those who regain security part of the effect remains, because the nervous system has learned that it can happen again.
+
+**Next:** Lesson 010 — Change: When the Predictions Stop Working. What happens when the rules people rely on change all at once.
 
 ---
 
-## Източници
+## Sources
 
 1. Ferrie JE, Shipley MJ, Marmot MG, Stansfeld S, Smith GD (1995). Health effects of anticipation of job change and non-employment: longitudinal data from the Whitehall II study. *BMJ*, 311(7015), 1264–1269. DOI: [10.1136/bmj.311.7015.1264](https://doi.org/10.1136/bmj.311.7015.1264)
 2. Ferrie JE, Shipley MJ, Stansfeld SA, Marmot MG (2002). Effects of chronic job insecurity and change in job security on self reported health, minor psychiatric morbidity, physiological measures, and health related behaviours in British civil servants: the Whitehall II study. *Journal of Epidemiology and Community Health*, 56(6), 450–454. DOI: [10.1136/jech.56.6.450](https://doi.org/10.1136/jech.56.6.450)

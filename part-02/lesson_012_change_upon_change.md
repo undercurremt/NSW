@@ -1,152 +1,152 @@
 # Lesson 012 — Change Upon Change: When There Is No Time to Settle
 
-**Основна концепция:** Натрупана промяна  
-**Основа от NSS:** [NSS 003 — Anticipation and Allostasis](https://undercurremt.github.io/NSS/#/part-01/lesson_003_anticipation_and_allostasis), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
-**Предпоставки:** Lesson 010 — Change: When the Predictions Stop Working  
-**Свързани уроци:** Lessons 009, 040
+**Core concept:** Accumulated change  
+**Foundation in NSS:** [NSS 003 — Anticipation and Allostasis](https://undercurremt.github.io/NSS/#/part-01/lesson_003_anticipation_and_allostasis), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
+**Prerequisites:** Lesson 010 — Change: When the Predictions Stop Working  
+**Related lessons:** Lessons 009, 040
 
 ---
 
-> **Водещ въпрос:** Защо поредицата от промени натоварва повече от сбора им?
+> **Guiding question:** Why does a series of changes weigh more than their sum?
 
-**Къде сме.** В Lesson 010 видяхме, че всяка голяма промяна обезсилва модела на средата и че новият модел се изгражда с време. Този урок разглежда какво се случва, когато това време не е дадено: когато следващата промяна идва, преди предишната да е усвоена. Той засяга третото измерение, **предвидимостта**, и шестото, **спирането**.
+**Where we are.** In Lesson 010 we saw that every big change invalidates the model of the environment and that the new model takes time to build. This lesson looks at what happens when that time is not given: when the next change comes before the previous one has been absorbed. It affects the third dimension, **predictability**, and the sixth, **stopping**.
 
-## 1. Четвъртата реорганизация
+## 1. The fourth reorg
 
-За три години една компания минава през четири реорганизации. Първата е посрещната с въпроси, тревога и много разговори. Втората с по-малко. Когато е обявена четвъртата, хората почти не реагират. Някой казва „и това ще мине“, друг пита дали има смисъл да се научава новата структура, „преди да я сменят пак“. Ръководството отчита, че екипите „вече са свикнали с промяната“.
+Over three years a company goes through four reorganizations. The first is met with questions, worry and a lot of conversation. The second with less. When the fourth is announced, people barely react. Someone says "this too shall pass"; someone else asks whether there's any point learning the new structure "before they change it again". Leadership notes that the teams "have got used to change".
 
-Обичайното обяснение е точно това: хората са се приспособили. Механизмът показва, че тук не става дума за приспособяване, а за нещо друго.
+The usual explanation is exactly that: people have adapted. The mechanism shows that this is not adaptation but something else.
 
-## 2. Механизмът: промяната се натрупва
+## 2. The mechanism: change accumulates
 
-От Lesson 010 знаем, че след всяка голяма промяна нервната система изгражда нов модел на средата, и че докато го изгражда, работи с постоянно усилие. Изграждането отнема месеци. Ако следващата промяна дойде, преди новият модел да е изграден, усилието не намалява. То продължава, а към него се добавя ново. Мобилизацията, която е трябвало да приключи с усвояването на първата промяна, никога не приключва. Това е продължителното включване, което износва тялото (NSS 058).
+From Lesson 010 we know that after every big change the nervous system builds a new model of the environment, and that while it is building it, it works with constant effort. Building takes months. If the next change comes before the new model is built, the effort does not decrease. It continues, and new effort is added to it. The mobilization that should have ended once the first change was absorbed never ends. This is the prolonged activation that wears the body down (NSS 058).
 
-Изследванията на организационната промяна разделят опита на служителите с нея на три характеристики: колко често се случва, колко силно засяга човека и колко добре е планирана [1]. Честотата на промяната се оказва отделен фактор: колкото по-често хората преживяват промени, толкова по-несигурна им изглежда средата, а с това са свързани по-ниско удовлетворение от работата и повече намерения за напускане. Това е анкетно изследване, но то показва, че честотата натоварва сама по себе си, а не само чрез съдържанието на отделните промени.
+Research on organizational change divides employees' experience of it into three characteristics: how often it happens, how strongly it affects the person and how well it is planned [1]. The frequency of change turns out to be a separate factor: the more often people experience changes, the more uncertain the environment seems to them, and this is associated with lower job satisfaction and more intentions to leave. This is a survey study, but it shows that frequency is a load in itself, not only through the content of individual changes.
 
-Връзката върви и в обратна посока. Изследване на държавни служители измерва продължителния стрес чрез количеството на хормона кортизол в косата, което отразява натоварването през последните месеци. Хората с по-висок продължителен стрес оценяват промените като по-чести [2]. С други думи, натоварената нервна система регистрира повече промяна. Честите промени натоварват, а натоварването кара промените да изглеждат още по-чести.
+The link also runs the other way. A study of civil servants measures chronic stress through the amount of the hormone cortisol in hair, which reflects load over recent months. People with higher chronic stress rate changes as more frequent [2]. In other words, a loaded nervous system registers more change. Frequent changes are a load, and the load makes changes seem even more frequent.
 
-## 3. Логиката: нервната система учи, че моделът е временен
+## 3. The logic: the nervous system learns that the model is temporary
 
-*Тук тълкуваме.* Нервната система учи не само от отделните промени, но и от поредицата. След няколко промени, всяка от които обезсилва предишния модел, тя научава нещо по-общо: моделите на тази среда са временни. Това има две последици.
+*Here we interpret.* The nervous system learns not only from individual changes but from the series. After several changes, each invalidating the previous model, it learns something more general: the models of this environment are temporary. This has two consequences.
 
-Първо, **инвестицията в нов модел губи смисъл**. Защо да научиш новия процес, ако след половин година ще има друг? Това не е мързел, а логичен извод от опита. Но без нов модел предвидимостта и влиянието остават ниски, и работата продължава да изисква постоянно усилие.
+First, **investing in a new model loses its point**. Why learn the new process if there will be a different one in six months? This is not laziness but a logical conclusion from experience. But without a new model, predictability and influence stay low, and work keeps requiring constant effort.
 
-Второ, **очакването на следващата промяна става постоянно**. Средата престава да бъде предвидима не само в съдържанието си, а и в стабилността си. Това е несигурност, която няма край (Lesson 009), защото самата промяна е станала правило.
+Second, **expecting the next change becomes permanent**. The environment stops being predictable not only in its content but in its stability. This is uncertainty without end (Lesson 009), because change itself has become the rule.
 
-Затова липсата на реакция при четвъртата реорганизация не е приспособяване. Тя прилича повече на началото на оттегляне: нервната система е стигнала до извода, че усилието да се разбере новата среда няма да има траен ефект (Lesson 044).
+That is why the lack of reaction to the fourth reorganization is not adaptation. It looks more like the beginning of withdrawal: the nervous system has concluded that the effort to understand the new environment will not have a lasting effect (Lesson 044).
 
-## 4. Какво решава колко натоварва поредицата
+## 4. What decides how heavy the series is
 
-**Интервалът между промените.** Ако между две промени има достатъчно време новият модел да се изгради и мобилизацията да приключи, поредицата натоварва много по-малко.
+**The interval between changes.** If there is enough time between two changes for the new model to be built and mobilization to end, the series weighs much less.
 
-**Колко от модела обезсилва всяка промяна.** Малки промени в една стабилна рамка се усвояват лесно. Големи промени, които сменят рамката, изискват пълно изграждане отначало.
+**How much of the model each change invalidates.** Small changes within a stable framework are absorbed easily. Big changes that replace the framework require building from scratch.
 
-**Има ли нещо стабилно.** *Тук тълкуваме.* Ако при всички промени нещо остава същото (екипът, ръководителят, основните принципи на работа), нервната система има опора, върху която да изгради новия модел. Ако се сменя всичко, опора няма.
+**Whether anything stays stable.** *Here we interpret.* If something stays the same through all the changes (the team, the manager, the basic principles of work), the nervous system has an anchor point on which to build the new model. If everything changes, there is nothing to build on.
 
-**Как са подготвени.** Промяна, която е обяснена предварително и има ясен срок, дава информация, а информацията намалява несигурността (Lesson 006).
+**How they are prepared.** A change explained in advance and with a clear timeline provides information, and information reduces uncertainty (Lesson 006).
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Свикнаха с промяната“ често означава „спряха да се ангажират“.** Липсата на реакция при поредната промяна може да е оттегляне, а не приспособяване. Разликата се вижда в това дали хората продължават да предлагат, да питат и да учат.
+**"They've got used to change" often means "they've stopped engaging".** No reaction to yet another change may be withdrawal, not adaptation. The difference shows in whether people keep proposing, asking and learning.
 
-**„И това ще мине“ е точно предвиждане.** Когато хората казват, че няма смисъл да учат новото, защото и то ще бъде сменено, те не са циници. Те правят предвиждане от опита си, и то често се оказва вярно.
+**"This too shall pass" is an accurate prediction.** When people say there is no point learning the new thing because it too will be replaced, they are not cynics. They are making a prediction from experience, and it often turns out to be right.
 
-**Две организации с еднакъв брой промени могат да натоварват много различно.** Значение имат интервалите, мащабът и това дали нещо остава стабилно.
+**Two organizations with the same number of changes can weigh very differently.** What matters is the intervals, the scale and whether anything stays stable.
 
-**Натоварените екипи виждат повече промяна, отколкото има.** Ако екипът казва, че „всичко се сменя постоянно“, а ръководството смята, че промените не са толкова много, двете страни могат да са прави едновременно. Натоварената нервна система регистрира повече промяна.
+**Loaded teams see more change than there is.** If a team says "everything keeps changing" while leadership thinks the changes have not been that many, both can be right at the same time. A loaded nervous system registers more change.
 
-**Всяка нова промяна струва повече от предишната.** Не защото е по-голяма, а защото заварва хора, които още не са приключили с предишната.
+**Each new change costs more than the previous one.** Not because it is bigger, but because it finds people who have not yet finished with the previous one.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре натрупаната промяна се усеща като умора, която не отминава между промените, като безразличие към новините за организацията и като усещане, че нищо не е трайно.
+From the inside, accumulated change feels like tiredness that does not pass between changes, indifference to news about the organization, and a sense that nothing lasts.
 
-Отвън тя се вижда като по-слаб интерес към новите процеси („пак ли?“), повече работа по старите начини, докато е възможно, по-кратки хоризонти на планиране, ирония по повод промените и напускане на хора, които имат възможности другаде.
+From outside it shows as weaker interest in new processes ("again?"), more work done the old way for as long as possible, shorter planning horizons, irony about the changes, and people with options elsewhere leaving.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Хората свикват с промяната.“** Нервната система може да свикне с повтарящ се сигнал без последствия. Промяната обаче има последствия всеки път, защото обезсилва модела.
+**"People get used to change."** The nervous system can get used to a repeated signal without consequences. But change has consequences every time, because it invalidates the model.
 
-**„Липсата на реакция значи, че няма проблем.“** Тя може да е признак на оттегляне.
+**"No reaction means no problem."** It may be a sign of withdrawal.
 
-**„Нежеланието да учат новото е мързел.“** То е логичен извод от опит, в който всеки нов модел се е оказвал временен.
+**"Unwillingness to learn the new thing is laziness."** It is a logical conclusion from experience in which every new model turned out to be temporary.
 
-**„Всяка промяна трябва да се оценява сама.“** Нервната система не я оценява сама. Тя я оценява заедно с всички предишни и с времето, което е имала за тях.
+**"Each change should be evaluated on its own."** The nervous system does not evaluate it on its own. It evaluates it together with all the previous ones and with the time it had for them.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: има ли време между промените новият модел да се изгради, какво е научила нервната система от поредицата и какво състояние следва.
+For each situation, ask: is there time between changes for the new model to be built, what has the nervous system learned from the series, and what state follows.
 
-**Ситуация 1 (решена).** Четирите реорганизации от началото на урока. След четвъртата ръководството предлага серия от работни срещи за „културата на новата организация“. На тях идват малко хора, а тези, които идват, почти не говорят.
+**Situation 1 (worked).** The four reorganizations from the start of the lesson. After the fourth, leadership offers a series of workshops on "the culture of the new organization". Few people come, and those who do barely speak.
 
-*Прочит.* Интервалите между реорганизациите са по-кратки от времето, нужно за изграждане на нов модел, затова мобилизацията не е приключвала от три години. Нервната система на хората е научила, че моделите на тази среда са временни, и инвестицията в нов модел е загубила смисъл. Срещите за културата искат точно такава инвестиция. Слабото участие и мълчанието не са липса на интерес към културата, а последица от опита: и тази култура ще бъде сменена. Това е по-близо до оттегляне, отколкото до приспособяване.
+*Reading.* The intervals between reorganizations are shorter than the time needed to build a new model, so mobilization has not ended for three years. People's nervous systems have learned that the models of this environment are temporary, and investing in a new model has lost its point. The culture workshops ask for exactly that kind of investment. Low attendance and silence are not a lack of interest in culture but a consequence of experience: this culture will be replaced too. This is closer to withdrawal than to adaptation.
 
-**Ситуация 2.** За една година екипът сменя инструмента за управление на задачите три пъти. При третата смяна хората не четат документацията и продължават да водят част от задачите в собствени таблици.
+**Situation 2.** Over one year the team switches its task management tool three times. At the third switch people do not read the documentation and keep tracking some of their tasks in their own spreadsheets.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Всяка смяна обезсилва малка част от модела, но поредицата е научила хората, че инструментът е временен. Затова не инвестират в новия (не четат документацията) и запазват собствени таблици, които са стабилни, защото зависят от тях. Таблиците са опит да се запази предвидимост и влияние в среда, в която официалните инструменти не ги дават.
+Each switch invalidates a small part of the model, but the series has taught people that the tool is temporary. So they do not invest in the new one (they don't read the documentation) and keep their own spreadsheets, which are stable because they depend on them. The spreadsheets are an attempt to keep predictability and influence in an environment where the official tools do not provide them.
 
 </details>
 
-**Ситуация 3.** Ръководство смята, че през тази година промените в отдела са били по-малко от миналата. Екипите обаче казват, че „всичко се сменя постоянно“ и че са изтощени.
+**Situation 3.** Leadership believes there were fewer changes in the department this year than last year. The teams, however, say that "everything keeps changing" and that they are exhausted.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Двете оценки могат да са верни едновременно. Ако екипите са натоварени от предишните промени, те регистрират и по-малкото нови промени като чести. Продължителното натоварване кара промените да изглеждат по-чести, а това засилва натоварването. Броят на промените тази година не казва колко натоварват те, ако хората още не са приключили с миналогодишните.
+Both assessments can be true at the same time. If the teams are loaded from previous changes, they register even fewer new changes as frequent. Prolonged load makes changes seem more frequent, and that increases the load. The number of changes this year does not tell you how much they weigh if people have not yet finished with last year's.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Защо поредицата от промени натоварва повече от сбора на отделните промени?</summary>
+<summary>1. Why does a series of changes weigh more than the sum of the individual changes?</summary>
 
-Защото всяка следваща промяна идва, преди новият модел от предишната да е изграден. Мобилизацията не приключва, а към нея се добавя нова. Освен това нервната система научава, че моделите на средата са временни.
-
-</details>
-
-<details>
-<summary>2. Какво показва изследването на служителите за честотата на промяната?</summary>
-
-Че честотата е отделен фактор: по-честите промени са свързани с повече несигурност, по-ниско удовлетворение от работата и повече намерения за напускане, независимо от съдържанието на отделните промени.
+Because each next change comes before the new model from the previous one has been built. Mobilization does not end, and new mobilization is added to it. In addition, the nervous system learns that the models of the environment are temporary.
 
 </details>
 
 <details>
-<summary>3. Какво показва изследването с кортизола в косата и защо това е важно?</summary>
+<summary>2. What does the employee study show about the frequency of change?</summary>
 
-Че хората с по-висок продължителен стрес оценяват промените като по-чести. Това показва, че връзката върви в две посоки: честите промени натоварват, а натоварването кара промените да изглеждат по-чести.
-
-</details>
-
-<details>
-<summary>4. Защо „и това ще мине“ може да е точно предвиждане, а не цинизъм?</summary>
-
-Защото е извод от опита: в среда, в която всеки модел се е оказвал временен, предвиждането, че и новият ще е временен, е логично и често се оказва вярно.
+That frequency is a separate factor: more frequent changes are associated with more uncertainty, lower job satisfaction and more intentions to leave, regardless of the content of the individual changes.
 
 </details>
 
 <details>
-<summary>5. Как би различил приспособяване към промяната от оттегляне?</summary>
+<summary>3. What does the hair cortisol study show, and why does it matter?</summary>
 
-При приспособяването хората продължават да се ангажират: питат, предлагат, учат новото и изграждат нов модел. При оттеглянето спират да реагират, не учат новото и запазват старите начини, защото инвестицията им изглежда безсмислена.
+That people with higher chronic stress rate changes as more frequent. This shows the link runs both ways: frequent changes are a load, and the load makes changes seem more frequent.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why can "this too shall pass" be an accurate prediction rather than cynicism?</summary>
 
-Когато промените идват една след друга, всяка нова заварва хора, които още не са изградили модела от предишната, затова мобилизацията не приключва. Честотата на промяната натоварва сама по себе си, а продължителното натоварване кара промените да изглеждат още по-чести. От поредицата нервната система научава, че моделите на средата са временни, и спира да инвестира в нови. Затова липсата на реакция при поредната промяна често не е приспособяване, а начало на оттегляне.
+Because it is a conclusion from experience: in an environment where every model has turned out to be temporary, predicting that the new one will be temporary too is logical and often turns out to be right.
 
-**Следва:** Lesson 013 — Under Stress the Brain Falls Back on Habit. Защо под натоварване хората се връщат към старите начини, дори когато новите са по-добри.
+</details>
+
+<details>
+<summary>5. How would you tell adaptation to change from withdrawal?</summary>
+
+In adaptation, people keep engaging: they ask, propose, learn the new thing and build a new model. In withdrawal, they stop reacting, do not learn the new thing and keep the old ways, because the investment seems pointless.
+
+</details>
+
+## In brief
+
+When changes come one after another, each new one finds people who have not yet built the model from the previous one, so mobilization does not end. The frequency of change is a load in itself, and prolonged load makes changes seem even more frequent. From the series, the nervous system learns that the models of the environment are temporary and stops investing in new ones. That is why no reaction to yet another change is often not adaptation but the beginning of withdrawal.
+
+**Next:** Lesson 013 — Under Stress the Brain Falls Back on Habit. Why under load people fall back on old ways, even when the new ones are better.
 
 ---
 
-## Източници
+## Sources
 
 1. Rafferty AE, Griffin MA (2006). Perceptions of organizational change: a stress and coping perspective. *Journal of Applied Psychology*, 91(5), 1154–1162. DOI: [10.1037/0021-9010.91.5.1154](https://doi.org/10.1037/0021-9010.91.5.1154)
 2. Verlinden S, Wynen J, Van Doninck D, Roosens L, De Block C, Boon J (2025). Spiraling out of control? The impact of chronic stress on civil servant perceptions of the frequency of workplace changes. *Review of Public Personnel Administration*. DOI: [10.1177/0734371X241310418](https://doi.org/10.1177/0734371X241310418)
