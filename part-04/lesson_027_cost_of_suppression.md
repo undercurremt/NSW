@@ -1,160 +1,160 @@
 # Lesson 027 — Keeping a Straight Face: The Cost of Suppression
 
-**Основна концепция:** Потискане на изражението  
-**Основа от NSS:** [NSS 016 — Sympathetic Mobilization](https://undercurremt.github.io/NSS/#/part-03/lesson_016_sympathetic_mobilization), [NSS 062 — Emotions and the Body](https://undercurremt.github.io/NSS/#/part-07/lesson_062_emotions_and_the_body), [NSS 064 — Emotion Regulation](https://undercurremt.github.io/NSS/#/part-07/lesson_064_emotion_regulation)  
-**Предпоставки:** Lesson 022 — Being Evaluated  
-**Свързани уроци:** Lessons 025, 026, 045
+**Core concept:** Expressive suppression  
+**Foundation in NSS:** [NSS 016 — Sympathetic Mobilization](https://undercurremt.github.io/NSS/#/part-03/lesson_016_sympathetic_mobilization), [NSS 062 — Emotions and the Body](https://undercurremt.github.io/NSS/#/part-07/lesson_062_emotions_and_the_body), [NSS 064 — Emotion Regulation](https://undercurremt.github.io/NSS/#/part-07/lesson_064_emotion_regulation)  
+**Prerequisites:** Lesson 022 — Being Evaluated  
+**Related lessons:** Lessons 025, 026, 045
 
 ---
 
-> **Водещ въпрос:** Какво се случва в тялото, когато човек скрива реакцията си, и защо това не я намалява?
+> **Guiding question:** What happens in the body when a person hides their reaction, and why does that not reduce it?
 
-**Къде сме.** Досега в тази част видяхме, че оценката, позицията, говоренето, справедливостта и отношението с ръководителя предизвикват реакции. В много работни среди тези реакции не бива да се виждат. Този урок разглежда какво става тогава. Основното измерение е **безопасност сред хората**: скриването на реакцията често е начин човек да запази мястото си. Ще видим, че то има цена и за него, и за хората около него.
+**Where we are.** So far in this part we have seen that evaluation, position, speaking up, fairness and the relationship with the manager all trigger reactions. In many workplaces these reactions must not be seen. This lesson looks at what happens then. The main dimension is **safety among people**: hiding a reaction is often a way for a person to keep their place. We will see that it has a cost both for them and for the people around them.
 
-## 1. Срещата с клиента
+## 1. The client meeting
 
-Акаунт мениджърка води среща с важен клиент, който е недоволен и говори остро. Някои от обвиненията са несправедливи. Тя знае, че ако покаже раздразнение, може да загуби клиента, а с него и позицията си. Цял час запазва спокойно изражение, кима, отговаря учтиво. Клиентът си тръгва, като казва, че срещата е била „полезна“.
+An account manager runs a meeting with an important client who is unhappy and speaks sharply. Some of the accusations are unfair. She knows that if she shows irritation she may lose the client, and with it her position. For a whole hour she keeps a calm expression, nods, answers politely. The client leaves saying the meeting was "useful".
 
-След срещата тя е изтощена по начин, който не отговаря на един час разговор. Вечерта не може да се успокои. А клиентът, въпреки учтивия тон, изпраща имейл на нейния директор, в който пише, че „не е усетил разбиране“.
+Afterward she is exhausted in a way that does not match an hour of conversation. In the evening she cannot settle. And the client, despite the polite tone, emails her director saying he "didn't feel understood".
 
-## 2. Механизмът: скритото продължава
+## 2. The mechanism: what is hidden carries on
 
-В NSS 064 срещнахме разликата между два начина да се повлияе на емоционална реакция. Единият е да се промени оценката на ситуацията, преди реакцията да се е разгърнала. Другият е да се потисне изражението, след като реакцията вече е тръгнала. Този урок е за втория.
+In NSS 064 we met the difference between two ways of influencing an emotional reaction. One is to change the evaluation of the situation before the reaction has unfolded. The other is to suppress the expression after the reaction has already started. This lesson is about the second.
 
-**Какво става в тялото на този, който потиска.** В класическо изследване хора гледат неприятен филм [1]. Едни просто гледат. Други трябва да се държат така, че страничен наблюдател да не разбере, че изпитват нещо. Потискането наистина намалява изражението. Но не намалява преживяването: хората, които потискат, съобщават същото отвращение. А физиологично се появява смесено състояние: по-малко движение, но признаци на по-силна активност на симпатиковата система. Реакцията не е изчезнала. Тя е продължила вътре, а към нея се е добавило усилието да не се вижда.
+**What happens in the body of the person suppressing.** In a classic study people watch an unpleasant film [1]. Some simply watch. Others have to behave so that an observer would not be able to tell they are feeling anything. Suppression does reduce expression. But it does not reduce the experience: people who suppress report the same disgust. Physiologically, a mixed state appears: less movement, but signs of stronger sympathetic activity. The reaction has not disappeared. It has continued inside, and the effort not to show it has been added on top.
 
-**Какво става в другия човек.** В последващи изследвания непознати жени по двойки разговарят на тема, която ги разстройва [2]. Една от всяка двойка трябва да потиска изражението си. Потискането нарушава разговора: потискащата е по-разсеяна и по-малко отзивчива. И телесната мобилизация, измерена чрез кръвното налягане, се покачва не само при нея, но и при събеседничката ѝ. Потискането намалява и усещането за връзка и затруднява сближаването.
+**What happens in the other person.** In follow-up studies, pairs of women who did not know each other talked about a topic that upset them [2]. One in each pair had to suppress her expression. Suppression disrupted the conversation: the suppressing partner was more distracted and less responsive. And bodily mobilization, measured by blood pressure, rose not only in her but in her conversation partner too. Suppression also reduced the sense of connection and made getting closer harder.
 
-**Какво става в работата.** Социоложката Арли Хокшилд описва през 1983 г. работата на стюардеси и събирачи на дългове и въвежда понятието **емоционален труд**: управлението на собствените чувства и изражения като част от работата, срещу заплащане [3]. Тя разграничава **повърхностна игра**, при която се променя само изражението, и **дълбока игра**, при която човек се опитва да промени самото чувство. По-късно тази разлика е свързана със стратегиите от лабораторията: повърхностната игра съответства на потискането, дълбоката на промяната на оценката [4].
+**What happens at work.** In 1983 the sociologist Arlie Hochschild described the work of flight attendants and debt collectors and introduced the concept of **emotional labor**: managing one's own feelings and expressions as part of the job, in exchange for pay [3]. She distinguished **surface acting**, in which only the expression is changed, from **deep acting**, in which a person tries to change the feeling itself. Later this distinction was linked to the strategies from the lab: surface acting corresponds to suppression, deep acting to changing the evaluation [4].
 
-Метаанализ на 95 изследвания от три десетилетия показва ясна разлика [5]. Повърхностната игра и несъответствието между това, което човек чувства, и това, което трябва да показва, са свързани с изтощение и влошено благосъстояние в значителна степен. Дълбоката игра има слаба връзка с влошаването и положителна с качеството на работата и удовлетвореността на клиентите. Това са предимно корелационни изследвания.
+A meta-analysis of 95 studies spanning three decades shows a clear difference [5]. Surface acting, and the mismatch between what a person feels and what they have to show, are substantially associated with exhaustion and poorer psychological health. Deep acting has a weak link with impairment and a positive link with job performance and customer satisfaction. These are mostly correlational studies.
 
-## 3. Логиката: изражението е сигнал, не самата реакция
+## 3. The logic: expression is a signal, not the reaction itself
 
-*Тук тълкуваме.* Защо потискането не намалява реакцията? Защото изражението е краят на процеса, не неговото начало. Нервната система вече е направила оценката: тази ситуация е заплаха. Мобилизацията вече е тръгнала (NSS 016). Изражението е само външният ѝ знак. Когато човек спре знака, той не спира оценката. Нервната система продължава да мобилизира, а към това се добавя втора задача: постоянно да следи и спира изражението. Двете натоварвания се събират.
+*Here we interpret.* Why does suppression not reduce the reaction? Because expression is the end of the process, not its beginning. The nervous system has already made the evaluation: this situation is a threat. Mobilization has already started (NSS 016). The expression is only its outward sign. When a person stops the sign, they do not stop the evaluation. The nervous system keeps mobilizing, and a second task is added: constantly monitoring and holding back the expression. The two loads add up.
 
-Затова цената не приключва с ситуацията. Оценката, която не е била променена, продължава и след срещата (Lesson 038).
+That is why the cost does not end with the situation. An evaluation that has not been changed carries on after the meeting too (Lesson 038).
 
-Защо потискането натоварва и другия човек? Изражението не е само знак за състоянието на човека. То е сигнал за другите (NSS 081). Нервната система на събеседника чете лицето, гласа, микродвиженията, за да разбере дали е в безопасност. Когато сигналите липсват или не съответстват на ситуацията, нервната система не получава информация. Липсата на сигнал се оценява като несигурност, а несигурността като възможна заплаха (Lesson 022). Затова кръвното налягане се покачва при партньора, а клиентът от примера не е „усетил разбиране“: той е получил учтиви думи без сигналите, които обикновено ги придружават.
+Why does suppression also weigh on the other person? Expression is not only a sign of a person's state. It is a signal for others (NSS 081). The other person's nervous system reads the face, the voice, the micro-movements to work out whether it is safe. When the signals are missing or do not match the situation, the nervous system gets no information. The absence of a signal is evaluated as uncertainty, and uncertainty as possible threat (Lesson 022). That is why blood pressure rises in the partner, and why the client in the example "didn't feel understood": he received polite words without the signals that normally go with them.
 
-Оттук и важната разлика. Промяната на оценката, т.е. дълбоката игра, намалява самата реакция и затова сигналите остават съгласувани. Потискането намалява само сигнала и затова създава несъответствие, което и двамата усещат.
+Hence the important difference. Changing the evaluation, that is, deep acting, reduces the reaction itself, so the signals stay consistent. Suppression reduces only the signal, so it creates a mismatch that both people feel.
 
-## 4. Какво решава колко струва потискането
+## 4. What decides how much suppression costs
 
-**Колко често.** Еднократното потискане на една среща има кратка цена. Работа, в която потискането е постоянно изискване, натрупва натоварване (NSS 058).
+**How often.** One-off suppression in a single meeting has a short cost. A job in which suppression is a constant requirement accumulates load (NSS 058).
 
-**Колко голямо е разминаването.** Колкото по-голяма е разликата между това, което човек изпитва, и това, което трябва да покаже, толкова по-голямо е усилието [5].
+**How large the gap is.** The bigger the difference between what a person feels and what they have to show, the greater the effort [5].
 
-**Има ли контрол над правилата.** Моделът, който свързва емоционалния труд с лабораторните стратегии, включва самостоятелността в работата сред условията, които определят цената му [4]. Хората, които могат да избират как да се държат, са в различна ситуация от хората, на които правилата са наложени и които са наблюдавани за спазването им.
+**Whether there is control over the rules.** The model linking emotional labor to the lab strategies includes job autonomy among the conditions that determine its cost [4]. People who can choose how to behave are in a different situation from those on whom the rules are imposed and who are monitored for compliance.
 
-**Може ли да се промени оценката.** Ако човекът може да види ситуацията по друг начин (клиентът е под натиск, обвинението е към компанията, а не към него), реакцията намалява и потискането става по-малко нужно (NSS 064).
+**Whether the evaluation can change.** If the person can see the situation differently (the client is under pressure, the accusation is aimed at the company, not at them), the reaction decreases and suppression becomes less necessary (NSS 064).
 
-**Има ли къде да се покаже.** Среда, в която след срещата човекът може да каже на колега какво е изпитал, дава възможност реакцията да приключи.
+**Whether there is somewhere to show it.** An environment in which, after the meeting, the person can tell a colleague what they felt gives the reaction a chance to end.
 
-**Кой е отсреща.** Потискането пред ръководител или клиент, от които зависи мястото, е по-скъпо от потискане пред равен.
+**Who is on the other side.** Suppressing in front of a manager or client on whom one's place depends costs more than suppressing in front of a peer.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Професионално поведение“ често означава потискане.** Нормата да не показваш раздразнение, тревога или несъгласие е разбираема. Но ако тя не е съпроводена с възможност да се промени оценката, тя изисква постоянно потискане, а то има цена, която не се вижда.
+**"Professional behavior" often means suppression.** The norm of not showing irritation, worry or disagreement is understandable. But if it is not accompanied by a chance to change the evaluation, it requires constant suppression, and that has a cost nobody sees.
 
-**Спокойният ръководител може да тревожи екипа.** Ръководител, който скрива тревогата си за бъдещето на проекта, мисли, че пази екипа. Но екипът чете несъответствие между думите и сигналите и реагира с несигурност. Понякога ясно казаното „притеснен съм, ето защо“ е по-успокояващо от безизразното лице.
+**A calm manager can worry the team.** A manager who hides his worry about the project's future thinks he is protecting the team. But the team reads a mismatch between words and signals and reacts with uncertainty. Sometimes a clearly stated "I'm concerned, and here's why" is more reassuring than an expressionless face.
 
-**Хората, които „винаги са спокойни“, могат да са най-изтощени.** Липсата на видима реакция не е липса на реакция. Тя може да е постоянно усилие.
+**People who are "always calm" can be the most exhausted.** The absence of a visible reaction is not the absence of a reaction. It may be constant effort.
 
-**Изтощението след работа с хора е специфично.** Хората, които работят с клиенти, пациенти или публика, често описват умора, която не отговаря на физическото усилие. Част от нея е цената на постоянното управление на изражението.
+**Exhaustion after working with people is specific.** People who work with customers, patients or audiences often describe a tiredness that does not match the physical effort. Part of it is the cost of constantly managing expression.
 
-**Културата на позитивността.** Среди, в които се очаква постоянен ентусиазъм, изискват потискане на всяка друга реакция. Резултатът може да е екип, който изглежда весел и е изтощен.
+**The culture of positivity.** Environments in which constant enthusiasm is expected require suppressing every other reaction. The result can be a team that looks cheerful and is exhausted.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре потискането се усеща като стегнатост в лицето и челюстта, като усилие да контролираш гласа, като усещане за дистанция от собствения разговор, като изтощение след срещата, несъразмерно с продължителността ѝ, като превъртане на ситуацията вечерта.
+From the inside, suppression feels like tightness in the face and jaw, effort to control the voice, a sense of distance from one's own conversation, exhaustion after the meeting out of proportion to its length, replaying the situation in the evening.
 
-Отвън се вижда като безизразно или застинало лице, като учтивост без топлина, като кратки отговори, като по-слабо следене на разговора. Хората около потискащия често усещат дискомфорт, без да могат да го обяснят.
+From outside it shows as a blank or frozen face, politeness without warmth, short answers, weaker tracking of the conversation. People around the person suppressing often feel discomfort without being able to explain it.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Да не показваш значи да не изпитваш.“** Изследванията показват, че потискането намалява изражението, но не и преживяването [1].
+**"Not showing means not feeling."** Research shows that suppression reduces expression but not experience [1].
 
-**„Значи трябва да показваш всичко.“** Урокът не казва, че изражението трябва да е неконтролирано. Казва, че потискането, без промяна на оценката, има цена. Промяната на оценката е различен процес с различни последици [4, 5].
+**"So you should show everything."** The lesson does not say expression should be uncontrolled. It says suppression without a change in evaluation has a cost. Changing the evaluation is a different process with different consequences [4, 5].
 
-**„Дълбоката игра е безплатна.“** Тя е свързана с по-малко влошаване, но изисква ресурс: някой трябва да има възможност и време да види ситуацията по друг начин.
+**"Deep acting is free."** It is associated with less impairment, but it requires resources: a person needs the opportunity and time to see the situation differently.
 
-**„Клиентът не забелязва.“** Изследванията с двойки показват, че потискането влияе и на другия човек: на разговора, на връзката, на телесната мобилизация [2].
+**"The client doesn't notice."** The studies with pairs show that suppression affects the other person too: the conversation, the connection, bodily mobilization [2].
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: каква е реакцията; потиска ли се или се променя оценката; колко често; кой е отсреща и какво чете той.
+For each situation, ask: what is the reaction; is it suppressed or is the evaluation changing; how often; who is on the other side and what do they read.
 
-**Ситуация 1 (решена).** Акаунт мениджърката от началото на урока. Цял час запазва спокойно изражение пред недоволен клиент. След срещата е изтощена, а клиентът пише, че не е усетил разбиране.
+**Situation 1 (worked).** The account manager from the start of the lesson. For a whole hour she keeps a calm expression in front of an unhappy client. Afterward she is exhausted, and the client writes that he didn't feel understood.
 
-*Прочит.* Тя е оценила несправедливите обвинения като заплаха и мобилизацията е тръгнала. Оценката не е променена: тя продължава да ги смята за несправедливи и да се притеснява за позицията си. Потиснато е само изражението. Нервната ѝ система е имала две задачи: мобилизацията и следенето на лицето. Затова е изтощена несъразмерно с часа и не може да се успокои вечерта. Клиентът е получил учтиви думи без придружаващите ги сигнали. Неговата нервна система е прочела несъответствието като липса на отзивчивост и затова пише, че не е усетил разбиране. Цената е платена и от двамата.
+*Reading.* She evaluated the unfair accusations as a threat, and mobilization started. The evaluation did not change: she still considers them unfair and is worried about her position. Only the expression was suppressed. Her nervous system had two tasks: mobilization and monitoring her face. That is why she is exhausted out of proportion to the hour and cannot settle in the evening. The client received polite words without the signals that go with them. His nervous system read the mismatch as a lack of responsiveness, which is why he writes that he didn't feel understood. Both of them paid the cost.
 
-**Ситуация 2.** Ръководител научава, че проектът му вероятно ще бъде закрит, но не може да каже нищо две седмици. На срещите с екипа е подчертано спокоен и позитивен. Екипът започва да се тревожи и да говори в коридорите, че „нещо не е наред“.
+**Situation 2.** A manager learns that his project will probably be shut down, but cannot say anything for two weeks. In team meetings he is pointedly calm and positive. The team starts to worry and talk in the hallways about how "something's off".
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Ръководителят потиска тревогата си, за да пази екипа. Но екипът чете сигналите, не само думите. Подчертаното спокойствие не съответства на това, което хората усещат за ситуацията, и несъответствието се оценява като несигурност. Тъй като ръководителят е фигурата, която събира почти всички измерения (Lesson 026), сигналите му тежат особено много. Потискането не е предотвратило тревогата, а я е направило неопределена и я е изпратило в коридорите.
+The manager suppresses his worry to protect the team. But the team reads signals, not only words. The pointed calm does not match what people sense about the situation, and the mismatch is evaluated as uncertainty. Since the manager is the figure in whom almost all the dimensions come together (Lesson 026), his signals weigh especially heavily. Suppression did not prevent the worry; it made it undefined and sent it into the hallways.
 
 </details>
 
-**Ситуация 3.** В кол център служителите са оценявани по това дали „звучат усмихнато“. Разговорите се записват и проверяват. Текучеството е високо, а хората, които остават, описват изтощение, което не могат да обяснят.
+**Situation 3.** In a call center, employees are rated on whether they "sound like they're smiling". Calls are recorded and checked. Turnover is high, and the people who stay describe an exhaustion they cannot explain.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Правилото изисква определено изражение независимо от това какво изпитва човекът, т.е. постоянна повърхностна игра. Правилата са наложени и спазването им се наблюдава, което добавя оценка (Lesson 022) и отнема контрол. Разминаването между чувство и изражение се повтаря десетки пъти на ден. Метаанализът свързва точно този вид емоционален труд с изтощение. Изтощението, което хората не могат да обяснят, е натрупаната цена на постоянното потискане под наблюдение.
+The rule requires a particular expression regardless of what the person feels, that is, constant surface acting. The rules are imposed and compliance is monitored, which adds evaluation (Lesson 022) and takes away control. The gap between feeling and expression is repeated dozens of times a day. The meta-analysis links exactly this kind of emotional labor with exhaustion. The exhaustion people cannot explain is the accumulated cost of constant suppression under observation.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво показва изследването с неприятния филм за потискането?</summary>
+<summary>1. What does the unpleasant-film study show about suppression?</summary>
 
-Че потискането намалява изражението, но не и преживяването, и предизвиква смесено физиологично състояние с признаци на по-силна симпатикова активност. Реакцията продължава вътре, а към нея се добавя усилието да не се вижда.
-
-</details>
-
-<details>
-<summary>2. Как потискането влияе на другия човек в разговора?</summary>
-
-Нарушава разговора, намалява усещането за връзка и затруднява сближаването. Телесната мобилизация, измерена чрез кръвното налягане, се покачва и при събеседника.
+That suppression reduces expression but not experience, and produces a mixed physiological state with signs of stronger sympathetic activity. The reaction carries on inside, and the effort not to show it is added on top.
 
 </details>
 
 <details>
-<summary>3. Каква е разликата между повърхностна и дълбока игра и какви са последиците им според метаанализа?</summary>
+<summary>2. How does suppression affect the other person in a conversation?</summary>
 
-Повърхностната игра променя само изражението, дълбоката се опитва да промени самото чувство. Повърхностната е свързана в значителна степен с изтощение и влошено благосъстояние. Дълбоката има слаба връзка с влошаването и положителна с качеството на работата.
-
-</details>
-
-<details>
-<summary>4. Защо потискането натоварва повече от самата реакция?</summary>
-
-Защото не спира оценката, а само външния ѝ знак. Нервната система продължава да мобилизира, а към това се добавя постоянното следене и спиране на изражението. Двете натоварвания се събират и продължават и след ситуацията.
+It disrupts the conversation, reduces the sense of connection and makes getting closer harder. Bodily mobilization, measured by blood pressure, rises in the conversation partner too.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Не искам да тревожа екипа, затова не показвам нищо.“ Каква е вероятната последица?</summary>
+<summary>3. What is the difference between surface and deep acting, and what are their consequences according to the meta-analysis?</summary>
 
-Екипът ще чете несъответствие между думите и сигналите и ще реагира с несигурност. Тъй като ръководителят събира почти всички измерения, сигналите му тежат особено много. Ясно казаното може да е по-успокояващо от безизразното лице.
+Surface acting changes only the expression; deep acting tries to change the feeling itself. Surface acting is substantially associated with exhaustion and poorer psychological health. Deep acting has a weak link with impairment and a positive link with job performance.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why does suppression weigh more than the reaction itself?</summary>
 
-Изражението е външният знак на реакция, която вече е тръгнала. Когато човек потиска изражението, без да промени оценката на ситуацията, реакцията продължава вътре, а към нея се добавя усилието да не се вижда. Изследванията показват, че потискането не намалява преживяването, предизвиква признаци на по-силна мобилизация и влияе и на другия човек: нарушава разговора, намалява връзката и повишава неговата мобилизация. В работата повърхностната игра е свързана с изтощение, а дълбоката, при която се променя самата оценка, с много по-малка цена. Колко струва потискането зависи от честотата, от разминаването между чувство и изражение, от контрола над правилата и от това дали има къде реакцията да бъде показана.
+Because it does not stop the evaluation, only its outward sign. The nervous system keeps mobilizing, and constant monitoring and holding back of expression is added. The two loads add up and continue after the situation.
 
-**Следва:** Lesson 028 — Power Changes the One Who Holds It. Досега гледахме отдолу нагоре. Последният урок от тази част гледа как позицията на власт променя самия човек, който я държи.
+</details>
+
+<details>
+<summary>5. A manager says: "I don't want to worry the team, so I don't show anything." What is the likely consequence?</summary>
+
+The team will read a mismatch between words and signals and react with uncertainty. Since the manager is the figure in whom almost all the dimensions come together, his signals weigh especially heavily. Saying things clearly may be more reassuring than an expressionless face.
+
+</details>
+
+## In brief
+
+Expression is the outward sign of a reaction that has already started. When a person suppresses the expression without changing their evaluation of the situation, the reaction carries on inside, and the effort not to show it is added on top. Research shows that suppression does not reduce experience, produces signs of stronger mobilization and also affects the other person: it disrupts the conversation, reduces connection and raises their mobilization. At work, surface acting is associated with exhaustion, while deep acting, in which the evaluation itself changes, has a much smaller cost. How much suppression costs depends on how often it happens, the gap between feeling and expression, control over the rules and whether there is somewhere the reaction can be shown.
+
+**Next:** Lesson 028 — Power Changes the One Who Holds It. So far we have looked from the bottom up. The last lesson of this part looks at how a position of power changes the person who holds it.
 
 ---
 
-## Източници
+## Sources
 
 1. Gross JJ, Levenson RW (1993). Emotional suppression: physiology, self-report, and expressive behavior. *Journal of Personality and Social Psychology*, 64(6), 970–986. DOI: [10.1037/0022-3514.64.6.970](https://doi.org/10.1037/0022-3514.64.6.970)
 2. Butler EA, Egloff B, Wilhelm FH, Smith NC, Erickson EA, Gross JJ (2003). The social consequences of expressive suppression. *Emotion*, 3(1), 48–67. DOI: [10.1037/1528-3542.3.1.48](https://doi.org/10.1037/1528-3542.3.1.48)

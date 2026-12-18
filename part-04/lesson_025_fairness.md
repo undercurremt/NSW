@@ -1,160 +1,160 @@
 # Lesson 025 — Fairness: Effort, Reward and the Sense of Justice
 
-**Основна концепция:** Справедливост и баланс между усилие и възнаграждение  
-**Основа от NSS:** [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
-**Предпоставки:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources  
-**Свързани уроци:** Lessons 023, 043, 044
+**Core concept:** Fairness and the balance between effort and reward  
+**Foundation in NSS:** [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
+**Prerequisites:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources  
+**Related lessons:** Lessons 023, 043, 044
 
 ---
 
-> **Водещ въпрос:** Защо несправедливостта се регистрира в тялото дори когато загубата е малка?
+> **Guiding question:** Why is unfairness registered in the body even when the loss is small?
 
-**Къде сме.** В Lesson 002 видяхме, че натоварването зависи от баланса между изисквания и ресурси. Този урок разглежда друг баланс: между това, което човек дава, и това, което получава в замяна, и между това, което получава той, и това, което получават другите. Засегнати са две измерения. **Смисълът**, защото нервната система оценява дали усилието води до нещо. И **безопасността сред хората**, защото начинът, по който се разпределя, казва на човека каква е стойността му в групата.
+**Where we are.** In Lesson 002 we saw that load depends on the balance between demands and resources. This lesson looks at another balance: between what a person gives and what they receive in return, and between what they receive and what others receive. Two dimensions are involved. **Meaning**, because the nervous system evaluates whether effort leads anywhere. And **safety among people**, because the way things are distributed tells a person what their worth in the group is.
 
-## 1. Бонусът
+## 1. The bonus
 
-В края на годината двама колеги в един и същи екип получават бонуси. Единият е работил по проекта с най-голямо значение за компанията, оставал е до късно месеци наред. Другият е имал по-спокойна година. Бонусите им се различават с няколко процента, в полза на втория, защото той е „по-дълго в компанията“. В парично изражение разликата е малка.
+At the end of the year two colleagues on the same team get bonuses. One worked on the project that mattered most to the company and stayed late for months. The other had a quieter year. Their bonuses differ by a few percent, in favor of the second, because he has "been with the company longer". In money terms the difference is small.
 
-Първият реагира непропорционално силно. Спира да остава до късно, отказва нов проект, след няколко месеца започва да търси друга работа. Ръководителят му не разбира: разликата е незначителна, а и бонусът му е добър.
+The first reacts disproportionately strongly. He stops staying late, turns down a new project and a few months later starts looking for another job. His manager does not understand: the difference is negligible, and his bonus is good anyway.
 
-## 2. Механизмът: реципрочност и сравнение
+## 2. The mechanism: reciprocity and comparison
 
-**Балансът между усилие и възнаграждение.** Моделът на дисбаланс между усилие и възнаграждение, предложен през 1996 г., описва работата като социална размяна [1]. Човек влага усилие и очаква в замяна възнаграждение под три форми: заплащане, уважение и признание, сигурност и възможност за развитие. Когато усилието е високо, а възнаграждението ниско, размяната е нарушена, и според модела това е особено натоварващо. Моделът добавя и трети елемент: прекомерната отдаденост, т.е. склонността на някои хора да влагат повече, отколкото изисква ситуацията.
+**The balance between effort and reward.** The effort–reward imbalance model, proposed in 1996, describes work as a social exchange [1]. A person invests effort and expects reward in return in three forms: pay, esteem and recognition, and security and career opportunities. When effort is high and reward is low, the exchange is broken, and according to the model this is especially stressful. The model adds a third element: overcommitment, the tendency of some people to invest more than the situation requires.
 
-В изследването „Уайтхол II“, в което над десет хиляди британски държавни служители са проследени средно единадесет години, високото съотношение на усилие към възнаграждение е свързано с повишен риск от сърдечни заболявания и с по-лошо физическо и психическо функциониране, независимо от длъжностната степен [2]. В същото изследване хората, които съобщават за по-висока степен на несправедливо отношение, имат по-висок риск от сърдечни събития, дори след като се отчетат длъжността, рисковите фактори и други характеристики на работата [3]. Това са наблюдения. Те показват връзка, не доказват причина.
+In the Whitehall II study, in which over ten thousand British civil servants were followed for an average of eleven years, a high ratio of effort to reward was associated with an increased risk of heart disease and with poorer physical and mental functioning, independent of employment grade [2]. In the same study, people who reported a higher degree of unfair treatment had a higher risk of cardiac events, even after accounting for grade, risk factors and other job characteristics [3]. These are observations. They show association, not proof of cause.
 
-**Сравнението с другите.** В известен опит две маймунки капуцин изпълняват една и съща задача, размяна на камъче срещу храна [4]. Когато и двете получават краставица, размяната върви. Когато едната вижда, че другата получава грозде за същото усилие, тя често отказва краставицата, която иначе би приела, понякога я хвърля. Изследването е оспорвано. В контролно условие на същия опит, в което гроздето е само поставено на мястото на партньора, без никой да го получава, маймунките отказват краставицата почти толкова често. Затова друг прочит е, че маймунката просто отказва по-лошото, когато вижда, че има по-добро, без значение кой го получава [5]. Въпросът дали животните имат усет за справедливост остава отворен. Но опитът показва ясно, че реакцията на едно и също възнаграждение зависи от контекста, в който то се получава.
+**Comparison with others.** In a well-known experiment two capuchin monkeys perform the same task, exchanging a pebble for food [4]. When both get cucumber, the exchange goes smoothly. When one sees the other get a grape for the same effort, it often refuses the cucumber it would otherwise accept, sometimes throwing it. The study has been disputed. In a control condition of the same experiment, in which the grape was merely placed where the partner would be, with nobody receiving it, the monkeys refused the cucumber almost as often. So another reading is that the monkey simply refuses the worse option when it sees that a better one exists, regardless of who gets it [5]. Whether animals have a sense of fairness remains an open question. But the experiment clearly shows that the reaction to the same reward depends on the context in which it is received.
 
-**Справедливостта като възнаграждение.** При хората е използвана игра, в която единият човек получава сума и решава колко да предложи на другия. Ако другият откаже, никой не получава нищо. В едно изследване хората получават едни и същи пари, например пет долара, но в един случай те са половината от сумата, а в друг по-малко от една четвърт [6]. Парите са същите. При справедливото предложение се активират мозъчните области, свързани с възнаграждението. При несправедливото, когато човекът все пак го приеме, моделът на активност наподобява потискане на негативна реакция.
+**Fairness as reward.** In humans a game has been used in which one person receives a sum and decides how much to offer another. If the other refuses, nobody gets anything. In one study people receive the same money, for example five dollars, but in one case it is half the sum and in another less than a quarter [6]. The money is the same. With the fair offer, brain regions linked to reward are activated. With the unfair one, when the person accepts it anyway, the activity pattern resembles suppression of a negative reaction.
 
-## 3. Логиката: разпределението е информация за мястото
+## 3. The logic: distribution is information about one's place
 
-*Тук тълкуваме.* Защо нервната система реагира силно на малка разлика в парите? Защото тя не оценява само сумата. Тя оценява какво разпределението казва за човека.
+*Here we interpret.* Why does the nervous system react strongly to a small difference in money? Because it does not evaluate only the amount. It evaluates what the distribution says about the person.
 
-Възнаграждението носи две информации. Първата е материалната: колко получавам. Втората е социалната: как ме оценява групата спрямо приноса ми и спрямо другите. Тази втора информация засяга мястото на човека (Lesson 022, Lesson 023). Несправедливото разпределение казва, че приносът му не се вижда или не се цени, че мястото му е по-ниско от това, което е дал.
+A reward carries two kinds of information. The first is material: how much I get. The second is social: how the group values me relative to my contribution and relative to others. This second kind concerns the person's place (Lesson 022, Lesson 023). An unfair distribution says that their contribution is not seen or not valued, that their place is lower than what they have given.
 
-Разпределението носи и трета информация, за бъдещето: дали усилието води до резултат. Ако големият принос е възнаграден като малкия, нервната система регистрира, че връзката между усилие и възнаграждение е прекъсната. Това засяга смисъла (Lesson 044): ако усилието не води до нищо, защо да се полага?
+The distribution carries a third kind of information too, about the future: whether effort leads to results. If a large contribution is rewarded like a small one, the nervous system registers that the link between effort and reward is broken. This concerns meaning (Lesson 044): if effort leads nowhere, why make it?
 
-Затова малката загуба тежи много. Сумата е малка, но информацията за мястото и за правилата е голяма. И затова реакцията често е намаляване на усилието: така човекът възстановява баланса от своята страна.
+That is why a small loss weighs so much. The amount is small, but the information about one's place and about the rules is large. And that is why the reaction is often to reduce effort: that way the person restores the balance on their side.
 
-Резултатът с игрите добавя и последна подробност. Когато човек приема несправедливо предложение, защото парите все пак са нужни, реакцията не изчезва. Тя се задържа. Това е цена, която се плаща, без да се вижда (Lesson 027).
+The result from the games adds one last detail. When a person accepts an unfair offer because they still need the money, the reaction does not disappear. It is held back. It is a cost paid without being seen (Lesson 027).
 
-## 4. Какво решава колко тежи несправедливостта
+## 4. What decides how much unfairness weighs
 
-**Колко е видим приносът.** Усилие, което никой не вижда, не може да бъде възнаградено. Хората, чиято работа е предотвратяване на проблеми, често са в такава позиция: когато са успешни, нищо не се случва.
+**How visible the contribution is.** Effort nobody sees cannot be rewarded. People whose work is preventing problems are often in this position: when they succeed, nothing happens.
 
-**Ясни ли са правилата.** Когато е ясно как се разпределя и правилата се спазват, дори неблагоприятният резултат е по-поносим. Когато правилата са неясни, нервната система не може да предвиди и не може да повлияе (Lesson 005, Lesson 006).
+**Whether the rules are clear.** When it is clear how things are distributed and the rules are followed, even an unfavorable outcome is more bearable. When the rules are unclear, the nervous system can neither predict nor influence (Lesson 005, Lesson 006).
 
-**Видимо ли е сравнението.** Разлика, за която човекът не знае, не може да го натовари. Разлика, която научава случайно, натоварва двойно: и с несправедливостта, и с това, че е била скрита.
+**Whether the comparison is visible.** A difference a person does not know about cannot weigh on them. A difference they find out by chance weighs double: with the unfairness and with the fact that it was hidden.
 
-**Какви са всички форми на възнаграждение.** Моделът включва не само пари, а и признание и сигурност [1]. Липсата на признание тежи дори при добро заплащане.
+**What all the forms of reward are.** The model includes not only money but recognition and security [1]. A lack of recognition weighs even with good pay.
 
-**Прекомерната отдаденост.** Хората, които по навик влагат повече, отколкото се изисква, изпитват дисбаланса по-често и по-силно [1].
+**Overcommitment.** People who habitually invest more than is required experience the imbalance more often and more strongly [1].
 
-**Има ли изход.** Когато човек не може да напусне, да договаря или да повлияе на разпределението, дисбалансът продължава по-дълго.
+**Whether there is a way out.** When a person cannot leave, negotiate or influence the distribution, the imbalance lasts longer.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Не е за парите“ обикновено е вярно.** Хората, които реагират силно на малки разлики, често казват това и им се вярва трудно. Но реакцията е на информацията за мястото и за правилата, не на сумата.
+**"It's not about the money" is usually true.** People who react strongly to small differences often say this and are hard to believe. But the reaction is to the information about their place and the rules, not to the amount.
 
-**Намаляването на усилието е възстановяване на баланса.** Човек, който е бил несправедливо възнаграден и започва да работи само „по договор“, не е станал мързелив. Той е намалил своята страна на размяната до нивото на другата.
+**Reducing effort is restoring balance.** A person who was rewarded unfairly and starts doing only what the job description says has not become lazy. They have reduced their side of the exchange to the level of the other side.
 
-**Хората, които „поддържат системата да работи“, са най-уязвими.** Работата им е невидима, когато е успешна. Тя е видима само когато има проблем. Това създава постоянен дисбаланс между усилие и признание.
+**The people who "keep the lights on" are the most exposed.** Their work is invisible when it succeeds. It becomes visible only when there is a problem. This creates a constant imbalance between effort and recognition.
 
-**Признанието не е допълнение.** Благодарност, която е конкретна и показва, че приносът е видян, е част от възнаграждението, а не мило допълнение към него.
+**Recognition is not an extra.** Thanks that is specific and shows the contribution was seen is part of the reward, not a nice addition to it.
 
-**Прозрачността е двустранна.** Когато правилата са справедливи, прозрачността намалява натоварването. Когато не са, тя го увеличава, защото прави сравнението видимо.
+**Transparency cuts both ways.** When the rules are fair, transparency reduces load. When they are not, it increases it, because it makes the comparison visible.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре несправедливостта се усеща като горчивина, раздразнение, което се връща, превъртане на ситуацията и вътрешни разговори с човека, взел решението. Често като умора от работата, която допреди е давала енергия. Понякога като срам: човек се срамува, че му пука толкова за малко.
+From the inside, unfairness feels like bitterness, irritation that keeps coming back, replaying the situation and imaginary conversations with the person who made the decision. Often it feels like tiredness with work that used to give energy. Sometimes it feels like shame: being ashamed of caring so much about so little.
 
-Отвън се вижда като намаляване на усилието до минимума, отказ от доброволни задачи, цинизъм („тук се награждава друго“), сравнения („той получи, а аз…“), търсене на друга работа след отделно събитие, което изглежда незначително.
+From outside it shows as reducing effort to the minimum, refusing voluntary tasks, cynicism ("they reward something else here"), comparisons ("he got it, and I…"), looking for another job after a single event that seems insignificant.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Разликата е малка, значи реакцията е преувеличена.“** Реакцията е на информацията за мястото и правилата, а тя може да е голяма при малка сума.
+**"The difference is small, so the reaction is exaggerated."** The reaction is to the information about place and rules, and that can be large when the amount is small.
 
-**„Справедливост значи всички да получават еднакво.“** Моделът говори за баланс между усилие и възнаграждение, не за равенство. Еднаквото възнаграждение при различен принос също нарушава баланса.
+**"Fairness means everyone getting the same."** The model is about balance between effort and reward, not equality. Equal reward for unequal contribution also breaks the balance.
 
-**„Маймунките доказват, че справедливостта е вродена.“** Опитът е важен, но е оспорван [5]. Той показва, че контекстът променя реакцията към едно и също възнаграждение. Дали това е усет за справедливост, не е установено.
+**"The monkeys prove that fairness is innate."** The experiment is important but disputed [5]. It shows that context changes the reaction to the same reward. Whether this is a sense of fairness has not been established.
 
-**„Ако е приел, значи е съгласен.“** Приемането на несправедливо разпределение не прекратява реакцията. То я задържа [6].
+**"If he accepted, he agrees."** Accepting an unfair distribution does not end the reaction. It holds it back [6].
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: каква е размяната; какво казва разпределението за мястото на човека; ясни ли са правилата; какво може да направи човекът.
+For each situation, ask: what is the exchange; what does the distribution say about the person's place; are the rules clear; what can the person do.
 
-**Ситуация 1 (решена).** Колегата от началото на урока. Разликата в бонуса е малка, но той намалява усилието и търси друга работа.
+**Situation 1 (worked).** The colleague from the start of the lesson. The difference in the bonus is small, but he reduces his effort and looks for another job.
 
-*Прочит.* Материалната загуба е малка. Социалната информация е голяма: най-големият принос в екипа е възнаграден по-слабо от по-малкия, по критерий (стаж), който няма връзка с приноса. Нервната система регистрира три неща. Първо, приносът му не е видян, т.е. мястото му е по-ниско от това, което е дал. Второ, правилата не свързват усилието с резултата, т.е. засегнат е смисълът. Трето, той не може да повлияе на това. Намаляването на усилието възстановява баланса от неговата страна. Търсенето на друга работа е търсене на среда, в която размяната работи.
+*Reading.* The material loss is small. The social information is large: the biggest contribution on the team was rewarded less than a smaller one, by a criterion (tenure) unrelated to contribution. The nervous system registers three things. First, his contribution was not seen, so his place is lower than what he gave. Second, the rules do not link effort to outcome, so meaning is affected. Third, he cannot influence this. Reducing effort restores the balance on his side. Looking for another job is looking for an environment in which the exchange works.
 
-**Ситуация 2.** Екип по инфраструктура предотвратява няколко големи срива през годината. Никой извън екипа не знае за тях. На годишната среща се награждава продуктовият екип, който е пуснал нова функция, работила на същата инфраструктура.
+**Situation 2.** An infrastructure team prevents several major outages during the year. Nobody outside the team knows about them. At the all-hands the product team that shipped a new feature, running on the same infrastructure, gets the award.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Приносът на инфраструктурния екип е невидим именно когато е успешен. Разпределението на признанието казва на екипа, че работата му не се цени, а това засяга мястото му. Едновременно с това се нарушава и връзката между усилие и резултат: колкото по-добре работи екипът, толкова по-малко се вижда. Очакваната реакция е горчивина и цинизъм, а с времето намаляване на доброволното усилие, например да не предупреждават за проблеми, които не са тяхна отговорност.
+The infrastructure team's contribution is invisible precisely when it succeeds. The distribution of recognition tells the team that its work is not valued, and this affects its place. At the same time the link between effort and outcome is broken: the better the team works, the less visible it is. The expected reaction is bitterness and cynicism, and over time a reduction in voluntary effort, for example not warning about problems that are not their responsibility.
 
 </details>
 
-**Ситуация 3.** Компания въвежда прозрачни скали за заплати. Месец по-късно няколко души от един отдел подават молби за преразглеждане, а настроението спада, въпреки че никой не е получил по-малко.
+**Situation 3.** A company introduces transparent salary bands. A month later several people in one department ask for a review, and morale drops, even though nobody got less.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Никой не е загубил пари, но сравнението вече е видимо. Разликите, които са съществували и преди, сега носят информация за мястото на всеки. Ако правилата, по които хората са поставени в скалата, не са ясни или не съответстват на приноса, прозрачността превръща скритото несъответствие във видимо. Реакцията не е на загуба, а на новата информация. Прозрачността намалява натоварването само когато правилата отзад са справедливи.
+Nobody lost money, but the comparison is now visible. Differences that existed before now carry information about everyone's place. If the rules by which people were placed in the bands are unclear or do not match contribution, transparency turns a hidden mismatch into a visible one. The reaction is not to a loss but to the new information. Transparency reduces load only when the rules behind it are fair.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какви са трите форми на възнаграждение в модела на дисбаланс между усилие и възнаграждение?</summary>
+<summary>1. What are the three forms of reward in the effort–reward imbalance model?</summary>
 
-Заплащане; уважение и признание; сигурност и възможност за развитие.
-
-</details>
-
-<details>
-<summary>2. Какво показва изследването с еднакви пари при справедливо и несправедливо предложение?</summary>
-
-Че при еднаква сума справедливото предложение активира областите на възнаграждението, а при приемане на несправедливото моделът на активност наподобява потискане на негативна реакция. Значение има не само сумата, а и справедливостта на разпределението.
+Pay; esteem and recognition; security and career opportunities.
 
 </details>
 
 <details>
-<summary>3. Защо опитът с маймунките капуцин не доказва, че усетът за справедливост е вроден?</summary>
+<summary>2. What does the study with the same money in fair and unfair offers show?</summary>
 
-Защото данните могат да се прочетат и иначе: маймунката може да отказва по-лошото възнаграждение, когато вижда, че има по-добро, без значение кой го получава. Опитът показва, че контекстът променя реакцията, но не установява причината.
-
-</details>
-
-<details>
-<summary>4. Какви три информации носи едно разпределение според тълкуванието в урока?</summary>
-
-Материалната (колко получавам); социалната (как ме оценява групата спрямо приноса ми и спрямо другите); за бъдещето (дали усилието води до резултат).
+That with the same amount, the fair offer activates reward regions, while accepting the unfair one produces an activity pattern resembling suppression of a negative reaction. What matters is not only the amount but the fairness of the distribution.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Защо се оплаква, щом е приел условията?“ Как би отговорил?</summary>
+<summary>3. Why does the capuchin experiment not prove that a sense of fairness is innate?</summary>
 
-Приемането на несправедливо разпределение не прекратява реакцията, а я задържа. Човек може да приеме, защото няма изход, и да продължи да плаща цена. Липсата на изход дори удължава дисбаланса.
+Because the data can be read differently: the monkey may refuse the worse reward when it sees a better one exists, regardless of who gets it. The experiment shows that context changes the reaction but does not establish the cause.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. According to the interpretation in the lesson, what three kinds of information does a distribution carry?</summary>
 
-Нервната система не оценява само колко получава човек. Тя оценява размяната: какво е дал и какво е получил, и сравнението: какво получава той спрямо другите. Изследванията свързват дисбаланса между усилие и възнаграждение и несправедливото отношение с по-лошо здраве, независимо от длъжността, и показват, че справедливостта сама по себе си активира възнаграждението, а приемането на несправедливост изисква потискане на реакцията. Логиката е, че разпределението носи информация за мястото на човека в групата и за това дали усилието води до резултат. Затова малката загуба може да тежи много, а намаляването на усилието е начин човек да възстанови баланса от своята страна.
+Material (how much I get); social (how the group values me relative to my contribution and to others); about the future (whether effort leads to results).
 
-**Следва:** Lesson 026 — Authority and Attachment: Why the Boss Is Not Just a Colleague. Защо отношението към човека с власт е различно от отношението към всеки друг в групата.
+</details>
+
+<details>
+<summary>5. A manager says: "Why is he complaining if he accepted the terms?" How would you answer?</summary>
+
+Accepting an unfair distribution does not end the reaction; it holds it back. A person may accept because there is no way out and keep paying a cost. The lack of a way out even prolongs the imbalance.
+
+</details>
+
+## In brief
+
+The nervous system does not evaluate only how much a person receives. It evaluates the exchange: what they gave and what they got; and the comparison: what they get relative to others. Research links effort–reward imbalance and unfair treatment with poorer health, independent of grade, and shows that fairness itself activates reward, while accepting unfairness requires suppressing a reaction. The logic is that a distribution carries information about a person's place in the group and about whether effort leads to results. That is why a small loss can weigh a lot, and reducing effort is a way for a person to restore the balance on their side.
+
+**Next:** Lesson 026 — Authority and Attachment: Why the Boss Is Not Just a Colleague. Why the relationship with the person who holds power is different from the relationship with anyone else in the group.
 
 ---
 
-## Източници
+## Sources
 
 1. Siegrist J (1996). Adverse health effects of high-effort/low-reward conditions. *Journal of Occupational Health Psychology*, 1(1), 27–41. DOI: [10.1037/1076-8998.1.1.27](https://doi.org/10.1037/1076-8998.1.1.27)
 2. Kuper H, Singh-Manoux A, Siegrist J, Marmot M (2002). When reciprocity fails: effort–reward imbalance in relation to coronary heart disease and health functioning within the Whitehall II study. *Occupational and Environmental Medicine*, 59(11), 777–784. DOI: [10.1136/oem.59.11.777](https://doi.org/10.1136/oem.59.11.777)

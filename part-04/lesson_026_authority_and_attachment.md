@@ -1,164 +1,164 @@
 # Lesson 026 — Authority and Attachment: Why the Boss Is Not Just a Colleague
 
-**Основна концепция:** Фигурите на власт и привързаността  
-**Основа от NSS:** [NSS 084 — Attachment](https://undercurremt.github.io/NSS/#/part-10/lesson_084_attachment), [NSS 085 — Caregiver Responsiveness](https://undercurremt.github.io/NSS/#/part-10/lesson_085_caregiver_responsiveness), [NSS 086 — Co-regulation](https://undercurremt.github.io/NSS/#/part-10/lesson_086_co_regulation)  
-**Предпоставки:** Lesson 023 — Status and Hierarchy  
-**Свързани уроци:** Lessons 017, 024, 028, 047
+**Core concept:** Authority figures and attachment  
+**Foundation in NSS:** [NSS 084 — Attachment](https://undercurremt.github.io/NSS/#/part-10/lesson_084_attachment), [NSS 085 — Caregiver Responsiveness](https://undercurremt.github.io/NSS/#/part-10/lesson_085_caregiver_responsiveness), [NSS 086 — Co-regulation](https://undercurremt.github.io/NSS/#/part-10/lesson_086_co_regulation)  
+**Prerequisites:** Lesson 023 — Status and Hierarchy  
+**Related lessons:** Lessons 017, 024, 028, 047
 
 ---
 
-> **Водещ въпрос:** Защо отношението към човека с власт активира по-стари модели от отношението към колега?
+> **Guiding question:** Why does the relationship with the person in authority activate older patterns than the relationship with a colleague?
 
-**Къде сме.** В Lesson 023 видяхме, че позицията в йерархията отговаря предварително на част от въпросите на нервната система. Този урок разглежда конкретния човек над нас: прекия ръководител. Основното измерение е **безопасност сред хората**, но ще видим, че в отношението с ръководителя то се събира с почти всички останали. Затова това отношение не прилича на отношенията с колегите и затова в него се появяват модели, научени много по-рано.
+**Where we are.** In Lesson 023 we saw that position in the hierarchy answers in advance part of the nervous system's questions. This lesson looks at the specific person above us: the direct manager. The main dimension is **safety among people**, but we will see that in the relationship with the manager it comes together with almost all the others. That is why this relationship is unlike relationships with colleagues, and why patterns learned much earlier show up in it.
 
-## 1. Едно изречение
+## 1. One sentence
 
-Програмист получава от колега коментар по кода си: „Това може да се направи по-просто.“ Приема го спокойно, съгласява се, поправя. Същата седмица прекият му ръководител минава покрай бюрото и казва точно същото изречение. Програмистът прекарва вечерта, мислейки какво е искал да каже, дали е разочарован, дали това е знак за нещо по-голямо.
+A developer gets a code review comment from a colleague: "This could be done more simply." He takes it calmly, agrees and fixes it. The same week his direct manager walks past his desk and says exactly the same sentence. The developer spends the evening wondering what she meant, whether she is disappointed, whether it is a sign of something bigger.
 
-Изречението е същото. Човекът, който го казва, не е.
+The sentence is the same. The person saying it is not.
 
-## 2. Механизмът: привързаността като система за безопасност
+## 2. The mechanism: attachment as a safety system
 
-В NSS 084 срещнахме привързаността: системата, с която бебето поддържа близост до възрастен, от когото зависи оцеляването му. Тя се активира при заплаха и търси два вида защита. **Сигурно убежище**: някой, при когото да се върнеш, когато е трудно. И **сигурна основа**: някой, чието присъствие позволява да изследваш, да рискуваш, да учиш (Lesson 017). Детето научава какво да очаква от тези хора по това колко отзивчиви са били (NSS 085), и това очакване остава като модел за бъдещите отношения.
+In NSS 084 we met attachment: the system by which an infant maintains closeness to an adult on whom its survival depends. It activates under threat and seeks two kinds of protection. A **safe haven**: someone to return to when things are hard. And a **secure base**: someone whose presence makes it possible to explore, take risks and learn (Lesson 017). The child learns what to expect from these people by how responsive they have been (NSS 085), and this expectation remains as a model for future relationships.
 
-Изследователите на лидерството предлагат, че в организацията ръководителят може да заеме подобна роля [1]. Ръководителят е човек, от когото зависят ресурсите, оценката и сигурността на подчинения, т.е. ситуацията структурно прилича на зависимостта от по-силен възрастен. Според тази гледна точка добрият ръководител прави за последователите си нещо подобно на това, което прави добрият родител: дава сигурност и подкрепа за развитие.
+Leadership researchers propose that in an organization the manager can take a similar role [1]. The manager is someone on whom the subordinate's resources, evaluation and security depend, so the situation structurally resembles dependence on a stronger adult. On this view, a good manager does for their followers something similar to what a good parent does: provides security and support for development.
 
-Има ли данни, че това е повече от аналогия? В поредица изследвания с израелски военни офицери и техните войници се измерват стиловете на привързаност на самите ръководители [2]. Офицерите с избягващ стил, т.е. с навик да държат дистанция и да не разчитат на близост, по-рядко са възприемани като източник на сигурност. Войниците им имат по-слабо социално-емоционално функциониране и по-лошо психично здраве в по-дълъг период. Офицерите с тревожен стил на привързаност имат по-егоцентрични мотиви да ръководят и по-слаби лидерски качества в задачите, а войниците им се справят по-слабо със задачите.
+Is there evidence that this is more than an analogy? In a series of studies with Israeli military officers and their soldiers, the attachment styles of the leaders themselves were measured [2]. Officers with an avoidant style, that is, a habit of keeping their distance and not relying on closeness, were less often perceived as a source of security. Their soldiers had weaker socio-emotional functioning and poorer mental health over a longer period. Officers with an anxious attachment style had more self-centered motives for leading and weaker task-oriented leadership qualities, and their soldiers performed worse on tasks.
 
-По-късно е разработена и проверена скала, която мери доколко служителите в обикновени организации възприемат ръководителя си като източник на сигурност [3]. Така идеята е пренесена от военната среда в организационната, макар данните там все още да са малко.
+Later a scale was developed and tested that measures how far employees in ordinary organizations perceive their manager as a source of security [3]. In this way the idea was carried over from the military setting to the organizational one, although data there are still scarce.
 
-Тези данни са предимно корелационни, събирани чрез въпросници, и голяма част идва от военна среда, където зависимостта от командира е особено силна. Те подкрепят идеята, но не я доказват напълно за всяка организация.
+These data are mostly correlational, collected through questionnaires, and much of them come from a military setting, where dependence on the commander is especially strong. They support the idea but do not fully prove it for every organization.
 
-## 3. Логиката: в един човек се събират всички измерения
+## 3. The logic: all the dimensions come together in one person
 
-*Тук тълкуваме.* Защо отношението с ръководителя активира тези по-стари модели? Погледни шестте измерения на оценката за безопасност.
+*Here we interpret.* Why does the relationship with the manager activate these older patterns? Look at the six dimensions of the safety evaluation.
 
-Ръководителят определя голяма част от **влиянието** на човека: какво може да решава сам. Той определя **предвидимостта**: колко рано човекът научава какво предстои. Той е главният източник на **оценката** и следователно на **безопасността сред хората** (Lesson 022). Той засяга **смисъла**, като признава или не признава приноса (Lesson 025). Той често решава и кога човекът може да **спре**: отпуска, извънредна работа, достъпност вечер. Дори **справянето** зависи от него, защото той разпределя ресурсите.
+The manager determines much of a person's **influence**: what they can decide on their own. They determine **predictability**: how early the person learns what is coming. They are the main source of **evaluation** and therefore of **safety among people** (Lesson 022). They affect **meaning** by recognizing or not recognizing the contribution (Lesson 025). They often decide when the person can **stop**: leave, overtime, availability in the evening. Even **coping** depends on them, because they allocate resources.
 
-Нито един колега не съчетава всичко това. Ръководителят го съчетава по длъжност. За нервната система това означава, че отношението с него е отношение на зависимост от човек, който определя почти всичко. Единственото отношение, което тя познава с такава структура, е най-ранното.
+No colleague combines all of this. The manager combines it by virtue of the role. For the nervous system this means that the relationship with them is one of dependence on someone who determines almost everything. The only relationship it knows with such a structure is the earliest one.
 
-Затова изречението „Това може да се направи по-просто“ от ръководителя не се оценява като коментар по кода. То се оценява като сигнал за състоянието на отношението, от което зависи всичко останало. И затова човекът прекарва вечерта, опитвайки се да разчете сигнала.
+That is why "This could be done more simply" from the manager is not evaluated as a comment on the code. It is evaluated as a signal about the state of the relationship on which everything else depends. And that is why the person spends the evening trying to decode the signal.
 
-Оттук следва и нещо, което рядко се казва. Хората носят в това отношение модела, научен от собствените си ранни отношения. Някой, научил, че близостта е ненадеждна, може да търси постоянно потвърждение от ръководителя. Друг, научил, че е по-безопасно да не зависиш, може да държи дистанция и да не казва, когато има нужда от помощ. Същият ръководител, със същото поведение, ще бъде прочетен различно от различни хора.
+From this follows something that is rarely said. People bring into this relationship the model learned from their own early relationships. Someone who learned that closeness is unreliable may constantly seek reassurance from the manager. Someone else, who learned that it is safer not to depend on anyone, may keep their distance and not say when they need help. The same manager, with the same behavior, will be read differently by different people.
 
-И обратно: ръководителите също носят своя модел. Изследването с офицерите показва, че стилът на привързаност на ръководителя е свързан с това дали той може да бъде източник на сигурност [2].
+And the reverse: managers also bring their own model. The study with the officers shows that a leader's attachment style is linked to whether they can be a source of security [2].
 
-## 4. Какво решава как се чете ръководителят
+## 4. What decides how the manager is read
 
-**Отзивчивост в моментите на нужда.** Както при ранната привързаност, значение има какво прави ръководителят, когато човекът е в затруднение: дали е достъпен, дали помага, дали наказва.
+**Responsiveness in moments of need.** As with early attachment, what matters is what the manager does when the person is struggling: whether they are available, whether they help, whether they punish.
 
-**Предвидимост на реакциите.** Ръководител, чиито реакции не могат да се предвидят, държи подчинените в постоянна бдителност. Нервната система не може да се успокои, защото не знае какво следва.
+**Predictability of reactions.** A manager whose reactions cannot be predicted keeps subordinates in constant vigilance. The nervous system cannot settle, because it does not know what comes next.
 
-**Поправянето след разрив.** Всяко отношение има разриви. Значение има дали след остра реакция има признаване и поправяне (NSS 088, Lesson 024).
+**Repair after a rupture.** Every relationship has ruptures. What matters is whether a sharp reaction is followed by acknowledgment and repair (NSS 088, Lesson 024).
 
-**Ранните модели на подчинения.** Един и същи ръководител ще бъде прочетен различно от хора с различни ранни модели.
+**The subordinates' early models.** The same manager will be read differently by people with different early models.
 
-**Моделът на ръководителя.** Ръководителите, които сами избягват близостта или са тревожни за нея, по-трудно стават източник на сигурност [2].
+**The manager's model.** Managers who themselves avoid closeness or are anxious about it find it harder to become a source of security [2].
 
-**Колко зависимост има.** Колкото повече ръководителят определя (заплата, повишение, оставане в компанията), толкова по-силно се активира системата.
+**How much dependence there is.** The more the manager determines (salary, promotion, staying at the company), the more strongly the system is activated.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Хората четат настроението на ръководителя.** В много екипи сутрин се обменя информация: „Какъв е днес?“ Това не е клюка. Това е нервна система, която проверява състоянието на човека, от когото зависи.
+**People read the manager's mood.** In many teams information is exchanged in the morning: "What kind of mood is she in today?" This is not gossip. It is a nervous system checking the state of the person it depends on.
 
-**Една забележка от ръководителя тежи колкото десет от колеги.** Не защото хората са прекалено чувствителни, а защото сигналът идва от фигурата, която събира всички измерения.
+**One remark from the manager weighs as much as ten from colleagues.** Not because people are oversensitive, but because the signal comes from the figure in whom all the dimensions come together.
 
-**Ръководителят е и източник на успокоение.** В трудни ситуации спокойното присъствие на ръководителя може да намали напрежението в целия екип (NSS 086). Обратното също е вярно: неговата тревожност се разпространява (Lesson 045).
+**The manager is also a source of calm.** In hard situations, the manager's calm presence can reduce tension across the whole team (NSS 086). The reverse is also true: their anxiety spreads (Lesson 045).
 
-**Смяната на ръководителя е голяма промяна.** Всичко останало може да е същото, но човекът, който събира всички измерения, е нов, и нервната система трябва да научи отначало какво да очаква. Затова смяната често е последвана от период на повишена бдителност и понякога от напускания.
+**A change of manager is a big change.** Everything else may be the same, but the person in whom all the dimensions come together is new, and the nervous system has to learn from scratch what to expect. That is why a change is often followed by a period of heightened vigilance and sometimes by departures.
 
-**„Не ми трябва шефът да ми бъде родител“ е вярно и невярно.** Никой не иска ръководителят да се държи като родител. Но структурата на отношението активира същата система, независимо дали някой го иска.
+**"I don't need my boss to be my parent" is both true and false.** Nobody wants the manager to act like a parent. But the structure of the relationship activates the same system, whether anyone wants it or not.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре активирането на привързаността в отношението с ръководителя се усеща като повишено внимание към тона и изражението му, като нужда от потвърждение след среща, като облекчение, когато той е доволен, несъразмерно с повода, като тревожност, когато не отговаря, като мислени разговори с него вечер.
+From the inside, the activation of attachment in the relationship with the manager feels like heightened attention to their tone and expression, a need for reassurance after a meeting, relief when they are pleased that is out of proportion to the occasion, anxiety when they do not reply, imaginary conversations with them in the evening.
 
-Отвън се вижда като търсене на одобрение, като трудност да не се съгласиш с него, като изчакване на реакцията му преди да кажеш мнение, или обратно: като дистанция, рядко търсене на помощ, решаване на всичко сам, дори когато е по-бавно.
+From outside it shows as seeking approval, difficulty disagreeing with them, waiting for their reaction before giving an opinion, or the opposite: distance, rarely asking for help, handling everything alone even when it is slower.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Ръководителят е като родител.“** Аналогията описва структурата на зависимостта и системата, която тя активира. Тя не казва, че ръководителят трябва да се държи като родител, нито че подчинените са като деца.
+**"The manager is like a parent."** The analogy describes the structure of the dependence and the system it activates. It does not say that the manager should act like a parent or that subordinates are like children.
 
-**„Ако реагира силно на шефа, има проблем от детството.“** Всички хора имат система на привързаност и тя се активира от структурата на отношението. Ранните модели определят как, не дали.
+**"If he reacts strongly to his boss, he has a childhood problem."** Everyone has an attachment system, and it is activated by the structure of the relationship. Early models determine how, not whether.
 
-**„Добрият ръководител е мил.“** Източникът на сигурност е отзивчив и предвидим, когато има нужда. Това е различно от мекотата. Ръководител може да е взискателен и все пак да е сигурна основа.
+**"A good manager is a nice one."** A source of security is responsive and predictable when there is need. That is different from softness. A manager can be demanding and still be a secure base.
 
-**„Данните доказват, че лидерството е привързаност.“** Данните са предимно корелационни и голяма част идва от военна среда [2]. Те подкрепят гледната точка, но не я превръщат в установен факт за всяка организация.
+**"The data prove that leadership is attachment."** The data are mostly correlational, and much of them come from a military setting [2]. They support the view but do not make it an established fact for every organization.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: какво от шестте измерения зависи от ръководителя; колко отзивчив и предвидим е той; какъв модел носи подчиненият; има ли поправяне след разрив.
+For each situation, ask: which of the six dimensions depend on the manager; how responsive and predictable they are; what model the subordinate brings; is there repair after a rupture.
 
-**Ситуация 1 (решена).** Програмистът от началото на урока. Същото изречение от колега не го тревожи, а от ръководителя го държи буден вечерта.
+**Situation 1 (worked).** The developer from the start of the lesson. The same sentence from a colleague does not bother him; from his manager it keeps him up at night.
 
-*Прочит.* От колегата изречението е коментар по кода. Колегата не определя влиянието, оценката, заплащането или бъдещето му. От ръководителя изречението идва от човек, който определя почти всички измерения на оценката за безопасност. Нервната система не оценява само съдържанието, а и какво то казва за състоянието на отношението, от което зависи всичко останало. Неяснотата, какво е искал да каже, добавя и несигурност. Вечерното превъртане е опит да разчете сигнала. Това не е свръхчувствителност, а реакция на структурата на отношението.
+*Reading.* From the colleague the sentence is a comment on the code. The colleague does not determine his influence, evaluation, pay or future. From the manager the sentence comes from someone who determines almost all the dimensions of the safety evaluation. The nervous system evaluates not only the content but what it says about the state of the relationship on which everything else depends. The ambiguity of what she meant adds uncertainty. The evening replay is an attempt to decode the signal. This is not oversensitivity but a reaction to the structure of the relationship.
 
-**Ситуация 2.** Нов ръководител поема екип. Той е компетентен и справедлив, но говори малко и рядко дава обратна връзка. Предишният ръководител е бил емоционален и понякога остър, но винаги е бил ясен. След три месеца екипът казва, че се чувства по-несигурен отпреди.
+**Situation 2.** A new manager takes over a team. He is competent and fair, but says little and rarely gives feedback. The previous manager was emotional and sometimes sharp, but always clear. After three months the team says it feels less secure than before.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Предишният ръководител е бил понякога остър, но предвидим: екипът е знаел как да го чете. Новият не дава сигнали, т.е. нервната система няма от какво да разбере състоянието на отношението. Липсата на сигнали от фигурата, която събира всички измерения, се оценява като несигурност (Lesson 022, отзивчивост на публиката). Справедливостта и компетентността не компенсират тази липса, защото привързаността се основава на отзивчивост и предвидимост, а не само на добри решения.
+The previous manager was sometimes sharp but predictable: the team knew how to read him. The new one gives no signals, so the nervous system has nothing from which to work out the state of the relationship. The absence of signals from the figure in whom all the dimensions come together is evaluated as uncertainty (Lesson 022, responsiveness of the audience). Fairness and competence do not make up for this absence, because attachment rests on responsiveness and predictability, not only on good decisions.
 
 </details>
 
-**Ситуация 3.** Двама членове на един екип описват един и същи ръководител по противоположен начин. Единият казва: „Винаги мога да отида при него.“ Другият казва: „Не искам да го безпокоя, справям се сам.“ Ръководителят се държи еднакво с двамата.
+**Situation 3.** Two members of one team describe the same manager in opposite ways. One says: "I can always go to him." The other says: "I don't want to bother him; I manage on my own." The manager behaves the same way with both.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Поведението на ръководителя е същото, но двамата го четат през различни модели. Първият очаква отзивчивост и я намира. Вторият носи модел, в който зависимостта е рискова, и предпочита дистанцията. Това не означава, че вторият има проблем или че ръководителят е лош. Означава, че едно и също поведение се прочита различно от различни нервни системи. Вторият рискува да не поиска помощ навреме.
+The manager's behavior is the same, but the two read it through different models. The first expects responsiveness and finds it. The second brings a model in which dependence is risky and prefers distance. This does not mean the second has a problem or that the manager is bad. It means that the same behavior is read differently by different nervous systems. The second risks not asking for help in time.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какви са двете функции на фигурата на привързаност и как се проявяват в работата?</summary>
+<summary>1. What are the two functions of an attachment figure, and how do they show up at work?</summary>
 
-Сигурно убежище (някой, при когото да се върнеш, когато е трудно) и сигурна основа (някой, чието присъствие позволява да изследваш и рискуваш). В работата: ръководител, при когото може да отидеш с проблем, и ръководител, при когото може да опиташ ново нещо без страх.
-
-</details>
-
-<details>
-<summary>2. Какво показват изследванията с военните офицери за стила на привързаност на ръководителя?</summary>
-
-Офицерите с избягващ стил по-рядко са възприемани като източник на сигурност, а войниците им имат по-слабо социално-емоционално функциониране и по-лошо психично здраве по-късно. Офицерите с тревожен стил имат по-егоцентрични мотиви и по-слаби лидерски качества в задачите, а войниците им се справят по-слабо със задачите.
+Safe haven (someone to return to when things are hard) and secure base (someone whose presence makes it possible to explore and take risks). At work: a manager you can go to with a problem, and a manager with whom you can try something new without fear.
 
 </details>
 
 <details>
-<summary>3. Защо отношението с ръководителя се различава структурно от отношението с колега?</summary>
+<summary>2. What do the studies with military officers show about a leader's attachment style?</summary>
 
-Защото в ръководителя се събират почти всички измерения на оценката за безопасност: влиянието, предвидимостта, оценката, признанието, възможността да спреш, ресурсите. Никой колега не съчетава всичко това.
-
-</details>
-
-<details>
-<summary>4. Ръководител казва: „Аз съм справедлив и компетентен, защо хората не се чувстват сигурни с мен?“ Какво може да липсва?</summary>
-
-Отзивчивост и предвидимост на сигналите. Привързаността се основава на това дали фигурата е достъпна и ясна в моментите на нужда, не само на качеството на решенията. Ръководител, който дава малко сигнали, оставя нервната система на подчинените без информация за състоянието на отношението.
+Officers with an avoidant style were less often perceived as a source of security, and their soldiers had weaker socio-emotional functioning and poorer mental health later. Officers with an anxious style had more self-centered motives and weaker task-oriented leadership, and their soldiers performed worse on tasks.
 
 </details>
 
 <details>
-<summary>5. Защо смяната на прекия ръководител може да е по-голяма промяна от смяна на целия екип?</summary>
+<summary>3. Why is the relationship with the manager structurally different from the relationship with a colleague?</summary>
 
-Защото ръководителят е фигурата, която събира почти всички измерения. Новият човек на тази позиция означава, че нервната система трябва да научи отначало какво да очаква по всички тях едновременно.
+Because almost all the dimensions of the safety evaluation come together in the manager: influence, predictability, evaluation, recognition, the ability to stop, resources. No colleague combines all of this.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. A manager says: "I'm fair and competent, so why don't people feel secure with me?" What might be missing?</summary>
 
-Прекият ръководител не е просто колега с повече отговорности. В него се събират почти всички измерения на оценката за безопасност: влиянието, предвидимостта, оценката, признанието, възможността да спреш и ресурсите. Тази структура на зависимост прилича на най-ранните отношения и активира системата на привързаност, която търси сигурно убежище и сигурна основа. Изследванията, предимно корелационни и от военна среда, свързват стила на привързаност на ръководителя с това дали той може да бъде източник на сигурност и със състоянието на подчинените. Всеки носи в това отношение своя ранен модел, затова едно и също поведение на ръководителя се чете различно от различни хора.
+Responsiveness and predictable signals. Attachment rests on whether the figure is available and clear in moments of need, not only on the quality of decisions. A manager who gives few signals leaves subordinates' nervous systems without information about the state of the relationship.
 
-**Следва:** Lesson 027 — Keeping a Straight Face: The Cost of Suppression. Какво се случва, когато реакцията към ръководителя, клиента или колегата трябва да остане скрита.
+</details>
+
+<details>
+<summary>5. Why can a change of direct manager be a bigger change than a change of the whole team?</summary>
+
+Because the manager is the figure in whom almost all the dimensions come together. A new person in that position means the nervous system has to learn from scratch what to expect on all of them at once.
+
+</details>
+
+## In brief
+
+The direct manager is not just a colleague with more responsibilities. Almost all the dimensions of the safety evaluation come together in them: influence, predictability, evaluation, recognition, the ability to stop and resources. This structure of dependence resembles the earliest relationships and activates the attachment system, which seeks a safe haven and a secure base. Research, mostly correlational and from military settings, links a leader's attachment style with whether they can be a source of security and with the state of their subordinates. Everyone brings their early model into this relationship, which is why the same manager behavior is read differently by different people.
+
+**Next:** Lesson 027 — Keeping a Straight Face: The Cost of Suppression. What happens when the reaction to a manager, client or colleague has to stay hidden.
 
 ---
 
-## Източници
+## Sources
 
 1. Popper M, Mayseless O (2003). Back to basics: applying a parenting perspective to transformational leadership. *The Leadership Quarterly*, 14(1), 41–65.
 2. Davidovitz R, Mikulincer M, Shaver PR, Izsak R, Popper M (2007). Leaders as attachment figures: leaders' attachment orientations predict leadership-related mental representations and followers' performance and mental health. *Journal of Personality and Social Psychology*, 93(4), 632–650. DOI: [10.1037/0022-3514.93.4.632](https://doi.org/10.1037/0022-3514.93.4.632)

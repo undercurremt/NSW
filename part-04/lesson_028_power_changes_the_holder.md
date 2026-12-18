@@ -1,160 +1,160 @@
 # Lesson 028 — Power Changes the One Who Holds It
 
-**Основна концепция:** Властта и този, който я държи  
-**Основа от NSS:** [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit), [NSS 081 — Social Signals and the Body](https://undercurremt.github.io/NSS/#/part-10/lesson_081_social_signals_and_the_body)  
-**Предпоставки:** Lesson 023 — Status and Hierarchy  
-**Свързани уроци:** Lessons 024, 026, 027
+**Core concept:** Power and the person who holds it  
+**Foundation in NSS:** [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit), [NSS 081 — Social Signals and the Body](https://undercurremt.github.io/NSS/#/part-10/lesson_081_social_signals_and_the_body)  
+**Prerequisites:** Lesson 023 — Status and Hierarchy  
+**Related lessons:** Lessons 024, 026, 027
 
 ---
 
-> **Водещ въпрос:** Как позицията на власт променя вниманието към другите и поведението на самия човек?
+> **Guiding question:** How does a position of power change attention to others and the behavior of the person who holds it?
 
-**Къде сме.** Уроците от тази част гледаха отдолу нагоре: какво регистрира нервната система на човека, когато е оценяван, когато е по-ниско в йерархията, когато трябва да говори пред по-силния. Този урок обръща посоката. Измеренията са същите, **безопасност сред хората** и **влияние**, но този път ги гледаме от позицията на човека, който има власт. Ще видим, че същата оценка за безопасност, която натоварва отдолу, променя и поведението отгоре.
+**Where we are.** The lessons in this part looked from the bottom up: what a person's nervous system registers when they are evaluated, when they are lower in the hierarchy, when they have to speak up to someone more powerful. This lesson reverses the direction. The dimensions are the same, **safety among people** and **influence**, but this time we look at them from the position of the person who has power. We will see that the same safety evaluation that weighs on people lower down also changes behavior at the top.
 
-## 1. Новият ръководител
+## 1. The new team lead
 
-Инженерка е повишена за ръководител на екипа, в който е работила три години. Като колега е била известна с това, че забелязва кога някой се затруднява, и пита. Година по-късно бивши колеги казват, че „се е променила“: взима решения бързо, прекъсва, рядко пита как са хората. Тя не вижда промяна. Смята, че просто има повече работа.
+An engineer is promoted to lead the team she has worked in for three years. As a colleague she was known for noticing when someone was struggling, and asking. A year later former colleagues say she "has changed": she makes decisions quickly, interrupts, rarely asks how people are. She sees no change. She thinks she simply has more work.
 
-Обичайното обяснение е, че „властта развращава“ или че „тя винаги си е била такава, просто сега се вижда“. И двете обяснения са за характера. Има и трето, което е за позицията.
+The usual explanation is that "power corrupts" or that "she was always like that; now it just shows". Both explanations are about character. There is a third, which is about position.
 
-## 2. Механизмът: подход и задържане
+## 2. The mechanism: approach and inhibition
 
-Теорията за подхода и задържането, предложена през 2003 г., се опитва да обедини много наблюдения за това как властта променя поведението [1]. Тя определя властта като способността да променяш състоянието на другите, като даваш или отнемаш ресурси или налагаш наказания. Това е различно от статуса, който е уважението, давано от другите (Lesson 023).
+The approach–inhibition theory, proposed in 2003, tries to unify many observations about how power changes behavior [1]. It defines power as the ability to change others' states by giving or withholding resources or administering punishments. This is different from status, which is the respect given by others (Lesson 023).
 
-Теорията прави следното предположение. Високата власт поставя човека в среда с много възможности, свобода и малко социални ограничения. Това активира системата на **подхода** (NSS 063): повече положителни емоции, повече внимание към възможностите и наградите, по-бързо и по-автоматично мислене, по-малко задържане в поведението. Ниската власт поставя човека в среда със заплахи, наказания и ограничения. Това активира системата на **задържането**: повече негативни емоции, повече внимание към заплахите и към интересите и целите на другите, по-внимателно и контролирано мислене, по-задържано поведение.
+The theory makes the following proposal. High power places a person in an environment with many opportunities, freedom and few social constraints. This activates the **approach** system (NSS 063): more positive emotion, more attention to opportunities and rewards, faster and more automatic thinking, less inhibited behavior. Low power places a person in an environment of threats, punishments and constraints. This activates the **inhibition** system: more negative emotion, more attention to threats and to the interests and goals of others, more careful and controlled thinking, more inhibited behavior.
 
-Метаанализ от 2025 г. е най-пълната проверка на теорията досега: над 1700 ефекта от над 800 извадки с близо 270 хиляди участници [2]. Основните предположения се потвърждават: властта е свързана с повече положителни емоции и насоченост към целите и възможностите, ниската власт с повече негативни емоции и предпазливост. Метаанализът добавя и нещо ново: промяната в емоциите обяснява поведението по-добре от промяната в мисленето. Властта увеличава вниманието към наградите повече, отколкото намалява вниманието към заплахите.
+A 2025 meta-analysis is the most complete test of the theory so far: over 1,700 effects from over 800 samples with nearly 270,000 participants [2]. The main proposals are confirmed: power is associated with more positive emotion and orientation toward goals and opportunities, low power with more negative emotion and caution. The meta-analysis also adds something new: the change in emotion explains behavior better than the change in thinking. Power increases attention to rewards more than it reduces attention to threats.
 
-**Вниманието към другите.** Едно от най-цитираните изследвания в тази област твърди, че властта намалява способността да се вземе гледната точка на другия [3]. В един от опитите хора, подготвени да се чувстват с власт, рисуват буквата Е на челото си по-често така, че да може да се прочете от тях самите, а не от човек срещу тях. Този конкретен резултат обаче не се потвърждава при голямо повторно изследване в много лаборатории [4]. Затова твърдението, че властта намалява вниманието към гледната точка на другия, трябва да се приема с внимание: общата насока е в съгласие с теорията, но най-известното доказателство за нея не е стабилно.
+**Attention to others.** One of the most cited studies in this area claims that power reduces the ability to take another person's perspective [3]. In one of the experiments, people primed to feel powerful drew the letter E on their forehead more often so that it read correctly from their own point of view rather than for someone facing them. This particular result, however, was not confirmed in a large multi-lab replication [4]. So the claim that power reduces attention to others' perspective should be treated with caution: the general direction fits the theory, but its best-known evidence is not robust.
 
-## 3. Логиката: властта отговаря на въпросите отдолу
+## 3. The logic: power answers the questions asked from below
 
-*Тук тълкуваме.* Погледни шестте измерения от позицията на човека с власт. **Влиянието** е голямо: действията му променят изхода. **Предвидимостта** е по-голяма: той научава първи и често сам решава какво предстои. **Безопасността сред хората** изглежда по-сигурна: другите зависят от него, а не той от тях. Оценката е по-рядко насочена към него от хората наоколо (макар да идва отгоре, от неговите ръководители).
+*Here we interpret.* Look at the six dimensions from the position of the person with power. **Influence** is high: their actions change the outcome. **Predictability** is higher: they find out first and often decide themselves what is coming. **Safety among people** seems more secure: others depend on them, not they on others. Evaluation from the people around them is less often aimed at them (although it comes from above, from their own managers).
 
-Нервната система, която получава тези отговори, има по-малко причини да бъде бдителна. Тя не трябва да следи внимателно настроението на другите, защото нейната безопасност не зависи от тях толкова, колкото тяхната зависи от нея. Вниманието се освобождава и се насочва към целите и възможностите. Това е подходът.
+A nervous system that receives these answers has fewer reasons to be vigilant. It does not need to track others' moods closely, because its safety does not depend on them as much as theirs depends on it. Attention is freed and goes to goals and opportunities. That is approach.
 
-Отдолу ситуацията е обратна. Човекът с по-малко власт трябва да следи човека с повече, защото оттам идва голяма част от влиянието, предвидимостта и сигурността му (Lesson 026). Затова вниманието е асиметрично: **по-слабият знае повече за по-силния, отколкото по-силният за по-слабия**.
+From below the situation is reversed. The person with less power has to track the person with more, because much of their influence, predictability and security comes from there (Lesson 026). That is why attention is asymmetric: **the weaker party knows more about the stronger than the stronger knows about the weaker**.
 
-Това обяснява промяната на инженерката без нужда от промяна в характера. Като колега тя е била в позиция, в която вниманието към другите е било част от нейната собствена безопасност. Като ръководител вече не е. Нервната ѝ система не е решила да спре да забелязва. Тя просто е спряла да има нужда да забелязва, а вниманието отива там, където са целите.
+This explains the engineer's change without any need for a change of character. As a colleague, she was in a position in which attention to others was part of her own safety. As a team lead, it no longer is. Her nervous system has not decided to stop noticing. It has simply stopped needing to notice, and attention goes where the goals are.
 
-Това има и последица за информацията. Ръководителят, чиято нервна система е в подход, говори по-бързо, решава по-бързо, прекъсва. Хората отдолу, в задържане, говорят по-малко (Lesson 024). Колкото повече власт има човек, толкова по-малко информация отдолу стига до него, и толкова по-малко той забелязва, че не стига.
+This also has a consequence for information. A manager whose nervous system is in approach speaks faster, decides faster, interrupts. The people below, in inhibition, speak less (Lesson 024). The more power a person has, the less information from below reaches them, and the less they notice that it is not reaching them.
 
-## 4. Какво решава как властта променя човека
+## 4. What decides how power changes a person
 
-**Колко сигурна е властта.** Сигурната власт активира подхода. Застрашената власт, например в нестабилна йерархия, може да активира защитна мобилизация (Lesson 023).
+**How secure the power is.** Secure power activates approach. Threatened power, for example in an unstable hierarchy, can activate defensive mobilization (Lesson 023).
 
-**Колко зависи от другите.** Ръководител, чиито резултати зависят видимо от екипа, има причина да следи хората. Ръководител, чиито резултати изглеждат независими, няма.
+**How much they depend on others.** A manager whose results visibly depend on the team has a reason to track people. A manager whose results seem independent does not.
 
-**Отговорността.** Когато последиците от решенията засягат видимо другите и отношенията са близки, вниманието на човека с власт има причина да остане към тях. Власт, която се преживява като отговорност за другите, а не като свобода от тях, вероятно не води към същото поведение.
+**Responsibility.** When the consequences of decisions visibly affect others and relationships are close, the attention of the person with power has a reason to stay on them. Power experienced as responsibility for others rather than freedom from them probably does not lead to the same behavior.
 
-**Какъв е човекът.** Авторите на метаанализа от 2025 г. обобщават, че властта усилва поведението и склонностите, които човекът вече има [2]. Тя не създава нов човек, а прави по-видим съществуващия.
+**What the person is like.** The authors of the 2025 meta-analysis conclude that power amplifies the behavior and tendencies a person already has [2]. It does not create a new person; it makes the existing one more visible.
 
-**Обратната връзка отгоре.** Ръководителят на средно ниво е едновременно с власт спрямо екипа и с по-малко власт спрямо своите ръководители. Нервната му система превключва между подход и задържане според това с кого говори.
+**Feedback from above.** A middle manager has power over the team and less power relative to their own managers. Their nervous system switches between approach and inhibition depending on who they are talking to.
 
-**Продължителността.** Колкото по-дълго човек е в позиция на власт, толкова повече подходът става навик (NSS 063).
+**Duration.** The longer a person is in a position of power, the more approach becomes a habit (NSS 063).
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Не съм се променил“ обикновено е искрено.** Промяната е във вниманието, а вниманието не забелязва какво не забелязва. Човекът с власт не вижда, че вижда по-малко.
+**"I haven't changed" is usually sincere.** The change is in attention, and attention does not notice what it does not notice. The person with power does not see that they see less.
 
-**Ръководителите научават последни.** Асиметрията на вниманието и мълчанието отдолу се събират. Лошите новини стигат до върха късно и смекчени.
+**Managers find out last.** The asymmetry of attention and silence from below add up. Bad news reaches the top late and softened.
 
-**Едно и също изречение има различен смисъл отгоре и отдолу.** Ръководител, който казва „помисли пак“, има предвид съвет. Служителят чува оценка. Ръководителят не усеща тежестта на думите си, защото не е в позицията, в която те тежат (Lesson 026).
+**The same sentence means different things above and below.** A manager who says "think about it again" means advice. The employee hears evaluation. The manager does not feel the weight of their words, because they are not in the position in which those words weigh (Lesson 026).
 
-**Повишението от екипа е особено трудно.** Бившите колеги помнят как човекът е бил внимателен. Те забелязват промяната веднага. Самият той я забелязва последен.
+**Promotion from within the team is especially hard.** Former colleagues remember how attentive the person was. They notice the change immediately. The person notices it last.
 
-**Средните ръководители превключват.** Същият човек може да е бърз и решителен с екипа си и предпазлив и мълчалив пред своя директор. Това не е двуличие. Това е нервна система, която отговаря на различни позиции.
+**Middle managers switch.** The same person can be fast and decisive with their team and cautious and quiet in front of their director. This is not two-facedness. It is a nervous system responding to different positions.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре властта рядко се усеща като власт. Тя се усеща като яснота, бързина, увереност, като нетърпение към бавните, като раздразнение, когато хората не разбират веднага. Понякога като изненада, когато научиш, че някой в екипа е бил недоволен от месеци.
+From the inside, power is rarely felt as power. It feels like clarity, speed, confidence, impatience with the slow, irritation when people don't get it right away. Sometimes it feels like surprise when you learn that someone on the team has been unhappy for months.
 
-Отвън се вижда като прекъсване, бързи решения без питане, по-малко въпроси за хората, по-силна насоченост към резултатите, шеги, които другите не намират смешни, но се смеят. А около човека: по-малко възражения, повече съгласие, информация, която идва вече подредена.
+From outside it shows as interrupting, quick decisions without asking, fewer questions about people, a stronger focus on results, jokes others don't find funny but laugh at. And around the person: fewer objections, more agreement, information that arrives already tidied up.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Властта развращава.“** Механизмът не е морален. Позицията променя вниманието и емоциите. Резултатът може да е лош, но той не е избор на характера.
+**"Power corrupts."** The mechanism is not moral. Position changes attention and emotion. The result can be bad, but it is not a choice of character.
 
-**„Хората с власт не ги е грижа за другите.“** Грижата и вниманието са различни неща. Човек може да е загрижен и все пак да забелязва по-малко, защото позицията му не изисква да забелязва.
+**"People with power don't care about others."** Care and attention are different things. A person can care and still notice less, because their position does not require them to notice.
 
-**„Доказано е, че властта намалява способността за емпатия.“** Най-известното изследване не се потвърждава при повторение [4]. Общата насока е в съгласие с теорията, но конкретното твърдение не е установено.
+**"It's proven that power reduces empathy."** The best-known study did not hold up on replication [4]. The general direction fits the theory, but the specific claim has not been established.
 
-**„Това важи само за големите шефове.“** Механизмът е за относителната власт във всяко отношение: ръководител на екип, старши колега, човек, който решава приоритетите.
+**"This applies only to big bosses."** The mechanism concerns relative power in any relationship: a team lead, a senior colleague, the person who sets priorities.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: кой има власт в отношението; как позицията отговаря на измеренията за него; накъде е насочено вниманието му; каква информация не стига до него.
+For each situation, ask: who has power in the relationship; how does the position answer the dimensions for them; where is their attention directed; what information is not reaching them.
 
-**Ситуация 1 (решена).** Инженерката от началото на урока. Като колега е забелязвала кога някой се затруднява. Като ръководител взима решения бързо, прекъсва и рядко пита. Не вижда промяна.
+**Situation 1 (worked).** The engineer from the start of the lesson. As a colleague she noticed when someone was struggling. As a team lead she makes decisions quickly, interrupts and rarely asks. She sees no change.
 
-*Прочит.* Позицията ѝ е отговорила различно на измеренията. Като колега вниманието към другите е било част от собствената ѝ безопасност: тя е зависела от отношенията на равни. Като ръководител тя има повече влияние, предвидимост и сигурност сред хората, а другите зависят от нея. Нервната ѝ система е преминала към подход: насоченост към целите, бързина, по-малко задържане. Вниманието към хората не е изчезнало по избор, а е престанало да бъде нужно за нейната безопасност. Едновременно с това екипът, сега в задържане, ѝ казва по-малко. Затова тя не забелязва промяната: и вниманието ѝ, и информацията, която получава, са се променили в една посока.
+*Reading.* Her position answered the dimensions differently. As a colleague, attention to others was part of her own safety: she depended on relationships among equals. As a team lead she has more influence, predictability and security among people, and others depend on her. Her nervous system has moved to approach: focus on goals, speed, less inhibition. Attention to people did not disappear by choice; it stopped being necessary for her safety. At the same time the team, now in inhibition, tells her less. That is why she does not notice the change: both her attention and the information she receives have shifted in the same direction.
 
-**Ситуация 2.** Директор на отдел е известен с това, че на срещите с екипа си говори бързо и прекъсва, а на срещите с изпълнителния директор е мълчалив и предпазлив. Екипът му го смята за двуличен.
+**Situation 2.** A department head is known for speaking fast and interrupting in meetings with his team, and for being quiet and cautious in meetings with the CEO. His team considers him two-faced.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Директорът е в две различни позиции. С екипа той има власт: подход, бързина, малко задържане. С изпълнителния директор той е по-ниско: задържане, внимание към заплахите, предпазливост. Нервната му система отговаря на позицията във всяко отношение. Това не е съзнателна игра, а превключване между два режима. Екипът го вижда само отдолу и в двата режима, затова тълкува разликата като характер.
+The director is in two different positions. With the team he has power: approach, speed, little inhibition. With the CEO he is lower: inhibition, attention to threats, caution. His nervous system responds to the position in each relationship. This is not a conscious game but switching between two modes. His team sees him from below in both modes, so it interprets the difference as character.
 
 </details>
 
-**Ситуация 3.** Основател на стартъп казва, че „винаги иска да чуе лошите новини“. Служителите му казват, че е по-лесно да оправят проблема сами, преди той да разбере. Основателят научава за повечето проблеми, след като са решени.
+**Situation 3.** A startup founder says he "always wants to hear the bad news". His employees say it is easier to fix a problem themselves before he finds out. The founder learns about most problems after they have been solved.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Поканата за лоши новини е обявена, но цената на изказването е преценена отдолу (Lesson 024). От позицията на основателя, в подход, лошата новина е просто информация. От позицията на служителите, в задържане, тя е излагане на оценка пред човека, който определя всичко. Асиметрията на вниманието прави така, че основателят не усеща цената, която те усещат. Резултатът е, че информацията не стига до него, а той не забелязва, че не стига.
+The invitation to bring bad news is announced, but the cost of speaking up is judged from below (Lesson 024). From the founder's position, in approach, bad news is just information. From the employees' position, in inhibition, it is exposure to evaluation in front of the person who determines everything. The asymmetry of attention means the founder does not feel the cost they feel. The result is that the information does not reach him, and he does not notice that it does not.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Как теорията за подхода и задържането описва ефекта на високата и ниската власт?</summary>
+<summary>1. How does the approach–inhibition theory describe the effect of high and low power?</summary>
 
-Високата власт активира подхода: повече положителни емоции, внимание към възможностите и наградите, по-бързо и автоматично мислене, по-малко задържане. Ниската власт активира задържането: повече негативни емоции, внимание към заплахите и към другите, по-контролирано мислене, по-задържано поведение.
-
-</details>
-
-<details>
-<summary>2. Какво добавя метаанализът от 2025 г. към теорията?</summary>
-
-Потвърждава основните предположения и показва, че промяната в емоциите обяснява поведението по-добре от промяната в мисленето. Властта увеличава вниманието към наградите повече, отколкото намалява вниманието към заплахите.
+High power activates approach: more positive emotion, attention to opportunities and rewards, faster and more automatic thinking, less inhibition. Low power activates inhibition: more negative emotion, attention to threats and to others, more controlled thinking, more inhibited behavior.
 
 </details>
 
 <details>
-<summary>3. Защо твърдението, че властта намалява способността да вземеш гледната точка на другия, трябва да се приема с внимание?</summary>
+<summary>2. What does the 2025 meta-analysis add to the theory?</summary>
 
-Защото най-известният опит, с буквата Е на челото, не се потвърждава при голямо повторно изследване в много лаборатории. Общата насока е в съгласие с теорията, но конкретното доказателство не е стабилно.
-
-</details>
-
-<details>
-<summary>4. Какво е асиметрията на вниманието и защо тя следва от оценката за безопасност?</summary>
-
-По-слабият знае повече за по-силния, отколкото по-силният за по-слабия. Безопасността на по-слабия зависи от по-силния, затова той трябва да го следи. Безопасността на по-силния зависи по-малко от по-слабия, затова вниманието му отива към целите.
+It confirms the main proposals and shows that the change in emotion explains behavior better than the change in thinking. Power increases attention to rewards more than it reduces attention to threats.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Не съм се променил, просто имам повече работа.“ Защо може да е прав и да греши едновременно?</summary>
+<summary>3. Why should the claim that power reduces the ability to take another's perspective be treated with caution?</summary>
 
-Прав е, че не е решил да се промени и че характерът му е същият. Греши, защото позицията е променила вниманието и емоциите му, а вниманието не забелязва какво не забелязва. Едновременно с това екипът му казва по-малко, така че той няма откъде да види промяната.
+Because the best-known experiment, with the letter E on the forehead, was not confirmed in a large multi-lab replication. The general direction fits the theory, but the specific evidence is not robust.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. What is the asymmetry of attention, and why does it follow from the safety evaluation?</summary>
 
-Властта е способността да променяш състоянието на другите чрез ресурси и наказания. От позицията на власт измеренията на оценката за безопасност получават благоприятни отговори: повече влияние, предвидимост и сигурност сред хората. Нервната система преминава към подход: насоченост към целите и възможностите, повече положителни емоции, по-малко задържане. Метаанализ с близо 270 хиляди участници потвърждава тази насока и показва, че емоциите водят поведението повече от мисленето. Твърдението, че властта намалява вниманието към гледната точка на другия, е в съгласие с теорията, но най-известното му доказателство не се потвърждава. Резултатът е асиметрия: по-слабият следи по-силния, по-силният забелязва по-малко и получава по-малко информация, без да вижда, че получава по-малко.
+The weaker party knows more about the stronger than the stronger knows about the weaker. The weaker party's safety depends on the stronger, so they have to track them. The stronger party's safety depends less on the weaker, so their attention goes to goals.
 
-**Следва:** Lesson 029 — Faces in Tiles: What Video Calls Do to Social Signals. Част V разглежда какво става със социалните сигнали, когато срещата се премести на екран.
+</details>
+
+<details>
+<summary>5. A manager says: "I haven't changed; I just have more work." Why can he be both right and wrong?</summary>
+
+He is right that he did not decide to change and that his character is the same. He is wrong because the position has changed his attention and emotions, and attention does not notice what it does not notice. At the same time his team tells him less, so he has no way to see the change.
+
+</details>
+
+## In brief
+
+Power is the ability to change others' states through resources and punishments. From a position of power, the dimensions of the safety evaluation get favorable answers: more influence, predictability and security among people. The nervous system moves to approach: focus on goals and opportunities, more positive emotion, less inhibition. A meta-analysis with nearly 270,000 participants confirms this direction and shows that emotions drive behavior more than thinking does. The claim that power reduces attention to others' perspective fits the theory, but its best-known evidence did not replicate. The result is an asymmetry: the weaker party tracks the stronger, and the stronger notices less and receives less information, without seeing that they receive less.
+
+**Next:** Lesson 029 — Faces in Tiles: What Video Calls Do to Social Signals. Part V looks at what happens to social signals when the meeting moves onto a screen.
 
 ---
 
-## Източници
+## Sources
 
 1. Keltner D, Gruenfeld DH, Anderson C (2003). Power, approach, and inhibition. *Psychological Review*, 110(2), 265–284. DOI: [10.1037/0033-295X.110.2.265](https://doi.org/10.1037/0033-295X.110.2.265)
 2. Sabey TB, Shanklin BC, Colquitt JA, Baer MD (2025). The approach-inhibition theory of power: a meta-analytic test and synthesis. *Psychological Bulletin*, 151(10), 1245–1279. DOI: [10.1037/bul0000500](https://doi.org/10.1037/bul0000500)

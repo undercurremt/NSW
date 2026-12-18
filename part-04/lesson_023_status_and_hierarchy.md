@@ -1,164 +1,164 @@
 # Lesson 023 — Status and Hierarchy
 
-**Основна концепция:** Позиция в групата  
-**Основа от NSS:** [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load), [NSS 090 — Social Threat and Exclusion](https://undercurremt.github.io/NSS/#/part-10/lesson_090_social_threat_and_exclusion)  
-**Предпоставки:** Lesson 022 — Being Evaluated  
-**Свързани уроци:** Lessons 005, 026, 028
+**Core concept:** Position in the group  
+**Foundation in NSS:** [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load), [NSS 090 — Social Threat and Exclusion](https://undercurremt.github.io/NSS/#/part-10/lesson_090_social_threat_and_exclusion)  
+**Prerequisites:** Lesson 022 — Being Evaluated  
+**Related lessons:** Lessons 005, 026, 028
 
 ---
 
-> **Водещ въпрос:** Как мястото в йерархията се отразява на тялото и защо ефектът зависи от това каква е йерархията?
+> **Guiding question:** How does a person's place in the hierarchy affect the body, and why does the effect depend on what kind of hierarchy it is?
 
-**Къде сме.** В Lesson 022 оценката беше събитие: среща, представяне, отчет. Йерархията е оценка, която е вградена в структурата и не приключва. Тя засяга две измерения едновременно: **безопасност сред хората**, защото позицията определя как другите се отнасят към човека, и **влияние**, защото позицията определя върху какво той може да действа. Ще видим, че нервната система реагира не на мястото само по себе си, а на това какво то означава в конкретната йерархия.
+**Where we are.** In Lesson 022 evaluation was an event: a meeting, a presentation, a report. Hierarchy is evaluation built into the structure, and it does not end. It touches two dimensions at once: **safety among people**, because position determines how others treat a person, and **influence**, because position determines what they can act on. We will see that the nervous system reacts not to the position itself but to what it means in a particular hierarchy.
 
-## 1. Две реорганизации
+## 1. Two companies
 
-В първата компания структурата е стабилна от години. Всички знаят кой какво решава, повишенията са редки и предвидими. Служителите на най-ниските нива се оплакват от малкото влияние, но ръководителите на отдели са спокойни.
+In the first company the structure has been stable for years. Everyone knows who decides what; promotions are rare and predictable. Employees at the lowest levels complain about having little influence, but the department heads are calm.
 
-Във втората компания е обявена реорганизация. Ще има по-малко ръководни позиции, но не е ясно кои ще останат. Изведнъж най-напрегнати са не служителите, а самите ръководители на отдели. Те спят зле, конкурират се открито, стават по-остри към екипите си.
+In the second company a reorg has been announced. There will be fewer management positions, but it is not clear which ones will remain. Suddenly the most tense people are not the employees but the department heads themselves. They sleep badly, compete openly and become sharper with their teams.
 
-Обикновено казваме, че „на върха е самотно“ или че „по-ниско е по-тежко“. И двете са верни понякога. Въпросът е кога.
+We usually say that "it's lonely at the top" or that "it's harder at the bottom". Both are sometimes true. The question is when.
 
-## 2. Механизмът: позицията не е само ранг
+## 2. The mechanism: position is not only rank
 
-Дълго време въпросът при животните беше кой е по-стресиран в йерархията: доминиращите или подчинените. Обзор на изследванията при приматите от 2005 г. отговаря, че няма един отговор: зависи каква е йерархията [1]. Когато йерархията е стабилна и доминиращите активно потискат подчинените, най-голямото натоварване е при подчинените. Когато йерархията е нестабилна и позициите се оспорват, натоварването се премества нагоре, при тези, които трябва да защитават мястото си. Обзорът описва и други условия: начинът, по който се поддържа йерархията, и наличието на социална подкрепа за тези отдолу.
+For a long time the question in animal research was who is more stressed in a hierarchy: the dominant or the subordinate. A 2005 review of primate research answers that there is no single answer: it depends on the kind of hierarchy [1]. When the hierarchy is stable and dominant individuals actively suppress subordinates, the greatest load falls on the subordinates. When the hierarchy is unstable and positions are contested, the load moves upward, to those who have to defend their place. The review also describes other conditions: how the hierarchy is maintained and whether those lower down have social support.
 
-При хората най-известните данни идват от британските държавни служители. Изследването „Уайтхол II“ проследява над десет хиляди служители на възраст между 35 и 55 години [2]. Всички са на работа, никой не е беден, всички имат достъп до здравеопазване. Въпреки това здравето им следва **градиент**: всяка по-ниска степен има по-лошо здраве от по-високата над нея. Не само най-ниските нива са засегнати, разликата съществува на всяко стъпало.
+In humans the best-known data come from British civil servants. The Whitehall II study followed over ten thousand civil servants aged 35 to 55 [2]. All were employed, none were poor, all had access to healthcare. Even so, their health followed a **gradient**: each lower grade had worse health than the grade above it. Not only the lowest levels were affected; the difference existed at every step.
 
-Какво обяснява градиента? В Lesson 005 видяхме, че малкият контрол върху работата е факторът, който обяснява най-голяма част от разликата в сърдечните заболявания между по-ниските и по-високите степени [3]. Позицията в йерархията се отразява на тялото до голяма степен чрез влиянието, което тя дава или отнема.
+What explains the gradient? In Lesson 005 we saw that low control over one's work is the factor that explains the largest part of the difference in heart disease between lower and higher grades [3]. A person's position in the hierarchy affects the body largely through the influence it gives or takes away.
 
-Тези изследвания са дългосрочни наблюдения. Те показват връзка, а не доказват причина. Животинските изследвания добавят нещо, което наблюденията не могат: при тях позицията може да бъде променена и последиците проследени.
+These studies are long-term observations. They show association, not proof of cause. Animal research adds something observation cannot: there, position can be changed and the consequences followed.
 
-## 3. Логиката: йерархията е готов отговор на шестте въпроса
+## 3. The logic: hierarchy is a ready-made answer to the six questions
 
-*Тук тълкуваме.* Йерархията може да се разглежда като структура, която предварително отговаря на част от въпросите, които нервната система задава постоянно. Позицията казва на човека колко влияние има, колко е предвидимо какво ще му се случи, колко е изложен на оценка от другите и колко сигурно е мястото му.
+*Here we interpret.* A hierarchy can be seen as a structure that answers in advance part of the questions the nervous system asks all the time. Position tells a person how much influence they have, how predictable what happens to them is, how exposed they are to evaluation by others and how secure their place is.
 
-От това следват двете оси, които видяхме при животните.
+From this follow the two axes we saw in animals.
 
-Първата е **позицията**. По-ниската позиция обикновено означава по-малко влияние, повече оценяване отгоре и по-малко възможност да се откаже нещо. Това обяснява градиента: всяко стъпало надолу отнема малко влияние и добавя малко изложеност.
+The first is **position**. A lower position usually means less influence, more evaluation from above and less ability to refuse something. This explains the gradient: each step down takes away a little influence and adds a little exposure.
 
-Втората е **стабилността**. Стабилната йерархия, дори несправедлива, е предвидима. Нестабилната е несигурна за всички, но най-много за тези, които имат какво да загубят. Когато мястото е под въпрос, позицията престава да бъде ресурс и става залог. Тогава нервната система на човека на върха оценява позицията си като нещо, което може да бъде загубено всеки момент, и мобилизацията става постоянна.
+The second is **stability**. A stable hierarchy, even an unfair one, is predictable. An unstable one is uncertain for everyone, but most of all for those who have something to lose. When the place is in question, position stops being a resource and becomes a stake. Then the nervous system of the person at the top evaluates their position as something that could be lost at any moment, and mobilization becomes constant.
 
-Затова в примера от началото ръководителите в стабилната компания са спокойни, а в реорганизиращата се са най-напрегнати. Позицията им е същата, стабилността ѝ не е.
+That is why, in the example at the start, the managers in the stable company are calm and those in the reorganizing one are the most tense. Their position is the same; its stability is not.
 
-## 4. Какво решава колко тежи позицията
+## 4. What decides how much position weighs
 
-**Влиянието, което позицията дава.** Не самата позиция, а контролът, свързан с нея, обяснява голяма част от ефекта (Lesson 005).
+**The influence the position gives.** Not the position itself but the control attached to it explains much of the effect (Lesson 005).
 
-**Стабилността на йерархията.** В стабилна йерархия натоварването е отдолу. В нестабилна то се премества нагоре, към тези, които защитават мястото си [1].
+**The stability of the hierarchy.** In a stable hierarchy the load is at the bottom. In an unstable one it moves upward, to those defending their place [1].
 
-**Начинът, по който се поддържа.** Йерархия, в която по-високите постоянно напомнят за позицията си чрез оценка, унижение или заплаха, натоварва повече от йерархия, в която позицията означава отговорност, а не превъзходство.
+**How it is maintained.** A hierarchy in which those higher up constantly remind others of their position through evaluation, humiliation or threat weighs more than one in which position means responsibility rather than superiority.
 
-**Подкрепата отдолу.** При животните натоварването на подчинените е по-малко, когато имат съюзници и социални връзки [1]. Колеги, на които човек може да разчита, намаляват натоварването от ниската позиция (Lesson 047).
+**Support lower down.** In animals, the load on subordinates is smaller when they have allies and social bonds [1]. Colleagues a person can rely on reduce the load of a low position (Lesson 047).
 
-**Относителната, не абсолютната позиция.** Градиентът в „Уайтхол II“ съществува при хора, които всички имат сигурна работа [2]. Значение има мястото спрямо другите, не само материалните условия.
+**Relative, not absolute, position.** The gradient in Whitehall II exists among people who all have secure jobs [2]. What matters is the place relative to others, not only material conditions.
 
-**Неформалната йерархия.** В организация с плоска структура йерархията не изчезва, а става неформална: кой има достъп до кого, чие мнение се търси, кой е поканен на срещата. Неформалната йерархия често е по-малко предвидима от формалната.
+**The informal hierarchy.** In an organization with a flat structure, hierarchy does not disappear; it becomes informal: who has access to whom, whose opinion is sought, who is invited to the meeting. The informal hierarchy is often less predictable than the formal one.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**Хората се борят за титли, защото титлата е отговор.** Борбата за наименованието на позицията изглежда дребнава, но титлата е видимият знак на мястото. Тя казва на другите, и на нервната система на самия човек, колко влияние и сигурност има той.
+**People fight over titles because a title is an answer.** Fighting over the name of a position looks petty, but the title is the visible sign of a place. It tells others, and the person's own nervous system, how much influence and security they have.
 
-**Реорганизациите натоварват най-напред средното ниво.** Когато позициите се оспорват, най-голямото натоварване пада върху тези, които имат какво да загубят и не знаят дали ще го загубят. Това често не се вижда, защото хората на тези позиции се очаква да „водят промяната“.
+**Reorgs hit middle management first.** When positions are contested, the greatest load falls on those who have something to lose and do not know whether they will lose it. This often goes unseen, because people in these positions are expected to "lead the change".
 
-**Плоската структура не премахва йерархията.** Тя я прави невидима. Хората продължават да оценяват кой какво решава, но без ясни правила. Това може да добави несигурност, вместо да я намали.
+**A flat structure does not remove hierarchy.** It makes it invisible. People keep evaluating who decides what, but without clear rules. This can add uncertainty instead of reducing it.
 
-**Повишението променя човека и преди да се е случило.** Конкуренцията за една позиция прави йерархията временно нестабилна за всички кандидати. Колеги, които са работили добре заедно, стават предпазливи един към друг. Нервната система е регистрирала, че мястото е залог.
+**A promotion changes people even before it happens.** Competition for one position makes the hierarchy temporarily unstable for all candidates. Colleagues who worked well together become guarded with each other. The nervous system has registered that the place is at stake.
 
-**Малките знаци на позиция се забелязват.** Кой е поканен на срещата, кой е копиран в имейла, на чие мнение се спира разговорът. Тези знаци често тежат повече, отколкото изглежда, защото казват на човека къде е.
+**Small signs of position get noticed.** Who is invited to the meeting, who is cc'd on the email, whose opinion the conversation pauses on. These signs often weigh more than they appear to, because they tell a person where they stand.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Натоварването от позицията рядко се усеща като „натоварва ме ниската ми позиция“. То се усеща като чувствителност към малки знаци на неуважение, като постоянно сравняване с другите, като раздразнение, когато някой друг получава признание, като умора от работа, в която човек не решава нищо.
+The load of a low position is rarely felt as "my low position is weighing on me". It feels like sensitivity to small signs of disrespect, constant comparison with others, irritation when someone else gets recognition, tiredness from work in which one decides nothing.
 
-Натоварването от нестабилна позиция се усеща по друг начин: като постоянна бдителност, като нужда да показваш стойността си, като трудност да делегираш и да признаеш грешка, като усещане, че всяка среща е проверка.
+The load of an unstable position feels different: constant vigilance, a need to prove one's worth, difficulty delegating and admitting mistakes, a sense that every meeting is a test.
 
-Отвън първото се вижда като оттегляне или цинизъм, а второто като конкуренция, контрол и острота.
+From outside, the first shows as withdrawal or cynicism, and the second as competition, control and sharpness.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„По-високо винаги значи по-спокойно.“** Само в стабилна йерархия. При оспорвани позиции натоварването е най-голямо при тези, които имат какво да губят [1].
+**"Higher always means calmer."** Only in a stable hierarchy. When positions are contested, the load is greatest for those who have something to lose [1].
 
-**„Става дума за пари.“** Градиентът съществува при хора, които всички имат сигурна заплата и достъп до здравеопазване [2]. Значение има относителната позиция и свързаното с нея влияние.
+**"It's about money."** The gradient exists among people who all have secure salaries and access to healthcare [2]. What matters is relative position and the influence attached to it.
 
-**„Статус и власт са едно и също.“** Статусът е уважението, което другите дават. Властта е контролът върху ресурсите на другите. Човек може да има едното без другото (Lesson 028).
+**"Status and power are the same thing."** Status is the respect others give. Power is control over others' resources. A person can have one without the other (Lesson 028).
 
-**„Плоската организация е без йерархия.“** Йерархията остава, но става неформална и по-трудно предвидима.
+**"A flat organization has no hierarchy."** The hierarchy remains, but it becomes informal and harder to predict.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: каква е позицията; колко влияние дава тя; стабилна ли е йерархията; кой има какво да загуби.
+For each situation, ask: what is the position; how much influence does it give; is the hierarchy stable; who has what to lose.
 
-**Ситуация 1 (решена).** Ръководителите на отдели от втората компания. Реорганизацията ще намали ръководните позиции, но не е ясно кои. Ръководителите стават остри към екипите си и се конкурират открито.
+**Situation 1 (worked).** The department heads from the second company. The reorg will reduce management positions, but it is not clear which ones. The department heads become sharp with their teams and compete openly.
 
-*Прочит.* Позицията им не се е променила, но е станала нестабилна. Нервната система вече не я оценява като ресурс, а като залог, който може да бъде загубен. Мобилизацията е защитна и постоянна, защото несигурността не приключва. Острата реакция към екипа и конкуренцията с колегите са логични в тази оценка: всяко взаимодействие става възможност да се покаже стойност или да се загуби позиция. Това не е промяна в характера им. Това е промяна в стабилността на йерархията.
+*Reading.* Their position has not changed, but it has become unstable. The nervous system no longer evaluates it as a resource but as a stake that could be lost. Mobilization is defensive and constant, because the uncertainty does not end. The sharp reactions toward the team and the competition with colleagues are logical under this evaluation: every interaction becomes a chance to show value or to lose position. This is not a change in their character. It is a change in the stability of the hierarchy.
 
-**Ситуация 2.** В стартъп без титли и без формални ръководители, решенията се взимат „от екипа“. Нов служител след три месеца казва, че не разбира кой всъщност решава и се чувства по-несигурен, отколкото на предишната си работа в голяма корпорация.
+**Situation 2.** In a startup with no titles and no formal managers, decisions are made "by the team". After three months a new employee says she does not understand who actually decides and feels less secure than at her previous job in a large corporation.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Йерархията съществува, но е неформална: някои мнения тежат повече, някои хора имат достъп до основателите, други нямат. Новият служител не може да прочете правилата, т.е. липсва предвидимост. Не знае колко влияние има, нито кой ще оцени работата му. В корпорацията позицията му е била ниска, но ясна. Тук не е ясна. Несигурността идва не от позицията, а от невъзможността да разбере каква е тя.
+The hierarchy exists, but it is informal: some opinions weigh more, some people have access to the founders, others do not. The new employee cannot read the rules, so predictability is missing. She does not know how much influence she has, or who will evaluate her work. In the corporation her position was low but clear. Here it is not clear. The insecurity comes not from the position but from being unable to work out what it is.
 
 </details>
 
-**Ситуация 3.** Двама колеги, които са работили добре заедно пет години, кандидатстват за една и съща позиция на ръководител. През двата месеца на процеса спират да си споделят информация. Когато единият е избран, другият напуска след половин година.
+**Situation 3.** Two colleagues who have worked well together for five years apply for the same team lead position. During the two months of the process they stop sharing information. When one is chosen, the other leaves six months later.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Процесът прави йерархията между тях временно нестабилна. Позицията става залог за двамата, а информацията става ресурс в конкуренцията. След избора йерархията отново е стабилна, но в нова форма: единият е над другия. За загубилия това означава по-малко влияние и постоянна оценка от човек, който допреди малко е бил равен. Напускането може да е реакция на тази нова позиция, а не на самия избор.
+The process makes the hierarchy between them temporarily unstable. The position becomes a stake for both, and information becomes a resource in the competition. After the decision the hierarchy is stable again, but in a new form: one is above the other. For the one who lost, this means less influence and constant evaluation by someone who until recently was an equal. Leaving may be a reaction to this new position, not to the decision itself.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво показва обзорът на изследванията при животни за въпроса кой е по-стресиран в йерархията?</summary>
+<summary>1. What does the review of animal research show about who is more stressed in a hierarchy?</summary>
 
-Че няма един отговор. В стабилна йерархия, в която доминиращите потискат подчинените, най-натоварени са подчинените. В нестабилна йерархия, в която позициите се оспорват, натоварването се премества към тези, които защитават мястото си. Значение имат и начинът, по който се поддържа йерархията, и наличието на подкрепа.
-
-</details>
-
-<details>
-<summary>2. Какво е социален градиент в здравето и защо „Уайтхол II“ е важно за разбирането му?</summary>
-
-Градиентът означава, че всяко по-ниско стъпало има по-лошо здраве от по-високото над него, а не само най-ниското. „Уайтхол II“ е важно, защото изследва хора, които всички са на работа, имат сигурни заплати и достъп до здравеопазване. Значи разликата не идва от бедност, а от нещо, свързано със самата позиция.
+That there is no single answer. In a stable hierarchy where dominant individuals suppress subordinates, the subordinates carry the most load. In an unstable hierarchy where positions are contested, the load moves to those defending their place. How the hierarchy is maintained and whether there is support also matter.
 
 </details>
 
 <details>
-<summary>3. Кой фактор обяснява най-голяма част от разликата в сърдечните заболявания между степените в „Уайтхол II“?</summary>
+<summary>2. What is the social gradient in health, and why is Whitehall II important for understanding it?</summary>
 
-Малкият контрол върху работата. Позицията се отразява на тялото до голяма степен чрез влиянието, което дава или отнема.
-
-</details>
-
-<details>
-<summary>4. Защо плоската организационна структура може да увеличи несигурността?</summary>
-
-Защото йерархията не изчезва, а става неформална. Хората продължават да оценяват кой решава и кой има влияние, но без ясни правила. Липсва предвидимост.
+The gradient means that each lower step has worse health than the one above it, not only the lowest. Whitehall II is important because it studied people who were all employed, had secure salaries and access to healthcare. So the difference does not come from poverty but from something linked to position itself.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Не разбирам защо се сърдят за титлата, работата и заплатата са същите.“ Как би му обяснил?</summary>
+<summary>3. Which factor explains the largest part of the difference in heart disease between grades in Whitehall II?</summary>
 
-Титлата е видимият знак на позицията. Тя казва на другите и на самия човек колко влияние и сигурност има той. Нервната система реагира на относителната позиция, не само на материалните условия.
+Low control over one's work. Position affects the body largely through the influence it gives or takes away.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why can a flat organizational structure increase uncertainty?</summary>
 
-Йерархията е оценка, вградена в структурата. Тя предварително отговаря на въпросите колко влияние има човекът, колко е изложен на оценка и колко сигурно е мястото му. Изследванията при животни показват, че ефектът на позицията зависи от стабилността на йерархията: в стабилна натоварването е отдолу, в нестабилна то се премества към тези, които защитават мястото си. Изследванията при хора показват градиент в здравето на всяко стъпало, при хора без материални лишения, обяснен до голяма степен с контрола върху работата. Значение имат относителната позиция, влиянието, което тя дава, стабилността ѝ и подкрепата, на която човек може да разчита.
+Because the hierarchy does not disappear; it becomes informal. People keep evaluating who decides and who has influence, but without clear rules. Predictability is missing.
 
-**Следва:** Lesson 024 — Speaking Up: The Perceived Risk of Being Heard. Какво регистрира нервната система, преди човек да реши да каже нещо пред по-високия в йерархията.
+</details>
+
+<details>
+<summary>5. A manager says: "I don't understand why they're upset about the title; the job and the salary are the same." How would you explain it?</summary>
+
+The title is the visible sign of a position. It tells others and the person themselves how much influence and security they have. The nervous system reacts to relative position, not only to material conditions.
+
+</details>
+
+## In brief
+
+Hierarchy is evaluation built into the structure. It answers in advance how much influence a person has, how exposed they are to evaluation and how secure their place is. Animal research shows that the effect of position depends on the stability of the hierarchy: in a stable one the load is at the bottom; in an unstable one it moves to those defending their place. Human research shows a health gradient at every step among people without material deprivation, explained largely by control over work. What matters is relative position, the influence it gives, its stability and the support a person can rely on.
+
+**Next:** Lesson 024 — Speaking Up: The Perceived Risk of Being Heard. What the nervous system registers before a person decides to say something to someone higher in the hierarchy.
 
 ---
 
-## Източници
+## Sources
 
 1. Sapolsky RM (2005). The influence of social hierarchy on primate health. *Science*, 308(5722), 648–652. DOI: [10.1126/science.1106477](https://doi.org/10.1126/science.1106477)
 2. Marmot MG, Davey Smith G, Stansfeld S, Patel C, North F, Head J, et al. (1991). Health inequalities among British civil servants: the Whitehall II study. *The Lancet*, 337(8754), 1387–1393. DOI: [10.1016/0140-6736(91)93068-K](https://doi.org/10.1016/0140-6736(91)93068-K)

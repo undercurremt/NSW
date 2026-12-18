@@ -1,162 +1,162 @@
 # Lesson 024 — Speaking Up: The Perceived Risk of Being Heard
 
-**Основна концепция:** Психологическа безопасност  
-**Основа от NSS:** [NSS 014 — Neuroception](https://undercurremt.github.io/NSS/#/part-03/lesson_014_neuroception), [NSS 018 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-03/lesson_018_the_defense_cascade), [NSS 088 — Mismatch and Repair](https://undercurremt.github.io/NSS/#/part-10/lesson_088_mismatch_and_repair)  
-**Предпоставки:** Lesson 022 — Being Evaluated  
-**Свързани уроци:** Lessons 018, 023, 047, 048
+**Core concept:** Psychological safety  
+**Foundation in NSS:** [NSS 014 — Neuroception](https://undercurremt.github.io/NSS/#/part-03/lesson_014_neuroception), [NSS 018 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-03/lesson_018_the_defense_cascade), [NSS 088 — Mismatch and Repair](https://undercurremt.github.io/NSS/#/part-10/lesson_088_mismatch_and_repair)  
+**Prerequisites:** Lesson 022 — Being Evaluated  
+**Related lessons:** Lessons 018, 023, 047, 048
 
 ---
 
-> **Водещ въпрос:** Какво регистрира нервната система, преди човек да реши да каже нещо или да замълчи?
+> **Guiding question:** What does the nervous system register before a person decides to say something or stay silent?
 
-**Къде сме.** В Lesson 022 видяхме, че оценката от другите е една от най-силните заплахи, а в Lesson 023, че позицията в йерархията определя колко тежи тя. Този урок разглежда момента, в който човек сам решава дали да се изложи на оценка: когато има нещо за казване. Основното измерение е **безопасност сред хората**. В Lesson 017 и Lesson 018 вече срещнахме психологическата безопасност като условие за учене. Тук ще я разгледаме отблизо, като оценка, която се прави преди всяко изказване.
+**Where we are.** In Lesson 022 we saw that evaluation by others is one of the strongest threats, and in Lesson 023 that position in the hierarchy determines how much it weighs. This lesson looks at the moment when a person decides for themselves whether to expose themselves to evaluation: when they have something to say. The main dimension is **safety among people**. In Lessons 017 and 018 we met psychological safety as a condition for learning. Here we look at it up close, as an evaluation made before every time someone speaks up.
 
-## 1. Срещата, в която всички знаеха
+## 1. The meeting where everyone knew
 
-Екип планира пускането на нова функция. На срещата ръководителят представя графика и пита: „Някакви притеснения?“ Никой не казва нищо. Две седмици по-късно пускането се проваля по причина, която поне трима души са виждали от самото начало. Когато ръководителят пита защо никой не е казал, отговорите са неясни: „не бях сигурен“, „мислех, че вече знаете“, „не исках да спирам срещата“.
+A team is planning the release of a new feature. At the meeting the manager presents the timeline and asks: "Any concerns?" Nobody says anything. Two weeks later the release fails for a reason that at least three people had seen from the very start. When the manager asks why nobody said anything, the answers are vague: "I wasn't sure", "I thought you already knew", "I didn't want to hold up the meeting".
 
-Ръководителят е озадачен. Той е попитал. Вратата му винаги е отворена. Какво още трябва да направи?
+The manager is puzzled. He asked. His door is always open. What more is he supposed to do?
 
-## 2. Механизмът: мълчанието е по подразбиране
+## 2. The mechanism: silence is the default
 
-Изследване от 2003 г. разпитва подробно четиридесет служители в различни организации за случаи, в които са имали притеснение и не са го казали на по-висшестоящ [1]. Повечето имат такива случаи. Темите варират: съмнения в компетентността на колега или ръководител, проблеми в процесите, заплащане, несъгласие с решения. Най-честата причина за мълчанието е страхът да бъдеш видян или наречен по негативен начин, например като „оплакващ се“ или „проблемен“, и така да навредиш на отношенията, от които зависиш.
+A 2003 study interviewed forty employees in various organizations in detail about cases in which they had a concern and did not raise it with someone above them [1]. Most had such cases. The topics varied: doubts about the competence of a colleague or manager, process problems, pay, disagreement with decisions. The most common reason for silence was fear of being seen or labeled negatively, for example as a "complainer" or "troublemaker", and so damaging the relationships one depends on.
 
-Друга поредица от изследвания описва това, което авторите наричат **неявни правила за говорене**: убеждения, които хората приемат за даденост и рядко формулират, за това кога е рисковано да говориш [2]. Например: „не прескачай прекия си ръководител“, „не излагай шефа пред други“, „не говори, ако нямаш готово решение и пълни данни“. Тези правила обясняват мълчанието отвъд това, което обясняват характерът на човека и отношението на конкретния ръководител. Хората мълчат дори за предложения, които биха помогнали на организацията.
+Another series of studies describes what the authors call **implicit voice theories**: beliefs people take for granted and rarely put into words about when it is risky to speak up [2]. For example: "don't go over your boss's head", "don't embarrass the boss in front of others", "don't speak up unless you have a ready solution and complete data". These rules explain silence beyond what a person's character and the attitude of a particular manager explain. People stay silent even about suggestions that would help the organization.
 
-От другата страна стои изследването, което въвежда понятието **психологическа безопасност** в екипите: споделеното убеждение, че в екипа е безопасно да поемеш междуличностен риск [3]. В 51 екипа в производствена компания по-високата психологическа безопасност е свързана с повече поведение на учене (питане, търсене на обратна връзка, говорене за грешки), а то с по-добри резултати. Голям метаанализ на над 130 извадки по-късно потвърждава връзката на психологическата безопасност с говоренето, ученето и резултатите [4].
+On the other side is the study that introduced the concept of **psychological safety** in teams: the shared belief that it is safe to take interpersonal risks in the team [3]. In 51 teams at a manufacturing company, higher psychological safety was associated with more learning behavior (asking, seeking feedback, talking about mistakes), and that in turn with better performance. A large meta-analysis of over 130 samples later confirmed the link between psychological safety and speaking up, learning and performance [4].
 
-## 3. Логиката: асиметрията на изказването
+## 3. The logic: the asymmetry of speaking up
 
-*Тук тълкуваме.* Нека погледнем изказването така, както го оценява нервната система.
+*Here we interpret.* Let us look at speaking up the way the nervous system evaluates it.
 
-**Цената е сигурна, лична и непосредствена.** Изказването излага човека на оценка (Lesson 022). Ако реакцията е негативна, последиците са за него, сега, пред хората, които определят мястото му.
+**The cost is certain, personal and immediate.** Speaking up exposes a person to evaluation (Lesson 022). If the reaction is negative, the consequences are theirs, now, in front of the people who determine their place.
 
-**Ползата е несигурна, обща и отложена.** Може би притеснението е основателно, може би не. Ако е, ползата е за целия екип, по-късно, и често никой няма да помни кой го е казал.
+**The benefit is uncertain, shared and delayed.** Maybe the concern is justified, maybe not. If it is, the benefit goes to the whole team, later, and often nobody will remember who raised it.
 
-При такава асиметрия мълчанието не е слабост на характера. То е изходното решение на система, която оценява непосредствената заплаха за мястото по-силно от отложената обща полза. Изказването изисква тази оценка да бъде преобърната: средата трябва да е показала, че цената е малка.
+With such an asymmetry, silence is not a weakness of character. It is the default decision of a system that weighs the immediate threat to one's place more heavily than the delayed shared benefit. Speaking up requires this evaluation to be reversed: the environment has to have shown that the cost is small.
 
-Как нервната система разбира колко е цената? Не от обявеното, а от сигналите (NSS 014). Тя чете лицето и тона на човека, който пита. Тя помни какво е станало с последния, който е казал нещо неудобно. Тя наблюдава не само собствения си опит, а и чуждия: един колега, публично отрязан преди година, може да е достатъчен за целия екип.
+How does the nervous system work out the cost? Not from what is announced, but from signals (NSS 014). It reads the face and tone of the person asking. It remembers what happened to the last person who said something inconvenient. It observes not only its own experience but others' too: one colleague publicly shut down a year ago may be enough for the whole team.
 
-Затова въпросът „Някакви притеснения?“ не променя много. Той е обявена покана. Нервната система оценява дали поканата е реална по това, което се случва след изказване. И ако реакцията е била негативна, значение има дали след това е имало поправяне на отношението (NSS 088).
+That is why the question "Any concerns?" changes little. It is an announced invitation. The nervous system judges whether the invitation is real by what happens after someone speaks up. And if the reaction was negative, what matters is whether the relationship was repaired afterward (NSS 088).
 
-Когато оценката е, че рискът е голям, а изказването все пак е поискано директно, понякога се случва нещо друго: празнота, загуба на мисълта, кратко замръзване (NSS 018). Човекът е имал какво да каже, но в момента не може.
+When the evaluation is that the risk is high, yet speaking up is asked for directly, something else sometimes happens: a blank, losing one's train of thought, a brief freeze (NSS 018). The person had something to say but cannot say it in the moment.
 
-## 4. Какво решава дали човек ще говори
+## 4. What decides whether a person will speak up
 
-**Как е реагирано последния път.** Най-силният сигнал е какво се е случило след предишни изказвания, на самия човек и на другите. Една негативна реакция тежи повече от много покани.
+**How it went last time.** The strongest signal is what happened after previous instances of speaking up, to the person themselves and to others. One negative reaction weighs more than many invitations.
 
-**Кой слуша.** Колкото повече слушащият определя бъдещето на говорещия, толкова по-голяма е цената (Lesson 023, Lesson 026).
+**Who is listening.** The more the listener determines the speaker's future, the greater the cost (Lesson 023, Lesson 026).
 
-**Пред кого.** Едно и също нещо, казано насаме или пред група, носи различна цена. Неявните правила често забраняват именно публичното поставяне на въпроса [2].
+**In front of whom.** The same thing said one-on-one or in front of a group carries a different cost. Implicit rules often forbid raising the issue in public specifically [2].
 
-**Колко е готово.** Правилото „не говори без решение“ превръща всяко ранно притеснение в нещо, което човек трябва да пази за себе си, докато не стане късно.
+**How finished it is.** The rule "don't speak up without a solution" turns every early concern into something a person has to keep to themselves until it is too late.
 
-**Какво се случва после.** Изказване, след което нищо не се променя, учи, че няма смисъл (Lesson 044). Изказване, след което има наказание, учи, че е опасно. Двете водят до едно и също мълчание по различни причини.
+**What happens afterward.** Speaking up after which nothing changes teaches that there is no point (Lesson 044). Speaking up followed by punishment teaches that it is dangerous. Both lead to the same silence for different reasons.
 
-**Поправянето.** Негативна реакция, последвана от признаване и поправяне, не трябва да унищожи безопасността. Негативна реакция без поправяне я унищожава.
+**Repair.** A negative reaction followed by acknowledgment and repair need not destroy safety. A negative reaction without repair destroys it.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Вратата ми е отворена“ е обявен контрол.** Отворената врата е възможност. Но нервната система не оценява възможността сама, а цената на използването ѝ. Ако цената е неизвестна или висока, вратата остава неизползвана.
+**"My door is always open" is announced control.** An open door is an opportunity. But the nervous system does not evaluate the opportunity alone; it evaluates the cost of using it. If the cost is unknown or high, the door stays unused.
 
-**Мълчанието се учи и от чуждия опит.** Нов член на екипа не трябва сам да бъде наказан, за да замълчи. Достатъчно е да види какво се случва с другите. Затова мълчанието в екип често е по-старо от хората в него.
+**Silence is learned from others' experience too.** A new team member does not have to be punished personally to fall silent. It is enough to see what happens to others. That is why silence in a team is often older than the people in it.
 
-**Говоренето след срещата.** Нещата, които не са казани на срещата, се казват в коридора, в личните съобщения, пред кафе машината. Информацията съществува, но тече хоризонтално, сред равни, където цената е по-малка, а не нагоре, където е нужна.
+**Talking after the meeting.** Things not said in the meeting get said in the hallway, in direct messages, by the coffee machine. The information exists, but it flows horizontally, among peers, where the cost is lower, and not upward, where it is needed.
 
-**Тези, които говорят, често имат защита.** В много екипи притесненията казват хора с особено сигурна позиция: старши експерт, когото е трудно да заменят, или човек, който и без това напуска. Това не е смелост на характера, а различна цена.
+**Those who speak up often have protection.** In many teams the concerns are raised by people in especially secure positions: a senior expert who is hard to replace, or someone who is leaving anyway. This is not courage of character but a different cost.
 
-**Психологическата безопасност е характеристика на групата.** Един и същи човек може да мълчи в един екип и да говори в друг. Изследванията мерят безопасността като споделено убеждение в екипа [3], не като черта на човека.
+**Psychological safety is a property of the group.** The same person can be silent in one team and speak up in another. Research measures safety as a shared belief in the team [3], not as an individual trait.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-Отвътре оценката, че е рисковано, се усеща като колебание преди да заговориш, мисленото пренаписване на изречението, за да звучи по-меко, усещане за напрежение, когато ръката почти се вдига, облекчение, когато някой друг каже нещо подобно. Понякога като внезапна празнота, когато те попитат директно.
+From the inside, the evaluation that it is risky feels like hesitation before speaking, mentally rewording the sentence to sound softer, tension when your hand almost goes up, relief when someone else says something similar. Sometimes it is a sudden blank when you are asked directly.
 
-Отвън се вижда като тишина при въпрос „Някакви коментари?“, като еднакви „всичко е наред“ в отчетите за статус, като въпроси, задавани насаме след срещата, като притеснения, формулирани толкова меко, че се пропускат, като лоши новини, които стигат до ръководството последни.
+From outside it shows as silence at "Any comments?", identical "all good" lines in status reports, questions asked privately after the meeting, concerns phrased so softly that they are missed, bad news that reaches leadership last.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**„Психологическа безопасност значи всички да са мили.“** Безопасността е убеждението, че можеш да поемеш междуличностен риск без наказание [3]. Тя е условие за несъгласие, не отказ от него. Екип, в който всички са мили и никой не спори, може да е с ниска безопасност.
+**"Psychological safety means everyone being nice."** Safety is the belief that you can take an interpersonal risk without being punished [3]. It is a condition for disagreement, not an absence of it. A team in which everyone is nice and nobody argues may have low safety.
 
-**„Щом не казват нищо, няма проблеми.“** Мълчанието е изходното решение. Липсата на притеснения е информация за цената на говоренето, не за липсата на проблеми.
+**"If they say nothing, there are no problems."** Silence is the default. The absence of concerns is information about the cost of speaking up, not about the absence of problems.
 
-**„Достатъчно е да попиташ.“** Поканата е обявена. Нервната система оценява какво става след изказване.
+**"Asking is enough."** The invitation is announced. The nervous system evaluates what happens after someone speaks up.
 
-**„Тези, които мълчат, нямат мнение.“** Изследванията показват, че повечето хора са имали притеснения, които не са казали [1].
+**"Those who stay silent have no opinion."** Research shows that most people have had concerns they did not voice [1].
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-За всяка ситуация питай: каква е цената на изказването и за кого; каква е ползата и кога; какви сигнали е получила нервната система за цената; какво се е случило след последното изказване.
+For each situation, ask: what is the cost of speaking up and for whom; what is the benefit and when; what signals has the nervous system received about the cost; what happened after the last time someone spoke up.
 
-**Ситуация 1 (решена).** Екипът от началото на урока. Ръководителят пита „Някакви притеснения?“ и никой не говори. Две седмици по-късно пускането се проваля. Оказва се, че преди година един от разработчиците е повдигнал подобно притеснение на среща и ръководителят го е прекъснал с „нямаме време за това сега“.
+**Situation 1 (worked).** The team from the start of the lesson. The manager asks "Any concerns?" and nobody speaks. Two weeks later the release fails. It turns out that a year earlier one of the developers raised a similar concern in a meeting and the manager cut him off with "we don't have time for this right now".
 
-*Прочит.* Цената на изказването е лична и непосредствена: да спреш срещата, пред всички, с притеснение, което може да е неоснователно. Ползата е обща и отложена. Нервната система на всеки в стаята оценява цената по последния подобен случай. Прекъсването преди година е сигнал, който всички са видели, и без поправяне той продължава да действа. Въпросът „Някакви притеснения?“ е обявена покана, която не променя оценката. Мълчанието е логичният резултат, не липса на ангажираност.
+*Reading.* The cost of speaking up is personal and immediate: holding up the meeting, in front of everyone, with a concern that may be unfounded. The benefit is shared and delayed. Everyone's nervous system in the room evaluates the cost by the last similar case. The interruption a year ago is a signal everyone saw, and without repair it is still in effect. The question "Any concerns?" is an announced invitation that does not change the evaluation. Silence is the logical outcome, not a lack of engagement.
 
-**Ситуация 2.** Нов ръководител въвежда правило: на всяка ретроспектива всеки трябва да каже поне едно нещо, което не е работило. Първите две ретроспективи всички казват безопасни неща: „можеше да има по-добра документация“. На третата един човек казва, че решенията за приоритетите се взимат без екипа. Ръководителят отговаря: „Добре, ще го запиша.“ Нищо не се променя.
+**Situation 2.** A new manager introduces a rule: at every retrospective everyone has to name at least one thing that didn't work. In the first two retros everyone names safe things: "the documentation could have been better". In the third, one person says that priority decisions are made without the team. The manager replies: "OK, I'll note that down." Nothing changes.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Правилото принуждава хората да говорят, но не намалява цената. Затова първите изказвания са безопасни: те изпълняват правилото, без да излагат никого. Третото изказване е тест. Реакцията не е наказание, но след нея нищо не се променя. Нервната система регистрира, че изказването няма ефект. Това учи екипа, че няма смисъл да се говори, и следващите ретроспективи вероятно ще се върнат към безопасните неща. Безопасността зависи и от това дали изказването води до нещо.
+The rule forces people to speak but does not reduce the cost. That is why the first contributions are safe: they satisfy the rule without exposing anyone. The third contribution is a test. The reaction is not punishment, but nothing changes afterward. The nervous system registers that speaking up has no effect. This teaches the team that there is no point in speaking up, and the next retros will probably go back to safe items. Safety also depends on whether speaking up leads to anything.
 
 </details>
 
-**Ситуация 3.** Опитна специалистка мълчи на срещите с новия директор, но в старата си роля е била известна като човек, който казва неудобните неща. Колегите ѝ мислят, че е изгубила интерес.
+**Situation 3.** An experienced specialist stays silent in meetings with the new director, although in her previous role she was known as the person who says the uncomfortable things. Her colleagues think she has lost interest.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Човекът не се е променил, условията са. В старата роля тя е знаела как реагира слушащият и е имала сигурна позиция. С новия директор цената е неизвестна, а той определя бъдещето ѝ. Нервната система няма данни за цената и се връща към изходното решение. Психологическата безопасност е свойство на отношенията и групата, не на характера. Липсата на интерес е погрешен прочит.
+The person has not changed; the conditions have. In her old role she knew how the listener would react and had a secure position. With the new director the cost is unknown, and he determines her future. The nervous system has no data on the cost and falls back on the default. Psychological safety is a property of relationships and the group, not of character. "Lost interest" is a misreading.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Коя е най-честата причина хората да мълчат пред по-висшестоящи според изследването с интервюта?</summary>
+<summary>1. According to the interview study, what is the most common reason people stay silent with those above them?</summary>
 
-Страхът да бъдат видени или наречени по негативен начин и така да навредят на отношенията, от които зависят.
-
-</details>
-
-<details>
-<summary>2. Какво са неявните правила за говорене и защо са важни?</summary>
-
-Убеждения, които хората приемат за даденост и рядко формулират, за това кога е рисковано да говориш, например „не прескачай шефа“ или „не говори без готово решение“. Те обясняват мълчанието отвъд характера на човека и отношението на конкретния ръководител.
+Fear of being seen or labeled negatively and so damaging the relationships they depend on.
 
 </details>
 
 <details>
-<summary>3. Каква е асиметрията на изказването и защо тя прави мълчанието изходно решение?</summary>
+<summary>2. What are implicit voice theories, and why do they matter?</summary>
 
-Цената на изказването е сигурна, лична и непосредствена. Ползата е несигурна, обща и отложена. Нервната система оценява непосредствената заплаха за мястото по-силно от отложената обща полза, затова без сигнали, че цената е малка, тя избира мълчание.
-
-</details>
-
-<details>
-<summary>4. Ръководител казва: „Питам на всяка среща, никой не казва нищо, значи няма проблеми.“ Какво пропуска?</summary>
-
-Поканата е обявена, а нервната система оценява реалната цена по това, което се е случвало след предишни изказвания. Мълчанието е информация за цената на говоренето, не за липсата на проблеми.
+Beliefs people take for granted and rarely put into words about when it is risky to speak up, for example "don't go over your boss's head" or "don't speak up without a ready solution". They explain silence beyond a person's character and the attitude of a particular manager.
 
 </details>
 
 <details>
-<summary>5. Защо негативна реакция без поправяне тежи по-дълго от негативна реакция, последвана от поправяне?</summary>
+<summary>3. What is the asymmetry of speaking up, and why does it make silence the default?</summary>
 
-Защото поправянето дава нов сигнал, че отношението е запазено и цената е била временна. Без поправяне сигналът остава последната информация за цената и действа върху всички, които са го видели.
+The cost of speaking up is certain, personal and immediate. The benefit is uncertain, shared and delayed. The nervous system weighs the immediate threat to one's place more heavily than the delayed shared benefit, so without signals that the cost is small, it chooses silence.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. A manager says: "I ask at every meeting and nobody says anything, so there are no problems." What is he missing?</summary>
 
-Преди изказване нервната система оценява цената му за мястото на човека сред другите. Цената е сигурна, лична и непосредствена, а ползата несигурна, обща и отложена, затова мълчанието е изходното решение. Изследванията показват, че повечето хора са имали притеснения, които не са казали, най-често от страх да бъдат видени негативно, и че хората следват неявни правила за това кога е рисковано да се говори. Психологическата безопасност е споделеното убеждение, че можеш да поемеш такъв риск, и е свързана с ученето и резултатите на екипа. Нервната система я оценява не по поканите, а по това какво се е случвало след изказване, на самия човек и на другите, и дали е имало поправяне.
+The invitation is announced, while the nervous system evaluates the real cost by what has happened after previous instances of speaking up. Silence is information about the cost of speaking up, not about the absence of problems.
 
-**Следва:** Lesson 025 — Fairness: Effort, Reward and the Sense of Justice. Защо нервната система следи не само колко получава човек, а и как то се сравнява с вложеното и с това, което получават другите.
+</details>
+
+<details>
+<summary>5. Why does a negative reaction without repair weigh longer than a negative reaction followed by repair?</summary>
+
+Because repair gives a new signal that the relationship is intact and the cost was temporary. Without repair, the signal remains the latest information about the cost and affects everyone who saw it.
+
+</details>
+
+## In brief
+
+Before speaking up, the nervous system evaluates the cost to the person's place among others. The cost is certain, personal and immediate, and the benefit uncertain, shared and delayed, so silence is the default. Research shows that most people have had concerns they did not voice, most often from fear of being seen negatively, and that people follow implicit rules about when it is risky to speak up. Psychological safety is the shared belief that one can take such a risk, and it is linked to team learning and performance. The nervous system evaluates it not by invitations but by what has happened after people spoke up, to the person themselves and to others, and by whether there was repair.
+
+**Next:** Lesson 025 — Fairness: Effort, Reward and the Sense of Justice. Why the nervous system tracks not only how much a person receives but how it compares with what they put in and with what others receive.
 
 ---
 
-## Източници
+## Sources
 
 1. Milliken FJ, Morrison EW, Hewlin PF (2003). An exploratory study of employee silence: issues that employees don't communicate upward and why. *Journal of Management Studies*, 40(6), 1453–1476. DOI: [10.1111/1467-6486.00387](https://doi.org/10.1111/1467-6486.00387)
 2. Detert JR, Edmondson AC (2011). Implicit voice theories: taken-for-granted rules of self-censorship at work. *Academy of Management Journal*, 54(3), 461–488. DOI: [10.5465/AMJ.2011.61967925](https://doi.org/10.5465/AMJ.2011.61967925)
