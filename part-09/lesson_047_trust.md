@@ -1,157 +1,157 @@
 # Lesson 047 — Trust: The Prediction That Others Are Safe
 
-**Основна концепция:** Доверие  
-**Основа от NSS:** [NSS 054 — The Predicting Brain: Sensation and Meaning](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 083 — Affective Touch and Oxytocin](https://undercurremt.github.io/NSS/#/part-10/lesson_083_affective_touch_and_oxytocin), [NSS 088 — Mismatch and Repair](https://undercurremt.github.io/NSS/#/part-10/lesson_088_mismatch_and_repair)  
-**Предпоставки:** Lesson 024 — Speaking Up: The Perceived Risk of Being Heard  
-**Свързани уроци:** Lessons 023, 026, 039, 045, 048
+**Core concept:** Trust  
+**Foundation in NSS:** [NSS 054 — The Predicting Brain: Sensation and Meaning](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 083 — Affective Touch and Oxytocin](https://undercurremt.github.io/NSS/#/part-10/lesson_083_affective_touch_and_oxytocin), [NSS 088 — Mismatch and Repair](https://undercurremt.github.io/NSS/#/part-10/lesson_088_mismatch_and_repair)  
+**Prerequisites:** Lesson 024 — Speaking Up: The Perceived Risk of Being Heard  
+**Related lessons:** Lessons 023, 026, 039, 045, 048
 
 ---
 
-> **Водещ въпрос:** Как се изгражда и как се губи предвиждането, че другите са безопасни?
+> **Guiding question:** How is the prediction that others are safe built, and how is it lost?
 
-**Къде сме.** В Lesson 045 и Lesson 046 видяхме как състоянията минават между хората. Този урок разглежда нещо по-трайно: какво нервната система е научила да очаква от конкретни хора. Засегнати са две измерения. **Безопасността сред хората**, защото доверието е оценката, че даден човек няма да ми навреди, когато съм уязвим. И **предвидимостта**, защото доверието е предвиждане: то казва какво ще направи другият, преди да го е направил.
+**Where we are.** In Lessons 045 and 046 we saw how states pass between people. This lesson looks at something more lasting: what the nervous system has learned to expect from particular people. Two dimensions are involved. **Safety among people**, because trust is the evaluation that a given person will not harm me when I am vulnerable. And **predictability**, because trust is a prediction: it says what the other person will do before they do it.
 
-## 1. Едно и също съобщение, два екипа
+## 1. The same message, two teams
 
-В голяма компания ръководството изпраща до два отдела едно и също съобщение: „Не се планират съкращения във вашия отдел.“ В първия отдел ръководителят работи с екипа от три години. Казвал е каквото знае, а когато не е знаел нещо, е казвал, че не знае. Хората прочитат съобщението и продължават да работят. Във втория отдел ръководителят е нов, а предишният е напуснал след неочаквано съкращение, за което е знаел, но не е казал. Хората прочитат същото съобщение и започват да обновяват автобиографиите си. Питат се помежду си какво означава „не се планират“.
+In a large company, leadership sends the same message to two departments: "No layoffs are planned in your department." In the first department, the manager has worked with the team for three years. She has told them what she knew, and when she didn't know something, she said so. People read the message and get on with their work. In the second department the manager is new, and the previous one left after an unexpected round of layoffs that he knew about but didn't mention. People read the same message and start updating their CVs. They ask each other what "no layoffs are planned" actually means.
 
-Шест месеца по-късно ръководителят на първия отдел научава за промяна в бюджета, която засяга екипа. Решава да не казва нищо, докато не стане официално. Екипът разбира от друг отдел. За една седмица три години доверие изчезват. Хората започват да искат всичко писмено.
+Six months later the manager of the first department learns of a budget change that affects the team. She decides to say nothing until it's official. The team finds out from another department. Within a week, three years of trust are gone. People start asking for everything in writing.
 
-## 2. Механизмът: какво е доверието и как се променя
+## 2. The mechanism: what trust is and how it changes
 
-**Доверието е готовност да бъдеш уязвим.** Майер, Дейвис и Шурман предлагат определение, което днес е основа на повечето изследвания в организациите [1]. Доверието е готовността да бъдеш уязвим на действията на друг човек, като очакваш, че той ще направи нещо важно за теб, **без да можеш да го наблюдаваш или контролираш**. Авторите отделят доверието от **надеждността**, т.е. от характеристиките на другия, които правят доверието разумно. Те са три: **способност** (може ли да направи това, което се очаква), **добронамереност** (иска ли доброто ми) и **почтеност** (придържа ли се към принципи, които приемам). Към тях добавят и склонността на самия човек да вярва на другите.
+**Trust is willingness to be vulnerable.** Mayer, Davis and Schoorman proposed a definition that underlies most organizational research today [1]. Trust is the willingness to be vulnerable to another person's actions, expecting that they will do something important to you, **regardless of your ability to monitor or control them**. The authors separate trust from **trustworthiness**, that is, from the characteristics of the other person that make trust reasonable. There are three: **ability** (can they do what is expected), **benevolence** (do they want what is good for me) and **integrity** (do they adhere to principles I accept). They add the trusting person's own propensity to trust others.
 
-**Доверието в прекия ръководител има особена тежест.** Дъркс и Ферин обобщават 106 изследвания на доверието в ръководството [2]. Доверието е свързано с отношението на хората към работата и с поведението им в нея. Връзките зависят от това в кого се вярва: прекият ръководител се оказва особено важен, по-важен от абстрактното „висше ръководство“.
+**Trust in the direct manager carries particular weight.** Dirks and Ferrin summarized 106 studies of trust in leadership [2]. Trust is associated with people's attitudes toward work and their behavior in it. The associations depend on whom people trust: the direct manager turns out to be especially important, more important than an abstract "senior leadership".
 
-**Загубата тежи повече от натрупването.** Словик описва това, което нарича принцип на асиметрията: доверието се изгражда бавно, а се губи бързо [3]. Отрицателните събития влияят на доверието много повече от положителните. Причините според него са няколко: отрицателните събития се забелязват повече, а и им се придава по-голяма тежест, защото са по-редки и последиците им са по-сериозни. По-късните изследвания потвърждават принципа частично. В някои условия асиметрията изчезва. Например в изследване за доверието в безопасността на туристически дестинации ефектът на положителната и отрицателната информация е почти еднакъв [4]. Асиметрията е честа, но не е закон.
+**Losing weighs more than building.** Slovic describes what he calls the asymmetry principle: trust is built slowly and lost quickly [3]. Negative events affect trust much more than positive ones. In his view there are several reasons: negative events are more noticeable, and they are given more weight because they are rarer and their consequences more serious. Later research confirms the principle only partly. Under some conditions the asymmetry disappears. For example, in a study of trust in the safety of tourist destinations, the effects of positive and negative information were almost equal [4]. The asymmetry is common, but it is not a law.
 
-**Възстановяването зависи от вида на нарушението.** Ким, Ферин, Купър и Дъркс проверяват в експерименти кой отговор възстановява доверието след обвинение в нарушение [5]. Когато нарушението е свързано със **способността** (човек е допуснал професионална грешка), извинението възстановява доверието по-добре. Когато е свързано с **почтеността** (човек е действал нечестно), отричането работи по-добре, ако по-късно няма доказателства за вина. Обяснението на авторите: при нарушение на почтеността хората придават на лошото действие много по-голяма тежест, отколкото на последващото разкаяние.
+**Repair depends on the type of violation.** Kim, Ferrin, Cooper and Dirks tested in experiments which response restores trust after an accusation of a violation [5]. When the violation concerned **competence** (a person made a professional mistake), an apology restored trust better. When it concerned **integrity** (a person acted dishonestly), denial worked better, provided there was no later evidence of guilt. The authors' explanation: with an integrity violation, people give much more weight to the bad act than to subsequent remorse.
 
-## 3. Логиката: доверието замества наблюдението
+## 3. The logic: trust replaces monitoring
 
-*Тук тълкуваме.* В NSS 054 видяхме, че мозъкът постоянно предвижда какво ще се случи и сравнява предвиждането с това, което се случва. Доверието е такова предвиждане, насочено към хората: очакването, че даден човек ще постъпи безопасно за мен.
+*Here we interpret.* In NSS 054 we saw that the brain constantly predicts what will happen and compares the prediction with what does happen. Trust is such a prediction, aimed at people: the expectation that a given person will act safely toward me.
 
-Ключът е в определението на Майер и колеги: „без да можеш да го наблюдаваш или контролираш“. Доверието е това, което позволява на нервната система да спре да проверява. Наблюдението на другите има цена. В Lesson 039 видяхме колко ресурс изразходва постоянната бдителност. Когато имам доверие, мога да оставя част от света без надзор и да насоча ресурса си другаде. Затова доверието е икономия.
+The key is in Mayer and colleagues' definition: "regardless of your ability to monitor or control them". Trust is what lets the nervous system stop checking. Monitoring others has a cost. In Lesson 039 we saw how much resource constant vigilance consumes. When I trust, I can leave part of the world unsupervised and direct my resources elsewhere. That is why trust is an economy.
 
-Тази логика обяснява асиметрията. Положителното събитие потвърждава това, което вече очаквам, и почти не променя предвиждането. Отрицателното събитие показва, че предвиждането е било грешно точно там, където съм бил незащитен. За нервната система това е най-скъпата грешка: да се отпуснеш пред човек, който може да ти навреди. Затова корекцията е бърза и голяма, а наблюдението се връща веднага.
+This logic explains the asymmetry. A positive event confirms what I already expect and barely changes the prediction. A negative event shows that the prediction was wrong exactly where I was unprotected. For the nervous system this is the most expensive mistake: relaxing in front of someone who can harm you. So the correction is quick and large, and monitoring comes back immediately.
 
-Изследването на Ким и колеги показва, че не всяка грешка е еднаква. Грешка в способността казва нещо ограничено: „Този човек може да сгреши в тази задача.“ Нарушение на почтеността казва нещо за намеренията: „Този човек може да постъпи против мен, когато не го виждам.“ Второто засяга точно това, на което се крепи доверието, затова се обобщава и трудно се поправя.
+The study by Kim and colleagues shows that not every mistake is the same. A competence mistake says something limited: "This person can get this task wrong." An integrity violation says something about intentions: "This person may act against me when I'm not watching." The second affects exactly what trust rests on, so it generalizes and is hard to repair.
 
-В NSS 088 видяхме, че разминаванията в отношенията са неизбежни и че значението им зависи от поправката след тях. Доверието не е отсъствие на грешки. То е опитът, че след грешка следва поправка.
+In NSS 088 we saw that mismatches in relationships are inevitable and that their significance depends on the repair that follows. Trust is not the absence of mistakes. It is the experience that a mistake is followed by repair.
 
-## 4. Какво решава колко доверие ще има
+## 4. What decides how much trust there will be
 
-**Историята на потвърдените предвиждания.** Всеки път, когато човек постъпи както е очаквано, предвиждането се затвърждава. Ръководителят от първия отдел е натрупал три години такава история.
+**The history of confirmed predictions.** Every time a person acts as expected, the prediction is reinforced. The manager of the first department has built three years of such history.
 
-**Видът на нарушението.** Грешка в способността се поправя по-лесно от нарушение на почтеността [5].
+**The type of violation.** A competence mistake is repaired more easily than an integrity violation [5].
 
-**Колко уязвим е човекът.** Колкото повече зависи от другия, толкова повече струва грешното предвиждане. Затова доверието в прекия ръководител, който има власт над работата ми, е по-важно и по-крехко (Lesson 023, Lesson 026).
+**How vulnerable the person is.** The more they depend on the other, the more a wrong prediction costs. That is why trust in a direct manager, who has power over my work, is more important and more fragile (Lesson 023, Lesson 026).
 
-**Съответствието между думи и действия.** „Не се планират съкращения“ има смисъл само ако думите на този източник досега са съвпадали с действията. Когато не са, съобщението не дава информация, а добавя несигурност.
+**Consistency between words and actions.** "No layoffs are planned" means something only if this source's words have so far matched its actions. When they haven't, the message gives no information but adds uncertainty.
 
-**Как се постъпва след грешка.** Признатата грешка, последвана от поправка, може да затвърди доверието. Скритата грешка, която излиза наяве, го нарушава двойно: веднъж с грешката и веднъж с прикриването.
+**What happens after a mistake.** An acknowledged mistake followed by repair can strengthen trust. A hidden mistake that comes to light damages it twice: once with the mistake and once with the cover-up.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Екипът не вярва на ръководството“ не е цинизъм.** Това е научено предвиждане. Във втория отдел хората не са по-подозрителни по природа. Те помнят какво се е случило миналия път. Тяхното недоверие е точна оценка на миналия опит.
+**"The team doesn't trust leadership" is not cynicism.** It is a learned prediction. People in the second department are not more suspicious by nature. They remember what happened last time. Their distrust is an accurate evaluation of past experience.
 
-**Писмените потвърждения, копията до всички и двойните проверки са цената на липсващото доверие.** Всяко от тях е форма на наблюдение. Когато доверието изчезне, хората не спират да работят, но започват да харчат ресурс за надзор. Това важи и в обратна посока: ръководител, който проверява всяка стъпка, показва, че няма доверие в екипа.
+**Written confirmations, cc-ing everyone and double checks are the cost of missing trust.** Each is a form of monitoring. When trust disappears, people don't stop working, but they start spending resources on oversight. This applies the other way too: a manager who checks every step shows that they don't trust the team.
 
-**Ръководител, който мълчи „докато не стане официално“, рискува повече, отколкото мисли.** Ако информацията излезе от друго място, екипът прочита мълчанието като нарушение на почтеността, а не като предпазливост. Точно този вид нарушение се възстановява най-трудно.
+**A manager who stays silent "until it's official" risks more than she thinks.** If the information comes out from elsewhere, the team reads the silence as an integrity violation, not as caution. That is exactly the kind of violation that is hardest to repair.
 
-**Доверието към организацията минава през конкретни хора.** Хората не вярват на „ръководството“ абстрактно. Те вярват или не вярват на човека, с когото работят. Затова една и съща политика може да се приеме различно в два отдела.
+**Trust in the organization runs through particular people.** People don't trust "leadership" in the abstract. They trust, or don't trust, the person they work with. That is why the same policy can be received differently in two departments.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-- Едно и също съобщение се чете различно в различни екипи.
-- Хората искат писмено потвърждение на неща, които досега се договаряха устно.
-- В имейлите се добавят повече хора „за информация“.
-- Слуховете се разпространяват бързо и им се вярва повече, отколкото на официалните съобщения.
-- Хората не признават грешките си, защото не очакват, че признанието ще бъде прието безопасно (Lesson 024).
-- След едно нарушение години положителен опит не стигат, за да се върне предишното отношение.
+- The same message is read differently in different teams.
+- People ask for written confirmation of things that used to be agreed verbally.
+- More people are added to emails "for visibility".
+- Rumors spread fast and are believed more than official messages.
+- People don't admit their mistakes, because they don't expect the admission to be received safely (Lesson 024).
+- After one violation, years of positive experience are not enough to restore the previous relationship.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**Доверието не е симпатия.** Може да харесваш човек и да не му вярваш, че ще те защити. Може да не го харесваш и да знаеш, че ще постъпи коректно.
+**Trust is not liking.** You can like someone and not trust them to protect you. You can dislike someone and know they will act fairly.
 
-**Доверието не е надеждност.** Надеждността е характеристика на другия: способност, добронамереност, почтеност. Доверието е моята готовност да бъда уязвим пред него [1]. Човек може да е надежден, а другите да нямат доверие, защото не го познават.
+**Trust is not trustworthiness.** Trustworthiness is a characteristic of the other person: ability, benevolence, integrity. Trust is my willingness to be vulnerable to them [1]. A person can be trustworthy and others still not trust them, because they don't know them.
 
-**Доверието не е наивност.** Доверието е разумно, когато се основава на потвърдени предвиждания. Недоверието също може да е точно.
+**Trust is not naivety.** Trust is reasonable when it is based on confirmed predictions. Distrust can also be accurate.
 
-**Окситоцинът не е „хормонът на доверието“.** През 2005 г. експеримент показва, че хора, получили окситоцин през носа, по-често дават максималното възможно доверие в икономическа игра: 45% срещу 21% при плацебо [6]. Резултатът става много популярен. Десет години по-късно преглед на изследванията стига до извода, че този прост резултат не се повтаря добре, а измерването на окситоцина в кръвта има сериозни методически проблеми [7]. Окситоцинът участва в социалната привързаност (NSS 083), но доверието в работата не се свежда до него.
+**Oxytocin is not "the trust hormone".** In 2005 an experiment showed that people given intranasal oxytocin more often gave the maximum possible trust in an economic game: 45% versus 21% with placebo [6]. The result became very popular. Ten years later a review of the research concluded that this simple result does not replicate well, and measuring oxytocin in the blood has serious methodological problems [7]. Oxytocin is involved in social attachment (NSS 083), but trust at work cannot be reduced to it.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-**Ситуация 1.** Нов директор обещава на екипа, че ще защити бюджета за обучение. След три месеца бюджетът е съкратен с половина. Директорът казва на екипа веднага, обяснява, че не е успял да убеди финансовия отдел, и показва какво е опитал. Екипът е разочарован, но продължава да му вярва.
+**Situation 1.** A new director promises the team he will protect the training budget. Three months later the budget is cut in half. The director tells the team immediately, explains that he couldn't convince finance and shows what he tried. The team is disappointed but keeps trusting him.
 
-*Прочит.* Нарушението е в способността, а не в почтеността. Директорът не е постигнал обещаното, но не е скрил нищо и е показал, че е опитал. За нервните системи на екипа това казва: „Той може да не успее, но е на наша страна.“ Предвиждането за неговите намерения остава непокътнато. Затова доверието оцелява, макар че очакването за способността му е коригирано.
+*Reading.* The violation concerns competence, not integrity. The director didn't achieve what he promised, but he hid nothing and showed that he tried. For the team's nervous systems this says: "He may not succeed, but he's on our side." The prediction about his intentions remains intact. That is why trust survives, although the expectation about his ability has been adjusted.
 
-**Ситуация 2.** Ръководителка винаги отговаря бързо и приятелски, но два пъти се разбира, че е обещала на различни екипи един и същ ресурс. Сега всеки разговор с нея завършва с „Ще го потвърдиш ли по имейла?“.
+**Situation 2.** A manager always replies quickly and in a friendly way, but twice it comes out that she has promised the same resource to different teams. Now every conversation with her ends with "Could you confirm that by email?"
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Приятелското поведение не е заменило почтеността. Двойните обещания показват, че думите ѝ не съвпадат с действията. Това е нарушение, което хората четат като казващо нещо за намеренията, затова то се обобщава. Искането за имейл е форма на наблюдение: нервната система вече не може да остави обещанията ѝ без проверка. Цената е допълнителен ресурс за всеки разговор.
+Friendly behavior has not replaced integrity. The double promises show that her words don't match her actions. This is a violation people read as saying something about intentions, so it generalizes. Asking for email confirmation is a form of monitoring: the nervous system can no longer leave her promises unchecked. The cost is extra resources for every conversation.
 
 </details>
 
-**Ситуация 3.** След сливане двата екипа работят заедно от година. Хората от единия екип все още проверяват всичко, което идва от другия, а при грешка казват: „Нормално, те си работят така.“ Никой не помни конкретен случай на нечестност.
+**Situation 3.** After a merger, two teams have worked together for a year. People from one team still check everything that comes from the other, and when there's a mistake they say: "Typical, that's how they do things." Nobody remembers a specific case of dishonesty.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Липсва история на потвърдени предвиждания. Сливането е създало ситуация на заплаха, в която хората от другия екип са възприемани като „други“ (Lesson 046). Всяка грешка се чете като потвърждение на ниското очакване, а положителните събития не стигат, за да го променят. Това не е наказание за нарушение, а предвиждане, което никога не е получило достатъчно данни, за да се промени. Без съвместен опит, в който предвижданията се потвърждават, наблюдението продължава.
+There is no history of confirmed predictions. The merger created a situation of threat in which people from the other team are perceived as "them" (Lesson 046). Every mistake is read as confirming the low expectation, and positive events are not enough to change it. This is not punishment for a violation but a prediction that has never received enough data to change. Without shared experience in which predictions are confirmed, monitoring continues.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Как Майер и колеги определят доверието и какво го отличава от надеждността?</summary>
+<summary>1. How do Mayer and colleagues define trust, and what distinguishes it from trustworthiness?</summary>
 
-Доверието е готовността да бъдеш уязвим на действията на друг, като очакваш, че той ще направи нещо важно за теб, без да можеш да го наблюдаваш или контролираш. Надеждността са характеристиките на другия, които правят доверието разумно: способност, добронамереност и почтеност.
-
-</details>
-
-<details>
-<summary>2. Защо според логиката на урока доверието е икономия за нервната система?</summary>
-
-Защото доверието позволява да спреш да наблюдаваш. Постоянното наблюдение и бдителност изразходват ресурс. Когато предвиждането за другия е надеждно, нервната система може да насочи този ресурс към друго.
+Trust is the willingness to be vulnerable to another's actions, expecting that they will do something important to you, regardless of your ability to monitor or control them. Trustworthiness is the characteristics of the other that make trust reasonable: ability, benevolence and integrity.
 
 </details>
 
 <details>
-<summary>3. Защо отрицателното събитие влияе на доверието повече от положителното?</summary>
+<summary>2. According to the lesson's logic, why is trust an economy for the nervous system?</summary>
 
-Положителното събитие потвърждава вече очакваното и почти не променя предвиждането. Отрицателното показва, че предвиждането е било грешно там, където човек е бил уязвим, а това е най-скъпата грешка. Асиметрията е честа, но не винаги се наблюдава.
-
-</details>
-
-<details>
-<summary>4. Каква е разликата между нарушение на способността и нарушение на почтеността?</summary>
-
-Грешката в способността казва нещо ограничено: човекът може да сгреши в тази задача. Нарушението на почтеността казва нещо за намеренията му и затова се обобщава. В експериментите извинението помага повече при първото, а при второто тежестта на лошото действие надделява над разкаянието.
+Because trust lets you stop monitoring. Constant monitoring and vigilance consume resources. When the prediction about the other is reliable, the nervous system can direct those resources elsewhere.
 
 </details>
 
 <details>
-<summary>5. Обучител казва: „Доверието е въпрос на окситоцин.“ Какво не е наред?</summary>
+<summary>3. Why does a negative event affect trust more than a positive one?</summary>
 
-Първоначалният резултат, че окситоцинът увеличава доверието, не се повтаря добре в по-късните изследвания, а измерването му в кръвта има методически проблеми. Доверието в работата е научено предвиждане за конкретни хора, изградено от опит, а не ефект на едно вещество.
+A positive event confirms what is already expected and barely changes the prediction. A negative one shows that the prediction was wrong where the person was vulnerable, and that is the most expensive mistake. The asymmetry is common but not always observed.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. What is the difference between a competence violation and an integrity violation?</summary>
 
-Доверието е готовността да бъдеш уязвим на действията на друг човек, без да можеш да го наблюдаваш. За нервната система то е предвиждане, че другият ще постъпи безопасно, и затова позволява да се спре наблюдението, което струва ресурс. Доверието в прекия ръководител има особена тежест. Отрицателните събития обикновено влияят повече от положителните, защото показват грешка точно там, където човек е бил незащитен. Нарушенията на почтеността се поправят по-трудно от грешките в способността, защото казват нещо за намеренията. Доверието не е отсъствие на грешки, а опит, че след грешка идва поправка.
+A competence mistake says something limited: the person can get this task wrong. An integrity violation says something about their intentions and so generalizes. In the experiments, apology helps more with the first, while with the second the weight of the bad act outweighs remorse.
 
-**Следва:** Lesson 048 — Conflict Between Two Mobilized Nervous Systems. Какво се случва физически между двама души, когато и двамата са мобилизирани.
+</details>
+
+<details>
+<summary>5. A trainer says: "Trust is a matter of oxytocin." What's wrong with that?</summary>
+
+The original finding that oxytocin increases trust does not replicate well in later research, and measuring it in the blood has methodological problems. Trust at work is a learned prediction about particular people, built from experience, not the effect of one substance.
+
+</details>
+
+## In brief
+
+Trust is the willingness to be vulnerable to another person's actions without being able to monitor them. For the nervous system it is a prediction that the other will act safely, and so it lets monitoring, which costs resources, stop. Trust in the direct manager carries particular weight. Negative events usually have more effect than positive ones, because they reveal a mistake exactly where a person was unprotected. Integrity violations are harder to repair than competence mistakes, because they say something about intentions. Trust is not the absence of mistakes but the experience that a mistake is followed by repair.
+
+**Next:** Lesson 048 — Conflict Between Two Mobilized Nervous Systems. What happens physically between two people when both are mobilized.
 
 ---
 
-## Източници
+## Sources
 
 1. Mayer RC, Davis JH, Schoorman FD (1995). An integrative model of organizational trust. *Academy of Management Review*, 20(3), 709–734. DOI: [10.5465/amr.1995.9508080335](https://doi.org/10.5465/amr.1995.9508080335)
 2. Dirks KT, Ferrin DL (2002). Trust in leadership: meta-analytic findings and implications for research and practice. *Journal of Applied Psychology*, 87(4), 611–628. DOI: [10.1037/0021-9010.87.4.611](https://doi.org/10.1037/0021-9010.87.4.611)

@@ -1,161 +1,161 @@
 # Lesson 048 — Conflict Between Two Mobilized Nervous Systems
 
-**Основна концепция:** Конфликт  
-**Основа от NSS:** [NSS 018 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-03/lesson_018_the_defense_cascade), [NSS 088 — Mismatch and Repair](https://undercurremt.github.io/NSS/#/part-10/lesson_088_mismatch_and_repair), [NSS 089 — Interpersonal Synchrony](https://undercurremt.github.io/NSS/#/part-10/lesson_089_interpersonal_synchrony)  
-**Предпоставки:** Lesson 045 — Contagion of States in a Team  
-**Свързани уроци:** Lessons 022, 024, 030, 037, 047
+**Core concept:** Conflict  
+**Foundation in NSS:** [NSS 018 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-03/lesson_018_the_defense_cascade), [NSS 088 — Mismatch and Repair](https://undercurremt.github.io/NSS/#/part-10/lesson_088_mismatch_and_repair), [NSS 089 — Interpersonal Synchrony](https://undercurremt.github.io/NSS/#/part-10/lesson_089_interpersonal_synchrony)  
+**Prerequisites:** Lesson 045 — Contagion of States in a Team  
+**Related lessons:** Lessons 022, 024, 030, 037, 047
 
 ---
 
-> **Водещ въпрос:** Какво се случва физически между двама души, когато и двамата са мобилизирани?
+> **Guiding question:** What happens physically between two people when both are mobilized?
 
-**Къде сме.** В Lesson 045 видяхме, че състоянието минава от един човек към друг. Тук разглеждаме случая, в който то минава и в двете посоки едновременно, и то когато и двамата са в защита. Основното измерение е **безопасността сред хората**: в конфликт другият човек престава да бъде източник на безопасност и се превръща в източник на заплаха. Урокът довършва част IX: след предаването, груповата заплаха и доверието идва това, което става между двама души, когато безопасността изчезне.
+**Where we are.** In Lesson 045 we saw that a state passes from one person to another. Here we look at the case in which it passes in both directions at once, and when both are in defense. The main dimension is **safety among people**: in conflict the other person stops being a source of safety and becomes a source of threat. This lesson completes Part IX: after contagion, group threat and trust comes what happens between two people when safety disappears.
 
-## 1. Спорът за архитектурата
+## 1. The architecture argument
 
-На техническа среща двама старши инженери не са съгласни как да се раздели една система. Първите пет минути спорът е по същество: всеки излага аргументите си. После единият прекъсва другия. Другият повишава глас. Темпото се ускорява. След петнайсет минути двамата спорят кой какво е казал на среща преди два месеца. Останалите мълчат. Срещата свършва без решение. След нея всеки от двамата казва на ръководителя си едно и също за другия: „Той не слуша.“
+At a technical meeting, two senior engineers disagree about how to split up a system. For the first five minutes the argument is substantive: each lays out their case. Then one interrupts the other. The other raises his voice. The pace speeds up. Fifteen minutes later the two are arguing about who said what at a meeting two months ago. Everyone else is silent. The meeting ends without a decision. Afterward each of them tells his manager the same thing about the other: "He doesn't listen."
 
-На следващия ден двамата се засичат в кухнята. Разговарят спокойно двайсет минути и стигат до решение, което е много близо до това, което единият от тях е предложил в първите пет минути на срещата.
+The next day the two run into each other in the kitchen. They talk calmly for twenty minutes and reach a decision very close to what one of them proposed in the first five minutes of the meeting.
 
-Аргументите не са се променили за една нощ. Променило се е състоянието, в което са били чути.
+The arguments did not change overnight. What changed was the state in which they were heard.
 
-## 2. Механизмът: две тела, които се движат заедно
+## 2. The mechanism: two bodies moving together
 
-**Физиологична свързаност.** Левенсън и Готман изследват 30 семейни двойки в лаборатория [1]. Всяка двойка води два разговора: един с нисък конфликт (как е минал денят) и един с висок конфликт (проблем във връзката). През цялото време се записват непрекъснато пулсът, кожната проводимост, скоростта на пулсовата вълна и движенията на двамата. С методи за анализ на времеви редове авторите изчисляват доколко физиологията на единия следва физиологията на другия. Те наричат това **физиологична свързаност**. Само свързаността обяснява около 60% от разликите в удовлетвореността от брака. Разликите между удовлетворени и неудовлетворени двойки са по-изразени в разговора с висок конфликт. Тук има нещо неочаквано: по-силната свързаност не е белег на близост. Тя се среща при двойките, които са по-малко удовлетворени.
+**Physiological linkage.** Levenson and Gottman studied 30 married couples in the laboratory [1]. Each couple had two conversations: one low in conflict (how the day went) and one high in conflict (a problem in the relationship). Throughout, heart rate, skin conductance, pulse transmission time and both partners' movements were recorded continuously. Using time-series methods, the authors calculated how far one partner's physiology tracked the other's. They called this **physiological linkage**. Linkage alone accounted for about 60% of the variance in marital satisfaction. The differences between satisfied and dissatisfied couples were more pronounced in the high-conflict conversation. Here there is something unexpected: stronger linkage is not a sign of closeness. It occurs in the couples who are less satisfied.
 
-**Свързаността е общо явление.** Систематичен преглед на изследванията на тази тема показва, че физиологичната дейност на двама или повече души може да се свърже в нови и в стари отношения, в различни контексти [2]. Свързаността корелира с много психологически и социални характеристики. Прегледът отбелязва и слабостта на тази област: изследванията са разпокъсани, използват различни термини и методи, и е трудно да се сравнят.
+**Linkage is a general phenomenon.** A systematic review of research on this topic shows that the physiological activity of two or more people can become linked in new and established relationships, in various contexts [2]. Linkage correlates with many psychological and social characteristics. The review also notes the field's weakness: the studies are fragmented, use different terms and methods, and are hard to compare.
 
-**Не всеки конфликт вреди еднакво.** Де Вит, Грийр и Йен обобщават 116 изследвания на конфликта в групи, с общо 8 880 групи [3]. Те разграничават три вида конфликт: за задачата (какво и как да се направи), за процеса (кой какво прави и кой отговаря) и за отношенията (лични несъгласия, различия в стойности и стил). Конфликтът за отношенията и за процеса е последователно свързан с по-лоши резултати на групата. Конфликтът за задачата не е. Ефектът му зависи от контекста, от това как се мери резултатът и от това доколко е преплетен с конфликт за отношенията.
+**Not all conflict harms equally.** De Wit, Greer and Jehn summarized 116 studies of conflict in groups, with 8,880 groups in total [3]. They distinguish three types of conflict: task conflict (what to do and how), process conflict (who does what and who is responsible) and relationship conflict (personal disagreements, differences in values and style). Relationship and process conflict are consistently associated with worse group outcomes. Task conflict is not. Its effect depends on the context, on how outcomes are measured and on how far it is intertwined with relationship conflict.
 
-**Какъв вид доказателства са това.** Изследването на Левенсън и Готман е с двойки, а не с колеги. Свързаността е изчислена по данни от лабораторни разговори. Метаанализът на де Вит и колеги е за работни групи, но не измерва физиология. Връзката между двете е тълкувание, което правим в следващия раздел.
+**What kind of evidence this is.** Levenson and Gottman's study involves couples, not colleagues. Linkage was calculated from laboratory conversations. The meta-analysis by de Wit and colleagues is about work groups, but it does not measure physiology. The connection between the two is an interpretation, which we make in the next section.
 
-## 3. Логиката: затворен кръг на мобилизацията
+## 3. The logic: a closed loop of mobilization
 
-*Тук тълкуваме.* В NSS 018 видяхме защитната каскада: когато нервната система оцени, че има заплаха, тя мобилизира тялото за отпор или бягство. В NSS 089 видяхме, че хората, които са заедно, се синхронизират. Конфликтът е мястото, където двете се срещат.
+*Here we interpret.* In NSS 018 we saw the defense cascade: when the nervous system judges that there is a threat, it mobilizes the body to fight or flee. In NSS 089 we saw that people who are together synchronize. Conflict is where the two meet.
 
-Когато първият инженер прекъсва, тонът му е сигнал за заплаха за втория. Нервната система на втория се мобилизира: гласът се повишава, темпото се ускорява. Но неговата мобилизация е сигнал за заплаха за първия. Така всяко повишаване у единия предизвиква повишаване у другия. Това е предаването от Lesson 045, но затворено в кръг. Затова свързаността при Левенсън и Готман е най-силна при неудовлетворените двойки: те са хванати в цикъл, в който всеки реагира на защитата на другия.
+When the first engineer interrupts, his tone is a threat signal for the second. The second's nervous system mobilizes: his voice rises, his pace speeds up. But his mobilization is a threat signal for the first. So every rise in one triggers a rise in the other. This is the contagion of Lesson 045, but closed into a loop. That is why linkage in Levenson and Gottman's study was strongest among dissatisfied couples: they are caught in a cycle in which each reacts to the other's defense.
 
-Мобилизацията променя и това какво се чува. В Lesson 037 видяхме, че под натиск гъвкавото мислене отстъпва. Да задържиш чужд аргумент, да го сравниш със своя и да промениш мнението си изисква точно този ресурс. Мобилизираната нервна система насочва вниманието към сигналите за заплаха: тона, прекъсването, изражението. Аргументите остават на заден план. „Той не слуша“ е буквално описание. В това състояние нито единият, нито другият може да слуша истински.
+Mobilization also changes what is heard. In Lesson 037 we saw that under pressure flexible thinking gives way. Holding someone else's argument in mind, comparing it with your own and changing your view requires exactly that resource. A mobilized nervous system directs attention to threat signals: the tone, the interruption, the expression. The arguments stay in the background. "He doesn't listen" is a literal description. In this state neither of them can really listen.
 
-Това обяснява и как конфликтът за задачата става конфликт за отношенията. В началото двамата спорят за архитектурата. Но когато и двамата са мобилизирани, нервната система вече не чете аргумента. Тя чете другия като заплаха. Спорът се премества от системата към човека и към миналото: кой какво е казал, кой как се държи. Метаанализът показва, че точно тази преплетеност прави конфликта за задачата вреден [3].
+This also explains how task conflict becomes relationship conflict. At first the two are arguing about the architecture. But when both are mobilized, the nervous system no longer reads the argument. It reads the other person as a threat. The dispute moves from the system to the person and to the past: who said what, who behaves how. The meta-analysis shows that it is exactly this intertwining that makes task conflict harmful [3].
 
-На следващия ден в кухнята никой от двамата не е мобилизиран. Няма публика. Няма кръг. Аргументите най-после могат да бъдат чути. NSS 088 описва точно това: разминаването е неизбежно, но поправката е възможна, когато поне единият излезе от защитата.
+The next day in the kitchen neither of them is mobilized. There is no audience. There is no loop. The arguments can finally be heard. NSS 088 describes exactly this: mismatch is inevitable, but repair is possible when at least one person steps out of defense.
 
-## 4. Какво решава дали несъгласието ще стане кръг
+## 4. What decides whether disagreement turns into a loop
 
-**Дали поне единият остава извън мобилизацията.** Кръгът изисква и двамата да реагират. Ако единият остане спокоен, сигналът за заплаха спира при него.
+**Whether at least one person stays out of mobilization.** The loop requires both to react. If one stays calm, the threat signal stops with them.
 
-**Има ли публика.** Да бъдеш оспорван пред други е социално оценяване (Lesson 022). Нервната система защитава не само позицията, а и статуса си. Затова конфликтите на срещи ескалират по-лесно от разговорите насаме.
+**Whether there is an audience.** Being challenged in front of others is social evaluation (Lesson 022). The nervous system defends not only its position but its status. That is why conflicts in meetings escalate more easily than one-on-one conversations.
 
-**Историята на доверието.** Ако двамата си вярват (Lesson 047), оспорването се чете като въпрос за задачата. Ако не, същите думи се четат като нападение.
+**The history of trust.** If the two trust each other (Lesson 047), a challenge is read as a question about the task. If not, the same words are read as an attack.
 
-**Каналът.** В писмената комуникация липсват сигналите, които биха показали, че другият не е враждебен (Lesson 030). Двусмисленото изречение се чете като заплаха, а отговорът е по-остър. Затова войните по имейл ескалират.
+**The channel.** Written communication lacks the signals that would show the other person is not hostile (Lesson 030). An ambiguous sentence is read as a threat, and the reply is sharper. That is why email wars escalate.
 
-**Времето.** Мобилизацията намалява, когато заплахата спре. Пауза, дори кратка, прекъсва кръга. Продължаването на спора в мобилизирано състояние го поддържа.
+**Time.** Mobilization subsides when the threat stops. A pause, even a short one, breaks the loop. Continuing the argument in a mobilized state sustains it.
 
-## 5. Какво ни показва това за хората
+## 5. What this shows us about people
 
-*Този раздел е тълкувание: прилагаме механизма към поведение, което виждаме всеки ден.*
+*This section is interpretation: we apply the mechanism to behavior we see every day.*
 
-**„Остави емоциите настрана“ не е изпълнимо.** Не може да се изключи нервната система по време на спор. Може да се промени средата, в която спорът се води, но не и това, че двете тела реагират едно на друго.
+**"Leave emotions out of it" is not doable.** The nervous system cannot be switched off during an argument. The setting in which the argument takes place can be changed, but not the fact that two bodies react to each other.
 
-**Решенията, взети в разгара на конфликт, обикновено са по-лоши.** Не защото хората са неразумни, а защото мобилизираната нервна система не може да обработи сложни аргументи. Добрият аргумент, казан в лошия момент, просто не се чува.
+**Decisions made in the heat of conflict are usually worse.** Not because people are unreasonable, but because a mobilized nervous system cannot process complex arguments. A good argument made at the wrong moment simply isn't heard.
 
-**Хората помнят тона, а не аргументите.** След ескалирал спор всеки разказва как другият е говорил, а не какво е казал. Това е вярно описание на това какво е прочела нервната му система.
+**People remember the tone, not the arguments.** After an escalated argument, each person describes how the other spoke, not what they said. This is an accurate description of what their nervous system read.
 
-**Трети човек променя кръга.** Спокоен човек в стаята може да носи сигнал за безопасност. Мобилизиран трети човек може да усили кръга. Затова ролята на модератора не е само да следи реда, а и да не влиза в мобилизацията.
+**A third person changes the loop.** A calm person in the room can carry a safety signal. A mobilized third person can amplify the loop. That is why a facilitator's role is not only to keep order but to stay out of the mobilization.
 
-**Някои несъгласия трябва да се проведат.** Конфликтът за задачата не е непременно вреден [3]. Групата, която избягва всяко несъгласие, губи информацията в него. Въпросът не е дали да има несъгласие, а дали то ще остане за задачата.
+**Some disagreements need to happen.** Task conflict is not necessarily harmful [3]. A group that avoids all disagreement loses the information in it. The question is not whether there should be disagreement but whether it stays about the task.
 
-## 6. Как да го разпознаеш
+## 6. How to recognize it
 
-- Гласовете се повишават, а темпото се ускорява едновременно у двамата.
-- Прекъсванията стават по-чести и взаимни.
-- Темата се измества от задачата към миналото или към човека: „Ти винаги…“, „Миналия път каза…“.
-- И двамата повтарят едни и същи аргументи, без да отговарят на аргументите на другия.
-- Останалите в стаята замлъкват.
-- След това всеки помни тона на другия, но трудно си спомня аргументите му.
+- Voices rise and pace speeds up in both people at the same time.
+- Interruptions become more frequent and mutual.
+- The topic shifts from the task to the past or the person: "You always…", "Last time you said…".
+- Both repeat the same arguments without responding to the other's.
+- Everyone else in the room goes quiet.
+- Afterward each remembers the other's tone but struggles to recall their arguments.
 
-## 7. Какво да не бъркаме
+## 7. What not to confuse
 
-**Конфликтът не е несъгласие.** Несъгласието е разлика в позициите. Конфликтът в смисъла на този урок е състояние, в което двете нервни системи са в защита една спрямо друга. Може да има силно несъгласие без конфликт и конфликт при малко несъгласие.
+**Conflict is not disagreement.** Disagreement is a difference in positions. Conflict in the sense of this lesson is a state in which two nervous systems are in defense against each other. There can be strong disagreement without conflict, and conflict with little disagreement.
 
-**Свързаността не е близост.** В изследването на Левенсън и Готман по-силната свързаност е при по-малко удовлетворените двойки [1]. Две тела, които се движат заедно, може просто да реагират едно на друго в защита.
+**Linkage is not closeness.** In Levenson and Gottman's study, stronger linkage occurred in less satisfied couples [1]. Two bodies moving together may simply be reacting to each other in defense.
 
-**Успокояването не е отстъпване.** Да излезеш от мобилизацията не значи да се съгласиш. Значи да създадеш състояние, в което аргументите могат да бъдат чути, включително твоите.
+**Calming down is not giving in.** Stepping out of mobilization doesn't mean agreeing. It means creating a state in which arguments can be heard, including yours.
 
-**Изследванията на двойки не са изследвания на колеги.** Механизмът на свързаността вероятно е общ, но силата и последиците му в работна среда не са измерени по същия начин. Това е тълкувание, което трябва да се държи с мярка.
+**Studies of couples are not studies of colleagues.** The mechanism of linkage is probably general, but its strength and consequences in a work setting have not been measured the same way. This is an interpretation to be held with measure.
 
-## 8. Упражнение: прочети ситуацията
+## 8. Exercise: read the situation
 
-**Ситуация 1.** Продуктова собственичка и ръководител на разработката спорят на планиране за приоритета на две функционалности. Тя казва: „Това го обсъждахме три пъти.“ Той отговаря: „И три пъти не чу защо е проблем.“ Скрам мастърът предлага пауза от десет минути. След паузата двамата се съгласяват за петнайсет минути.
+**Situation 1.** A product owner and the engineering lead argue during planning about the priority of two features. She says: "We've discussed this three times." He replies: "And three times you didn't hear why it's a problem." The Scrum Master suggests a ten-minute break. After the break the two agree within fifteen minutes.
 
-*Прочит.* Спорът е тръгнал като конфликт за задачата и се е изместил към миналото и към отношението: „три пъти“, „не чу“. Двете нервни системи са в кръг, в който всяка реплика е сигнал за заплаха за другия. Паузата прекъсва кръга, защото спира потока от сигнали и дава време мобилизацията да спадне. Аргументите не са се променили, а състоянието, в което са чути.
+*Reading.* The argument started as task conflict and shifted to the past and to the relationship: "three times", "didn't hear". The two nervous systems are in a loop in which every line is a threat signal for the other. The break interrupts the loop, because it stops the flow of signals and gives mobilization time to subside. The arguments haven't changed; the state in which they are heard has.
 
-**Ситуация 2.** Двама ръководители на екипи си разменят имейли за споделен ресурс. Всеки имейл е малко по-дълъг и по-официален от предишния. На петия имейл единият добавя директора им в копие. При среща на живо двамата се разбират бързо.
+**Situation 2.** Two team leads exchange emails about a shared resource. Each email is a little longer and more formal than the last. On the fifth email one of them cc's their director. When they meet in person, they reach an understanding quickly.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Писменият канал няма сигналите, които биха успокоили (Lesson 030). Всеки имейл се чете в по-заплашителната му версия, а отговорът е по-защитен. Формалността и дължината са признаци на мобилизация. Добавянето на директора е опит за наблюдение и защита, но и сигнал за ескалация. На живо гласът и лицето носят информация, че другият не е враг, и кръгът се прекъсва.
+The written channel lacks the signals that would calm things down (Lesson 030). Each email is read in its more threatening version, and the reply is more defensive. Formality and length are signs of mobilization. Adding the director is an attempt at monitoring and protection, but also a signal of escalation. In person, voice and face carry information that the other is not an enemy, and the loop is broken.
 
 </details>
 
-**Ситуация 3.** В екип винаги, когато двама конкретни колеги не са съгласни, третата колежка се намесва със „Хайде да не се караме“ и сменя темата. Конфликтите не ескалират, но решенията по спорните въпроси се отлагат месеци.
+**Situation 3.** In a team, whenever two particular colleagues disagree, a third colleague steps in with "Let's not fight" and changes the subject. Conflicts don't escalate, but decisions on the disputed issues get postponed for months.
 
 <details>
-<summary>Твоят прочит, после отвори</summary>
+<summary>Your reading first, then open</summary>
 
-Колежката спира кръга, но спира и несъгласието. Може би нейната собствена нервна система реагира на напрежението между другите (Lesson 045). Резултатът е, че конфликтът за задачата, който може да е полезен, не се провежда. Информацията в несъгласието се губи, а решенията се отлагат. Целта не е да няма несъгласие, а то да остане за задачата, без да се превърне в кръг на мобилизация.
+The colleague stops the loop, but she also stops the disagreement. Perhaps her own nervous system reacts to the tension between the others (Lesson 045). The result is that task conflict, which can be useful, doesn't happen. The information in the disagreement is lost, and decisions are postponed. The goal is not to have no disagreement but for it to stay about the task without turning into a loop of mobilization.
 
 </details>
 
-## 9. Провери се
+## 9. Check yourself
 
 <details>
-<summary>1. Какво е физиологичната свързаност и какво неочаквано показва изследването на Левенсън и Готман?</summary>
+<summary>1. What is physiological linkage, and what unexpected thing does Levenson and Gottman's study show?</summary>
 
-Това е степента, в която физиологията на единия човек следва физиологията на другия по време на разговор. Свързаността обяснява около 60% от разликите в удовлетвореността от брака, но по-силната свързаност е при по-малко удовлетворените двойки, а не при по-близките.
-
-</details>
-
-<details>
-<summary>2. Защо конфликтът между двама мобилизирани души се самоподдържа?</summary>
-
-Защото мобилизацията на всеки е сигнал за заплаха за другия. Всяко повишаване у единия предизвиква повишаване у другия, а то отново засилва първия. Предаването на състояния се затваря в кръг.
+It is the degree to which one person's physiology tracks the other's during a conversation. Linkage accounts for about 60% of the variance in marital satisfaction, but stronger linkage occurs in less satisfied couples, not in closer ones.
 
 </details>
 
 <details>
-<summary>3. Какви видове конфликт разграничава метаанализът на де Вит и колеги и кои са свързани с по-лоши резултати?</summary>
+<summary>2. Why does conflict between two mobilized people sustain itself?</summary>
 
-Конфликт за задачата, за процеса и за отношенията. Конфликтът за отношенията и за процеса е последователно свързан с по-лоши резултати. Конфликтът за задачата не е, а ефектът му зависи и от това доколко е преплетен с конфликта за отношенията.
-
-</details>
-
-<details>
-<summary>4. Защо „Той не слуша“ е буквално описание на конфликта?</summary>
-
-Защото мобилизираната нервна система насочва вниманието към сигналите за заплаха (тон, прекъсване, изражение) и губи ресурса, нужен да се задържи и сравни чужд аргумент. В това състояние никой от двамата не може да слуша истински.
+Because each one's mobilization is a threat signal for the other. Every rise in one triggers a rise in the other, which in turn strengthens the first. Contagion of states closes into a loop.
 
 </details>
 
 <details>
-<summary>5. Ръководител казва: „Ще ги затворя в една стая, докато се разберат.“ Какво пропуска?</summary>
+<summary>3. What types of conflict does the meta-analysis by de Wit and colleagues distinguish, and which are associated with worse outcomes?</summary>
 
-Че ако двамата са мобилизирани, продължаването на разговора поддържа кръга. Без пауза, без промяна в състоянието и без някой, който остава извън мобилизацията, стаята само удължава конфликта. Разбирането изисква първо да спадне мобилизацията.
+Task, process and relationship conflict. Relationship and process conflict are consistently associated with worse outcomes. Task conflict is not, and its effect also depends on how far it is intertwined with relationship conflict.
 
 </details>
 
-## Накратко
+<details>
+<summary>4. Why is "He doesn't listen" a literal description of conflict?</summary>
 
-В конфликт физиологията на двама души се свързва: тялото на единия следва тялото на другия. При двойки по-силната свързаност е белег на по-малка удовлетвореност, а не на близост. Мобилизацията на всеки е сигнал за заплаха за другия, затова конфликтът се затваря в кръг. В мобилизирано състояние вниманието отива към тона и изражението, а аргументите не се чуват. Така спорът за задачата се превръща в спор за отношенията, а точно този вид конфликт вреди на групите. Кръгът се прекъсва, когато поне единият излезе от защитата, когато няма публика или когато има пауза.
+Because a mobilized nervous system directs attention to threat signals (tone, interruption, expression) and loses the resource needed to hold and compare someone else's argument. In that state neither person can really listen.
 
-**Следва:** Lesson 049 — Brain Myths in Corporate Training. Част X: кои популярни твърдения за мозъка не издържат проверка и какво е установено вместо тях.
+</details>
+
+<details>
+<summary>5. A manager says: "I'll lock them in a room until they work it out." What is he missing?</summary>
+
+That if both are mobilized, continuing the conversation sustains the loop. Without a pause, without a change of state and without someone who stays out of the mobilization, the room only prolongs the conflict. Understanding requires mobilization to subside first.
+
+</details>
+
+## In brief
+
+In conflict, two people's physiology becomes linked: one body tracks the other. In couples, stronger linkage is a sign of lower satisfaction, not of closeness. Each person's mobilization is a threat signal for the other, so conflict closes into a loop. In a mobilized state attention goes to tone and expression, and the arguments aren't heard. That is how a dispute about the task turns into a dispute about the relationship, and it is exactly this kind of conflict that harms groups. The loop is broken when at least one person steps out of defense, when there is no audience or when there is a pause.
+
+**Next:** Lesson 049 — Brain Myths in Corporate Training. Part X: which popular claims about the brain don't hold up, and what has been established instead.
 
 ---
 
-## Източници
+## Sources
 
 1. Levenson RW, Gottman JM (1983). Marital interaction: physiological linkage and affective exchange. *Journal of Personality and Social Psychology*, 45(3), 587–597. DOI: [10.1037/0022-3514.45.3.587](https://doi.org/10.1037/0022-3514.45.3.587)
 2. Palumbo RV et al. (2017). Interpersonal autonomic physiology: a systematic review of the literature. *Personality and Social Psychology Review*. DOI: [10.1177/1088868316628405](https://doi.org/10.1177/1088868316628405)
