@@ -175,5 +175,25 @@ window.BOOK_PAGES = [
   {
     "file": "part-08/lesson_044_futility_at_work.md",
     "label": "044 When Effort Seems Pointless: Futility at Work"
+  },
+  {
+    "file": "part-09/lesson_045_contagion_of_states.md",
+    "label": "045 Contagion of States in a Team"
+  },
+  {
+    "file": "part-09/lesson_046_group_threat.md",
+    "label": "046 When the Whole Team Is Under Threat"
+  },
+  {
+    "file": "part-09/lesson_047_trust.md",
+    "label": "047 Trust: The Prediction That Others Are Safe"
+  },
+  {
+    "file": "part-09/lesson_048_conflict.md",
+    "label": "048 Conflict Between Two Mobilized Nervous Systems"
+  },
+  {
+    "file": "part-10/lesson_049_brain_myths.md",
+    "label": "049 Brain Myths in Corporate Training"
   }
 ];

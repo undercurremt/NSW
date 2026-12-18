@@ -51,3 +51,10 @@
 * **Част VIII — Мотивация и смисъл**
   * [043 What Drives Engagement: Seeking and Play at Work](/part-08/lesson_043_seeking_and_play_at_work.md)
   * [044 When Effort Seems Pointless: Futility at Work](/part-08/lesson_044_futility_at_work.md)
+* **Част IX — Групата като система**
+  * [045 Contagion of States in a Team](/part-09/lesson_045_contagion_of_states.md)
+  * [046 When the Whole Team Is Under Threat](/part-09/lesson_046_group_threat.md)
+  * [047 Trust: The Prediction That Others Are Safe](/part-09/lesson_047_trust.md)
+  * [048 Conflict Between Two Mobilized Nervous Systems](/part-09/lesson_048_conflict.md)
+* **Част X — Митове и точност**
+  * [049 Brain Myths in Corporate Training](/part-10/lesson_049_brain_myths.md)
