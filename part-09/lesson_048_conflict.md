@@ -1,4 +1,4 @@
-# Lesson 048 — Conflict Between Two Mobilized Nervous Systems
+# Lesson 048 — Conflict Between Two Mobilized People
 
 **Core concept:** Conflict  
 **Foundation in NSS:** [NSS 018 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-03/lesson_018_the_defense_cascade), [NSS 088 — Mismatch and Repair](https://undercurremt.github.io/NSS/#/part-10/lesson_088_mismatch_and_repair), [NSS 089 — Interpersonal Synchrony](https://undercurremt.github.io/NSS/#/part-10/lesson_089_interpersonal_synchrony)  

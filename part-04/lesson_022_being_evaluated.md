@@ -2,7 +2,7 @@
 
 **Core concept:** Social-evaluative threat  
 **Foundation in NSS:** [NSS 057 — The Slow Axis: Cortisol](https://undercurremt.github.io/NSS/#/part-06/lesson_057_the_slow_axis_cortisol), [NSS 081 — Social Signals and the Body](https://undercurremt.github.io/NSS/#/part-10/lesson_081_social_signals_and_the_body), [NSS 090 — Social Threat and Exclusion](https://undercurremt.github.io/NSS/#/part-10/lesson_090_social_threat_and_exclusion)  
-**Prerequisites:** Lesson 001 — Work as an Environment the Nervous System Reads  
+**Prerequisites:** Lesson 001 — Work as an Environment People Read  
 **Related lessons:** Lessons 023, 024, 027
 
 ---

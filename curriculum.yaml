@@ -1,4 +1,4 @@
-# Course curriculum — The Nervous System at Work, v0.4 (draft for review).
+# Course curriculum — Why We React the Way We Do, v0.4 (draft for review).
 # Single source of truth for part/lesson titles, core concepts, guiding questions, prerequisites and related lessons.
 # Builds on the NSS course (undercurremt/NSS, v3.0): `nss` lists the NSS lessons that give the bodily foundation
 # for each lesson. Those lessons are linked, not re-taught.
@@ -8,7 +8,8 @@
 # `core: true` = part of the core: enough foundation to start speaking publicly on the topic.
 # The course has no fixed size: parts marked `status: planned` are open and grow later.
 
-course: The Nervous System at Work — One Mechanism at a Time
+course: Why We React the Way We Do
+subtitle: People at work, under pressure and through change
 version: '0.4'
 goal: 'A core for understanding what happens to people in organizations. At its base is the safety evaluation the nervous
   system makes continuously (NSS 014). At work it has six dimensions: coping, influence, predictability, safety among people,
@@ -40,7 +41,7 @@ parts:
   core: true
   lessons:
   - id: '001'
-    title: Work as an Environment the Nervous System Reads
+    title: Work as an Environment People Read
     concept: The safety evaluation in an organizational environment
     question: What in the work environment does the nervous system evaluate, and why does it react to it as if it were a physical
       condition?
@@ -617,7 +618,7 @@ parts:
     - Byron (emotion in email)
     - Kruger et al. (egocentrism over email)
   - id: '031'
-    title: Two Nervous Systems Through a Screen
+    title: Two People Through a Screen
     concept: Mutual influence at a distance
     question: Can people's nervous systems affect each other through a screen, and what is lost along the way?
     dimensions:
@@ -927,7 +928,7 @@ parts:
     - 088
     lenses: []
   - id: 048
-    title: Conflict Between Two Mobilized Nervous Systems
+    title: Conflict Between Two Mobilized People
     concept: Conflict
     question: What happens physically between two people when both are mobilized?
     dimensions:

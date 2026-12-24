@@ -2,7 +2,7 @@
 
 **Core concept:** Uncertainty  
 **Foundation in NSS:** [NSS 003 — Anticipation and Allostasis](https://undercurremt.github.io/NSS/#/part-01/lesson_003_anticipation_and_allostasis), [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
-**Prerequisites:** Lesson 001 — Work as an Environment the Nervous System Reads  
+**Prerequisites:** Lesson 001 — Work as an Environment People Read  
 **Related lessons:** Lessons 007, 008, 009, 039
 
 ---

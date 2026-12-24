@@ -29,7 +29,7 @@ The usual explanation is that he was worried. But he did sleep. The question is 
 
 **Lack of sleep pushes people apart.** A series of studies shows that after a sleepless night people want more distance from others, and others see them as less appealing to interact with and feel lonelier after contact with them [5]. In one part, even ordinary night-to-night variation in sleep predicted how lonely a person would feel the next day.
 
-## 3. The logic: sleep is the stopping the nervous system cannot fake
+## 3. The logic: sleep is the stopping that cannot be faked
 
 *Here we interpret.* In NSS 047 we saw that sleep is governed by deep brain systems that decide when the organism can move into rest. To enter the deepest sleep, the nervous system has to judge that it is safe to lower vigilance. This is the most complete form of **stopping** it ever reaches.
 

@@ -2,7 +2,7 @@
 
 **Core concept:** Evidence on interventions  
 **Foundation in NSS:** [NSS 054 — The Predicting Brain: Sensation and Meaning](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain)  
-**Prerequisites:** Lesson 001 — Work as an Environment the Nervous System Reads  
+**Prerequisites:** Lesson 001 — Work as an Environment People Read  
 **Related lessons:** Lessons 049, 057, 058
 
 ---

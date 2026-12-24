@@ -2,7 +2,7 @@
 
 **Core concept:** Social signals over video  
 **Foundation in NSS:** [NSS 081 — Social Signals and the Body](https://undercurremt.github.io/NSS/#/part-10/lesson_081_social_signals_and_the_body), [NSS 082 — Voice, Face and Gaze](https://undercurremt.github.io/NSS/#/part-10/lesson_082_voice_face_and_gaze), [NSS 089 — Interpersonal Synchrony](https://undercurremt.github.io/NSS/#/part-10/lesson_089_interpersonal_synchrony)  
-**Prerequisites:** Lesson 001 — Work as an Environment the Nervous System Reads  
+**Prerequisites:** Lesson 001 — Work as an Environment People Read  
 **Related lessons:** Lessons 022, 030, 031, 045
 
 ---
@@ -29,7 +29,7 @@ Stronger evidence comes from a field experiment at a healthcare company [3]. Ove
 
 **The brain and the live face.** A study of two people looking at each other either in person or over video, with the same faces and tasks, found greater activity in areas linked to social processing of faces, and greater synchronization between the two brains, in the in-person condition [5]. The sample is small, and the method measures only surface areas of the brain. But the direction matches the rest of the data.
 
-## 3. The logic: the nervous system reads but gets no answer
+## 3. The logic: we read the other person but get no answer
 
 *Here we interpret.* The nervous system has a system for reading others that works constantly and automatically: face, gaze, voice, movement, rhythm (NSS 082). In person this system receives a rich and timely stream of signals and requires almost no effort. The video call gives it something peculiar: it looks like a complete social situation, but the signals in it are distorted.
 

@@ -25,7 +25,7 @@ Research on organizational change divides employees' experience of it into three
 
 The link also runs the other way. A study of civil servants measures chronic stress through the amount of the hormone cortisol in hair, which reflects load over recent months. People with higher chronic stress rate changes as more frequent [2]. In other words, a loaded nervous system registers more change. Frequent changes are a load, and the load makes changes seem even more frequent.
 
-## 3. The logic: the nervous system learns that the model is temporary
+## 3. The logic: we learn that the model is temporary
 
 *Here we interpret.* The nervous system learns not only from individual changes but from the series. After several changes, each invalidating the previous model, it learns something more general: the models of this environment are temporary. This has two consequences.
 

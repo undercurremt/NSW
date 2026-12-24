@@ -1,6 +1,8 @@
-# The Nervous System at Work — One Mechanism at a Time
+# Why We React the Way We Do
 
-A course on what happens to people in organizations: which working conditions the nervous system evaluates, which states they lead to, and how those states show up in attention, behavior, relationships and teams. Its field is organizational psychology, seen through the nervous system.
+*People at work, under pressure and through change*
+
+A course on how people respond to the conditions they work in, and why. Reactions that look irrational from outside usually have a logic: people constantly evaluate their situation, mostly without noticing, and that evaluation shapes their attention, behavior, relationships and teams. The course traces that logic one mechanism at a time. Its field is organizational psychology, grounded in the biology of the nervous system.
 
 The course builds on [NSS — The Nervous System, One Concept at a Time](https://undercurremt.github.io/NSS/). NSS explains the biology of the body; this course shows what happens in the organizational environment. The bodily foundation is not taught again: lessons link to the relevant NSS lessons.
 
@@ -49,7 +51,7 @@ The text leads; the research supports it. How certain each claim is, is stated p
 
 The course is written in sequence. The core (Parts I–III, lessons 001–021) and Parts IV–XI (lessons 022–058) are complete. The sidebar lists the lessons written so far. The full curriculum is in [curriculum.yaml](curriculum.yaml), and the writing rules are in [STYLE.md](STYLE.md).
 
-Start with [Lesson 001 — Work as an Environment the Nervous System Reads](part-01/lesson_001_work_as_an_environment.md).
+Start with [Lesson 001 — Work as an Environment People Read](part-01/lesson_001_work_as_an_environment.md).
 
 ## Important
 

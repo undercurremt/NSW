@@ -1,4 +1,4 @@
-# Lesson 031 — Two Nervous Systems Through a Screen
+# Lesson 031 — Two People Through a Screen
 
 **Core concept:** Mutual influence at a distance  
 **Foundation in NSS:** [NSS 086 — Co-regulation](https://undercurremt.github.io/NSS/#/part-10/lesson_086_co_regulation), [NSS 087 — Social Buffering](https://undercurremt.github.io/NSS/#/part-10/lesson_087_social_buffering), [NSS 089 — Interpersonal Synchrony](https://undercurremt.github.io/NSS/#/part-10/lesson_089_interpersonal_synchrony)  
@@ -27,7 +27,7 @@ The study involves children and their mothers, not adult colleagues, and the sam
 
 **Video loses some of the synchrony.** In the study from Lesson 029, in which two people looked at each other in person or over video, synchronization between their brains was greater in person [3]. And the conversation study shows that the rhythm of turn-taking, which is maintained automatically in person, is disrupted over video [4]. Synchrony, as we saw in NSS 089, is part of how two people attune to each other.
 
-## 3. The logic: influence travels along the channels the nervous system reads
+## 3. The logic: influence travels along the channels people read
 
 *Here we interpret.* How does one nervous system affect another? Not through the content of the words but through the signals that show the person's state: the rhythm and tone of the voice, expression, movement, the pace of breathing and speech. The other person's nervous system reads these signals and uses them as information about whether the situation is safe (NSS 086). The incident commander's calm voice tells the engineer's nervous system: someone who understands the situation is not under threat.
 

@@ -2,7 +2,7 @@
 
 **Core concept:** Transmission of states  
 **Foundation in NSS:** [NSS 082 — Voice, Face and Gaze](https://undercurremt.github.io/NSS/#/part-10/lesson_082_voice_face_and_gaze), [NSS 086 — Co-Regulation](https://undercurremt.github.io/NSS/#/part-10/lesson_086_co_regulation), [NSS 089 — Interpersonal Synchrony](https://undercurremt.github.io/NSS/#/part-10/lesson_089_interpersonal_synchrony)  
-**Prerequisites:** Lesson 001 — Work as an Environment the Nervous System Reads  
+**Prerequisites:** Lesson 001 — Work as an Environment People Read  
 **Related lessons:** Lessons 026, 031, 046, 048
 
 ---

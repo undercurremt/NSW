@@ -148,7 +148,7 @@ A short message with no reason and no tone leaves the recipient to fill in the i
 
 Text removes almost all signals except the words. The brain, which constantly predicts, leaves no blank space: it fills in the missing tone with what it already expects, according to the relationship with the writer, the writer's position and its own state. Research shows that writers overestimate how clear their tone is, that text conveys tone much worse than voice, and that the voice shows a person as more thoughtful and competent with the same words. The result is an asymmetry: the writer hears their own tone, while the recipient, especially under uncertainty and in a lower position, reads the message more negatively than it was written.
 
-**Next:** Lesson 031 — Two Nervous Systems Through a Screen. Can one person's nervous system affect another's at a distance, and what passes through each channel?
+**Next:** Lesson 031 — Two People Through a Screen. Can one person's nervous system affect another's at a distance, and what passes through each channel?
 
 ---
 

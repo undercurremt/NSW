@@ -111,6 +111,8 @@ leaves out the situation, the interpretation, the exercise or the application qu
 
 - **No buzzwords.** No "regulate yourself", "regulated leader", "toxic", "wellbeing" or "resilience" as slogans.
   "Regulation" only in its strict biological sense or in the titles of NSS lessons and sources.
+- **"Nervous system" explains; it does not label.** Keep it out of the course title, lesson titles and section headings,
+  where "people" or "we" does the work. In the text, use it where it says why something happens.
 - Plain words first; a technical term once, explained, where it helps.
 - Precise language: what a person does and feels, not figures of speech.
 - Prose. Lists only where the reader compares or scans.

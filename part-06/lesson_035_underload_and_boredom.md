@@ -27,7 +27,7 @@ Her colleagues say: "What's your problem? You've got an easy job." She doesn't k
 
 **How unpleasant it is to have nothing.** In a series of studies people were left alone in a room without a phone or anything to do, with only their thoughts, for up to 15 minutes [4]. Most found it unpleasant. In one study participants had the option of giving themselves a mild electric shock that they had previously rated as so unpleasant they would pay to avoid it. 67% of men and 25% of women gave themselves at least one shock. The result is disputed and should not be overstated, but it shows how strongly people prefer doing something to doing nothing.
 
-## 3. The logic: the nervous system seeks engagement
+## 3. The logic: we seek engagement
 
 *Here we interpret.* In NSS 063 we met the approach system: the nervous system is built to seek, to explore, to engage. When an environment offers enough challenge and meaning, this system works and the state is a blend of mobilization and safety, close to play (NSS 020).
 

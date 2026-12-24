@@ -1,4 +1,4 @@
-# Lesson 001 — Work as an Environment the Nervous System Reads
+# Lesson 001 — Work as an Environment People Read
 
 **Core concept:** The safety evaluation in an organizational environment  
 **Foundation in NSS:** [NSS 014 — Neuroception](https://undercurremt.github.io/NSS/#/part-03/lesson_014_neuroception), [NSS 018 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-03/lesson_018_the_defense_cascade), [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load), [NSS 081 — Social Signals and the Body](https://undercurremt.github.io/NSS/#/part-10/lesson_081_social_signals_and_the_body)  
@@ -16,7 +16,7 @@ Tuesday. No incident, no conflict, the usual tasks. Yet by the evening your shou
 
 None of this is an event in the usual sense. Nobody was criticized, nothing failed. The usual explanation, "nothing happened, so there is no reason to be tense", explains nothing here. The nervous system did not react to events. It reacted to conditions.
 
-## 2. The nervous system evaluates conditions, not difficulty
+## 2. We react to conditions, not difficulty
 
 You might expect the stress response to depend on how hard the work is. The research shows something else. A synthesis of 208 laboratory studies in which people performed difficult tasks shows that the stress axis switches on strongly only under certain conditions: when the person has no influence over how the task unfolds, or when they are being watched and judged [1]. Difficult tasks without these conditions produce a weak response. This is well established.
 
@@ -39,7 +39,7 @@ The dimensions are not six kinds of stress. They are six sides of one evaluation
 
 Back to Tuesday. An "organizational review" with no details affects predictability and safety among people. The cancelled 1:1 with no explanation affects safety among people and predictability. The moved deadline affects coping and influence. Four minor signals touch four of the six dimensions.
 
-## 4. Why the nervous system tracks conditions
+## 4. Why we track conditions
 
 From NSS 003 and 054 we know that the brain prepares the body in advance, based on predictions. The conditions of the environment are the information it builds those predictions from. In an environment where a person has no influence, cannot foresee what is coming or is constantly being judged, the prediction "a fast defensive response may be needed" is reasonable, and the body prepares for it.
 

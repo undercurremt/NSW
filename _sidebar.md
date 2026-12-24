@@ -1,6 +1,6 @@
 * [Home](/)
 * **Part I — Bridge: From the Body to Work**
-  * [001 Work as an Environment the Nervous System Reads](/part-01/lesson_001_work_as_an_environment.md)
+  * [001 Work as an Environment People Read](/part-01/lesson_001_work_as_an_environment.md)
   * [002 Load Is Not the Amount of Work: Demands and Resources](/part-01/lesson_002_load_is_not_the_amount_of_work.md)
   * [003 Challenge or Threat](/part-01/lesson_003_challenge_or_threat.md)
   * [004 Why People React Differently to the Same Workplace](/part-01/lesson_004_why_people_react_differently.md)
@@ -34,7 +34,7 @@
 * **Part V — Communication Through Screens**
   * [029 Faces in Tiles: What Video Calls Do to Social Signals](/part-05/lesson_029_faces_in_tiles.md)
   * [030 Text Without a Voice](/part-05/lesson_030_text_without_a_voice.md)
-  * [031 Two Nervous Systems Through a Screen](/part-05/lesson_031_two_nervous_systems_through_a_screen.md)
+  * [031 Two People Through a Screen](/part-05/lesson_031_two_nervous_systems_through_a_screen.md)
 * **Part VI — The Mind Under Load: Effort, Attention and Decisions**
   * [032 Mental Effort and Fatigue](/part-06/lesson_032_mental_effort_and_fatigue.md)
   * [033 Interruptions and Switching](/part-06/lesson_033_interruptions_and_switching.md)
@@ -55,7 +55,7 @@
   * [045 Contagion of States in a Team](/part-09/lesson_045_contagion_of_states.md)
   * [046 When the Whole Team Is Under Threat](/part-09/lesson_046_group_threat.md)
   * [047 Trust: The Prediction That Others Are Safe](/part-09/lesson_047_trust.md)
-  * [048 Conflict Between Two Mobilized Nervous Systems](/part-09/lesson_048_conflict.md)
+  * [048 Conflict Between Two Mobilized People](/part-09/lesson_048_conflict.md)
 * **Part X — Myths and Precision**
   * [049 Brain Myths in Corporate Training](/part-10/lesson_049_brain_myths.md)
 * **Part XI — What Helps: Interventions and the Evidence**

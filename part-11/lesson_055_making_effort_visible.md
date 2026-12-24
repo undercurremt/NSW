@@ -33,7 +33,7 @@ In laboratory experiments the authors tested the mechanism. Respectful contact w
 
 **What kind of evidence this is.** Grant's experiment is a field experiment with a comparison group, but in one organization and with one kind of work. The job crafting meta-analyses summarize many studies, but the effects are small. Holman's meta-analysis uses single-measurement data and cannot show cause and effect.
 
-## 3. The logic: the nervous system learns from feedback about impact
+## 3. The logic: we learn from feedback about impact
 
 *Here we interpret.* In NSS 063 we saw that the nervous system learns what is worth the effort through the link between action and outcome. In Lesson 044 we saw that when this link disappears, effort stops. The evaluation of meaning does not come from how important the work is in principle. It comes from data: do I see that what I do has an effect on someone.
 

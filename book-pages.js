@@ -2,7 +2,7 @@
 window.BOOK_PAGES = [
   {
     "file": "part-01/lesson_001_work_as_an_environment.md",
-    "label": "001 Work as an Environment the Nervous System Reads"
+    "label": "001 Work as an Environment People Read"
   },
   {
     "file": "part-01/lesson_002_load_is_not_the_amount_of_work.md",
@@ -122,7 +122,7 @@ window.BOOK_PAGES = [
   },
   {
     "file": "part-05/lesson_031_two_nervous_systems_through_a_screen.md",
-    "label": "031 Two Nervous Systems Through a Screen"
+    "label": "031 Two People Through a Screen"
   },
   {
     "file": "part-06/lesson_032_mental_effort_and_fatigue.md",
@@ -190,7 +190,7 @@ window.BOOK_PAGES = [
   },
   {
     "file": "part-09/lesson_048_conflict.md",
-    "label": "048 Conflict Between Two Mobilized Nervous Systems"
+    "label": "048 Conflict Between Two Mobilized People"
   },
   {
     "file": "part-10/lesson_049_brain_myths.md",

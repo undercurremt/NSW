@@ -147,7 +147,7 @@ The original finding that oxytocin increases trust does not replicate well in la
 
 Trust is the willingness to be vulnerable to another person's actions without being able to monitor them. For the nervous system it is a prediction that the other will act safely, and so it lets monitoring, which costs resources, stop. Trust in the direct manager carries particular weight. Negative events usually have more effect than positive ones, because they reveal a mistake exactly where a person was unprotected. Integrity violations are harder to repair than competence mistakes, because they say something about intentions. Trust is not the absence of mistakes but the experience that a mistake is followed by repair.
 
-**Next:** Lesson 048 — Conflict Between Two Mobilized Nervous Systems. What happens physically between two people when both are mobilized.
+**Next:** Lesson 048 — Conflict Between Two Mobilized People. What happens physically between two people when both are mobilized.
 
 ---
 

@@ -29,7 +29,7 @@ Decades of research show that it has not. A review of this literature concludes 
 
 These phenomena have been studied mainly in learned fear responses and in animals, but the general principle has been confirmed in many forms of learning: new learning sits on top of the old and is more context-dependent.
 
-## 3. The logic: why the nervous system keeps the old
+## 3. The logic: why the old is kept
 
 *Here we interpret.* Why does the nervous system not simply erase the old when the new is learned? Because it cannot know whether the world has really changed or only this context is different. If a signal was dangerous before and is not now, it may be dangerous again elsewhere or later. So the nervous system keeps both and uses context to decide which to apply.
 
