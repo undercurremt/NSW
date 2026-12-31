@@ -4,11 +4,11 @@
 
 A course on how people respond to the conditions they work in, and why. Reactions that look irrational from outside usually have a logic: people constantly evaluate their situation, mostly without noticing, and that evaluation shapes their attention, behavior, relationships and teams. The course traces that logic one mechanism at a time. Its field is organizational psychology, grounded in the biology of the nervous system.
 
-The course builds on [NSS — The Nervous System, One Concept at a Time](https://undercurremt.github.io/NSS/). NSS explains the biology of the body; this course shows what happens in the organizational environment. The bodily foundation is not taught again: lessons link to the relevant NSS lessons.
+The course builds on [NSS — The Nervous System, One Concept at a Time](https://undercurremt.github.io/NSS/). NSS explains the biology of the body; this course shows what happens in the organizational environment. The bodily foundation is not taught again: lessons link to the relevant NSS lessons. References such as NSS 006 are lesson numbers in that course; A10 or A13 means its appendix.
 
 ## The core: the safety evaluation and its six dimensions
 
-The nervous system constantly evaluates whether it is safe, and its state depends on that evaluation: safety, mobilization, defensive mobilization or withdrawal (NSS 014–018). At work this evaluation has six dimensions:
+The nervous system constantly evaluates whether it is safe, and its state depends on that evaluation: safety, mobilization, defensive mobilization or withdrawal (NSS 006–010). At work this evaluation has six dimensions:
 
 | Dimension | Short name | What is evaluated |
 |---|---|---|

@@ -1,7 +1,7 @@
 # Lesson 003 — Challenge or Threat
 
 **Core concept:** Challenge or threat  
-**Foundation in NSS:** [NSS 014 — Neuroception](https://undercurremt.github.io/NSS/#/part-03/lesson_014_neuroception), [NSS 016 — Sympathetic Mobilization](https://undercurremt.github.io/NSS/#/part-03/lesson_016_sympathetic_mobilization), [NSS 017 — The Dorsal Vagal State](https://undercurremt.github.io/NSS/#/part-03/lesson_017_the_dorsal_vagal_state), [NSS 018 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-03/lesson_018_the_defense_cascade)  
+**Foundation in NSS:** [NSS 006 — Neuroception](https://undercurremt.github.io/NSS/#/part-02/lesson_006_neuroception), [NSS 008 — Sympathetic Mobilization](https://undercurremt.github.io/NSS/#/part-02/lesson_008_sympathetic_mobilization), [NSS 009 — The Dorsal Vagal State](https://undercurremt.github.io/NSS/#/part-02/lesson_009_the_dorsal_vagal_state), [NSS 010 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-02/lesson_010_the_defense_cascade)  
 **Prerequisites:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources  
 **Related lessons:** Lessons 004, 005, 022, 044
 
@@ -19,7 +19,7 @@ It is easy to say the second person "handles stress worse". But that explains no
 
 ## 2. The two forms
 
-When a task matters and its outcome is uncertain, the body mobilizes (NSS 016). But mobilization has two forms, which differ measurably both in the body and in behavior [1, 2].
+When a task matters and its outcome is uncertain, the body mobilizes (NSS 008). But mobilization has two forms, which differ measurably both in the body and in behavior [1, 2].
 
 **Challenge** is mobilization directed at action. The body's resources go where the work will be done, and attention is on the task: what needs to be done and in what order. The tension comes with energy.
 
@@ -27,7 +27,7 @@ When a task matters and its outcome is uncertain, the body mobilizes (NSS 016). 
 
 This difference has been measured many times in the lab since the early 1990s and is well established: the two forms differ both in how the body works and in how the person performs.
 
-In the language of states from NSS, challenge resembles mobilization in which the sense of safety has not disappeared: a person is tense but stays in contact with the task and with the people around them. Threat is defensive mobilization (NSS 016, 018): the sense of safety is gone and the body prepares to protect itself. *This mapping is ours.* Research on challenge and threat does not use the language of polyvagal theory, but it describes the same difference.
+In the language of states from NSS, challenge resembles mobilization in which the sense of safety has not disappeared: a person is tense but stays in contact with the task and with the people around them. Threat is defensive mobilization (NSS 008, 010): the sense of safety is gone and the body prepares to protect itself. *This mapping is ours.* Research on challenge and threat does not use the language of polyvagal theory, but it describes the same difference.
 
 ## 3. Why there are two forms
 
@@ -35,7 +35,7 @@ If the body simply mobilizes, why does it do so in two different ways? Here we m
 
 The two forms are two different preparations for what is coming. In challenge, the nervous system has evaluated that effort will lead to a result, and the body prepares to **act**. In threat, it has evaluated that the person may get hurt, and the body prepares for **possible harm**: the goal is no longer to achieve a result but to limit the damage.
 
-*Here we interpret.* The researchers behind the model explain threat in a similar way. The explanation is not proven, but it is plausible, because it fits what we know about defensive reactions (NSS 018) and the measured difference in the body. If we accept it, something important follows: threat is not a "weaker" mobilization. It is mobilization for a different task. A person in threat is not trying to do worse. Their body is preparing to protect itself, not to achieve a result.
+*Here we interpret.* The researchers behind the model explain threat in a similar way. The explanation is not proven, but it is plausible, because it fits what we know about defensive reactions (NSS 010) and the measured difference in the body. If we accept it, something important follows: threat is not a "weaker" mobilization. It is mobilization for a different task. A person in threat is not trying to do worse. Their body is preparing to protect itself, not to achieve a result.
 
 ## 4. What decides the direction
 
@@ -47,9 +47,9 @@ Three things about this comparison are not obvious.
 
 **Second, resources are not only skills.** They include time, experience with similar situations, people one can rely on, and influence over how things unfold. That is why the same person can be in challenge in one situation and in threat in another without having changed.
 
-**Third, the comparison is not a conscious calculation.** Much of it is fast and does not reach awareness, like any evaluation of danger and safety (NSS 014). A person often cannot say which form they are in, and even less can they switch it by deciding to.
+**Third, the comparison is not a conscious calculation.** Much of it is fast and does not reach awareness, like any evaluation of danger and safety (NSS 006). A person often cannot say which form they are in, and even less can they switch it by deciding to.
 
-There is also a third possibility. When the task does not matter to the person, or they have given up, there is no mobilization at all [3]. This is the "no point asking" response. Indifference is a state too. In its stronger form it approaches the withdrawal of NSS 017, in which the body stops putting energy into something it cannot change. Lesson 044 is about this.
+There is also a third possibility. When the task does not matter to the person, or they have given up, there is no mobilization at all [3]. This is the "no point asking" response. Indifference is a state too. In its stronger form it approaches the withdrawal of NSS 009, in which the body stops putting energy into something it cannot change. Lesson 044 is about this.
 
 ## 5. What this shows us about people
 

@@ -1,7 +1,7 @@
 # Lesson 010 — Change: When the Predictions Stop Working
 
 **Core concept:** The breakdown of prediction  
-**Foundation in NSS:** [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 065 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-08/lesson_065_habituation_and_sensitization), [NSS 069 — When Effort Fails](https://undercurremt.github.io/NSS/#/part-08/lesson_069_when_effort_fails)  
+**Foundation in NSS:** [NSS 002 — The Body Prepares in Advance](https://undercurremt.github.io/NSS/#/part-01/lesson_002_the_body_prepares_in_advance), [NSS 042 — The Same Pulse: Excitement or Fear](https://undercurremt.github.io/NSS/#/part-04/lesson_042_the_same_pulse), [NSS 061 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-07/lesson_061_habituation_and_sensitization), [NSS 065 — When Effort Fails: Futility and Adaptation](https://undercurremt.github.io/NSS/#/part-07/lesson_065_when_effort_fails), [NSS 100 — Uncertainty and Change](https://undercurremt.github.io/NSS/#/part-11/lesson_100_uncertainty_and_change)  
 **Prerequisites:** Lessons 005 — Control: The Same Load With and Without Influence, 006 — Uncertainty: Not Knowing as a Load  
 **Related lessons:** Lessons 011, 012, 013, 046
 
@@ -19,9 +19,9 @@ The usual explanation is "resistance to change": people don't like the new thing
 
 ## 2. The mechanism: the model stops predicting
 
-From NSS 054 we know that the brain constantly predicts what will happen and compares the prediction with what does happen. When the prediction is right, nothing needs attention. When it is not, the difference draws attention and requires effort.
+From NSS 002 and 042 we know that the brain constantly predicts what will happen and compares the prediction with what does happen. When the prediction is right, nothing needs attention. When it is not, the difference draws attention and requires effort.
 
-Over time in one place, the brain builds a detailed model of the environment: who decides what, how long an approval takes, what tone is acceptable, what is urgent and what is not. Much of the work gets done automatically, because the model predicts accurately. Signals that repeat without consequence stop drawing attention (NSS 065). This frees up capacity.
+Over time in one place, the brain builds a detailed model of the environment: who decides what, how long an approval takes, what tone is acceptable, what is urgent and what is not. Much of the work gets done automatically, because the model predicts accurately. Signals that repeat without consequence stop drawing attention (NSS 061). This frees up capacity.
 
 A big change invalidates the model all at once. Suddenly almost every action leads to an unexpected result. Every surprise requires attention and processing. Things that used to happen automatically now require conscious effort. This is the load of change: not the new task itself, but the constant mismatch between what was predicted and what happened.
 

@@ -1,7 +1,7 @@
 # Lesson 017 — A Secure Base for Exploration
 
 **Core concept:** The secure base  
-**Foundation in NSS:** [NSS 084 — Attachment](https://undercurremt.github.io/NSS/#/part-10/lesson_084_attachment), [NSS 087 — Social Buffering of Stress](https://undercurremt.github.io/NSS/#/part-10/lesson_087_social_buffering)  
+**Foundation in NSS:** [NSS 081 — Attachment](https://undercurremt.github.io/NSS/#/part-09/lesson_081_attachment), [NSS 084 — Social Buffering of Stress](https://undercurremt.github.io/NSS/#/part-09/lesson_084_social_buffering)  
 **Prerequisites:** Lesson 014 — Explore or Exploit  
 **Related lessons:** Lessons 024, 026
 
@@ -19,7 +19,7 @@ The difference is in the managers. The first is available when something goes wr
 
 ## 2. The mechanism: exploration starts from a secure base
 
-The concept of a **secure base** comes from attachment theory (NSS 084). A small child explores the world more boldly when they know the parent is nearby and will be available if something happens. The parent is the base the child sets out from and can return to. When the base is missing or insecure, the child explores less, because the attachment system stays active and holds their attention.
+The concept of a **secure base** comes from attachment theory (NSS 081). A small child explores the world more boldly when they know the parent is nearby and will be available if something happens. The parent is the base the child sets out from and can return to. When the base is missing or insecure, the child explores less, because the attachment system stays active and holds their attention.
 
 Research shows that the same holds for adults. A review of this literature states the basic rule: free exploration of the new happens when the need for security is met [1]. One study of couples examined what exactly makes one person a secure base for another [2]. Observers coded partners' behavior during a task in which one of them explores something new. Three characteristics strongly predict how much the person will explore: **availability** (the partner is there if needed), **non-interference** (they do not interfere with how the person approaches the task) and **encouragement** (they support the attempt).
 
@@ -29,7 +29,7 @@ In organizational psychology the similar concept is **psychological safety**: a 
 
 *Here we interpret.* Exploring the new carries risk. When a person does not know whether there will be support if something goes wrong, part of their attention stays occupied with evaluating that risk. That is capacity that does not go to the exploration itself. When the base is secure, this evaluation is not needed, and the capacity is freed.
 
-From NSS 087 we know that the presence of a supportive person reduces the stress response. A secure base works the same way, but preventively: knowing that support is available reduces readiness before anything has happened.
+From NSS 084 we know that the presence of a supportive person reduces the stress response. A secure base works the same way, but preventively: knowing that support is available reduces readiness before anything has happened.
 
 The three characteristics make sense in this framework. **Availability** gives a safety signal: if something goes wrong, there is someone to return to. **Non-interference** preserves influence (Lesson 005): the exploration belongs to the person, not to the base. **Encouragement** lowers the cost of failure (Lesson 014): the attempt is valuable in itself. A manager who is available but interferes with everything is not a secure base but control. A manager who does not interfere but is not available is not a base but an absence.
 

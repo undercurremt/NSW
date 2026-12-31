@@ -1,7 +1,7 @@
 # Lesson 006 — Uncertainty: Not Knowing as a Load
 
 **Core concept:** Uncertainty  
-**Foundation in NSS:** [NSS 003 — Anticipation and Allostasis](https://undercurremt.github.io/NSS/#/part-01/lesson_003_anticipation_and_allostasis), [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
+**Foundation in NSS:** [NSS 002 — The Body Prepares in Advance](https://undercurremt.github.io/NSS/#/part-01/lesson_002_the_body_prepares_in_advance), [NSS 042 — The Same Pulse: Excitement or Fear](https://undercurremt.github.io/NSS/#/part-04/lesson_042_the_same_pulse), [NSS 049 — When Stress Does Not End: Allostatic Load](https://undercurremt.github.io/NSS/#/part-05/lesson_049_allostatic_load), [NSS 100 — Uncertainty and Change](https://undercurremt.github.io/NSS/#/part-11/lesson_100_uncertainty_and_change)  
 **Prerequisites:** Lesson 001 — Work as an Environment People Read  
 **Related lessons:** Lessons 007, 008, 009, 039
 
@@ -29,7 +29,7 @@ The state under uncertainty is a particular one. It is not a brief mobilization 
 
 ## 3. The logic: preparing for everything
 
-From NSS 003 and 054 we know that the brain constantly predicts and prepares the body for what is coming. When the prediction is clear, the preparation is targeted. It may be unpleasant, but it has limits: a person knows what to do and when it will be over.
+From NSS 002 and 042 we know that the brain constantly predicts and prepares the body for what is coming. When the prediction is clear, the preparation is targeted. It may be unpleasant, but it has limits: a person knows what to do and when it will be over.
 
 *Here we interpret.* When prediction is impossible, the nervous system has nothing to aim its preparation at. It cannot prepare for one thing, so it stays ready for many. This readiness costs capacity that would otherwise go to the work. And it cannot end, because there is no moment when it becomes clear that the danger has passed.
 
@@ -39,7 +39,7 @@ That is why uncertainty affects more than the third dimension. It reduces **infl
 
 **How much is at stake.** Uncertainty about the color of the new office does not weigh. Uncertainty about one's job, role or manager weighs heavily.
 
-**How long it lasts.** Short uncertainty is a normal part of work. Prolonged uncertainty is a separate problem, because it keeps mobilization going for weeks and months (Lesson 009, NSS 058).
+**How long it lasts.** Short uncertainty is a normal part of work. Prolonged uncertainty is a separate problem, because it keeps mobilization going for weeks and months (Lesson 009, NSS 049).
 
 **Whether a person can do anything.** A study of employees during organizational change divides uncertainty into three kinds: about the organization's strategy, about its structure and about the person's own job [3]. Uncertainty about one's own job affects strain mainly by reducing the sense of control. Communication from management reduces uncertainty about strategy. Participation in decisions reduces uncertainty about structure and about one's own job, and increases control. This is a survey study, but it matches the mechanism: uncertainty and control are linked.
 

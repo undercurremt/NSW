@@ -23,7 +23,7 @@ real situations through it and speak about it. Every lesson is written as teachi
 
 ## The common thread: the safety evaluation and its six dimensions
 
-The core of the course is the evaluation of safety that the nervous system makes all the time (NSS 014, neuroception).
+The core of the course is the evaluation of safety that the nervous system makes all the time (NSS 006, neuroception).
 At work this evaluation has six dimensions, listed in `curriculum.yaml`:
 
 1. **coping** — "Will I cope?": demands against resources;
@@ -51,7 +51,7 @@ use it in its plain meaning.
 ## The body: states, not anatomy
 
 The states are the vocabulary of the course and cannot be left out: safety, mobilization, defensive mobilization,
-withdrawal and shutdown, the blended states such as play (NSS Part III). Describe what state a person is in, how it is
+withdrawal and shutdown, the blended states such as play (NSS Part II). Describe what state a person is in, how it is
 felt and what it does to attention and behavior.
 
 Do not go into anatomy or physiology: no nerves, hormones, blood vessels, brain regions or time courses of chemicals.
@@ -64,7 +64,7 @@ research findings onto the polyvagal states and the research does not use that l
 # Lesson NNN — Title
 
 **Core concept:** …  
-**Foundation in NSS:** NSS 016 — Sympathetic Mobilization, …   (links to the NSS lessons)  
+**Foundation in NSS:** NSS 008 — Sympathetic Mobilization, …   (links to the NSS lessons)  
 **Prerequisites:** Lesson NNN — Title, …        (omit if none)  
 **Related lessons:** Lessons NNN, NNN           (omit if none)
 

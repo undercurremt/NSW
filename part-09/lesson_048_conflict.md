@@ -1,7 +1,7 @@
 # Lesson 048 — Conflict Between Two Mobilized People
 
 **Core concept:** Conflict  
-**Foundation in NSS:** [NSS 018 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-03/lesson_018_the_defense_cascade), [NSS 088 — Mismatch and Repair](https://undercurremt.github.io/NSS/#/part-10/lesson_088_mismatch_and_repair), [NSS 089 — Interpersonal Synchrony](https://undercurremt.github.io/NSS/#/part-10/lesson_089_interpersonal_synchrony)  
+**Foundation in NSS:** [NSS 010 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-02/lesson_010_the_defense_cascade), [NSS 085 — Mismatch and Repair](https://undercurremt.github.io/NSS/#/part-09/lesson_085_mismatch_and_repair), [NSS 086 — Interpersonal Synchrony](https://undercurremt.github.io/NSS/#/part-09/lesson_086_interpersonal_synchrony), [NSS 101 — Anger and Boundaries](https://undercurremt.github.io/NSS/#/part-11/lesson_101_anger_and_boundaries), [NSS 102 — When Two People Argue](https://undercurremt.github.io/NSS/#/part-11/lesson_102_when_two_people_argue)  
 **Prerequisites:** Lesson 045 — Contagion of States in a Team  
 **Related lessons:** Lessons 022, 024, 030, 037, 047
 
@@ -31,7 +31,7 @@ The arguments did not change overnight. What changed was the state in which they
 
 ## 3. The logic: a closed loop of mobilization
 
-*Here we interpret.* In NSS 018 we saw the defense cascade: when the nervous system judges that there is a threat, it mobilizes the body to fight or flee. In NSS 089 we saw that people who are together synchronize. Conflict is where the two meet.
+*Here we interpret.* In NSS 010 we saw the defense cascade: when the nervous system judges that there is a threat, it mobilizes the body to fight or flee. In NSS 086 we saw that people who are together synchronize. Conflict is where the two meet.
 
 When the first engineer interrupts, his tone is a threat signal for the second. The second's nervous system mobilizes: his voice rises, his pace speeds up. But his mobilization is a threat signal for the first. So every rise in one triggers a rise in the other. This is the contagion of Lesson 045, but closed into a loop. That is why linkage in Levenson and Gottman's study was strongest among dissatisfied couples: they are caught in a cycle in which each reacts to the other's defense.
 
@@ -39,7 +39,7 @@ Mobilization also changes what is heard. In Lesson 037 we saw that under pressur
 
 This also explains how task conflict becomes relationship conflict. At first the two are arguing about the architecture. But when both are mobilized, the nervous system no longer reads the argument. It reads the other person as a threat. The dispute moves from the system to the person and to the past: who said what, who behaves how. The meta-analysis shows that it is exactly this intertwining that makes task conflict harmful [3].
 
-The next day in the kitchen neither of them is mobilized. There is no audience. There is no loop. The arguments can finally be heard. NSS 088 describes exactly this: mismatch is inevitable, but repair is possible when at least one person steps out of defense.
+The next day in the kitchen neither of them is mobilized. There is no audience. There is no loop. The arguments can finally be heard. NSS 085 describes exactly this: mismatch is inevitable, but repair is possible when at least one person steps out of defense.
 
 ## 4. What decides whether disagreement turns into a loop
 

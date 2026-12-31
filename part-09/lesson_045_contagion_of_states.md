@@ -1,7 +1,7 @@
 # Lesson 045 — Contagion of States in a Team
 
 **Core concept:** Transmission of states  
-**Foundation in NSS:** [NSS 082 — Voice, Face and Gaze](https://undercurremt.github.io/NSS/#/part-10/lesson_082_voice_face_and_gaze), [NSS 086 — Co-Regulation](https://undercurremt.github.io/NSS/#/part-10/lesson_086_co_regulation), [NSS 089 — Interpersonal Synchrony](https://undercurremt.github.io/NSS/#/part-10/lesson_089_interpersonal_synchrony)  
+**Foundation in NSS:** [NSS 079 — Voice, Face and Gaze](https://undercurremt.github.io/NSS/#/part-09/lesson_079_voice_face_and_gaze), [NSS 083 — Co-Regulation](https://undercurremt.github.io/NSS/#/part-09/lesson_083_co_regulation), [NSS 086 — Interpersonal Synchrony](https://undercurremt.github.io/NSS/#/part-09/lesson_086_interpersonal_synchrony)  
 **Prerequisites:** Lesson 001 — Work as an Environment People Read  
 **Related lessons:** Lessons 026, 031, 046, 048
 
@@ -31,13 +31,13 @@ In both cases something passed between people without anyone saying it.
 
 ## 3. The logic: another person's state is information
 
-*Here we interpret.* In NSS 082 we saw that others' faces, voices and gaze are among the signals the nervous system reads fastest. In NSS 089 we saw that people who are together synchronize in their movements and physiology. Contagion of states follows from both.
+*Here we interpret.* In NSS 079 we saw that others' faces, voices and gaze are among the signals the nervous system reads fastest. In NSS 086 we saw that people who are together synchronize in their movements and physiology. Contagion of states follows from both.
 
 Why would the nervous system take on someone else's state? Because it carries information about the environment. If the person next to me is mobilized, there may be a threat I don't see yet. Taking on part of their state is a cheap way to prepare before I understand the cause. This is an old and usually useful logic. It is also why contagion is so fast and so unnoticeable: it works before thinking, not after it.
 
 The problem is that the state is transmitted, not the cause. In the first scene the department head carries tension from the call with the board. The team receives the tension, but not the information about where it comes from. Each person's nervous system in the room registers a threat signal with no content. This is a situation of uncertainty (Lesson 006): there is a sign that something is wrong, but no way to find out what. That is why people write "What happened?" They are looking for the missing content.
 
-The same logic works in the other direction. A calm state also spreads (NSS 086). In the second scene the new colleague does nothing special. He simply carries a signal that mistakes are not dangerous here. The nervous systems around him read it day after day.
+The same logic works in the other direction. A calm state also spreads (NSS 083). In the second scene the new colleague does nothing special. He simply carries a signal that mistakes are not dangerous here. The nervous systems around him read it day after day.
 
 ## 4. What decides how strongly a state is transmitted
 

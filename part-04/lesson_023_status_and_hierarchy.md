@@ -1,7 +1,7 @@
 # Lesson 023 — Status and Hierarchy
 
 **Core concept:** Position in the group  
-**Foundation in NSS:** [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load), [NSS 090 — Social Threat and Exclusion](https://undercurremt.github.io/NSS/#/part-10/lesson_090_social_threat_and_exclusion)  
+**Foundation in NSS:** [NSS 049 — When Stress Does Not End: Allostatic Load](https://undercurremt.github.io/NSS/#/part-05/lesson_049_allostatic_load), [NSS 087 — Social Threat and Exclusion](https://undercurremt.github.io/NSS/#/part-09/lesson_087_social_threat_and_exclusion)  
 **Prerequisites:** Lesson 022 — Being Evaluated  
 **Related lessons:** Lessons 005, 026, 028
 

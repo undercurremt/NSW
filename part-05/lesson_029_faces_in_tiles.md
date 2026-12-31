@@ -1,7 +1,7 @@
 # Lesson 029 — Faces in Tiles: What Video Calls Do to Social Signals
 
 **Core concept:** Social signals over video  
-**Foundation in NSS:** [NSS 081 — Social Signals and the Body](https://undercurremt.github.io/NSS/#/part-10/lesson_081_social_signals_and_the_body), [NSS 082 — Voice, Face and Gaze](https://undercurremt.github.io/NSS/#/part-10/lesson_082_voice_face_and_gaze), [NSS 089 — Interpersonal Synchrony](https://undercurremt.github.io/NSS/#/part-10/lesson_089_interpersonal_synchrony)  
+**Foundation in NSS:** [NSS 078 — Social Signals and the Body](https://undercurremt.github.io/NSS/#/part-09/lesson_078_social_signals_and_the_body), [NSS 079 — Voice, Face and Gaze](https://undercurremt.github.io/NSS/#/part-09/lesson_079_voice_face_and_gaze), [NSS 086 — Interpersonal Synchrony](https://undercurremt.github.io/NSS/#/part-09/lesson_086_interpersonal_synchrony)  
 **Prerequisites:** Lesson 001 — Work as an Environment People Read  
 **Related lessons:** Lessons 022, 030, 031, 045
 
@@ -9,7 +9,7 @@
 
 > **Guiding question:** What changes in reading faces, voices and gaze in a video call, and why is it more tiring than meeting in person?
 
-**Where we are.** Part IV showed how much of the evaluation of **safety among people** comes from other people's signals: the face of the person evaluating, the manager's tone, the reaction after someone speaks up. The nervous system reads these signals continuously, without asking us (NSS 081). Part V looks at what happens when the signals pass through a screen. We start with the video call, because it seems closest to meeting in person: there are faces, there is a voice. We will see that this closeness is misleading.
+**Where we are.** Part IV showed how much of the evaluation of **safety among people** comes from other people's signals: the face of the person evaluating, the manager's tone, the reaction after someone speaks up. The nervous system reads these signals continuously, without asking us (NSS 078). Part V looks at what happens when the signals pass through a screen. We start with the video call, because it seems closest to meeting in person: there are faces, there is a voice. We will see that this closeness is misleading.
 
 ## 1. Six hours of calls
 
@@ -31,13 +31,13 @@ Stronger evidence comes from a field experiment at a healthcare company [3]. Ove
 
 ## 3. The logic: we read the other person but get no answer
 
-*Here we interpret.* The nervous system has a system for reading others that works constantly and automatically: face, gaze, voice, movement, rhythm (NSS 082). In person this system receives a rich and timely stream of signals and requires almost no effort. The video call gives it something peculiar: it looks like a complete social situation, but the signals in it are distorted.
+*Here we interpret.* The nervous system has a system for reading others that works constantly and automatically: face, gaze, voice, movement, rhythm (NSS 079). In person this system receives a rich and timely stream of signals and requires almost no effort. The video call gives it something peculiar: it looks like a complete social situation, but the signals in it are distorted.
 
 The gaze is constant and close, but it is not real gaze: nobody looks anyone in the eye, because the camera sits above the screen. The nervous system registers many faces directed at it, and that is the situation of evaluation (Lesson 022). At the same time it does not get the usual signs that it is accepted: the nod is delayed, the smile is small, silence cannot be told apart from a dropped connection.
 
 One's own face adds a second source of evaluation: the person sees themselves the way others see them, all the time. The camera study shows that this is exactly where people in less secure positions are hit hardest: those who are new, and those expected to put more effort into their appearance [3].
 
-The disrupted rhythm adds a third part. The automatic synchronization between two people, which in person keeps a conversation going effortlessly (NSS 089), has to be replaced by consciously tracking who speaks when.
+The disrupted rhythm adds a third part. The automatic synchronization between two people, which in person keeps a conversation going effortlessly (NSS 086), has to be replaced by consciously tracking who speaks when.
 
 So the nervous system is in mobilization the whole time: it is exposed to constant evaluation, gets incomplete signals of acceptance and has to do consciously work that is normally automatic. The mobilization is quiet, because nothing visible is happening. But it does not end until the day of calls ends.
 

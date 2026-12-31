@@ -1,7 +1,7 @@
 # Lesson 024 — Speaking Up: The Perceived Risk of Being Heard
 
 **Core concept:** Psychological safety  
-**Foundation in NSS:** [NSS 014 — Neuroception](https://undercurremt.github.io/NSS/#/part-03/lesson_014_neuroception), [NSS 018 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-03/lesson_018_the_defense_cascade), [NSS 088 — Mismatch and Repair](https://undercurremt.github.io/NSS/#/part-10/lesson_088_mismatch_and_repair)  
+**Foundation in NSS:** [NSS 006 — Neuroception](https://undercurremt.github.io/NSS/#/part-02/lesson_006_neuroception), [NSS 010 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-02/lesson_010_the_defense_cascade), [NSS 085 — Mismatch and Repair](https://undercurremt.github.io/NSS/#/part-09/lesson_085_mismatch_and_repair)  
 **Prerequisites:** Lesson 022 — Being Evaluated  
 **Related lessons:** Lessons 018, 023, 047, 048
 
@@ -35,11 +35,11 @@ On the other side is the study that introduced the concept of **psychological sa
 
 With such an asymmetry, silence is not a weakness of character. It is the default decision of a system that weighs the immediate threat to one's place more heavily than the delayed shared benefit. Speaking up requires this evaluation to be reversed: the environment has to have shown that the cost is small.
 
-How does the nervous system work out the cost? Not from what is announced, but from signals (NSS 014). It reads the face and tone of the person asking. It remembers what happened to the last person who said something inconvenient. It observes not only its own experience but others' too: one colleague publicly shut down a year ago may be enough for the whole team.
+How does the nervous system work out the cost? Not from what is announced, but from signals (NSS 006). It reads the face and tone of the person asking. It remembers what happened to the last person who said something inconvenient. It observes not only its own experience but others' too: one colleague publicly shut down a year ago may be enough for the whole team.
 
-That is why the question "Any concerns?" changes little. It is an announced invitation. The nervous system judges whether the invitation is real by what happens after someone speaks up. And if the reaction was negative, what matters is whether the relationship was repaired afterward (NSS 088).
+That is why the question "Any concerns?" changes little. It is an announced invitation. The nervous system judges whether the invitation is real by what happens after someone speaks up. And if the reaction was negative, what matters is whether the relationship was repaired afterward (NSS 085).
 
-When the evaluation is that the risk is high, yet speaking up is asked for directly, something else sometimes happens: a blank, losing one's train of thought, a brief freeze (NSS 018). The person had something to say but cannot say it in the moment.
+When the evaluation is that the risk is high, yet speaking up is asked for directly, something else sometimes happens: a blank, losing one's train of thought, a brief freeze (NSS 010). The person had something to say but cannot say it in the moment.
 
 ## 4. What decides whether a person will speak up
 

@@ -1,7 +1,7 @@
 # Lesson 012 — Change Upon Change: When There Is No Time to Settle
 
 **Core concept:** Accumulated change  
-**Foundation in NSS:** [NSS 003 — Anticipation and Allostasis](https://undercurremt.github.io/NSS/#/part-01/lesson_003_anticipation_and_allostasis), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
+**Foundation in NSS:** [NSS 002 — The Body Prepares in Advance](https://undercurremt.github.io/NSS/#/part-01/lesson_002_the_body_prepares_in_advance), [NSS 049 — When Stress Does Not End: Allostatic Load](https://undercurremt.github.io/NSS/#/part-05/lesson_049_allostatic_load)  
 **Prerequisites:** Lesson 010 — Change: When the Predictions Stop Working  
 **Related lessons:** Lessons 009, 040
 
@@ -19,7 +19,7 @@ The usual explanation is exactly that: people have adapted. The mechanism shows 
 
 ## 2. The mechanism: change accumulates
 
-From Lesson 010 we know that after every big change the nervous system builds a new model of the environment, and that while it is building it, it works with constant effort. Building takes months. If the next change comes before the new model is built, the effort does not decrease. It continues, and new effort is added to it. The mobilization that should have ended once the first change was absorbed never ends. This is the prolonged activation that wears the body down (NSS 058).
+From Lesson 010 we know that after every big change the nervous system builds a new model of the environment, and that while it is building it, it works with constant effort. Building takes months. If the next change comes before the new model is built, the effort does not decrease. It continues, and new effort is added to it. The mobilization that should have ended once the first change was absorbed never ends. This is the prolonged activation that wears the body down (NSS 049).
 
 Research on organizational change divides employees' experience of it into three characteristics: how often it happens, how strongly it affects the person and how well it is planned [1]. The frequency of change turns out to be a separate factor: the more often people experience changes, the more uncertain the environment seems to them, and this is associated with lower job satisfaction and more intentions to leave. This is a survey study, but it shows that frequency is a load in itself, not only through the content of individual changes.
 

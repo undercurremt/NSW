@@ -1,7 +1,7 @@
 # Lesson 044 — When Effort Seems Pointless: Futility at Work
 
 **Core concept:** The futility of effort  
-**Foundation in NSS:** [NSS 069 — When Effort Fails](https://undercurremt.github.io/NSS/#/part-08/lesson_069_when_effort_fails), [NSS 017 — The Dorsal Vagal State](https://undercurremt.github.io/NSS/#/part-03/lesson_017_the_dorsal_vagal_state)  
+**Foundation in NSS:** [NSS 009 — The Dorsal Vagal State](https://undercurremt.github.io/NSS/#/part-02/lesson_009_the_dorsal_vagal_state), [NSS 065 — When Effort Fails: Futility and Adaptation](https://undercurremt.github.io/NSS/#/part-07/lesson_065_when_effort_fails)  
 **Prerequisites:** Lesson 005 — Control: The Same Load With and Without Influence; Lesson 043 — What Drives Engagement: Seeking and Play at Work  
 **Related lessons:** Lessons 024, 025, 035, 042
 
@@ -29,9 +29,9 @@ The people have not become weaker or lazier. They have learned something.
 
 ## 3. The logic: futility is an evaluation of influence
 
-*Here we interpret.* In NSS 069 we saw what happens when effort produces no result: the nervous system gradually reduces effort. This is sensible. Continuing to spend energy on something that leads nowhere is inefficient. Withdrawal conserves the resource.
+*Here we interpret.* In NSS 065 we saw what happens when effort produces no result: the nervous system gradually reduces effort. This is sensible. Continuing to spend energy on something that leads nowhere is inefficient. Withdrawal conserves the resource.
 
-Futility at work is this evaluation applied to work. The nervous system registers that effort does not change the outcome: projects are shelved, suggestions are ignored, work goes unseen. It draws the logical conclusion and reduces engagement. In its most extreme form this is a state of withdrawal and shutdown (NSS 017): less energy, less initiative, less hope.
+Futility at work is this evaluation applied to work. The nervous system registers that effort does not change the outcome: projects are shelved, suggestions are ignored, work goes unseen. It draws the logical conclusion and reduces engagement. In its most extreme form this is a state of withdrawal and shutdown (NSS 009): less energy, less initiative, less hope.
 
 The construction-toy experiment shows something important: people do not react only to whether their work is useful in an absolute sense. They react to whether it **is seen and acknowledged**. The unexamined sheet is as useful as the examined one. But the nervous system receives no signal that the effort has gone anywhere. That is why lack of acknowledgment acts almost like destruction.
 

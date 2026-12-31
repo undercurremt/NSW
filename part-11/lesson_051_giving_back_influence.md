@@ -1,7 +1,7 @@
 # Lesson 051 — Giving Back Influence: Job Redesign and Participation
 
 **Core concept:** Giving back influence  
-**Foundation in NSS:** [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
+**Foundation in NSS:** [NSS 059 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-06/lesson_059_approach_avoidance_reward_habit)  
 **Prerequisites:** Lesson 005 — Control: The Same Load With and Without Influence; Lesson 050 — How to Read the Evidence on Interventions  
 **Related lessons:** Lessons 044, 052, 056
 

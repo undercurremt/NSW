@@ -1,7 +1,7 @@
 # Lesson 008 — The Safety Signal: Why Knowing When Matters
 
 **Core concept:** Predictability and the safety signal  
-**Foundation in NSS:** [NSS 014 — Neuroception](https://undercurremt.github.io/NSS/#/part-03/lesson_014_neuroception), [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 068 — Extinction and Learning Safety](https://undercurremt.github.io/NSS/#/part-08/lesson_068_extinction_and_learning_safety)  
+**Foundation in NSS:** [NSS 002 — The Body Prepares in Advance](https://undercurremt.github.io/NSS/#/part-01/lesson_002_the_body_prepares_in_advance), [NSS 006 — Neuroception](https://undercurremt.github.io/NSS/#/part-02/lesson_006_neuroception), [NSS 042 — The Same Pulse: Excitement or Fear](https://undercurremt.github.io/NSS/#/part-04/lesson_042_the_same_pulse), [NSS 064 — Extinction and Learning Safety](https://undercurremt.github.io/NSS/#/part-07/lesson_064_extinction_and_learning_safety)  
 **Prerequisites:** Lesson 006 — Uncertainty: Not Knowing as a Load  
 **Related lessons:** Lessons 010, 039, 047
 
@@ -31,7 +31,7 @@ The classic animal experiments show the same thing: when the moment of an unplea
 
 This is the most important conclusion in the lesson. **When it is known when danger comes, it is also known when it does not.** Predictability does not make the danger smaller. It creates periods in which the nervous system knows it is safe and can stop mobilizing.
 
-*Here we interpret.* For the nervous system, safety is not simply the absence of danger. It is information that there is no danger. If that information is missing, the nervous system cannot conclude that it is safe, even when nothing is happening at the moment. That is why learning safety is an active process (NSS 068), and why in Lesson 001 we saw that the absence of a bad event is not the same as the presence of a safety signal.
+*Here we interpret.* For the nervous system, safety is not simply the absence of danger. It is information that there is no danger. If that information is missing, the nervous system cannot conclude that it is safe, even when nothing is happening at the moment. That is why learning safety is an active process (NSS 064), and why in Lesson 001 we saw that the absence of a bad event is not the same as the presence of a safety signal.
 
 This links the two dimensions. Predictability of the **moment** is the condition under which **stopping** is possible. In the first team, the week off-call is a safety signal: nothing can come during it. In the second team there is no such signal, because any moment could be the moment.
 

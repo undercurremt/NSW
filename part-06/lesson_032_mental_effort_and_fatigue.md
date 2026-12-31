@@ -1,7 +1,7 @@
 # Lesson 032 — Mental Effort and Fatigue
 
 **Core concept:** Mental effort and fatigue  
-**Foundation in NSS:** [NSS 045 — Heaviness and Sudden Fatigue](https://undercurremt.github.io/NSS/#/part-04/lesson_045_heaviness_and_sudden_fatigue), [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
+**Foundation in NSS:** [NSS 037 — Heaviness and Sudden Fatigue](https://undercurremt.github.io/NSS/#/part-03/lesson_037_heaviness_and_sudden_fatigue), [NSS 059 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-06/lesson_059_approach_avoidance_reward_habit), [NSS A13 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/appendix/A13_the_prefrontal_cortex)  
 **Prerequisites:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources  
 **Related lessons:** Lessons 016, 033, 035, 040
 
@@ -39,7 +39,7 @@ First, fatigue is not a malfunction. It is information. The nervous system is sa
 
 Second, fatigue depends on meaning. The same task is more tiring when it seems pointless and less tiring when it has a clear benefit (Lesson 044). Two dimensions meet here: **coping**, that is, how much it costs, and **meaning**, that is, what it brings.
 
-Third, fatigue depends on whether a person can stop. If the signal of high cost cannot lead to stopping, mobilization continues. The body feels heaviness and sudden fatigue (NSS 045), but the work does not stop. Then the cost accumulates.
+Third, fatigue depends on whether a person can stop. If the signal of high cost cannot lead to stopping, mobilization continues. The body feels heaviness and sudden fatigue (NSS 037), but the work does not stop. Then the cost accumulates.
 
 ## 4. What decides how tiring thinking is
 
@@ -71,7 +71,7 @@ Third, fatigue depends on whether a person can stop. If the signal of high cost 
 
 ## 6. How to recognize it
 
-From the inside, mental fatigue feels like difficulty holding a thought, rereading the same thing, impatience, wanting to do something else, anything. In the body: heaviness, pressure behind the eyes, a sudden urge to lie down (NSS 045).
+From the inside, mental fatigue feels like difficulty holding a thought, rereading the same thing, impatience, wanting to do something else, anything. In the body: heaviness, pressure behind the eyes, a sudden urge to lie down (NSS 037).
 
 From outside it shows as shorter and simpler answers, more errors in details, postponing complex decisions, switching to easy tasks, checking the phone more often, irritability in end-of-day meetings.
 

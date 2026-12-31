@@ -1,7 +1,7 @@
 # Lesson 028 — Power Changes the One Who Holds It
 
 **Core concept:** Power and the person who holds it  
-**Foundation in NSS:** [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit), [NSS 081 — Social Signals and the Body](https://undercurremt.github.io/NSS/#/part-10/lesson_081_social_signals_and_the_body)  
+**Foundation in NSS:** [NSS 059 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-06/lesson_059_approach_avoidance_reward_habit), [NSS 078 — Social Signals and the Body](https://undercurremt.github.io/NSS/#/part-09/lesson_078_social_signals_and_the_body)  
 **Prerequisites:** Lesson 023 — Status and Hierarchy  
 **Related lessons:** Lessons 024, 026, 027
 
@@ -21,7 +21,7 @@ The usual explanation is that "power corrupts" or that "she was always like that
 
 The approach–inhibition theory, proposed in 2003, tries to unify many observations about how power changes behavior [1]. It defines power as the ability to change others' states by giving or withholding resources or administering punishments. This is different from status, which is the respect given by others (Lesson 023).
 
-The theory makes the following proposal. High power places a person in an environment with many opportunities, freedom and few social constraints. This activates the **approach** system (NSS 063): more positive emotion, more attention to opportunities and rewards, faster and more automatic thinking, less inhibited behavior. Low power places a person in an environment of threats, punishments and constraints. This activates the **inhibition** system: more negative emotion, more attention to threats and to the interests and goals of others, more careful and controlled thinking, more inhibited behavior.
+The theory makes the following proposal. High power places a person in an environment with many opportunities, freedom and few social constraints. This activates the **approach** system (NSS 059): more positive emotion, more attention to opportunities and rewards, faster and more automatic thinking, less inhibited behavior. Low power places a person in an environment of threats, punishments and constraints. This activates the **inhibition** system: more negative emotion, more attention to threats and to the interests and goals of others, more careful and controlled thinking, more inhibited behavior.
 
 A 2025 meta-analysis is the most complete test of the theory so far: over 1,700 effects from over 800 samples with nearly 270,000 participants [2]. The main proposals are confirmed: power is associated with more positive emotion and orientation toward goals and opportunities, low power with more negative emotion and caution. The meta-analysis also adds something new: the change in emotion explains behavior better than the change in thinking. Power increases attention to rewards more than it reduces attention to threats.
 
@@ -51,7 +51,7 @@ This also has a consequence for information. A manager whose nervous system is i
 
 **Feedback from above.** A middle manager has power over the team and less power relative to their own managers. Their nervous system switches between approach and inhibition depending on who they are talking to.
 
-**Duration.** The longer a person is in a position of power, the more approach becomes a habit (NSS 063).
+**Duration.** The longer a person is in a position of power, the more approach becomes a habit (NSS 059).
 
 ## 5. What this shows us about people
 

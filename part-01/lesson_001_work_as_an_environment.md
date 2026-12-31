@@ -1,14 +1,14 @@
 # Lesson 001 — Work as an Environment People Read
 
 **Core concept:** The safety evaluation in an organizational environment  
-**Foundation in NSS:** [NSS 014 — Neuroception](https://undercurremt.github.io/NSS/#/part-03/lesson_014_neuroception), [NSS 018 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-03/lesson_018_the_defense_cascade), [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load), [NSS 081 — Social Signals and the Body](https://undercurremt.github.io/NSS/#/part-10/lesson_081_social_signals_and_the_body)  
+**Foundation in NSS:** [NSS 002 — The Body Prepares in Advance](https://undercurremt.github.io/NSS/#/part-01/lesson_002_the_body_prepares_in_advance), [NSS 006 — Neuroception](https://undercurremt.github.io/NSS/#/part-02/lesson_006_neuroception), [NSS 010 — The Defense Cascade](https://undercurremt.github.io/NSS/#/part-02/lesson_010_the_defense_cascade), [NSS 042 — The Same Pulse: Excitement or Fear](https://undercurremt.github.io/NSS/#/part-04/lesson_042_the_same_pulse), [NSS 049 — When Stress Does Not End: Allostatic Load](https://undercurremt.github.io/NSS/#/part-05/lesson_049_allostatic_load), [NSS 078 — Social Signals and the Body](https://undercurremt.github.io/NSS/#/part-09/lesson_078_social_signals_and_the_body)  
 **Related lessons:** Lessons 002, 003, 005, 022
 
 ---
 
 > **Guiding question:** What in the work environment does the nervous system evaluate, and why does it react to it as if it were a physical condition?
 
-**Where we are.** This is the first lesson. In NSS the foundation was neuroception: the nervous system constantly evaluates whether it is safe, and its state depends on that evaluation: safety, mobilization, defensive mobilization or withdrawal (NSS 014–018). This course applies the same foundation to the organizational environment. This lesson introduces the map we will follow: the six dimensions of the safety evaluation at work.
+**Where we are.** This is the first lesson. In NSS the foundation was neuroception: the nervous system constantly evaluates whether it is safe, and its state depends on that evaluation: safety, mobilization, defensive mobilization or withdrawal (NSS 006–010). This course applies the same foundation to the organizational environment. This lesson introduces the map we will follow: the six dimensions of the safety evaluation at work.
 
 ## 1. A day when nothing happened
 
@@ -20,7 +20,7 @@ None of this is an event in the usual sense. Nobody was criticized, nothing fail
 
 You might expect the stress response to depend on how hard the work is. The research shows something else. A synthesis of 208 laboratory studies in which people performed difficult tasks shows that the stress axis switches on strongly only under certain conditions: when the person has no influence over how the task unfolds, or when they are being watched and judged [1]. Difficult tasks without these conditions produce a weak response. This is well established.
 
-In an organization the signals for these conditions are mostly social and symbolic: a tone of voice, a silence, a meeting invite with no agenda, a new name on the org chart, who was told first. The nervous system processes them the same way it processes any other signal of danger or safety (NSS 014, 081): quickly, and mostly without conscious involvement.
+In an organization the signals for these conditions are mostly social and symbolic: a tone of voice, a silence, a meeting invite with no agenda, a new name on the org chart, who was told first. The nervous system processes them the same way it processes any other signal of danger or safety (NSS 006, 078): quickly, and mostly without conscious involvement.
 
 The result of the evaluation is a state. In **safety**, attention is free: a person can be curious, ask questions, take risks, stay in contact with others. In **mobilization**, they are ready for action and attention is on the task. In **defensive mobilization**, attention narrows to self-protection. In **withdrawal**, effort stops. The state determines what a person notices, how they speak and how they decide. That is why it is not a private matter for the individual but something you can see in the work of the whole team.
 
@@ -41,13 +41,13 @@ Back to Tuesday. An "organizational review" with no details affects predictabili
 
 ## 4. Why we track conditions
 
-From NSS 003 and 054 we know that the brain prepares the body in advance, based on predictions. The conditions of the environment are the information it builds those predictions from. In an environment where a person has no influence, cannot foresee what is coming or is constantly being judged, the prediction "a fast defensive response may be needed" is reasonable, and the body prepares for it.
+From NSS 002 and 042 we know that the brain prepares the body in advance, based on predictions. The conditions of the environment are the information it builds those predictions from. In an environment where a person has no influence, cannot foresee what is coming or is constantly being judged, the prediction "a fast defensive response may be needed" is reasonable, and the body prepares for it.
 
-*Here we interpret, building on one theory.* Some stress researchers propose that defensive mobilization should be seen as the default position, which is held back only when the nervous system registers safety [2]. Parts of this idea are well established: learning safety is an active process (NSS 068), and the cortex does hold back fast defensive reactions. The theory as a whole is not proven. But it explains Tuesday: lasting tension may come not from bad events but from **the absence of safety signals**. And organizations produce, or fail to produce, such signals all the time, usually without realizing it.
+*Here we interpret, building on one theory.* Some stress researchers propose that defensive mobilization should be seen as the default position, which is held back only when the nervous system registers safety [2]. Parts of this idea are well established: learning safety is an active process (NSS 064), and the cortex does hold back fast defensive reactions. The theory as a whole is not proven. But it explains Tuesday: lasting tension may come not from bad events but from **the absence of safety signals**. And organizations produce, or fail to produce, such signals all the time, usually without realizing it.
 
-Mobilization, which protects in the short term, wears the body down when it switches on too often or does not end (NSS 058) [3]. At work the best-studied condition is the combination of high demands and little influence. Data from about 200,000 people in 13 European long-term studies show that people in such jobs have roughly a one-fifth higher risk of a first coronary event in the following years [4]. This is an association found by observation, not a proven cause, and it covers only two of the six dimensions.
+Mobilization, which protects in the short term, wears the body down when it switches on too often or does not end (NSS 049) [3]. At work the best-studied condition is the combination of high demands and little influence. Data from about 200,000 people in 13 European long-term studies show that people in such jobs have roughly a one-fifth higher risk of a first coronary event in the following years [4]. This is an association found by observation, not a proven cause, and it covers only two of the six dimensions.
 
-How strongly mobilization switches on depends on three things: how many dimensions are affected at once, how long this lasts, and what state the condition finds the person in. A body that is already mobilized or short of sleep reacts more strongly to the same signal (NSS 059).
+How strongly mobilization switches on depends on three things: how many dimensions are affected at once, how long this lasts, and what state the condition finds the person in. A body that is already mobilized or short of sleep reacts more strongly to the same signal (NSS 050).
 
 ## 5. What this shows us about people
 
@@ -63,7 +63,7 @@ How strongly mobilization switches on depends on three things: how many dimensio
 
 ## 6. How to recognize it
 
-From the inside, the evaluation is rarely felt in the moment. It is felt later: as tiredness at the end of the day out of proportion to the effort (NSS 045), as tight shoulders noticed only in the evening (NSS 035), as difficulty switching off. The state is best recognized by attention. In safety, attention is on the task and the people, with curiosity. In defensive mobilization it is on possible threats and on oneself. In withdrawal it is on nothing in particular.
+From the inside, the evaluation is rarely felt in the moment. It is felt later: as tiredness at the end of the day out of proportion to the effort (NSS 037), as tight shoulders noticed only in the evening (NSS 027), as difficulty switching off. The state is best recognized by attention. In safety, attention is on the task and the people, with curiosity. In defensive mobilization it is on possible threats and on oneself. In withdrawal it is on nothing in particular.
 
 From the outside, defensive mobilization in a team shows up as shorter answers, fewer questions, more careful writing, more people on cc, more rumors. Sometimes it shows up as the opposite: excessive compliance and agreeing with everything.
 

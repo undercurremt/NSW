@@ -1,7 +1,7 @@
 # Lesson 037 — Thinking Under Pressure
 
 **Core concept:** Decisions under pressure  
-**Foundation in NSS:** [NSS 016 — Sympathetic Mobilization](https://undercurremt.github.io/NSS/#/part-03/lesson_016_sympathetic_mobilization), [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 056 — The Stress Response](https://undercurremt.github.io/NSS/#/part-06/lesson_056_the_stress_response)  
+**Foundation in NSS:** [NSS 008 — Sympathetic Mobilization](https://undercurremt.github.io/NSS/#/part-02/lesson_008_sympathetic_mobilization), [NSS 047 — The Stress Response](https://undercurremt.github.io/NSS/#/part-05/lesson_047_the_stress_response), [NSS A13 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/appendix/A13_the_prefrontal_cortex)  
 **Prerequisites:** Lesson 032 — Mental Effort and Fatigue  
 **Related lessons:** Lessons 003, 013, 015, 045, 048
 
@@ -21,7 +21,7 @@ The usual explanation is "a mistake under pressure". The question is what exactl
 
 **What weakens.** A meta-analysis of research on acute stress and core executive functions reaches a clear conclusion for two of them [1]. Stress impairs **working memory**, the ability to hold several things in mind at once and work with them. And it impairs **flexibility**, the ability to change approach when the first one isn't working. The effect on the third function, inhibiting inappropriate responses, is more complicated. We met these results in Lesson 016 in relation to learning. Here they matter for decisions.
 
-**Why.** A review of brain research explains that even relatively mild acute stress over which a person has no control quickly weakens the networks that support deliberate thinking and at the same time strengthens faster, more automatic responses (NSS 050) [2]. This is not a malfunction. It is a switch: under threat the nervous system gives priority to fast over deliberate.
+**Why.** A review of brain research explains that even relatively mild acute stress over which a person has no control quickly weakens the networks that support deliberate thinking and at the same time strengthens faster, more automatic responses (NSS A13) [2]. This is not a malfunction. It is a switch: under threat the nervous system gives priority to fast over deliberate.
 
 **What happens to alternatives.** In a classic experiment people solved problems in which they had to choose the right answer by scanning the options [3]. One group was exposed to the threat of electric shocks they could control, another to shocks they could not control, and a third to no threat. There was no time limit. Both groups under threat more often **gave an answer before scanning all the options** and **scanned the options unsystematically**. And the way they scanned was related to whether they reached the right answer.
 
@@ -29,7 +29,7 @@ The usual explanation is "a mistake under pressure". The question is what exactl
 
 ## 3. The logic: fast and narrow is good for running, not for thinking
 
-*Here we interpret.* In NSS 016 we saw mobilization: the state in which the body prepares for action. In Lesson 003 we saw that mobilization can be challenge or threat. When it is threat, it is built for a particular kind of situation: danger that requires a fast response. In such a situation it is useful not to waste time weighing all the options, but to act on the first reasonable one.
+*Here we interpret.* In NSS 008 we saw mobilization: the state in which the body prepares for action. In Lesson 003 we saw that mobilization can be challenge or threat. When it is threat, it is built for a particular kind of situation: danger that requires a fast response. In such a situation it is useful not to waste time weighing all the options, but to act on the first reasonable one.
 
 A work decision under pressure is different. An outage is not a predator. It is a complex problem with several possible causes, for which acting quickly on the first hypothesis may be worse than five minutes of thought. But the nervous system does not distinguish between the two kinds of threat. It registers high demands, little time and big consequences and switches to the mode built for running.
 

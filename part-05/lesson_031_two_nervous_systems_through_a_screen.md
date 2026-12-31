@@ -1,7 +1,7 @@
 # Lesson 031 — Two People Through a Screen
 
 **Core concept:** Mutual influence at a distance  
-**Foundation in NSS:** [NSS 086 — Co-regulation](https://undercurremt.github.io/NSS/#/part-10/lesson_086_co_regulation), [NSS 087 — Social Buffering](https://undercurremt.github.io/NSS/#/part-10/lesson_087_social_buffering), [NSS 089 — Interpersonal Synchrony](https://undercurremt.github.io/NSS/#/part-10/lesson_089_interpersonal_synchrony)  
+**Foundation in NSS:** [NSS 083 — Co-Regulation](https://undercurremt.github.io/NSS/#/part-09/lesson_083_co_regulation), [NSS 084 — Social Buffering of Stress](https://undercurremt.github.io/NSS/#/part-09/lesson_084_social_buffering), [NSS 086 — Interpersonal Synchrony](https://undercurremt.github.io/NSS/#/part-09/lesson_086_interpersonal_synchrony)  
 **Prerequisites:** Lesson 029 — Faces in Tiles: What Video Calls Do to Social Signals  
 **Related lessons:** Lessons 026, 030, 045, 046
 
@@ -9,7 +9,7 @@
 
 > **Guiding question:** Can people's nervous systems affect each other through a screen, and what is lost along the way?
 
-**Where we are.** In Lessons 029 and 030 we looked at signals as information: what a person can read about another over video and in text. This lesson goes further. In NSS 086 and NSS 087 we saw that the presence of another person can change the state of the nervous system: a calm person beside us makes our mobilization shorter, support softens the stress response. The question is whether this influence passes through a screen. The dimension is **safety among people**, but in its most bodily sense: not what I think about the other person, but what their presence does to my state.
+**Where we are.** In Lessons 029 and 030 we looked at signals as information: what a person can read about another over video and in text. This lesson goes further. In NSS 083 and NSS 084 we saw that the presence of another person can change the state of the nervous system: a calm person beside us makes our mobilization shorter, support softens the stress response. The question is whether this influence passes through a screen. The dimension is **safety among people**, but in its most bodily sense: not what I think about the other person, but what their presence does to my state.
 
 ## 1. The incident at 2 a.m.
 
@@ -25,11 +25,11 @@ The study involves children and their mothers, not adult colleagues, and the sam
 
 **Voice alone is a strong channel.** In a series of five studies with over 1,700 participants, people read another person's emotions more accurately when they only listened than when they also watched [2]. The difference is small and not significant in every individual study, but it points the same way. The author's explanation is that when there is only voice, attention goes entirely to it, and the voice carries much of the information about inner state.
 
-**Video loses some of the synchrony.** In the study from Lesson 029, in which two people looked at each other in person or over video, synchronization between their brains was greater in person [3]. And the conversation study shows that the rhythm of turn-taking, which is maintained automatically in person, is disrupted over video [4]. Synchrony, as we saw in NSS 089, is part of how two people attune to each other.
+**Video loses some of the synchrony.** In the study from Lesson 029, in which two people looked at each other in person or over video, synchronization between their brains was greater in person [3]. And the conversation study shows that the rhythm of turn-taking, which is maintained automatically in person, is disrupted over video [4]. Synchrony, as we saw in NSS 086, is part of how two people attune to each other.
 
 ## 3. The logic: influence travels along the channels people read
 
-*Here we interpret.* How does one nervous system affect another? Not through the content of the words but through the signals that show the person's state: the rhythm and tone of the voice, expression, movement, the pace of breathing and speech. The other person's nervous system reads these signals and uses them as information about whether the situation is safe (NSS 086). The incident commander's calm voice tells the engineer's nervous system: someone who understands the situation is not under threat.
+*Here we interpret.* How does one nervous system affect another? Not through the content of the words but through the signals that show the person's state: the rhythm and tone of the voice, expression, movement, the pace of breathing and speech. The other person's nervous system reads these signals and uses them as information about whether the situation is safe (NSS 083). The incident commander's calm voice tells the engineer's nervous system: someone who understands the situation is not under threat.
 
 From this it follows that influence gets through as far as the signals of state get through. That is why the channels differ.
 

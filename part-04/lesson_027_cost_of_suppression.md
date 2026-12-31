@@ -1,7 +1,7 @@
 # Lesson 027 — Keeping a Straight Face: The Cost of Suppression
 
 **Core concept:** Expressive suppression  
-**Foundation in NSS:** [NSS 016 — Sympathetic Mobilization](https://undercurremt.github.io/NSS/#/part-03/lesson_016_sympathetic_mobilization), [NSS 062 — Emotions and the Body](https://undercurremt.github.io/NSS/#/part-07/lesson_062_emotions_and_the_body), [NSS 064 — Emotion Regulation](https://undercurremt.github.io/NSS/#/part-07/lesson_064_emotion_regulation)  
+**Foundation in NSS:** [NSS 008 — Sympathetic Mobilization](https://undercurremt.github.io/NSS/#/part-02/lesson_008_sympathetic_mobilization), [NSS 058 — Emotions and the Body](https://undercurremt.github.io/NSS/#/part-06/lesson_058_emotions_and_the_body), [NSS 060 — Emotion Regulation](https://undercurremt.github.io/NSS/#/part-06/lesson_060_emotion_regulation)  
 **Prerequisites:** Lesson 022 — Being Evaluated  
 **Related lessons:** Lessons 025, 026, 045
 
@@ -19,7 +19,7 @@ Afterward she is exhausted in a way that does not match an hour of conversation.
 
 ## 2. The mechanism: what is hidden carries on
 
-In NSS 064 we met the difference between two ways of influencing an emotional reaction. One is to change the evaluation of the situation before the reaction has unfolded. The other is to suppress the expression after the reaction has already started. This lesson is about the second.
+In NSS 060 we met the difference between two ways of influencing an emotional reaction. One is to change the evaluation of the situation before the reaction has unfolded. The other is to suppress the expression after the reaction has already started. This lesson is about the second.
 
 **What happens in the body of the person suppressing.** In a classic study people watch an unpleasant film [1]. Some simply watch. Others have to behave so that an observer would not be able to tell they are feeling anything. Suppression does reduce expression. But it does not reduce the experience: people who suppress report the same disgust. Physiologically, a mixed state appears: less movement, but signs of stronger sympathetic activity. The reaction has not disappeared. It has continued inside, and the effort not to show it has been added on top.
 
@@ -31,23 +31,23 @@ A meta-analysis of 95 studies spanning three decades shows a clear difference [5
 
 ## 3. The logic: expression is a signal, not the reaction itself
 
-*Here we interpret.* Why does suppression not reduce the reaction? Because expression is the end of the process, not its beginning. The nervous system has already made the evaluation: this situation is a threat. Mobilization has already started (NSS 016). The expression is only its outward sign. When a person stops the sign, they do not stop the evaluation. The nervous system keeps mobilizing, and a second task is added: constantly monitoring and holding back the expression. The two loads add up.
+*Here we interpret.* Why does suppression not reduce the reaction? Because expression is the end of the process, not its beginning. The nervous system has already made the evaluation: this situation is a threat. Mobilization has already started (NSS 008). The expression is only its outward sign. When a person stops the sign, they do not stop the evaluation. The nervous system keeps mobilizing, and a second task is added: constantly monitoring and holding back the expression. The two loads add up.
 
 That is why the cost does not end with the situation. An evaluation that has not been changed carries on after the meeting too (Lesson 038).
 
-Why does suppression also weigh on the other person? Expression is not only a sign of a person's state. It is a signal for others (NSS 081). The other person's nervous system reads the face, the voice, the micro-movements to work out whether it is safe. When the signals are missing or do not match the situation, the nervous system gets no information. The absence of a signal is evaluated as uncertainty, and uncertainty as possible threat (Lesson 022). That is why blood pressure rises in the partner, and why the client in the example "didn't feel understood": he received polite words without the signals that normally go with them.
+Why does suppression also weigh on the other person? Expression is not only a sign of a person's state. It is a signal for others (NSS 078). The other person's nervous system reads the face, the voice, the micro-movements to work out whether it is safe. When the signals are missing or do not match the situation, the nervous system gets no information. The absence of a signal is evaluated as uncertainty, and uncertainty as possible threat (Lesson 022). That is why blood pressure rises in the partner, and why the client in the example "didn't feel understood": he received polite words without the signals that normally go with them.
 
 Hence the important difference. Changing the evaluation, that is, deep acting, reduces the reaction itself, so the signals stay consistent. Suppression reduces only the signal, so it creates a mismatch that both people feel.
 
 ## 4. What decides how much suppression costs
 
-**How often.** One-off suppression in a single meeting has a short cost. A job in which suppression is a constant requirement accumulates load (NSS 058).
+**How often.** One-off suppression in a single meeting has a short cost. A job in which suppression is a constant requirement accumulates load (NSS 049).
 
 **How large the gap is.** The bigger the difference between what a person feels and what they have to show, the greater the effort [5].
 
 **Whether there is control over the rules.** The model linking emotional labor to the lab strategies includes job autonomy among the conditions that determine its cost [4]. People who can choose how to behave are in a different situation from those on whom the rules are imposed and who are monitored for compliance.
 
-**Whether the evaluation can change.** If the person can see the situation differently (the client is under pressure, the accusation is aimed at the company, not at them), the reaction decreases and suppression becomes less necessary (NSS 064).
+**Whether the evaluation can change.** If the person can see the situation differently (the client is under pressure, the accusation is aimed at the company, not at them), the reaction decreases and suppression becomes less necessary (NSS 060).
 
 **Whether there is somewhere to show it.** An environment in which, after the meeting, the person can tell a colleague what they felt gives the reaction a chance to end.
 

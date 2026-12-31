@@ -1,7 +1,7 @@
 # Lesson 046 — When the Whole Team Is Under Threat
 
 **Core concept:** Group threat  
-**Foundation in NSS:** [NSS 016 — Sympathetic Mobilization: Fight and Flight](https://undercurremt.github.io/NSS/#/part-03/lesson_016_sympathetic_mobilization), [NSS 087 — Social Buffering of Stress](https://undercurremt.github.io/NSS/#/part-10/lesson_087_social_buffering)  
+**Foundation in NSS:** [NSS 008 — Sympathetic Mobilization: Fight and Flight](https://undercurremt.github.io/NSS/#/part-02/lesson_008_sympathetic_mobilization), [NSS 084 — Social Buffering of Stress](https://undercurremt.github.io/NSS/#/part-09/lesson_084_social_buffering)  
 **Prerequisites:** Lesson 045 — Contagion of States in a Team  
 **Related lessons:** Lessons 006, 010, 037, 047
 
@@ -31,11 +31,11 @@ The authors do not claim this is always bad. When the change is gradual and rese
 
 ## 3. The logic: the group mobilizes as one body
 
-*Here we interpret.* In NSS 016 we saw what mobilization does in one person: attention narrows toward the threat, and action speeds up and turns toward the familiar. In Lesson 037 we saw the same in thinking under pressure: flexible thinking gives way, and habits come forward. Group rigidity is the same thing, at the level of the group.
+*Here we interpret.* In NSS 008 we saw what mobilization does in one person: attention narrows toward the threat, and action speeds up and turns toward the familiar. In Lesson 037 we saw the same in thinking under pressure: flexible thinking gives way, and habits come forward. Group rigidity is the same thing, at the level of the group.
 
 When everyone in a department registers a threat at the same time, each nervous system mobilizes. The contagion of states from Lesson 045 amplifies this: everyone sees the others' tension and takes it on. The group as a whole starts behaving like a mobilized person. Restricting information is the group's narrowing of attention: fewer people at the meeting means fewer perspectives. Concentrating control upward is the group's way of acting fast: fewer people decide, so decisions come faster. Returning to old procedures is the group's habit.
 
-There is a second reason, linked to NSS 087. Normally the presence of familiar people reduces the stress response. Colleagues calm each other down. But under group threat, those who usually provide calm are threatened too. The nervous system looks for a safety signal in the faces around it and finds the same tension instead. Support weakens exactly when it is most needed.
+There is a second reason, linked to NSS 084. Normally the presence of familiar people reduces the stress response. Colleagues calm each other down. But under group threat, those who usually provide calm are threatened too. The nervous system looks for a safety signal in the faces around it and finds the same tension instead. Support weakens exactly when it is most needed.
 
 This explains the paradox in the story from section 1. The department has not gotten worse. It has become mobilized. And if the restructuring requires new ways of working, a mobilized group is the least prepared for them (Lesson 010).
 
@@ -102,7 +102,7 @@ The threat is real and affects everyone, but the group expects to cope. The foun
 <details>
 <summary>Your reading first, then open</summary>
 
-He is an unthreatened person in a threatened group. His nervous system is not mobilized, so he carries a safety signal the others have no other way of getting. Following the logic of NSS 087 and Lesson 045, his calm state spreads and partly makes up for the loss of mutual support. That is why the group is less narrowed around him and ideas can still appear.
+He is an unthreatened person in a threatened group. His nervous system is not mobilized, so he carries a safety signal the others have no other way of getting. Following the logic of NSS 084 and Lesson 045, his calm state spreads and partly makes up for the loss of mutual support. That is why the group is less narrowed around him and ideas can still appear.
 
 </details>
 

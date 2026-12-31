@@ -1,7 +1,7 @@
 # Lesson 039 — Vigilance and Being On Call
 
 **Core concept:** Anticipation and vigilance  
-**Foundation in NSS:** [NSS 003 — Anticipation and Allostasis](https://undercurremt.github.io/NSS/#/part-01/lesson_003_anticipation_and_allostasis), [NSS 016 — Sympathetic Mobilization](https://undercurremt.github.io/NSS/#/part-03/lesson_016_sympathetic_mobilization), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
+**Foundation in NSS:** [NSS 002 — The Body Prepares in Advance](https://undercurremt.github.io/NSS/#/part-01/lesson_002_the_body_prepares_in_advance), [NSS 008 — Sympathetic Mobilization](https://undercurremt.github.io/NSS/#/part-02/lesson_008_sympathetic_mobilization), [NSS 049 — When Stress Does Not End: Allostatic Load](https://undercurremt.github.io/NSS/#/part-05/lesson_049_allostatic_load)  
 **Prerequisites:** Lesson 006 — Uncertainty: Not Knowing as a Load; Lesson 038 — Stress That Lives in Thought  
 **Related lessons:** Lessons 008, 033, 040, 041
 
@@ -19,7 +19,7 @@ Nothing happened. He did not work a single minute of overtime. And yet his body 
 
 ## 2. The mechanism: the possibility itself has a cost
 
-**On call without calls.** One study followed 132 employees from 13 companies who had both on-call periods, during which they had to be available outside working hours, and periods in which they were completely free [1]. This made it possible to compare the same person, with the same job, under both conditions. Some participants also gave morning cortisol samples. On the days after on-call duty, people started the day in a worse mood: more tired, more tense. The cortisol awakening response was higher, a sign of greater readiness of the stress axis (NSS 057). The effect ran through recovery: being on call kept people from detaching from work. And most importantly: the effect appeared even when there had been no call. The possibility itself interfered with recovery.
+**On call without calls.** One study followed 132 employees from 13 companies who had both on-call periods, during which they had to be available outside working hours, and periods in which they were completely free [1]. This made it possible to compare the same person, with the same job, under both conditions. Some participants also gave morning cortisol samples. On the days after on-call duty, people started the day in a worse mood: more tired, more tense. The cortisol awakening response was higher, a sign of greater readiness of the stress axis (NSS 048). The effect ran through recovery: being on call kept people from detaching from work. And most importantly: the effect appeared even when there had been no call. The possibility itself interfered with recovery.
 
 **The expectation weighs more than the time.** Another study looked at organizational expectations that employees monitor their email outside working hours [2]. It shows that these expectations are associated with emotional exhaustion and more difficulty detaching from work, and through them with poorer work–life balance and greater turnover intention. The time people actually spend answering email in the evening is not the main cause of these consequences. What matters is the expectation.
 
@@ -27,7 +27,7 @@ Nothing happened. He did not work a single minute of overtime. And yet his body 
 
 ## 3. The logic: readiness is mobilization, even without action
 
-*Here we interpret.* In NSS 003 we saw that the nervous system prepares the body for what it predicts, before it happens. Being on call is work whose content is prediction. The person does not know whether there will be an alert, but knows they must be ready. For the nervous system this means the situation has not ended: the danger is not here, but it could come at any moment.
+*Here we interpret.* In NSS 002 we saw that the nervous system prepares the body for what it predicts, before it happens. Being on call is work whose content is prediction. The person does not know whether there will be an alert, but knows they must be ready. For the nervous system this means the situation has not ended: the danger is not here, but it could come at any moment.
 
 That is why being on call affects two dimensions at once.
 

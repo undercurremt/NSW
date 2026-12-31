@@ -1,7 +1,7 @@
 # Lesson 034 — Noise and Open Space: The Physical Environment
 
 **Core concept:** The physical environment  
-**Foundation in NSS:** [NSS 056 — The Stress Response](https://undercurremt.github.io/NSS/#/part-06/lesson_056_the_stress_response), [NSS 065 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-08/lesson_065_habituation_and_sensitization)  
+**Foundation in NSS:** [NSS 047 — The Stress Response](https://undercurremt.github.io/NSS/#/part-05/lesson_047_the_stress_response), [NSS 061 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-07/lesson_061_habituation_and_sensitization)  
 **Prerequisites:** Lesson 032 — Mental Effort and Fatigue  
 **Related lessons:** Lessons 005, 022, 033
 
@@ -19,7 +19,7 @@ She says she has gotten used to it. In a sense she is right. The question is wha
 
 ## 2. The mechanism: the body registers what awareness no longer notices
 
-**Low-level noise and the body.** In an experiment, 40 experienced clerical workers spent three hours working either in a quiet office or in an office with low-level noise reproducing the usual sound of an open-plan office, including conversation [1]. The noise was not loud. The results: working in the noise raised urinary adrenaline, one of the markers of mobilization (NSS 056). Afterward, on a task with unsolvable puzzles, people from the noisy office made fewer attempts before giving up, which the authors interpret as a drop in motivation. They also adjusted their chair and workstation less often. And most importantly: although they rated the environment as noisier, they **did not report more stress** than the people in the quiet office.
+**Low-level noise and the body.** In an experiment, 40 experienced clerical workers spent three hours working either in a quiet office or in an office with low-level noise reproducing the usual sound of an open-plan office, including conversation [1]. The noise was not loud. The results: working in the noise raised urinary adrenaline, one of the markers of mobilization (NSS 047). Afterward, on a task with unsolvable puzzles, people from the noisy office made fewer attempts before giving up, which the authors interpret as a drop in motivation. They also adjusted their chair and workstation less often. And most importantly: although they rated the environment as noisier, they **did not report more stress** than the people in the quiet office.
 
 **Speech is special.** Laboratory studies compared office noise with and without speech [2]. Noise with speech impaired both memory for text and mental arithmetic. Noise without speech impaired only arithmetic. The meaning of the speech does not matter: speech disrupts work even when a person is not following what is said. The brain processes speech automatically, whether one wants it to or not.
 
@@ -29,9 +29,9 @@ She says she has gotten used to it. In a sense she is right. The question is wha
 
 ## 3. The logic: getting used to it is not stopping
 
-*Here we interpret.* In NSS 065 we met habituation: when a signal repeats without consequences, the reaction to it weakens. That is why the accountant says she no longer hears the noise. But habituation has limits.
+*Here we interpret.* In NSS 061 we met habituation: when a signal repeats without consequences, the reaction to it weakens. That is why the accountant says she no longer hears the noise. But habituation has limits.
 
-First, it affects **noticing**, not necessarily processing. Speech is processed automatically [2]. The nervous system keeps analyzing it, because human voices are among the most important signals it receives at all (NSS 081). It cannot decide that a nearby voice is irrelevant before it has processed it.
+First, it affects **noticing**, not necessarily processing. Speech is processed automatically [2]. The nervous system keeps analyzing it, because human voices are among the most important signals it receives at all (NSS 078). It cannot decide that a nearby voice is irrelevant before it has processed it.
 
 Second, office noise is not constant. It is unpredictable: a conversation, laughter, a phone, footsteps. Each new sound is a small interruption (Lesson 033). Habituating to an unpredictable signal is harder than to a constant one.
 

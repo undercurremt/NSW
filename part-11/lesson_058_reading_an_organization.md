@@ -1,7 +1,7 @@
 # Lesson 058 — Reading an Organization: From Observation to Mechanism
 
 **Core concept:** How to read an organization  
-**Foundation in NSS:** [NSS 014 — Neuroception: Detecting Safety and Danger Without Awareness](https://undercurremt.github.io/NSS/#/part-03/lesson_014_neuroception)  
+**Foundation in NSS:** [NSS 006 — Neuroception: Detecting Safety and Danger Without Awareness](https://undercurremt.github.io/NSS/#/part-02/lesson_006_neuroception)  
 **Prerequisites:** Lesson 050 — How to Read the Evidence on Interventions  
 **Related lessons:** Lessons 001, 042, 051–057
 
@@ -39,7 +39,7 @@ The difference is in the direction. The frameworks describe conditions in the or
 
 **Step two: evaluation.** Which evaluation by the nervous system probably lies behind the behavior? Replying in the evenings suggests the evaluation "will I be able to stop" is negative. Silence suggests safety among people. "I don't know whether it reaches anyone" suggests meaning. The announced but unclear reorg suggests predictability. The manager approving every change suggests influence.
 
-**Step three: conditions.** What in the environment feeds this evaluation? Here it matters not to stop at the first explanation. Silence in meetings may come from safety among people (Lesson 024). But it may also come from futility (Lesson 044): why speak up if decisions are made elsewhere. Or from fatigue (Lesson 032). One behavior can have several sources. NSS 014 reminds us that the nervous system evaluates safety and danger without our awareness. People can rarely say directly which evaluation lies behind their behavior.
+**Step three: conditions.** What in the environment feeds this evaluation? Here it matters not to stop at the first explanation. Silence in meetings may come from safety among people (Lesson 024). But it may also come from futility (Lesson 044): why speak up if decisions are made elsewhere. Or from fatigue (Lesson 032). One behavior can have several sources. NSS 006 reminds us that the nervous system evaluates safety and danger without our awareness. People can rarely say directly which evaluation lies behind their behavior.
 
 **Step four: lever and check.** Which condition can be changed, and how will we know whether the change has happened? This is where the three steps from Lesson 050 come in: the change has to happen, change the evaluation and change the state. And the lesson from Lesson 057: if the lever is individual and the source is collective, the effect will be small.
 

@@ -1,7 +1,7 @@
 # Lesson 025 — Fairness: Effort, Reward and the Sense of Justice
 
 **Core concept:** Fairness and the balance between effort and reward  
-**Foundation in NSS:** [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
+**Foundation in NSS:** [NSS 049 — When Stress Does Not End: Allostatic Load](https://undercurremt.github.io/NSS/#/part-05/lesson_049_allostatic_load), [NSS 059 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-06/lesson_059_approach_avoidance_reward_habit)  
 **Prerequisites:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources  
 **Related lessons:** Lessons 023, 043, 044
 

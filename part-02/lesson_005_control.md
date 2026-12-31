@@ -1,7 +1,7 @@
 # Lesson 005 — Control: The Same Load With and Without Influence
 
 **Core concept:** Control and controllability  
-**Foundation in NSS:** [NSS 017 — The Dorsal Vagal State](https://undercurremt.github.io/NSS/#/part-03/lesson_017_the_dorsal_vagal_state), [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 069 — When Effort Fails](https://undercurremt.github.io/NSS/#/part-08/lesson_069_when_effort_fails)  
+**Foundation in NSS:** [NSS 009 — The Dorsal Vagal State](https://undercurremt.github.io/NSS/#/part-02/lesson_009_the_dorsal_vagal_state), [NSS 065 — When Effort Fails: Futility and Adaptation](https://undercurremt.github.io/NSS/#/part-07/lesson_065_when_effort_fails), [NSS A13 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/appendix/A13_the_prefrontal_cortex)  
 **Prerequisites:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources  
 **Related lessons:** Lessons 006, 011, 044
 
@@ -25,11 +25,11 @@ In humans a similar design was used with noise. People solve tasks under loud, u
 
 The synthesis of laboratory stress research from Lesson 001 shows the same thing: tasks over which a person has no influence are among the strongest triggers of the stress axis [3]. And in the long-term British study of civil servants, "Whitehall II", people with little control over their work have a higher risk of heart disease. This holds both when control is rated by the people themselves and when it is rated independently, from the job description [4].
 
-The state when control is present is mobilization directed at action, which can end. When control is absent, it is defensive mobilization, and if the absence continues, withdrawal (NSS 017).
+The state when control is present is mobilization directed at action, which can end. When control is absent, it is defensive mobilization, and if the absence continues, withdrawal (NSS 009).
 
 ## 3. The logic: control is a safety signal
 
-The researchers who described "learned helplessness" fifty years ago initially explained the passivity this way: the animal learns that nothing it does matters. In 2016 they revisited their own theory in light of decades of brain research [1]. The new conclusion is the reverse. Passivity in a prolonged unpleasant situation is not learned. It is the default reaction of the nervous system. What is learned is **control**: when the nervous system discovers that its actions change the outcome, the cortex holds back the default reaction (NSS 050). Moreover, experience with control protects later on: animals that first had control react less strongly to subsequent situations without control.
+The researchers who described "learned helplessness" fifty years ago initially explained the passivity this way: the animal learns that nothing it does matters. In 2016 they revisited their own theory in light of decades of brain research [1]. The new conclusion is the reverse. Passivity in a prolonged unpleasant situation is not learned. It is the default reaction of the nervous system. What is learned is **control**: when the nervous system discovers that its actions change the outcome, the cortex holds back the default reaction (NSS A13). Moreover, experience with control protects later on: animals that first had control react less strongly to subsequent situations without control.
 
 These conclusions rest mainly on animal experiments. How precisely they apply to humans is not yet established, but they match the human research described above.
 

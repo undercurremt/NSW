@@ -1,7 +1,7 @@
 # Lesson 018 — Mistakes: How Error Is Registered
 
 **Core concept:** The error  
-**Foundation in NSS:** [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit), [NSS 090 — Social Threat and Exclusion](https://undercurremt.github.io/NSS/#/part-10/lesson_090_social_threat_and_exclusion)  
+**Foundation in NSS:** [NSS 002 — The Body Prepares in Advance](https://undercurremt.github.io/NSS/#/part-01/lesson_002_the_body_prepares_in_advance), [NSS 042 — The Same Pulse: Excitement or Fear](https://undercurremt.github.io/NSS/#/part-04/lesson_042_the_same_pulse), [NSS 059 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-06/lesson_059_approach_avoidance_reward_habit), [NSS 087 — Social Threat and Exclusion](https://undercurremt.github.io/NSS/#/part-09/lesson_087_social_threat_and_exclusion)  
 **Prerequisites:** Lesson 015 — Learning Under Stress  
 **Related lessons:** Lessons 017, 022, 024
 
@@ -19,7 +19,7 @@ The explanation turned out to be that recorded errors mix two things: how many e
 
 ## 2. The mechanism: an error is information and a signal at the same time
 
-From NSS 054 we know that the brain constantly predicts and compares the prediction with what happens. An error is exactly such a mismatch: we expected one thing and got another. For learning, this is the most valuable information, because it shows where the model is wrong (Lesson 010). Learning is essentially correcting the model based on such mismatches.
+From NSS 002 and 042 we know that the brain constantly predicts and compares the prediction with what happens. An error is exactly such a mismatch: we expected one thing and got another. For learning, this is the most valuable information, because it shows where the model is wrong (Lesson 010). Learning is essentially correcting the model based on such mismatches.
 
 In an organization, however, an error carries a second meaning too. It can mean that the person will be rated lower, that their place in the group is in question, that punishment will follow. This is the social-evaluative threat that, as we know from Lesson 001, is among the strongest triggers of the stress axis. An error that carries this signal is processed not as information but as danger.
 
@@ -27,7 +27,7 @@ The two meanings lead to different behavior. An error as information leads to ex
 
 ## 3. The logic: why an error becomes a threat
 
-*Here we interpret.* The nervous system does not separate the error from its consequences. If in the past errors have led to public criticism, loss of trust or punishment, the nervous system has learned that error precedes harm (NSS 065). The next error is then evaluated not as information about the model but as a signal of impending harm in the dimension "safety among people".
+*Here we interpret.* The nervous system does not separate the error from its consequences. If in the past errors have led to public criticism, loss of trust or punishment, the nervous system has learned that error precedes harm (NSS 061). The next error is then evaluated not as information about the model but as a signal of impending harm in the dimension "safety among people".
 
 Learning is then blocked in two ways. First, the error is hidden, and nobody, including the person themselves, learns from it. Second, even when it cannot be hidden, it is processed under threat, and from Lesson 015 we know that stress makes updating what was learned harder. The person remembers the error as an unpleasant event, but not necessarily as a lesson.
 

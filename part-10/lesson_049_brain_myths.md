@@ -1,7 +1,7 @@
 # Lesson 049 — Brain Myths in Corporate Training
 
 **Core concept:** Brain myths  
-**Foundation in NSS:** [NSS 049 — The Amygdala](https://undercurremt.github.io/NSS/#/part-05/lesson_049_the_amygdala), [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
+**Foundation in NSS:** [NSS 059 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-06/lesson_059_approach_avoidance_reward_habit), [NSS A12 — The Amygdala](https://undercurremt.github.io/NSS/#/appendix/A12_the_amygdala), [NSS A13 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/appendix/A13_the_prefrontal_cortex)  
 **Prerequisites:** none  
 **Related lessons:** Lessons 032, 037, 043, 047
 
@@ -23,7 +23,7 @@ Participants leave satisfied. The training was interesting and clear. Almost eve
 
 **The "reptilian brain".** The idea that the human brain is built up in layers, with an ancient reptilian brain at the bottom and a new rational one on top, comes from the "triune brain" theory of the mid-20th century. Cesario, Johnson and Eisthen show that it has no basis in evolutionary biology [3]. Vertebrate brains did not evolve by adding new layers on top of old ones. All vertebrates have similar basic parts that changed together. The authors call on psychologists to abandon the model.
 
-**"The amygdala hijacks your thinking".** The amygdala is involved in detecting threats and mobilizing defensive responses (NSS 049). "Amygdala hijack" is a popular phrase, not a scientific term. Researchers who study threat argue about something else. LeDoux and Pine argue that it is a mistake to treat the amygdala as a "fear center": the circuits around it control behavioral and physiological responses to threat, while the conscious experience of fear depends on other systems [4]. Fanselow and Pennington counter that the responses and the experience are linked and form a unified response [5]. The dispute is about exactly how the threat response is organized. Neither side describes it as a structure that "switches off" reason.
+**"The amygdala hijacks your thinking".** The amygdala is involved in detecting threats and mobilizing defensive responses (NSS A12). "Amygdala hijack" is a popular phrase, not a scientific term. Researchers who study threat argue about something else. LeDoux and Pine argue that it is a mistake to treat the amygdala as a "fear center": the circuits around it control behavioral and physiological responses to threat, while the conscious experience of fear depends on other systems [4]. Fanselow and Pennington counter that the responses and the experience are linked and form a unified response [5]. The dispute is about exactly how the threat response is organized. Neither side describes it as a structure that "switches off" reason.
 
 **"Left" and "right" brain.** Some functions really are located mainly in one hemisphere: language more often on the left, some aspects of attention on the right. Nielsen and colleagues examined brain scans of 1,011 people aged 7 to 29 [6]. They found regions specialized in one hemisphere, but did not find people in whom the whole left or the whole right hemisphere was stronger. The "left-brain analyst" and the "right-brain creative" do not exist.
 
@@ -33,7 +33,7 @@ Participants leave satisfied. The training was interesting and clear. Almost eve
 
 **The "optimal level of stress".** The inverted-U curve, showing that performance is best at moderate arousal, is usually attributed to Yerkes and Dodson. Teigen traces its history [8]. The original 1908 study was with mice learning to choose a white box instead of a black one, receiving an electric shock of varying strength for errors [9]. It concerned how fast a habit forms at different levels of discrimination difficulty. It was not about stress, human performance or work. The modern "law" was assembled later by other authors and attributed to Yerkes and Dodson.
 
-**"A hit of dopamine".** Dopamine is often described as the pleasure chemical. Berridge and Robinson show that animals with severely depleted dopamine still react normally to sweet and bitter tastes and can learn new preferences [10]. They propose that dopamine is linked to **wanting** (how attractive a reward seems), not to **liking** (the pleasure of it). This distinction underlies NSS 063 and Lesson 043.
+**"A hit of dopamine".** Dopamine is often described as the pleasure chemical. Berridge and Robinson show that animals with severely depleted dopamine still react normally to sweet and bitter tastes and can learn new preferences [10]. They propose that dopamine is linked to **wanting** (how attractive a reward seems), not to **liking** (the pleasure of it). This distinction underlies NSS 059 and Lesson 043.
 
 **"The trust hormone" and "the willpower battery".** We looked at these two myths earlier. The effect of oxytocin on trust does not replicate well (Lesson 047). The idea that willpower is depleted like a resource did not survive a large multi-lab test (Lesson 032).
 

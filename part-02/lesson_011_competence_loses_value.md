@@ -1,7 +1,7 @@
 # Lesson 011 — When Competence Loses Its Value
 
 **Core concept:** Threat to competence and identity  
-**Foundation in NSS:** [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit), [NSS 090 — Social Threat and Exclusion](https://undercurremt.github.io/NSS/#/part-10/lesson_090_social_threat_and_exclusion)  
+**Foundation in NSS:** [NSS 059 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-06/lesson_059_approach_avoidance_reward_habit), [NSS 087 — Social Threat and Exclusion](https://undercurremt.github.io/NSS/#/part-09/lesson_087_social_threat_and_exclusion)  
 **Prerequisites:** Lesson 010 — Change: When the Predictions Stop Working  
 **Related lessons:** Lessons 016, 022, 023
 
@@ -29,7 +29,7 @@ In organizational psychology this is described as **identity threat**: an experi
 
 ## 3. The logic: why losing value is evaluated as a threat
 
-*Here we interpret.* For social beings, a place in the group is not a matter of vanity. It determines access to support, information and influence. That is why the nervous system tracks signals about one's place in the group as closely as physical dangers (NSS 090).
+*Here we interpret.* For social beings, a place in the group is not a matter of vanity. It determines access to support, information and influence. That is why the nervous system tracks signals about one's place in the group as closely as physical dangers (NSS 087).
 
 Competence is how an adult most often secures a place in a professional group. When it loses value, the nervous system registers that the place is in question, even when the job is secure. That is why the engineer at the start of the lesson reacts so strongly: his job is safe, but his place in the group is not.
 

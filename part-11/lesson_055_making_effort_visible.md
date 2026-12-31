@@ -1,7 +1,7 @@
 # Lesson 055 — Making Effort Visible: Meaning and Impact
 
 **Core concept:** Visibility of effort  
-**Foundation in NSS:** [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
+**Foundation in NSS:** [NSS 059 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-06/lesson_059_approach_avoidance_reward_habit)  
 **Prerequisites:** Lesson 044 — When Effort Seems Pointless: Futility at Work; Lesson 050 — How to Read the Evidence on Interventions  
 **Related lessons:** Lessons 043, 051, 052
 
@@ -35,11 +35,11 @@ In laboratory experiments the authors tested the mechanism. Respectful contact w
 
 ## 3. The logic: we learn from feedback about impact
 
-*Here we interpret.* In NSS 063 we saw that the nervous system learns what is worth the effort through the link between action and outcome. In Lesson 044 we saw that when this link disappears, effort stops. The evaluation of meaning does not come from how important the work is in principle. It comes from data: do I see that what I do has an effect on someone.
+*Here we interpret.* In NSS 059 we saw that the nervous system learns what is worth the effort through the link between action and outcome. In Lesson 044 we saw that when this link disappears, effort stops. The evaluation of meaning does not come from how important the work is in principle. It comes from data: do I see that what I do has an effect on someone.
 
 The mission video does not provide such data. It talks about the company, not about the specific effort of a specific person. The nervous systems of the people on the platform team keep getting the same feedback: silence when they work, and complaints when something breaks. The sessions with the teams that use the platform provide something different: a concrete story about a concrete impact. That is perceived impact.
 
-The difference between the letter and the meeting in Grant's experiment is interesting. Both carry the same information: your work helps this student. Only the meeting changes behavior. *Here too we interpret.* One explanation is that a live person carries a stronger signal than text. Face and voice are read faster and more deeply than words (Lesson 030, NSS 082). But the authors did not study this directly.
+The difference between the letter and the meeting in Grant's experiment is interesting. Both carry the same information: your work helps this student. Only the meeting changes behavior. *Here too we interpret.* One explanation is that a live person carries a stronger signal than text. Face and voice are read faster and more deeply than words (Lesson 030, NSS 079). But the authors did not study this directly.
 
 Job crafting shows the other route to meaning: people changing their own work. The effect is small, and sometimes there is a cost. *Here we interpret again.* If a person adds challenges to work that is already heavy, they increase their own demands. Meaning can be bought with resources a person no longer has (Lesson 052).
 

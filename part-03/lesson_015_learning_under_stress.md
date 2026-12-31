@@ -1,7 +1,7 @@
 # Lesson 015 — Learning Under Stress
 
 **Core concept:** Learning and stress  
-**Foundation in NSS:** [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 056 — The Stress Response](https://undercurremt.github.io/NSS/#/part-06/lesson_056_the_stress_response), [NSS 057 — The Slow Axis: Cortisol](https://undercurremt.github.io/NSS/#/part-06/lesson_057_the_slow_axis_cortisol)  
+**Foundation in NSS:** [NSS 047 — The Stress Response](https://undercurremt.github.io/NSS/#/part-05/lesson_047_the_stress_response), [NSS 048 — The Slow Axis: Cortisol](https://undercurremt.github.io/NSS/#/part-05/lesson_048_the_slow_axis_cortisol), [NSS A13 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/appendix/A13_the_prefrontal_cortex)  
 **Prerequisites:** Lesson 013 — Under Stress the Brain Falls Back on Habit  
 **Related lessons:** Lessons 016, 018
 

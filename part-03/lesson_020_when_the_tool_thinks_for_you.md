@@ -1,7 +1,7 @@
 # Lesson 020 — When the Tool Thinks for You
 
 **Core concept:** Offloading thinking to a tool  
-**Foundation in NSS:** [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex)  
+**Foundation in NSS:** [NSS A13 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/appendix/A13_the_prefrontal_cortex)  
 **Prerequisites:** Lesson 016 — Learning Costs Capacity  
 **Related lessons:** Lessons 011, 021, 036
 

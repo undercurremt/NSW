@@ -1,7 +1,7 @@
 # Lesson 019 — Unlearning: Why the Old Way Comes Back
 
 **Core concept:** Unlearning  
-**Foundation in NSS:** [NSS 065 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-08/lesson_065_habituation_and_sensitization), [NSS 068 — Extinction and Learning Safety](https://undercurremt.github.io/NSS/#/part-08/lesson_068_extinction_and_learning_safety)  
+**Foundation in NSS:** [NSS 061 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-07/lesson_061_habituation_and_sensitization), [NSS 064 — Extinction and Learning Safety](https://undercurremt.github.io/NSS/#/part-07/lesson_064_extinction_and_learning_safety)  
 **Prerequisites:** Lesson 013 — Under Stress the Brain Falls Back on Habit  
 **Related lessons:** Lessons 015, 018
 
@@ -19,7 +19,7 @@ The usual explanation is that the change "wasn't real" or that "culture eats str
 
 ## 2. The mechanism: the new does not erase the old
 
-The best-studied form of unlearning is extinction (NSS 068). If a signal is linked to an unpleasant event and then repeatedly appears without it, the reaction to the signal gradually stops. It looks as if the link has been erased.
+The best-studied form of unlearning is extinction (NSS 064). If a signal is linked to an unpleasant event and then repeatedly appears without it, the reaction to the signal gradually stops. It looks as if the link has been erased.
 
 Decades of research show that it has not. A review of this literature concludes that extinction does not destroy the original learning but creates new learning that is especially context-dependent [1]. The old link stays in memory, and the new one suppresses it. That is why the old reaction returns under certain conditions, which are well described:
 

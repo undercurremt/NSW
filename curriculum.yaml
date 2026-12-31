@@ -1,6 +1,6 @@
 # Course curriculum — Why We React the Way We Do, v0.4 (draft for review).
 # Single source of truth for part/lesson titles, core concepts, guiding questions, prerequisites and related lessons.
-# Builds on the NSS course (undercurremt/NSS, v3.0): `nss` lists the NSS lessons that give the bodily foundation
+# Builds on the NSS course (undercurremt/NSS, v4): `nss` lists the NSS lessons that give the bodily foundation
 # for each lesson. Those lessons are linked, not re-taught.
 # `prerequisites` / `related` refer to lessons of this course.
 # `dimensions` = which of the six dimensions of the safety evaluation the lesson is about (see `dimensions` below).
@@ -12,7 +12,7 @@ course: Why We React the Way We Do
 subtitle: People at work, under pressure and through change
 version: '0.4'
 goal: 'A core for understanding what happens to people in organizations. At its base is the safety evaluation the nervous
-  system makes continuously (NSS 014). At work it has six dimensions: coping, influence, predictability, safety among people,
+  system makes continuously (NSS 006). At work it has six dimensions: coping, influence, predictability, safety among people,
   meaning and stopping. Every lesson shows which dimension a given mechanism touches, what state it produces and how it shows
   up in behavior, in relationships and in teams.'
 dimensions:
@@ -58,10 +58,10 @@ parts:
     - '005'
     - '022'
     nss:
-    - '003'
-    - '014'
-    - '054'
-    - 081
+    - '002'
+    - '006'
+    - '042'
+    - '078'
     lenses: []
   - id: '002'
     title: 'Load Is Not the Amount of Work: Demands and Resources'
@@ -77,9 +77,9 @@ parts:
     - '005'
     - '040'
     nss:
-    - '003'
-    - 058
-    - 059
+    - '002'
+    - '049'
+    - '050'
     lenses:
     - Karasek (demand–control)
     - Bakker & Demerouti (job demands–resources)
@@ -97,10 +97,10 @@ parts:
     - '005'
     - '022'
     nss:
-    - '005'
-    - 009
-    - '016'
-    - '056'
+    - '008'
+    - '047'
+    - 'A2'
+    - 'A5'
     lenses:
     - Blascovich & Mendes (biopsychosocial model of challenge and threat)
     - Seery (challenge and threat)
@@ -117,9 +117,9 @@ parts:
     - '007'
     - '042'
     nss:
-    - 059
+    - '050'
+    - '072'
     - '075'
-    - 078
     lenses:
     - Boyce & Ellis (differential susceptibility)
 - number: 2
@@ -140,9 +140,9 @@ parts:
     - '011'
     - '044'
     nss:
-    - '050'
-    - '056'
-    - 069
+    - '047'
+    - '065'
+    - 'A13'
     lenses:
     - Maier & Seligman (controllability)
     - Karasek (decision latitude)
@@ -160,9 +160,10 @@ parts:
     - 009
     - 039
     nss:
-    - '003'
-    - '054'
-    - '057'
+    - '002'
+    - '042'
+    - '048'
+    - '100'
     lenses:
     - de Berker et al. (uncertainty and stress)
     - Peters, McEwen & Friston (uncertainty and the stressed brain)
@@ -179,8 +180,9 @@ parts:
     - '004'
     - 008
     nss:
-    - 049
-    - '054'
+    - '002'
+    - '042'
+    - 'A12'
     lenses:
     - Knight (risk vs uncertainty)
     - Hsu et al. (ambiguity and the brain)
@@ -198,8 +200,9 @@ parts:
     - '010'
     - '047'
     nss:
-    - '054'
-    - 068
+    - '002'
+    - '042'
+    - '064'
     lenses:
     - Seligman (safety-signal hypothesis)
     - Weiss (predictability and control)
@@ -217,8 +220,8 @@ parts:
     - '012'
     - 038
     nss:
-    - '057'
-    - 058
+    - '048'
+    - '049'
     lenses:
     - 'Ferrie et al. (Whitehall: job insecurity)'
     - De Witte (job insecurity)
@@ -238,9 +241,11 @@ parts:
     - '013'
     - '046'
     nss:
-    - '054'
+    - '002'
+    - '042'
+    - '061'
     - '065'
-    - 069
+    - '100'
     lenses: []
   - id: '011'
     title: When Competence Loses Its Value
@@ -255,8 +260,8 @@ parts:
     - '023'
     - '016'
     nss:
-    - '063'
-    - 090
+    - '059'
+    - '087'
     lenses:
     - Petriglieri (identity threat at work)
   - id: '012'
@@ -272,8 +277,8 @@ parts:
     - 009
     - '040'
     nss:
-    - '003'
-    - 058
+    - '002'
+    - '049'
     lenses:
     - Rafferty & Griffin (frequency of change and stress)
 - number: 3
@@ -293,9 +298,9 @@ parts:
     - '014'
     - 019
     nss:
-    - '050'
-    - '056'
-    - '063'
+    - '047'
+    - '059'
+    - 'A13'
     lenses:
     - Schwabe & Wolf (stress and habit)
   - id: '014'
@@ -311,8 +316,8 @@ parts:
     - '017'
     - '043'
     nss:
-    - '020'
-    - '063'
+    - '012'
+    - '059'
     lenses:
     - Cohen, McClure & Yu (explore–exploit)
     - Panksepp (SEEKING)
@@ -328,9 +333,9 @@ parts:
     - '016'
     - 018
     nss:
-    - '050'
-    - '056'
-    - '057'
+    - '047'
+    - '048'
+    - 'A13'
     lenses:
     - Joëls et al. (learning under stress)
     - Lupien et al. (stress hormones and memory)
@@ -348,7 +353,7 @@ parts:
     - '032'
     nss:
     - '050'
-    - 059
+    - 'A13'
     lenses:
     - Sweller (cognitive load)
   - id: '017'
@@ -363,8 +368,8 @@ parts:
     - '024'
     - '026'
     nss:
-    - 084
-    - 087
+    - '081'
+    - '084'
     lenses:
     - Bowlby
     - Feeney (secure base in adults)
@@ -382,8 +387,8 @@ parts:
     - '022'
     - '024'
     nss:
-    - '063'
-    - '065'
+    - '059'
+    - '061'
     lenses:
     - Falkenstein; Gehring (error-related negativity)
     - van Dyck & Frese (error management)
@@ -398,8 +403,8 @@ parts:
     related:
     - '015'
     nss:
-    - '065'
-    - 068
+    - '061'
+    - '064'
     lenses:
     - Bouton (extinction and context)
   - id: '020'
@@ -415,7 +420,7 @@ parts:
     - '011'
     - '021'
     nss:
-    - '050'
+    - 'A13'
     lenses:
     - Risko & Gilbert (cognitive offloading)
   - id: '021'
@@ -440,9 +445,10 @@ parts:
     - '036'
     - '020'
     nss:
-    - '054'
-    - 058
-    - 069
+    - '002'
+    - '042'
+    - '049'
+    - '065'
     lenses: []
 - number: 4
   roman: IV
@@ -461,9 +467,9 @@ parts:
     - '023'
     - '024'
     nss:
-    - '057'
-    - 081
-    - 090
+    - '048'
+    - '078'
+    - '087'
     lenses:
     - Dickerson & Kemeny (social-evaluative threat)
     - Kirschbaum (Trier Social Stress Test)
@@ -480,8 +486,8 @@ parts:
     related:
     - '026'
     nss:
-    - 058
-    - 090
+    - '049'
+    - '087'
     lenses:
     - Sapolsky (social status and health)
     - Marmot (Whitehall studies)
@@ -497,9 +503,9 @@ parts:
     - '047'
     - 048
     nss:
-    - '014'
-    - 018
-    - 088
+    - '006'
+    - '010'
+    - '085'
     lenses:
     - Edmondson (psychological safety)
   - id: '025'
@@ -515,8 +521,8 @@ parts:
     - '043'
     - '044'
     nss:
-    - 058
-    - '063'
+    - '049'
+    - '059'
     lenses:
     - Siegrist (effort–reward imbalance)
     - Brosnan & de Waal (inequity aversion)
@@ -533,9 +539,9 @@ parts:
     related:
     - '047'
     nss:
-    - 084
-    - 085
-    - 086
+    - '081'
+    - '082'
+    - '083'
     lenses:
     - Bowlby
     - Popper & Mayseless (leadership as a caregiving relationship)
@@ -550,9 +556,9 @@ parts:
     related:
     - '045'
     nss:
-    - '016'
-    - '062'
-    - '064'
+    - '008'
+    - '058'
+    - '060'
     lenses:
     - Gross & Levenson (expressive suppression)
     - Hochschild (emotional labour)
@@ -570,8 +576,8 @@ parts:
     - '026'
     - '024'
     nss:
-    - '063'
-    - 081
+    - '059'
+    - '078'
     lenses:
     - Keltner, Gruenfeld & Anderson (approach–inhibition theory of power)
     - Galinsky et al. (power and perspective-taking)
@@ -592,9 +598,9 @@ parts:
     - '030'
     - '045'
     nss:
-    - 081
-    - 082
-    - 089
+    - '078'
+    - '079'
+    - '086'
     lenses:
     - Bailenson (nonverbal overload)
     - Fauville et al. (videoconference fatigue)
@@ -612,8 +618,9 @@ parts:
     - 029
     - '047'
     nss:
-    - '054'
-    - 082
+    - '002'
+    - '042'
+    - '079'
     lenses:
     - Byron (emotion in email)
     - Kruger et al. (egocentrism over email)
@@ -628,9 +635,9 @@ parts:
     related:
     - '045'
     nss:
-    - 086
-    - 087
-    - 089
+    - '083'
+    - '084'
+    - '086'
     lenses: []
 - number: 6
   roman: VI
@@ -650,9 +657,9 @@ parts:
     - '033'
     - '040'
     nss:
-    - '045'
-    - '050'
-    - '063'
+    - '037'
+    - '059'
+    - 'A13'
     lenses:
     - Hockey (compensatory control)
     - Kurzban et al. (opportunity cost of effort)
@@ -669,7 +676,7 @@ parts:
     related:
     - 039
     nss:
-    - '050'
+    - 'A13'
     lenses:
     - Monsell (task switching)
     - Leroy (attention residue)
@@ -686,8 +693,8 @@ parts:
     related:
     - '033'
     nss:
-    - '056'
-    - '065'
+    - '047'
+    - '061'
     lenses:
     - Evans & Johnson (open-office noise and stress)
     - Banbury & Berry (office noise and performance)
@@ -703,8 +710,8 @@ parts:
     - '043'
     - '044'
     nss:
-    - '020'
-    - '063'
+    - '012'
+    - '059'
     lenses:
     - Eastwood et al. (boredom)
     - Danckert (boredom)
@@ -723,7 +730,7 @@ parts:
     - '021'
     - 039
     nss:
-    - '050'
+    - 'A13'
     lenses:
     - Mackworth (vigilance decrement)
     - Parasuraman & Manzey (automation complacency and bias)
@@ -739,9 +746,9 @@ parts:
     - '045'
     - 048
     nss:
-    - '016'
-    - '050'
-    - '056'
+    - '008'
+    - '047'
+    - 'A13'
     lenses:
     - Arnsten (stress and the prefrontal cortex)
     - Starcke & Brand (decision making under stress)
@@ -762,8 +769,8 @@ parts:
     - 039
     - '040'
     nss:
-    - '012'
-    - 058
+    - '049'
+    - 'A8'
     lenses:
     - Brosschot, Gerin & Thayer (perseverative cognition)
   - id: 039
@@ -779,9 +786,9 @@ parts:
     related:
     - '041'
     nss:
-    - '003'
-    - '016'
-    - 058
+    - '002'
+    - '008'
+    - '049'
     lenses: []
   - id: '040'
     title: 'Recovery from Work: What Actually Restores'
@@ -795,8 +802,8 @@ parts:
     related:
     - '041'
     nss:
-    - '022'
-    - 058
+    - '014'
+    - '049'
     lenses:
     - Meijman & Mulder (effort–recovery model)
     - Sonnentag & Fritz (recovery experiences)
@@ -811,8 +818,9 @@ parts:
     related:
     - 039
     nss:
-    - '047'
-    - '057'
+    - '048'
+    - '051'
+    - 'A10'
     lenses:
     - Åkerstedt (work stress and sleep)
   - id: '042'
@@ -828,9 +836,10 @@ parts:
     - '004'
     - '044'
     nss:
-    - '045'
-    - 058
-    - 069
+    - '037'
+    - '049'
+    - '055'
+    - '065'
     lenses:
     - Maslach
     - Bianchi (burnout and depression)
@@ -850,8 +859,8 @@ parts:
     related:
     - '044'
     nss:
-    - '020'
-    - '063'
+    - '012'
+    - '059'
     lenses:
     - Panksepp (SEEKING)
   - id: '044'
@@ -867,7 +876,7 @@ parts:
     related:
     - '042'
     nss:
-    - 069
+    - '065'
     lenses:
     - Neufeld (futility and adaptation)
     - Maier & Seligman
@@ -888,9 +897,9 @@ parts:
     - '046'
     - 048
     nss:
-    - 082
-    - 086
-    - 089
+    - '079'
+    - '083'
+    - '086'
     lenses:
     - Hatfield, Cacioppo & Rapson (emotional contagion)
     - Barsade (contagion in groups)
@@ -907,8 +916,8 @@ parts:
     - '010'
     - '037'
     nss:
-    - '016'
-    - 087
+    - '008'
+    - '084'
     lenses:
     - Staw, Sandelands & Dutton (threat-rigidity)
   - id: '047'
@@ -923,9 +932,10 @@ parts:
     related:
     - 048
     nss:
-    - '054'
-    - 083
-    - 088
+    - '002'
+    - '042'
+    - '080'
+    - '085'
     lenses: []
   - id: 048
     title: Conflict Between Two Mobilized People
@@ -939,9 +949,11 @@ parts:
     - '024'
     - '037'
     nss:
-    - 018
-    - 088
-    - 089
+    - '010'
+    - '085'
+    - '086'
+    - '101'
+    - '102'
     lenses:
     - Levenson & Gottman (physiological linkage)
 - number: 10
@@ -960,9 +972,9 @@ parts:
     - '037'
     - '043'
     nss:
-    - 049
-    - '050'
-    - '063'
+    - '059'
+    - 'A12'
+    - 'A13'
     lenses:
     - Dekker et al. (neuromyths)
 - number: 11
@@ -983,7 +995,8 @@ parts:
     - 049
     - '057'
     nss:
-    - '054'
+    - '002'
+    - '042'
     lenses: []
   - id: '051'
     title: 'Giving Back Influence: Job Redesign and Participation'
@@ -997,7 +1010,7 @@ parts:
     related:
     - '044'
     nss:
-    - '063'
+    - '059'
     lenses: []
   - id: '052'
     title: Rebalancing Demands and Resources
@@ -1012,7 +1025,7 @@ parts:
     - '016'
     - '033'
     nss:
-    - '016'
+    - '008'
     lenses: []
   - id: '053'
     title: Predictability During Change
@@ -1027,7 +1040,8 @@ parts:
     - '010'
     - '046'
     nss:
-    - '054'
+    - '002'
+    - '042'
     lenses: []
   - id: '054'
     title: Building Safety Among People
@@ -1043,8 +1057,8 @@ parts:
     - '047'
     - 048
     nss:
-    - 086
-    - 087
+    - '083'
+    - '084'
     lenses: []
   - id: '055'
     title: 'Making Effort Visible: Meaning and Impact'
@@ -1058,7 +1072,7 @@ parts:
     related:
     - '043'
     nss:
-    - '063'
+    - '059'
     lenses: []
   - id: '056'
     title: 'Being Able to Stop: Availability and Recovery'
@@ -1073,7 +1087,7 @@ parts:
     - 039
     - '041'
     nss:
-    - '022'
+    - '014'
     lenses: []
   - id: '057'
     title: What Does Not Work, or Works Weakly
@@ -1101,7 +1115,7 @@ parts:
     - '050'
     related: []
     nss:
-    - '014'
+    - '006'
     lenses: []
 - number: 12
   roman: XII

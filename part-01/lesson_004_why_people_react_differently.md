@@ -1,7 +1,7 @@
 # Lesson 004 — Why People React Differently to the Same Workplace
 
 **Core concept:** Individual differences in the evaluation  
-**Foundation in NSS:** [NSS 059 — Capacity Under Load](https://undercurremt.github.io/NSS/#/part-06/lesson_059_capacity_under_load), [NSS 065 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-08/lesson_065_habituation_and_sensitization), [NSS 067 — Generalization](https://undercurremt.github.io/NSS/#/part-08/lesson_067_generalization), [NSS 075 — Temperament](https://undercurremt.github.io/NSS/#/part-09/lesson_075_temperament), [NSS 078 — Why People Differ](https://undercurremt.github.io/NSS/#/part-09/lesson_078_why_people_differ)  
+**Foundation in NSS:** [NSS 050 — Capacity Under Load: Why We Cope One Day and Snap the Next](https://undercurremt.github.io/NSS/#/part-05/lesson_050_capacity_under_load), [NSS 061 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-07/lesson_061_habituation_and_sensitization), [NSS 063 — Generalization](https://undercurremt.github.io/NSS/#/part-07/lesson_063_generalization), [NSS 072 — Temperament](https://undercurremt.github.io/NSS/#/part-08/lesson_072_temperament), [NSS 075 — Why People Differ: Sensitivity and Differential Susceptibility](https://undercurremt.github.io/NSS/#/part-08/lesson_075_why_people_differ)  
 **Prerequisites:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources  
 **Related lessons:** Lessons 003, 007, 042
 
@@ -21,11 +21,11 @@ The usual explanation is that the first is "resilient", the second "can't take s
 
 The safety evaluation is always the product of two things: the conditions and the nervous system evaluating them. Research and the NSS lessons point to four sources of difference in the latter.
 
-**Sensitivity.** People differ in how strongly their environment affects them. In a study of 906 adults, people fall into three groups: about 31% highly sensitive, about 40% medium and about 29% low [1]. The differences are continuous, but the groups are clearly distinguishable. What matters is what high sensitivity actually means. According to differential susceptibility theory, more sensitive people are not simply more vulnerable. They are more strongly affected by their environment **in both directions**: they suffer more in a bad environment and gain more in a good one [2]. Part of this is innate (NSS 075); part is shaped during development (NSS 078).
+**Sensitivity.** People differ in how strongly their environment affects them. In a study of 906 adults, people fall into three groups: about 31% highly sensitive, about 40% medium and about 29% low [1]. The differences are continuous, but the groups are clearly distinguishable. What matters is what high sensitivity actually means. According to differential susceptibility theory, more sensitive people are not simply more vulnerable. They are more strongly affected by their environment **in both directions**: they suffer more in a bad environment and gain more in a good one [2]. Part of this is innate (NSS 072); part is shaped during development (NSS 075).
 
-**History.** The nervous system learns from experience. A signal that preceded harm in the past gets more weight (NSS 065), and similar signals start to be evaluated the same way (NSS 067). Someone who has been through layoffs evaluates the word "reorganization" differently from someone for whom it has so far meant only a new org chart.
+**History.** The nervous system learns from experience. A signal that preceded harm in the past gets more weight (NSS 061), and similar signals start to be evaluated the same way (NSS 063). Someone who has been through layoffs evaluates the word "reorganization" differently from someone for whom it has so far meant only a new org chart.
 
-**Current capacity.** The same nervous system reacts differently at different times. Lack of sleep, load outside work and ongoing mobilization make the reaction to the same signal stronger (NSS 059). This is a difference not between people but within one person over time.
+**Current capacity.** The same nervous system reacts differently at different times. Lack of sleep, load outside work and ongoing mobilization make the reaction to the same signal stronger (NSS 050). This is a difference not between people but within one person over time.
 
 **Resources and position.** Experience with similar situations, a network of people, financial security, valued skills, a secure place in the organization. These feed directly into the evaluation of coping (Lesson 002): with more resources, the same demands look more bearable.
 
@@ -71,7 +71,7 @@ Differences between people do not show equally under all conditions. Under clear
 
 **"The one who doesn't react is resilient."** Maybe. They may also have low sensitivity, less at stake, or have already withdrawn (Lesson 003).
 
-**"She should be over it by now."** What the nervous system has learned does not disappear by decision. It changes through new experience (NSS 068).
+**"She should be over it by now."** What the nervous system has learned does not disappear by decision. It changes through new experience (NSS 064).
 
 **"If it's about individual differences, the environment doesn't matter."** The opposite: for more sensitive people the environment matters even more.
 
@@ -97,7 +97,7 @@ The reaction is selective: strong in the dimension "safety among people" and nor
 <details>
 <summary>Your reading first, then open</summary>
 
-A change in the same person without a change in working conditions points to current capacity. Something outside work is probably using up his capacity: illness in the family, sleep problems, another load. The same work is now being evaluated by a nervous system with less capacity, and the reaction is stronger (NSS 059, Lesson 002).
+A change in the same person without a change in working conditions points to current capacity. Something outside work is probably using up his capacity: illness in the family, sleep problems, another load. The same work is now being evaluated by a nervous system with less capacity, and the reaction is stronger (NSS 050, Lesson 002).
 
 </details>
 

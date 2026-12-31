@@ -1,7 +1,7 @@
 # Lesson 009 — Uncertainty That Does Not End: Job Insecurity
 
 **Core concept:** Prolonged uncertainty  
-**Foundation in NSS:** [NSS 057 — The Slow Axis: Cortisol](https://undercurremt.github.io/NSS/#/part-06/lesson_057_the_slow_axis_cortisol), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
+**Foundation in NSS:** [NSS 048 — The Slow Axis: Cortisol](https://undercurremt.github.io/NSS/#/part-05/lesson_048_the_slow_axis_cortisol), [NSS 049 — When Stress Does Not End: Allostatic Load](https://undercurremt.github.io/NSS/#/part-05/lesson_049_allostatic_load)  
 **Prerequisites:** Lesson 006 — Uncertainty: Not Knowing as a Load  
 **Related lessons:** Lessons 012, 038
 
@@ -29,7 +29,7 @@ A synthesis of 20 long-term studies compares job insecurity with unemployment it
 
 *Here we interpret.* Losing a job is a hard event, but it is an event: it has a moment after which a person knows where they stand and can start adjusting. The nervous system can aim its preparation, and mobilization, however hard, can at some point end.
 
-Prolonged insecurity has no such moment. It affects three dimensions at once: predictability, because nobody knows what will happen; influence, because the decision does not depend on the person; and stopping, because there is no signal that the danger has passed. Mobilization is sustained for months, and prolonged mobilization is what wears the body down (NSS 058).
+Prolonged insecurity has no such moment. It affects three dimensions at once: predictability, because nobody knows what will happen; influence, because the decision does not depend on the person; and stopping, because there is no signal that the danger has passed. Mobilization is sustained for months, and prolonged mobilization is what wears the body down (NSS 049).
 
 The lingering effect after security returns also has a logic. From Lesson 004 we know that the nervous system learns from experience. A period in which the job turned out to be insecure is experience that says: "this can happen again". The nervous system does not forget that experience just because the danger passed this time.
 

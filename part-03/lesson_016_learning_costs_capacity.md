@@ -1,7 +1,7 @@
 # Lesson 016 — Learning Costs Capacity
 
 **Core concept:** The resource for learning  
-**Foundation in NSS:** [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 059 — Capacity Under Load](https://undercurremt.github.io/NSS/#/part-06/lesson_059_capacity_under_load)  
+**Foundation in NSS:** [NSS 050 — Capacity Under Load: Why We Cope One Day and Snap the Next](https://undercurremt.github.io/NSS/#/part-05/lesson_050_capacity_under_load), [NSS A13 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/appendix/A13_the_prefrontal_cortex)  
 **Prerequisites:** Lesson 015 — Learning Under Stress  
 **Related lessons:** Lessons 002, 032
 
@@ -19,7 +19,7 @@ The usual explanation is that people did not put in enough effort. The mechanism
 
 ## 2. The mechanism: learning and work share one limited system
 
-When a person learns something new, they have to hold the new information in mind, connect it with what they already know and build lasting structures from it in memory. This happens in working memory: the system that holds and processes information in the moment (NSS 050). Working memory is severely limited.
+When a person learns something new, they have to hold the new information in mind, connect it with what they already know and build lasting structures from it in memory. This happens in working memory: the system that holds and processes information in the moment (NSS A13). Working memory is severely limited.
 
 Cognitive load theory, developed by the educational psychologist John Sweller, starts from this limitation [1]. One of its first observations is that solving problems can interfere with learning from them: when a person is busy finding a solution, their working memory is occupied with the search, and little is left for building lasting knowledge. Solving the problem and learning from it compete for the same system.
 

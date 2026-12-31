@@ -1,7 +1,7 @@
 # Lesson 042 — Burnout: What Is Known
 
 **Core concept:** Burnout  
-**Foundation in NSS:** [NSS 045 — Heaviness and Sudden Fatigue](https://undercurremt.github.io/NSS/#/part-04/lesson_045_heaviness_and_sudden_fatigue), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load), [NSS 069 — When Effort Fails](https://undercurremt.github.io/NSS/#/part-08/lesson_069_when_effort_fails)  
+**Foundation in NSS:** [NSS 037 — Heaviness and Sudden Fatigue](https://undercurremt.github.io/NSS/#/part-03/lesson_037_heaviness_and_sudden_fatigue), [NSS 049 — When Stress Does Not End: Allostatic Load](https://undercurremt.github.io/NSS/#/part-05/lesson_049_allostatic_load), [NSS 055 — Burnout: When Rest No Longer Helps](https://undercurremt.github.io/NSS/#/part-05/lesson_055_burnout), [NSS 065 — When Effort Fails: Futility and Adaptation](https://undercurremt.github.io/NSS/#/part-07/lesson_065_when_effort_fails)  
 **Prerequisites:** Lesson 040 — Recovery from Work: What Actually Restores  
 **Related lessons:** Lessons 004, 025, 035, 044
 
@@ -35,9 +35,9 @@ The answer is that the word is used for different things. And science is not ent
 
 If we accept this correspondence, burnout can be read as the long consequence of a situation in which the evaluation is unfavorable on several dimensions and stopping is not possible. Its three components then look like three different responses to the same evaluation.
 
-**Exhaustion** is the cost of mobilization that has not stopped (NSS 058). It is the fatigue of Lesson 032, but without the recovery of Lesson 040.
+**Exhaustion** is the cost of mobilization that has not stopped (NSS 049). It is the fatigue of Lesson 032, but without the recovery of Lesson 040.
 
-**Distance and cynicism** are withdrawal. When effort leads nowhere for a long time, the nervous system reduces engagement (NSS 069). Cynicism can be understood as protection: if you don't care, you have nothing to lose. This is close to the boredom of Lesson 035, but it comes from the other side: not from too little, but from too much without meaning.
+**Distance and cynicism** are withdrawal. When effort leads nowhere for a long time, the nervous system reduces engagement (NSS 065). Cynicism can be understood as protection: if you don't care, you have nothing to lose. This is close to the boredom of Lesson 035, but it comes from the other side: not from too little, but from too much without meaning.
 
 **Reduced efficacy** follows from the other two. An exhausted person who has withdrawn from their work really does achieve less. And knows they achieve less.
 
@@ -73,7 +73,7 @@ This interpretation is ours. It is consistent with the data, but it is not prove
 
 ## 6. How to recognize it
 
-From the inside, burnout is described as exhaustion that rest does not remove, indifference to work that used to matter, a sense that whatever you do makes no difference, doubt in your own competence, heaviness in the morning at the thought of work (NSS 045).
+From the inside, burnout is described as exhaustion that rest does not remove, indifference to work that used to matter, a sense that whatever you do makes no difference, doubt in your own competence, heaviness in the morning at the thought of work (NSS 037).
 
 From outside it shows as withdrawal from initiatives, cynicism in conversation, lower quality of work from someone who used to be strong, absences, looking for a way out. These signs, however, do not distinguish burnout from depression or from other conditions.
 

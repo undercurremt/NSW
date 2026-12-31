@@ -1,7 +1,7 @@
 # Lesson 053 — Predictability During Change
 
 **Core concept:** Predictability during change  
-**Foundation in NSS:** [NSS 054 — The Predicting Brain: Sensation and Meaning](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain)  
+**Foundation in NSS:** [NSS 002 — The Body Prepares in Advance](https://undercurremt.github.io/NSS/#/part-01/lesson_002_the_body_prepares_in_advance), [NSS 042 — The Same Pulse: Excitement or Fear](https://undercurremt.github.io/NSS/#/part-04/lesson_042_the_same_pulse)  
 **Prerequisites:** Lesson 006 — Uncertainty: Not Knowing as a Load; Lesson 050 — How to Read the Evidence on Interventions  
 **Related lessons:** Lessons 010, 046, 047, 051
 
@@ -33,7 +33,7 @@ In the second department the head sends a short message every week, always with 
 
 ## 3. The logic: predictability of the process when the outcome isn't known
 
-*Here we interpret.* In NSS 054 we saw that the brain constantly predicts what will happen. When prediction is impossible, the nervous system stays on alert. That is why during change people look for information, even incomplete, even unpleasant.
+*Here we interpret.* In NSS 002 and 042 we saw that the brain constantly predicts what will happen. When prediction is impossible, the nervous system stays on alert. That is why during change people look for information, even incomplete, even unpleasant.
 
 In change, the outcome is often not known even to leadership. But some things can be predicted without it: when there will be information, how the decision will be made, who will take part. Predictability of the process substitutes for predictability of the outcome. The weekly message in the second department with "what we know, what we don't know, when we'll know" doesn't remove the uncertainty. It makes it orderly. The nervous system can predict when it will learn more.
 

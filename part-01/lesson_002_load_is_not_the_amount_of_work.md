@@ -1,7 +1,7 @@
 # Lesson 002 — Load Is Not the Amount of Work: Demands and Resources
 
 **Core concept:** Demands and resources  
-**Foundation in NSS:** [NSS 003 — Anticipation and Allostasis](https://undercurremt.github.io/NSS/#/part-01/lesson_003_anticipation_and_allostasis), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load), [NSS 059 — Capacity Under Load](https://undercurremt.github.io/NSS/#/part-06/lesson_059_capacity_under_load)  
+**Foundation in NSS:** [NSS 002 — The Body Prepares in Advance](https://undercurremt.github.io/NSS/#/part-01/lesson_002_the_body_prepares_in_advance), [NSS 049 — When Stress Does Not End: Allostatic Load](https://undercurremt.github.io/NSS/#/part-05/lesson_049_allostatic_load), [NSS 050 — Capacity Under Load: Why We Cope One Day and Snap the Next](https://undercurremt.github.io/NSS/#/part-05/lesson_050_capacity_under_load)  
 **Prerequisites:** Lesson 001 — Work as an Environment People Read  
 **Related lessons:** Lessons 003, 005, 040
 
@@ -31,7 +31,7 @@ Why does influence carry so much weight? *Here we interpret, but the interpretat
 
 How certain is this? A review of the research from the following decades shows that high demands and low influence are each associated with worse well-being, and this is well established [3]. It is more contested whether influence actually neutralizes high demands. This is found more often when the influence is over the same thing that creates the load: for example, being able to set your own pace when the load comes from the pace.
 
-There is also an experiment that shows the mechanism directly [4]. People work for over two hours at a simulated computer workstation. Half have a large volume of work, half a small one. Half set their own pace; for the other half the pace is imposed. Cortisol, the hormone of the slow stress axis (NSS 057), rises clearly only with the combination of high volume and imposed pace. With high volume and self-set pace there is no rise. Yet people report no difference in their mood. The nervous system registers the difference; subjective experience does not.
+There is also an experiment that shows the mechanism directly [4]. People work for over two hours at a simulated computer workstation. Half have a large volume of work, half a small one. Half set their own pace; for the other half the pace is imposed. Cortisol, the hormone of the slow stress axis (NSS 048), rises clearly only with the combination of high volume and imposed pace. With high volume and self-set pace there is no rise. Yet people report no difference in their mood. The nervous system registers the difference; subjective experience does not.
 
 ## 4. What decides how heavy it is
 
@@ -57,7 +57,7 @@ There is also an experiment that shows the mechanism directly [4]. People work f
 
 ## 6. How to recognize it
 
-High demands with enough resources feel like load with a direction: focus, tiredness at the end of the day that passes with rest. High demands without resources feel like tension with no end: a person cannot switch off even after the task is done, and the tiredness does not pass after one night (NSS 045).
+High demands with enough resources feel like load with a direction: focus, tiredness at the end of the day that passes with rest. High demands without resources feel like tension with no end: a person cannot switch off even after the task is done, and the tiredness does not pass after one night (NSS 037).
 
 The difference shows most clearly not during work but in the hours after it. From outside it often looks like irritability at the end of the week, postponing rest ("I'll rest when this is done"), checking messages in the evening.
 

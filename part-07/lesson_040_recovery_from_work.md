@@ -1,7 +1,7 @@
 # Lesson 040 — Recovery from Work: What Actually Restores
 
 **Core concept:** Recovery  
-**Foundation in NSS:** [NSS 022 — Moving Between States](https://undercurremt.github.io/NSS/#/part-03/lesson_022_moving_between_states), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
+**Foundation in NSS:** [NSS 014 — Moving Between States](https://undercurremt.github.io/NSS/#/part-02/lesson_014_moving_between_states), [NSS 049 — When Stress Does Not End: Allostatic Load](https://undercurremt.github.io/NSS/#/part-05/lesson_049_allostatic_load)  
 **Prerequisites:** Lesson 032 — Mental Effort and Fatigue; Lesson 038 — Stress That Lives in Thought  
 **Related lessons:** Lessons 005, 035, 039, 041
 
@@ -31,7 +31,7 @@ The vacations were different. The result a few weeks later is similar. Why does 
 
 ## 3. The logic: recovery is a move into another state
 
-*Here we interpret.* In NSS 022 we saw that the nervous system moves between states. Recovery is the move from the state of mobilization that work has put it in toward a state of safety and rest. This does not happen automatically when work ends. It requires the nervous system to receive a signal that the load has stopped.
+*Here we interpret.* In NSS 014 we saw that the nervous system moves between states. Recovery is the move from the state of mobilization that work has put it in toward a state of safety and rest. This does not happen automatically when work ends. It requires the nervous system to receive a signal that the load has stopped.
 
 If we look at the four experiences through the six dimensions, we see that they answer some of the questions work has left open.
 

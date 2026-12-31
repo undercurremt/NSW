@@ -1,7 +1,7 @@
 # Lesson 021 — Artificial Intelligence Through the Core
 
 **Core concept:** AI as a condition  
-**Foundation in NSS:** [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load), [NSS 069 — When Effort Fails](https://undercurremt.github.io/NSS/#/part-08/lesson_069_when_effort_fails)  
+**Foundation in NSS:** [NSS 002 — The Body Prepares in Advance](https://undercurremt.github.io/NSS/#/part-01/lesson_002_the_body_prepares_in_advance), [NSS 042 — The Same Pulse: Excitement or Fear](https://undercurremt.github.io/NSS/#/part-04/lesson_042_the_same_pulse), [NSS 049 — When Stress Does Not End: Allostatic Load](https://undercurremt.github.io/NSS/#/part-05/lesson_049_allostatic_load), [NSS 065 — When Effort Fails: Futility and Adaptation](https://undercurremt.github.io/NSS/#/part-07/lesson_065_when_effort_fails)  
 **Prerequisites:** Lessons 005, 006, 010, 011, 012, 016  
 **Related lessons:** Lessons 020, 022, 036
 

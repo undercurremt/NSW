@@ -1,7 +1,7 @@
 # Lesson 013 — Under Stress the Brain Falls Back on Habit
 
 **Core concept:** Flexibility and habit under stress  
-**Foundation in NSS:** [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 056 — The Stress Response](https://undercurremt.github.io/NSS/#/part-06/lesson_056_the_stress_response), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
+**Foundation in NSS:** [NSS 047 — The Stress Response](https://undercurremt.github.io/NSS/#/part-05/lesson_047_the_stress_response), [NSS 059 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-06/lesson_059_approach_avoidance_reward_habit), [NSS A13 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/appendix/A13_the_prefrontal_cortex)  
 **Prerequisites:** Lesson 010 — Change: When the Predictions Stop Working  
 **Related lessons:** Lessons 014, 019, 046
 
@@ -19,7 +19,7 @@ The usual explanation is that people have not bought into the new process or lac
 
 ## 2. The mechanism: two ways of controlling behavior
 
-Learning researchers distinguish two ways the brain controls actions (NSS 063). In **goal-directed behavior**, a person chooses an action according to what they want to achieve and what they know about the outcome. If the outcome is no longer wanted, they change the action. This is flexible but requires attention and capacity. In **habit**, the action is triggered by the situation without regard to the outcome. This is fast and cheap but does not adapt when conditions change.
+Learning researchers distinguish two ways the brain controls actions (NSS 059). In **goal-directed behavior**, a person chooses an action according to what they want to achieve and what they know about the outcome. If the outcome is no longer wanted, they change the action. This is flexible but requires attention and capacity. In **habit**, the action is triggered by the situation without regard to the outcome. This is fast and cheap but does not adapt when conditions change.
 
 In an influential lab study, people learn that two different actions lead to two different foods [1]. Then one food is devalued: people eat it until they are full, so they no longer want it. Goal-directed people stop performing the action that leads to it. People who went through a stressful situation before learning keep performing both actions, even though they no longer need one of the foods. Stress has shifted them toward habit. They also remember less well which action–outcome link they learned.
 
@@ -27,7 +27,7 @@ In the following years other studies produced similar results. In 2023, however,
 
 ## 3. The logic: the cheap solution under limited capacity
 
-*Here we interpret.* Why would the brain shift toward habit under load? Goal-directed behavior requires the cortex to hold in mind the goal, the possible actions and their consequences (NSS 050). Under load, the capacity for this shrinks. Habit is a solution that does not require that capacity: the situation triggers an action that has worked so far. Researchers describe this shift as adaptive precisely because habit requires less mental effort [2].
+*Here we interpret.* Why would the brain shift toward habit under load? Goal-directed behavior requires the cortex to hold in mind the goal, the possible actions and their consequences (NSS A13). Under load, the capacity for this shrinks. Habit is a solution that does not require that capacity: the situation triggers an action that has worked so far. Researchers describe this shift as adaptive precisely because habit requires less mental effort [2].
 
 In a calm environment this is a price paid rarely. In an environment of change the price is high: habits were learned in the old environment, and the new one requires new actions. Exactly when change creates load, the load returns people to their pre-change habits. This is one of the reasons change "slides back" at the first difficult moment.
 

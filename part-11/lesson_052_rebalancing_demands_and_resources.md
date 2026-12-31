@@ -1,7 +1,7 @@
 # Lesson 052 — Rebalancing Demands and Resources
 
 **Core concept:** Balancing demands and resources  
-**Foundation in NSS:** [NSS 016 — Sympathetic Mobilization: Fight and Flight](https://undercurremt.github.io/NSS/#/part-03/lesson_016_sympathetic_mobilization)  
+**Foundation in NSS:** [NSS 008 — Sympathetic Mobilization: Fight and Flight](https://undercurremt.github.io/NSS/#/part-02/lesson_008_sympathetic_mobilization)  
 **Prerequisites:** Lesson 002 — Load Is Not the Amount of Work: Demands and Resources; Lesson 050 — How to Read the Evidence on Interventions  
 **Related lessons:** Lessons 016, 033, 035, 051
 

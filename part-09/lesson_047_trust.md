@@ -1,7 +1,7 @@
 # Lesson 047 — Trust: The Prediction That Others Are Safe
 
 **Core concept:** Trust  
-**Foundation in NSS:** [NSS 054 — The Predicting Brain: Sensation and Meaning](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 083 — Affective Touch and Oxytocin](https://undercurremt.github.io/NSS/#/part-10/lesson_083_affective_touch_and_oxytocin), [NSS 088 — Mismatch and Repair](https://undercurremt.github.io/NSS/#/part-10/lesson_088_mismatch_and_repair)  
+**Foundation in NSS:** [NSS 002 — The Body Prepares in Advance](https://undercurremt.github.io/NSS/#/part-01/lesson_002_the_body_prepares_in_advance), [NSS 042 — The Same Pulse: Excitement or Fear](https://undercurremt.github.io/NSS/#/part-04/lesson_042_the_same_pulse), [NSS 080 — Affective Touch and Oxytocin](https://undercurremt.github.io/NSS/#/part-09/lesson_080_affective_touch_and_oxytocin), [NSS 085 — Mismatch and Repair](https://undercurremt.github.io/NSS/#/part-09/lesson_085_mismatch_and_repair)  
 **Prerequisites:** Lesson 024 — Speaking Up: The Perceived Risk of Being Heard  
 **Related lessons:** Lessons 023, 026, 039, 045, 048
 
@@ -29,7 +29,7 @@ Six months later the manager of the first department learns of a budget change t
 
 ## 3. The logic: trust replaces monitoring
 
-*Here we interpret.* In NSS 054 we saw that the brain constantly predicts what will happen and compares the prediction with what does happen. Trust is such a prediction, aimed at people: the expectation that a given person will act safely toward me.
+*Here we interpret.* In NSS 002 and 042 we saw that the brain constantly predicts what will happen and compares the prediction with what does happen. Trust is such a prediction, aimed at people: the expectation that a given person will act safely toward me.
 
 The key is in Mayer and colleagues' definition: "regardless of your ability to monitor or control them". Trust is what lets the nervous system stop checking. Monitoring others has a cost. In Lesson 039 we saw how much resource constant vigilance consumes. When I trust, I can leave part of the world unsupervised and direct my resources elsewhere. That is why trust is an economy.
 
@@ -37,7 +37,7 @@ This logic explains the asymmetry. A positive event confirms what I already expe
 
 The study by Kim and colleagues shows that not every mistake is the same. A competence mistake says something limited: "This person can get this task wrong." An integrity violation says something about intentions: "This person may act against me when I'm not watching." The second affects exactly what trust rests on, so it generalizes and is hard to repair.
 
-In NSS 088 we saw that mismatches in relationships are inevitable and that their significance depends on the repair that follows. Trust is not the absence of mistakes. It is the experience that a mistake is followed by repair.
+In NSS 085 we saw that mismatches in relationships are inevitable and that their significance depends on the repair that follows. Trust is not the absence of mistakes. It is the experience that a mistake is followed by repair.
 
 ## 4. What decides how much trust there will be
 
@@ -80,7 +80,7 @@ In NSS 088 we saw that mismatches in relationships are inevitable and that their
 
 **Trust is not naivety.** Trust is reasonable when it is based on confirmed predictions. Distrust can also be accurate.
 
-**Oxytocin is not "the trust hormone".** In 2005 an experiment showed that people given intranasal oxytocin more often gave the maximum possible trust in an economic game: 45% versus 21% with placebo [6]. The result became very popular. Ten years later a review of the research concluded that this simple result does not replicate well, and measuring oxytocin in the blood has serious methodological problems [7]. Oxytocin is involved in social attachment (NSS 083), but trust at work cannot be reduced to it.
+**Oxytocin is not "the trust hormone".** In 2005 an experiment showed that people given intranasal oxytocin more often gave the maximum possible trust in an economic game: 45% versus 21% with placebo [6]. The result became very popular. Ten years later a review of the research concluded that this simple result does not replicate well, and measuring oxytocin in the blood has serious methodological problems [7]. Oxytocin is involved in social attachment (NSS 080), but trust at work cannot be reduced to it.
 
 ## 8. Exercise: read the situation
 

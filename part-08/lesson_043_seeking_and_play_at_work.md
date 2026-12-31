@@ -1,7 +1,7 @@
 # Lesson 043 — What Drives Engagement: Seeking and Play at Work
 
 **Core concept:** Seeking and play  
-**Foundation in NSS:** [NSS 020 — Blended States: Play](https://undercurremt.github.io/NSS/#/part-03/lesson_020_blended_states_play), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
+**Foundation in NSS:** [NSS 012 — Blended States: Play](https://undercurremt.github.io/NSS/#/part-02/lesson_012_blended_states_play), [NSS 059 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-06/lesson_059_approach_avoidance_reward_habit)  
 **Prerequisites:** Lesson 005 — Control: The Same Load With and Without Influence  
 **Related lessons:** Lessons 014, 017, 025, 035, 044
 
@@ -29,7 +29,7 @@ The people are the same. The technologies are similar. Something in the conditio
 
 ## 3. The logic: seeking needs safety underneath
 
-*Here we interpret.* In NSS 063 we saw the approach and avoidance systems. Seeking is approach in its purest form: moving toward something not yet known. In NSS 020 we saw play as a blended state: mobilization combined with safety. The body is active but not in defense.
+*Here we interpret.* In NSS 059 we saw the approach and avoidance systems. Seeking is approach in its purest form: moving toward something not yet known. In NSS 012 we saw play as a blended state: mobilization combined with safety. The body is active but not in defense.
 
 Put the two together and we get the condition for engagement. The nervous system enters seeking when it evaluates the environment as **safe enough** to risk the unknown. In Lesson 014 we saw that under threat it shifts from exploring to exploiting the familiar. In Lesson 017 we saw that a secure base makes exploration possible. Seeking is not the opposite of safety. It is what safety makes possible.
 

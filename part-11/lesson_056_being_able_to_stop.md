@@ -1,7 +1,7 @@
 # Lesson 056 — Being Able to Stop: Availability and Recovery
 
 **Core concept:** The ability to stop  
-**Foundation in NSS:** [NSS 022 — Moving Between States](https://undercurremt.github.io/NSS/#/part-03/lesson_022_moving_between_states)  
+**Foundation in NSS:** [NSS 014 — Moving Between States](https://undercurremt.github.io/NSS/#/part-02/lesson_014_moving_between_states)  
 **Prerequisites:** Lesson 040 — Recovery from Work: What Actually Restores; Lesson 050 — How to Read the Evidence on Interventions  
 **Related lessons:** Lessons 039, 041, 051, 052
 
@@ -9,7 +9,7 @@
 
 > **Guiding question:** What organizational measures help the nervous system stop?
 
-**Where we are.** In Lesson 039 we saw that the very readiness to be contacted keeps vigilance going, even when nobody calls. In Lesson 040 we saw that recovery requires psychological detachment from work. This is the dimension of **stopping**: the evaluation "Will I be able to stop?" In NSS 022 we saw that moving between states requires a signal that it is safe. Here we ask what an organization can do to give that signal.
+**Where we are.** In Lesson 039 we saw that the very readiness to be contacted keeps vigilance going, even when nobody calls. In Lesson 040 we saw that recovery requires psychological detachment from work. This is the dimension of **stopping**: the evaluation "Will I be able to stop?" In NSS 014 we saw that moving between states requires a signal that it is safe. Here we ask what an organization can do to give that signal.
 
 ## 1. The two support teams
 
@@ -33,7 +33,7 @@ The number of incidents on the two teams is similar. On the second team people s
 
 ## 3. The logic: stopping is collective
 
-*Here we interpret.* In NSS 022 we saw that the nervous system moves from mobilization to recovery when it receives a signal that it is safe. For work, that signal is the evaluation that I won't be contacted and that there will be no cost if I don't respond. This evaluation does not depend only on the person. It depends on what others do.
+*Here we interpret.* In NSS 014 we saw that the nervous system moves from mobilization to recovery when it receives a signal that it is safe. For work, that signal is the evaluation that I won't be contacted and that there will be no cost if I don't respond. This evaluation does not depend only on the person. It depends on what others do.
 
 That is why "nobody makes them" is not true on the first team. There is no formal rule. But the nervous system reads behavior: the manager posts in the evening, colleagues reply, and the person who doesn't reply hears "we handled it". That sentence may be meant kindly. But it communicates that others were available and he wasn't. Readiness persists because the cost of stopping is social (Lesson 039).
 

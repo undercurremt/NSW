@@ -1,7 +1,7 @@
 # Lesson 036 — Supervising Automation
 
 **Core concept:** Supervising automation  
-**Foundation in NSS:** [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 065 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-08/lesson_065_habituation_and_sensitization)  
+**Foundation in NSS:** [NSS 061 — Habituation and Sensitization](https://undercurremt.github.io/NSS/#/part-07/lesson_061_habituation_and_sensitization), [NSS A13 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/appendix/A13_the_prefrontal_cortex)  
 **Prerequisites:** Lesson 032 — Mental Effort and Fatigue  
 **Related lessons:** Lessons 020, 021, 035, 039
 
@@ -33,7 +33,7 @@ The usual explanation is carelessness. But both are experienced and conscientiou
 
 First, monitoring requires attention without **influence**. The person does nothing; they only wait. The nervous system receives a demand for constant readiness but gets no feedback from its own actions. This is hard precisely because there is nothing to do (Lesson 035, Lesson 005).
 
-Second, the nervous system **learns**. In NSS 065 we saw habituation: when something repeats without consequences, the reaction to it weakens. When the machine is right a hundred times, the nervous system learns that checking yields nothing. This is a correct evaluation of experience so far. The predicting brain (NSS 054) forecasts that next time will be fine too. Attention decreases without the person deciding to decrease it.
+Second, the nervous system **learns**. In NSS 061 we saw habituation: when something repeats without consequences, the reaction to it weakens. When the machine is right a hundred times, the nervous system learns that checking yields nothing. This is a correct evaluation of experience so far. The predicting brain (NSS 002 and 042) forecasts that next time will be fine too. Attention decreases without the person deciding to decrease it.
 
 Third, the machine's errors are **rare**. The nervous system is built to detect changes and unusual signals. The rarer the signal, the harder it is to maintain readiness for it [1, 2].
 

@@ -1,7 +1,7 @@
 # Lesson 007 — Not All Uncertainty Is the Same: Risk, Ambiguity and the Unknown
 
 **Core concept:** Kinds of uncertainty  
-**Foundation in NSS:** [NSS 049 — The Amygdala](https://undercurremt.github.io/NSS/#/part-05/lesson_049_the_amygdala), [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain)  
+**Foundation in NSS:** [NSS 002 — The Body Prepares in Advance](https://undercurremt.github.io/NSS/#/part-01/lesson_002_the_body_prepares_in_advance), [NSS 042 — The Same Pulse: Excitement or Fear](https://undercurremt.github.io/NSS/#/part-04/lesson_042_the_same_pulse), [NSS A12 — The Amygdala](https://undercurremt.github.io/NSS/#/appendix/A12_the_amygdala)  
 **Prerequisites:** Lesson 006 — Uncertainty: Not Knowing as a Load  
 **Related lessons:** Lessons 004, 008, 047
 
@@ -25,7 +25,7 @@ At first glance the first announcement is the worst: it contains a specific numb
 
 **The unknown** is a situation in which it is not even clear which outcomes are possible. At the third company, people do not know whether there will be layoffs, a merger, a sale or something else.
 
-As early as 1961, the economist Daniel Ellsberg described how people systematically prefer bets with known odds to bets with unknown odds, even when, according to decision theory, this should make no difference [1]. Later experiments have confirmed this preference many times, and it is known as the "Ellsberg paradox". A later brain imaging study shows that ambiguity activates the systems that evaluate threat and significance (NSS 049) more strongly than risk with the same possible gains [2]. The brain does not treat the ambiguous simply as risk with unknown numbers. It treats it as more threatening.
+As early as 1961, the economist Daniel Ellsberg described how people systematically prefer bets with known odds to bets with unknown odds, even when, according to decision theory, this should make no difference [1]. Later experiments have confirmed this preference many times, and it is known as the "Ellsberg paradox". A later brain imaging study shows that ambiguity activates the systems that evaluate threat and significance (NSS A12) more strongly than risk with the same possible gains [2]. The brain does not treat the ambiguous simply as risk with unknown numbers. It treats it as more threatening.
 
 For the third kind, the unknown, there are fewer lab studies, because it is hard to create in an experiment. But the logic points in the same direction, and it is discussed below.
 

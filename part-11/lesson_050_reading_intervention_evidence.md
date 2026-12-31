@@ -1,7 +1,7 @@
 # Lesson 050 — How to Read the Evidence on Interventions
 
 **Core concept:** Evidence on interventions  
-**Foundation in NSS:** [NSS 054 — The Predicting Brain: Sensation and Meaning](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain)  
+**Foundation in NSS:** [NSS 002 — The Body Prepares in Advance](https://undercurremt.github.io/NSS/#/part-01/lesson_002_the_body_prepares_in_advance), [NSS 042 — The Same Pulse: Excitement or Fear](https://undercurremt.github.io/NSS/#/part-04/lesson_042_the_same_pulse)  
 **Prerequisites:** Lesson 001 — Work as an Environment People Read  
 **Related lessons:** Lessons 049, 057, 058
 
@@ -33,7 +33,7 @@ The conclusion "it doesn't work" was drawn for two measures that had never actua
 
 ## 3. The logic: an intervention goes through three steps
 
-*Here we interpret.* The course starts from the idea that the nervous system reads the environment and makes evaluations: will I cope, can I influence this, do I know what's coming, am I safe with these people, is there a point, will I be able to stop. In NSS 054 we saw that the brain constantly predicts and corrects its predictions by what happens. An intervention helps only if it changes one of these predictions.
+*Here we interpret.* The course starts from the idea that the nervous system reads the environment and makes evaluations: will I cope, can I influence this, do I know what's coming, am I safe with these people, is there a point, will I be able to stop. In NSS 002 and 042 we saw that the brain constantly predicts and corrects its predictions by what happens. An intervention helps only if it changes one of these predictions.
 
 That gives three steps every intervention has to go through:
 

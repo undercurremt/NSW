@@ -1,7 +1,7 @@
 # Lesson 041 — Sleep: Where Recovery Happens
 
 **Core concept:** Sleep and workload  
-**Foundation in NSS:** [NSS 047 — Brainstem and Hypothalamus](https://undercurremt.github.io/NSS/#/part-05/lesson_047_brainstem_and_hypothalamus), [NSS 057 — The Slow Axis: Cortisol](https://undercurremt.github.io/NSS/#/part-06/lesson_057_the_slow_axis_cortisol)  
+**Foundation in NSS:** [NSS 048 — The Slow Axis: Cortisol](https://undercurremt.github.io/NSS/#/part-05/lesson_048_the_slow_axis_cortisol), [NSS 051 — Sleep: What the Body Does at Night](https://undercurremt.github.io/NSS/#/part-05/lesson_051_sleep), [NSS A10 — Brainstem and Hypothalamus](https://undercurremt.github.io/NSS/#/appendix/A10_brainstem_and_hypothalamus)  
 **Prerequisites:** Lesson 040 — Recovery from Work: What Actually Restores  
 **Related lessons:** Lessons 026, 037, 038, 039
 
@@ -31,9 +31,9 @@ The usual explanation is that he was worried. But he did sleep. The question is 
 
 ## 3. The logic: sleep is the stopping that cannot be faked
 
-*Here we interpret.* In NSS 047 we saw that sleep is governed by deep brain systems that decide when the organism can move into rest. To enter the deepest sleep, the nervous system has to judge that it is safe to lower vigilance. This is the most complete form of **stopping** it ever reaches.
+*Here we interpret.* In NSS A10 we saw that sleep is governed by deep brain systems that decide when the organism can move into rest. To enter the deepest sleep, the nervous system has to judge that it is safe to lower vigilance. This is the most complete form of **stopping** it ever reaches.
 
-That is why everything we saw in previous lessons affects sleep. Perseverative cognition (Lesson 038) and readiness (Lesson 039) are signals that something is coming. A nervous system predicting tomorrow's review cannot fully lower vigilance. It falls asleep, but shallowly, or wakes in the early hours when the slow axis starts preparing for the day (NSS 057). Waking early before an important day is not chance but prediction.
+That is why everything we saw in previous lessons affects sleep. Perseverative cognition (Lesson 038) and readiness (Lesson 039) are signals that something is coming. A nervous system predicting tomorrow's review cannot fully lower vigilance. It falls asleep, but shallowly, or wakes in the early hours when the slow axis starts preparing for the day (NSS 048). Waking early before an important day is not chance but prediction.
 
 The reverse direction is just as important. Sleep decides what capacity the day starts with. After poor sleep, holding back reactions toward others suffers [4], and people withdraw from contact [5]. The functions we saw weaken under stress in Lesson 037 are probably affected too. The person starts the day with less reserve. Demands seem greater, control smaller, others less supportive [3]. In other words, poor sleep changes the very evaluation of work along the six dimensions.
 

@@ -1,7 +1,7 @@
 # Lesson 030 — Text Without a Voice
 
 **Core concept:** Writing without tone  
-**Foundation in NSS:** [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain), [NSS 082 — Voice, Face and Gaze](https://undercurremt.github.io/NSS/#/part-10/lesson_082_voice_face_and_gaze)  
+**Foundation in NSS:** [NSS 002 — The Body Prepares in Advance](https://undercurremt.github.io/NSS/#/part-01/lesson_002_the_body_prepares_in_advance), [NSS 042 — The Same Pulse: Excitement or Fear](https://undercurremt.github.io/NSS/#/part-04/lesson_042_the_same_pulse), [NSS 079 — Voice, Face and Gaze](https://undercurremt.github.io/NSS/#/part-09/lesson_079_voice_face_and_gaze)  
 **Prerequisites:** Lesson 006 — Uncertainty: Not Knowing as a Load  
 **Related lessons:** Lessons 024, 026, 029, 047
 
@@ -27,9 +27,9 @@ The manager wrote nothing negative. The engineer is not paranoid. The two of the
 
 ## 3. The logic: the brain leaves no blank space
 
-*Here we interpret.* In NSS 054 we met the idea that the brain is a system that predicts: it does not wait for information but constantly assumes it and then checks it against what arrives. When information is missing, the assumption stays unchecked.
+*Here we interpret.* In NSS 002 and 042 we met the idea that the brain is a system that predicts: it does not wait for information but constantly assumes it and then checks it against what arrives. When information is missing, the assumption stays unchecked.
 
-In a conversation in person, tone, face and rhythm constantly correct our assumptions about the other person's intention (NSS 082). In text these corrections are missing. The words arrive, and the intention has to be filled in by the recipient. What do they fill it in with?
+In a conversation in person, tone, face and rhythm constantly correct our assumptions about the other person's intention (NSS 079). In text these corrections are missing. The words arrive, and the intention has to be filled in by the recipient. What do they fill it in with?
 
 With what they already expect. And what they expect depends on three things. On the relationship: a message from someone with whom the relationship is secure is filled in with warmth; from someone with whom it is not, with coolness. On position: a message from someone who determines the recipient's future is filled in with more attention to possible threat (Lesson 026). And on state: a nervous system already in mobilization predicts threat more easily.
 
@@ -63,7 +63,7 @@ That is how the asymmetry arises. The writer hears their own tone and thinks it 
 
 **People write long messages so as not to be misunderstood.** Carefully rewriting, adding emoji and apologies is an attempt to put tone back into the text. It takes time and attention, but it is reasonable: the writer who does it has understood the asymmetry.
 
-**Hard conversations don't happen in text.** Feedback, disagreement, bad news in text lose exactly the signals that show the relationship is intact (NSS 088). That is why they often lead to more tension than their content suggests.
+**Hard conversations don't happen in text.** Feedback, disagreement, bad news in text lose exactly the signals that show the relationship is intact (NSS 085). That is why they often lead to more tension than their content suggests.
 
 ## 6. How to recognize it
 

@@ -1,7 +1,7 @@
 # Lesson 054 — Building Safety Among People
 
 **Core concept:** Safety among people  
-**Foundation in NSS:** [NSS 086 — Co-Regulation](https://undercurremt.github.io/NSS/#/part-10/lesson_086_co_regulation), [NSS 087 — Social Buffering of Stress](https://undercurremt.github.io/NSS/#/part-10/lesson_087_social_buffering)  
+**Foundation in NSS:** [NSS 083 — Co-Regulation](https://undercurremt.github.io/NSS/#/part-09/lesson_083_co_regulation), [NSS 084 — Social Buffering of Stress](https://undercurremt.github.io/NSS/#/part-09/lesson_084_social_buffering)  
 **Prerequisites:** Lesson 024 — Speaking Up: The Perceived Risk of Being Heard; Lesson 050 — How to Read the Evidence on Interventions  
 **Related lessons:** Lessons 023, 026, 045, 047, 048
 

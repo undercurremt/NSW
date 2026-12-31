@@ -1,7 +1,7 @@
 # Lesson 033 — Interruptions and Switching
 
 **Core concept:** The cost of switching  
-**Foundation in NSS:** [NSS 050 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/part-05/lesson_050_the_prefrontal_cortex), [NSS 054 — The Predicting Brain](https://undercurremt.github.io/NSS/#/part-05/lesson_054_the_predicting_brain)  
+**Foundation in NSS:** [NSS 002 — The Body Prepares in Advance](https://undercurremt.github.io/NSS/#/part-01/lesson_002_the_body_prepares_in_advance), [NSS 042 — The Same Pulse: Excitement or Fear](https://undercurremt.github.io/NSS/#/part-04/lesson_042_the_same_pulse), [NSS A13 — The Prefrontal Cortex](https://undercurremt.github.io/NSS/#/appendix/A13_the_prefrontal_cortex)  
 **Prerequisites:** Lesson 032 — Mental Effort and Fatigue  
 **Related lessons:** Lessons 005, 006, 034, 039
 
@@ -33,7 +33,7 @@ The usual explanation is "poor time management". But the analyst did not decide 
 
 First, it takes away **influence**. Attention is one of the few things at work that a person decides for themselves. When interrupted, someone else decides where it goes. As we saw in Lesson 005, the nervous system tracks whether a person's actions determine the course of things. A day of interruptions is a day in which the course is set by others.
 
-Second, the interrupted task stays **open**. The predicting brain (NSS 054) does not close something that is unfinished. It keeps at the ready what has been done, what comes next, what must not be forgotten. This is attention residue. The nervous system cannot end the mobilization for this task, because the task has not ended. Each new interruption opens another one. By the end of the day a person carries five or six unfinished things in mind, each requiring a little attention.
+Second, the interrupted task stays **open**. The predicting brain (NSS 002 and 042) does not close something that is unfinished. It keeps at the ready what has been done, what comes next, what must not be forgotten. This is attention residue. The nervous system cannot end the mobilization for this task, because the task has not ended. Each new interruption opens another one. By the end of the day a person carries five or six unfinished things in mind, each requiring a little attention.
 
 Third, interruption is **unpredictable**. The analyst does not know when the next one will come. So the nervous system maintains slightly elevated readiness the whole time (Lesson 006). Even in the moments without interruption, focus is shallower, because the next one could come at any moment.
 

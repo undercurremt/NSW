@@ -1,7 +1,7 @@
 # Lesson 035 — Too Little: Underload and Boredom
 
 **Core concept:** Underload and boredom  
-**Foundation in NSS:** [NSS 020 — Blended States: Play](https://undercurremt.github.io/NSS/#/part-03/lesson_020_blended_states_play), [NSS 063 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-07/lesson_063_approach_avoidance_reward_habit)  
+**Foundation in NSS:** [NSS 012 — Blended States: Play](https://undercurremt.github.io/NSS/#/part-02/lesson_012_blended_states_play), [NSS 059 — Approach, Avoidance, Reward and Habit](https://undercurremt.github.io/NSS/#/part-06/lesson_059_approach_avoidance_reward_habit)  
 **Prerequisites:** Lesson 032 — Mental Effort and Fatigue  
 **Related lessons:** Lessons 025, 036, 043, 044
 
@@ -29,7 +29,7 @@ Her colleagues say: "What's your problem? You've got an easy job." She doesn't k
 
 ## 3. The logic: we seek engagement
 
-*Here we interpret.* In NSS 063 we met the approach system: the nervous system is built to seek, to explore, to engage. When an environment offers enough challenge and meaning, this system works and the state is a blend of mobilization and safety, close to play (NSS 020).
+*Here we interpret.* In NSS 059 we met the approach system: the nervous system is built to seek, to explore, to engage. When an environment offers enough challenge and meaning, this system works and the state is a blend of mobilization and safety, close to play (NSS 012).
 
 Boredom is the signal that this is not happening. The approach system is active, that is, the person wants to engage, but finds nothing to engage with. This matters: boredom is not rest. It is mobilization with nowhere to go, or the withdrawal that comes after it.
 

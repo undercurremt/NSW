@@ -1,7 +1,7 @@
 # Lesson 022 — Being Evaluated
 
 **Core concept:** Social-evaluative threat  
-**Foundation in NSS:** [NSS 057 — The Slow Axis: Cortisol](https://undercurremt.github.io/NSS/#/part-06/lesson_057_the_slow_axis_cortisol), [NSS 081 — Social Signals and the Body](https://undercurremt.github.io/NSS/#/part-10/lesson_081_social_signals_and_the_body), [NSS 090 — Social Threat and Exclusion](https://undercurremt.github.io/NSS/#/part-10/lesson_090_social_threat_and_exclusion)  
+**Foundation in NSS:** [NSS 048 — The Slow Axis: Cortisol](https://undercurremt.github.io/NSS/#/part-05/lesson_048_the_slow_axis_cortisol), [NSS 078 — Social Signals and the Body](https://undercurremt.github.io/NSS/#/part-09/lesson_078_social_signals_and_the_body), [NSS 087 — Social Threat and Exclusion](https://undercurremt.github.io/NSS/#/part-09/lesson_087_social_threat_and_exclusion)  
 **Prerequisites:** Lesson 001 — Work as an Environment People Read  
 **Related lessons:** Lessons 023, 024, 027
 
@@ -19,7 +19,7 @@ The usual explanation is "fear of public speaking", as if it were a trait some p
 
 ## 2. The mechanism: threat to the social self
 
-In Lesson 001 we met the large synthesis of laboratory stress research: 208 laboratory studies in which people were given various tasks and then the stress axis was measured, the slow hormonal pathway that releases cortisol (NSS 057). The conclusion is that the difficulty of the task by itself is not the strongest factor. The axis reacts most strongly to tasks with two elements: **social-evaluative threat**, meaning something about the person could be judged negatively by others, and **lack of control** over the course of the task. When the two come together, the response is largest [1].
+In Lesson 001 we met the large synthesis of laboratory stress research: 208 laboratory studies in which people were given various tasks and then the stress axis was measured, the slow hormonal pathway that releases cortisol (NSS 048). The conclusion is that the difficulty of the task by itself is not the strongest factor. The axis reacts most strongly to tasks with two elements: **social-evaluative threat**, meaning something about the person could be judged negatively by others, and **lack of control** over the course of the task. When the two come together, the response is largest [1].
 
 The standard laboratory method for inducing stress in humans is built on exactly this. In the so-called Trier Social Stress Test, a person has ten minutes to prepare, then gives a free speech, usually as if at a job interview, and does mental arithmetic out loud in front of a panel [2]. The panel gives no feedback and no encouragement. The tasks are not hard. The test works because it brings together observation, evaluation and an unresponsive audience.
 
@@ -31,7 +31,7 @@ The state under evaluation is mobilization. When a person believes they will cop
 
 Why does the nervous system take other people's judgment so seriously? The researchers behind the synthesis [1] propose an explanation they call "social self preservation": besides physical survival, people have a second basic goal, preserving their social value, acceptance and standing among others. Threats to this goal trigger their own set of responses: shame, a drop in self-esteem and activation of the stress axis [1, 3].
 
-*Here we interpret.* For a social species, a place in the group is not a matter of vanity. It determines access to help, information, protection and resources. A person who loses their place loses all of this at once (NSS 090). That is why the nervous system treats other people's judgment as something the future depends on, and reacts in proportion not to the situation itself but to what could be lost.
+*Here we interpret.* For a social species, a place in the group is not a matter of vanity. It determines access to help, information, protection and resources. A person who loses their place loses all of this at once (NSS 087). That is why the nervous system treats other people's judgment as something the future depends on, and reacts in proportion not to the situation itself but to what could be lost.
 
 This also explains why shame is the emotion of evaluation. Fear is a reaction to danger. Shame is a reaction to others being able to see something in us that lowers our value. Shame makes a person shrink, hide, stop drawing attention: exactly the behavior that reduces the risk of further negative evaluation.
 
@@ -49,7 +49,7 @@ From this follows something more important: the nervous system distinguishes eva
 
 **Whether it leaves a trace.** An evaluation that is recorded, ranked and remembered weighs more than a one-off comment, because its consequences do not end with the meeting.
 
-**Whether the audience is responsive.** The panel in the test is chosen not to react. The absence of signals from others, nods, smiles, questions, is itself a threat: the nervous system receives no information about whether it is accepted (NSS 081).
+**Whether the audience is responsive.** The panel in the test is chosen not to react. The absence of signals from others, nods, smiles, questions, is itself a threat: the nervous system receives no information about whether it is accepted (NSS 078).
 
 ## 5. What this shows us about people
 

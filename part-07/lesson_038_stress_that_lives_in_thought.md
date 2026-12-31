@@ -1,7 +1,7 @@
 # Lesson 038 — Stress That Lives in Thought
 
 **Core concept:** Prolonged activation through thought  
-**Foundation in NSS:** [NSS 012 — Heart Rate Variability and Vagal Tone](https://undercurremt.github.io/NSS/#/part-02/lesson_012_heart_rate_variability_and_vagal_tone), [NSS 058 — Allostatic Load](https://undercurremt.github.io/NSS/#/part-06/lesson_058_allostatic_load)  
+**Foundation in NSS:** [NSS 049 — When Stress Does Not End: Allostatic Load](https://undercurremt.github.io/NSS/#/part-05/lesson_049_allostatic_load), [NSS A8 — Heart Rate Variability and “Vagal Tone”](https://undercurremt.github.io/NSS/#/appendix/A8_heart_rate_variability_and_vagal_tone)  
 **Prerequisites:** Lesson 006 — Uncertainty: Not Knowing as a Load  
 **Related lessons:** Lessons 033, 039, 040, 041
 
@@ -21,7 +21,7 @@ Nothing happened over the weekend. The meeting has not started yet. And still th
 
 **The perseverative cognition hypothesis.** In 2006 an idea was proposed that changed how stress and health are viewed [1]. Until then, models focused mainly on the response during the stressful event. The authors point out that these responses are usually brief and rarely harmful in themselves. What becomes harmful is activation that **continues**. And the most common way for it to continue is **perseverative cognition**: worry about what is coming and rumination about what has passed. The hypothesis is that perseverative cognition prolongs emotional and bodily activation both before and after the stressful event. The authors gather data showing that worry, rumination and anticipation of stress are linked to increased activity of the cardiovascular, hormonal, immune and autonomic systems.
 
-**What the data show.** A 2016 meta-analysis pooled 60 studies of healthy people [2]. It shows that perseverative cognition is associated with changes in cardiovascular, autonomic and hormonal activity. Among the measures is heart rate variability, which we met in NSS 012 as a sign of how flexibly the nervous system can return to rest. The effect depends on whether momentary thinking or the tendency toward it is measured, whether it is worry or rumination, and on the quality of the studies.
+**What the data show.** A 2016 meta-analysis pooled 60 studies of healthy people [2]. It shows that perseverative cognition is associated with changes in cardiovascular, autonomic and hormonal activity. Among the measures is heart rate variability, which we met in NSS A8 as a sign of how flexibly the nervous system can return to rest. The effect depends on whether momentary thinking or the tendency toward it is measured, whether it is worry or rumination, and on the quality of the studies.
 
 **The thought does not have to be conscious.** A later development of the same theory, which we met in Lesson 001, suggests that much prolonged activation may come from evaluations of danger that do not reach awareness [3]. A person may not be thinking about work and still their body is on alert, because the nervous system has not received a signal that it is safe.
 
@@ -29,13 +29,13 @@ Nothing happened over the weekend. The meeting has not started yet. And still th
 
 *Here we interpret.* Why can a thought keep the body mobilized just as the event itself does?
 
-In Lesson 006 we saw that the nervous system does not wait for danger to react: it reacts to what it predicts (NSS 003). The thought of the Monday meeting is a prediction. For the nervous system it is information that something is coming for which it must be ready. That is why mobilization starts, even though the meeting is two days away. Each new replay is a new prediction and a new reason for readiness.
+In Lesson 006 we saw that the nervous system does not wait for danger to react: it reacts to what it predicts (NSS 002). The thought of the Monday meeting is a prediction. For the nervous system it is information that something is coming for which it must be ready. That is why mobilization starts, even though the meeting is two days away. Each new replay is a new prediction and a new reason for readiness.
 
 The same applies to the past. Replaying a difficult meeting after it has ended is repeating a situation that has not ended in the evaluation. The nervous system does not clearly distinguish between what is happening and what a person is mentally reliving.
 
 From this follows something important for the course. So far, **stopping** has been a question of conditions: can a person refuse, interrupt, leave. Perseverative cognition shows that conditions are not enough. A person can be at home, on a day off, with nothing to do, and yet for their nervous system the load has not stopped. Stopping requires not only the end of work but the end of the evaluation that something is coming or that something has not finished.
 
-This also explains why perseverative cognition matters so much for health. A brief response during a difficult meeting is normal and useful. But if it is followed by hours of rumination, and preceded by days of worry, the total time in mobilization is many times longer than the event itself. It is the duration, not the strength, of the response that accumulates as allostatic load (NSS 058).
+This also explains why perseverative cognition matters so much for health. A brief response during a difficult meeting is normal and useful. But if it is followed by hours of rumination, and preceded by days of worry, the total time in mobilization is many times longer than the event itself. It is the duration, not the strength, of the response that accumulates as allostatic load (NSS 049).
 
 ## 4. What decides how long the thinking goes on
 

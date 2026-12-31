@@ -1,7 +1,7 @@
 # Lesson 026 — Authority and Attachment: Why the Boss Is Not Just a Colleague
 
 **Core concept:** Authority figures and attachment  
-**Foundation in NSS:** [NSS 084 — Attachment](https://undercurremt.github.io/NSS/#/part-10/lesson_084_attachment), [NSS 085 — Caregiver Responsiveness](https://undercurremt.github.io/NSS/#/part-10/lesson_085_caregiver_responsiveness), [NSS 086 — Co-regulation](https://undercurremt.github.io/NSS/#/part-10/lesson_086_co_regulation)  
+**Foundation in NSS:** [NSS 081 — Attachment](https://undercurremt.github.io/NSS/#/part-09/lesson_081_attachment), [NSS 082 — Caregiver Responsiveness](https://undercurremt.github.io/NSS/#/part-09/lesson_082_caregiver_responsiveness), [NSS 083 — Co-Regulation](https://undercurremt.github.io/NSS/#/part-09/lesson_083_co_regulation)  
 **Prerequisites:** Lesson 023 — Status and Hierarchy  
 **Related lessons:** Lessons 017, 024, 028, 047
 
@@ -19,7 +19,7 @@ The sentence is the same. The person saying it is not.
 
 ## 2. The mechanism: attachment as a safety system
 
-In NSS 084 we met attachment: the system by which an infant maintains closeness to an adult on whom its survival depends. It activates under threat and seeks two kinds of protection. A **safe haven**: someone to return to when things are hard. And a **secure base**: someone whose presence makes it possible to explore, take risks and learn (Lesson 017). The child learns what to expect from these people by how responsive they have been (NSS 085), and this expectation remains as a model for future relationships.
+In NSS 081 we met attachment: the system by which an infant maintains closeness to an adult on whom its survival depends. It activates under threat and seeks two kinds of protection. A **safe haven**: someone to return to when things are hard. And a **secure base**: someone whose presence makes it possible to explore, take risks and learn (Lesson 017). The child learns what to expect from these people by how responsive they have been (NSS 082), and this expectation remains as a model for future relationships.
 
 Leadership researchers propose that in an organization the manager can take a similar role [1]. The manager is someone on whom the subordinate's resources, evaluation and security depend, so the situation structurally resembles dependence on a stronger adult. On this view, a good manager does for their followers something similar to what a good parent does: provides security and support for development.
 
@@ -49,7 +49,7 @@ And the reverse: managers also bring their own model. The study with the officer
 
 **Predictability of reactions.** A manager whose reactions cannot be predicted keeps subordinates in constant vigilance. The nervous system cannot settle, because it does not know what comes next.
 
-**Repair after a rupture.** Every relationship has ruptures. What matters is whether a sharp reaction is followed by acknowledgment and repair (NSS 088, Lesson 024).
+**Repair after a rupture.** Every relationship has ruptures. What matters is whether a sharp reaction is followed by acknowledgment and repair (NSS 085, Lesson 024).
 
 **The subordinates' early models.** The same manager will be read differently by people with different early models.
 
@@ -65,7 +65,7 @@ And the reverse: managers also bring their own model. The study with the officer
 
 **One remark from the manager weighs as much as ten from colleagues.** Not because people are oversensitive, but because the signal comes from the figure in whom all the dimensions come together.
 
-**The manager is also a source of calm.** In hard situations, the manager's calm presence can reduce tension across the whole team (NSS 086). The reverse is also true: their anxiety spreads (Lesson 045).
+**The manager is also a source of calm.** In hard situations, the manager's calm presence can reduce tension across the whole team (NSS 083). The reverse is also true: their anxiety spreads (Lesson 045).
 
 **A change of manager is a big change.** Everything else may be the same, but the person in whom all the dimensions come together is new, and the nervous system has to learn from scratch what to expect. That is why a change is often followed by a period of heightened vigilance and sometimes by departures.
 
